@@ -1,0 +1,727 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-4966"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2023-4966",
+  "cwes": [
+   "CWE-119"
+  ],
+  "dateAdded": "2023-10-18",
+  "dueDate": "2023-11-08",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Known",
+  "notes": "https://www.netscaler.com/blog/news/cve-2023-4966-critical-security-update-now-available-for-netscaler-adc-and-netscaler-gateway/, https://support.citrix.com/article/CTX579459/netscaler-adc-and-netscaler-gateway-security-bulletin-for-cve20234966-and-cve20234967 ;  https://nvd.nist.gov/vuln/detail/CVE-2023-4966",
+  "product": "NetScaler ADC and NetScaler Gateway",
+  "requiredAction": "Apply mitigations and kill all active and persistent sessions per vendor instructions [https://www.netscaler.com/blog/news/cve-2023-4966-critical-security-update-now-available-for-netscaler-adc-and-netscaler-gateway/] OR discontinue use of the product if mitigations are unavailable.",
+  "shortDescription": "Citrix NetScaler ADC and NetScaler Gateway contain a buffer overflow vulnerability that allows for sensitive information disclosure when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA virtual server.",
+  "vendorProject": "Citrix",
+  "vulnerabilityName": "Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2023-4966\nGHSA-2g42-2pwg-93cj\n",
+  "assigner": "Citrix",
+  "baseScore": 9.4,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Oct 10, 2023, 1:12:17 PM",
+  "dateUpdated": "Jul 31, 2026, 3:55:28 AM",
+  "description": "Sensitive information disclosure in NetScaler ADC and NetScaler Gateway when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA  virtual server.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "185f4ea6-efdf-3dee-9f9f-cd1026de32a8",
+       "product": {
+        "name": "Citrix Systems Citrix Gateway < 13.1-49.15",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "1c8180c4-2394-3e97-9469-e85f4b9fe56a",
+       "product": {
+        "name": "Citrix Systems ADC < 13.0-92.19",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "391612c3-822e-3197-8303-feb48c205774",
+       "product": {
+        "name": "Citrix Systems Citrix Gateway < 14.1-8.50",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "47d073ab-b9f1-3066-a55f-0ac87d120935",
+       "product": {
+        "name": "Citrix Gateway",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "4fc9051e-014f-3b4e-948b-8aa1ace2181f",
+       "product": {
+        "name": "Citrix Systems ADC < 13.1-FIPS 13.1-37.164",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "5389afed-3f0b-3eca-aff6-af20da0e8e15",
+       "product": {
+        "name": "Citrix Systems ADC < 14.1-8.50",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "8f8bc59d-64d9-351c-b0e3-1322eabc32d5",
+       "product": {
+        "name": "Citrix Systems ADC < 13.1-49.15",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "af30fbbd-024b-3433-ada3-1cf58204558a",
+       "product": {
+        "name": "Citrix Systems ADC < 12.1-NDcPP 12.1-55.300",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "ccbf59f3-a235-3317-bc5a-c60e330d11ed",
+       "product": {
+        "name": "ADC",
+        "vendor": {
+         "name": "NetScaler"
+        }
+       }
+      },
+      {
+       "id": "da8f5d70-bc97-3eaf-8d29-194baec4bd15",
+       "product": {
+        "name": "Citrix Systems ADC < 12.1-FIPS 12.1-55.300",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      },
+      {
+       "id": "ea2d3571-5da4-389b-8a02-88a748a178f9",
+       "product": {
+        "name": "Citrix Systems Citrix Gateway < 13.0-92.19",
+        "vendor": {
+         "name": "Citrix Systems"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-4967\nCVE-2023-4966\n",
+     "baseScore": 0.0,
+     "datePublished": "Oct 10, 2023, 10:00:00 PM",
+     "dateUpdated": "Nov 9, 2023, 11:00:00 PM",
+     "description": "Citrix Systems ADC: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2023-2605",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2023/wid-sec-w-2023-2605.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2605\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter anonymer Angreifer kann mehrere Schwachstellen in Citrix Systems ADC und Citrix Systems Citrix Gateway ausnutzen, um Informationen offenzulegen oder einen Denial-of-Service-Zustand auszulösen."
+    },
+    "id": "52eb4c0a-24ce-3112-b639-fe71671c60c7"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "04cde3ac-ddc1-3518-864e-f4a179de7da2",
+    "product": {
+     "name": "NetScaler Gateway",
+     "vendor": {
+      "name": "Cloud Software Group"
+     }
+    },
+    "product_version": "13.1 <49.15"
+   },
+   {
+    "id": "367ad6b8-9121-3ee2-9910-8a1d76d9d36f",
+    "product": {
+     "name": "NetScaler ADC",
+     "vendor": {
+      "name": "Citrix"
+     }
+    },
+    "product_version": "12.1-FIPS <55.300"
+   },
+   {
+    "id": "4bf38aca-99d1-352e-a5c3-6f36a80622b6",
+    "product": {
+     "name": "NetScaler ADC",
+     "vendor": {
+      "name": "Citrix"
+     }
+    },
+    "product_version": "13.0 <92.19"
+   },
+   {
+    "id": "7dc450bf-c2b7-3164-9ecc-1a69f0b084b6",
+    "product": {
+     "name": "NetScaler ADC",
+     "vendor": {
+      "name": "Citrix"
+     }
+    },
+    "product_version": "13.1-FIPS <37.164"
+   },
+   {
+    "id": "aada010a-349e-3ad0-ad3d-5760764735c0",
+    "product": {
+     "name": "NetScaler Gateway",
+     "vendor": {
+      "name": "Cloud Software Group"
+     }
+    },
+    "product_version": "13.0 <92.19"
+   },
+   {
+    "id": "dcf47c34-cbb1-387b-a30e-90cc1882de99",
+    "product": {
+     "name": "NetScaler ADC",
+     "vendor": {
+      "name": "Citrix"
+     }
+    },
+    "product_version": "14.1 <8.50"
+   },
+   {
+    "id": "e2adcbe0-49c9-33f2-b87c-ebe61fdfa5fe",
+    "product": {
+     "name": "NetScaler Gateway",
+     "vendor": {
+      "name": "Cloud Software Group"
+     }
+    },
+    "product_version": "14.1 <8.50"
+   },
+   {
+    "id": "e556633a-17f9-31eb-add6-bda699f24391",
+    "product": {
+     "name": "NetScaler ADC",
+     "vendor": {
+      "name": "Citrix"
+     }
+    },
+    "product_version": "12.1-NDcPP <55.300"
+   },
+   {
+    "id": "f8ad2c78-fc72-31c8-ab0e-ec89058d88fd",
+    "product": {
+     "name": "NetScaler ADC",
+     "vendor": {
+      "name": "Citrix"
+     }
+    },
+    "product_version": "13.1 <49.15"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "c9d6e65f-d37b-3a82-88d1-1d4b4e7bfa80",
+    "vendor": {
+     "name": "Citrix"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "1c213d3f-acc0-3551-bf70-640fa5e7d13f",
+    "vulnerability": {
+     "aliases": "GHSA-2g42-2pwg-93cj\nCVE-2023-4966\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:36:09 AM",
+     "datePublished": "Oct 10, 2023, 3:30:51 PM",
+     "dateUpdated": "Oct 25, 2023, 6:32:18 PM",
+     "description": "Sensitive information disclosure in NetScaler ADC and NetScaler Gateway when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA ?virtual?server. \n\n\n\n",
+     "enisa_id": "EUVD-2023-54802\n",
+     "epss": 0.0,
+     "id": "GHSA-2g42-2pwg-93cj",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2023-4966\nhttps://support.citrix.com/article/CTX579459\nhttp://packetstormsecurity.com/files/175323/Citrix-Bleed-Session-Token-Leakage-Proof-Of-Concept.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "f2e756cf-ca8f-37ae-8db7-f3cf97d10269",
+    "vulnerability": {
+     "assigner": "Citrix",
+     "baseScore": 9.4,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Oct 10, 2023, 1:12:17 PM",
+     "dateUpdated": "Jul 31, 2026, 3:55:28 AM",
+     "description": "Sensitive information disclosure in NetScaler ADC and NetScaler Gateway when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA  virtual server.",
+     "enisa_id": "EUVD-2023-54802\n",
+     "epss": 100.0,
+     "exploitedSince": "Oct 18, 2023, 12:00:00 AM",
+     "id": "CVE-2023-4966",
+     "references": "https://support.citrix.com/article/CTX579459\nhttp://packetstormsecurity.com/files/175323/Citrix-Bleed-Session-Token-Leakage-Proof-Of-Concept.html\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "0bc78381-6d9e-30ab-a318-c35efb98fcdc",
+       "product": {
+        "name": "NetScaler Gateway",
+        "vendor": {
+         "name": "Cloud Software Group"
+        }
+       },
+       "product_version": "13.1 <49.15"
+      },
+      {
+       "id": "2a72a329-4775-3091-9007-ee57c39eb69c",
+       "product": {
+        "name": "NetScaler ADC",
+        "vendor": {
+         "name": "Citrix"
+        }
+       },
+       "product_version": "13.1 <49.15"
+      },
+      {
+       "id": "4494fb97-426b-3ef5-b1b6-314c2d268f44",
+       "product": {
+        "name": "NetScaler ADC",
+        "vendor": {
+         "name": "Citrix"
+        }
+       },
+       "product_version": "12.1-NDcPP <55.300"
+      },
+      {
+       "id": "51f21164-d103-3467-bd11-e4d823374282",
+       "product": {
+        "name": "NetScaler ADC",
+        "vendor": {
+         "name": "Citrix"
+        }
+       },
+       "product_version": "14.1 <8.50"
+      },
+      {
+       "id": "527932fe-5fcb-3c74-bc6d-0c3ba6207130",
+       "product": {
+        "name": "NetScaler ADC",
+        "vendor": {
+         "name": "Citrix"
+        }
+       },
+       "product_version": "13.1-FIPS <37.164"
+      },
+      {
+       "id": "9969af79-b3f8-318a-b3f4-9aeca2293637",
+       "product": {
+        "name": "NetScaler Gateway",
+        "vendor": {
+         "name": "Cloud Software Group"
+        }
+       },
+       "product_version": "14.1 <8.50"
+      },
+      {
+       "id": "b4d72325-e428-3c8c-b639-aed06027b948",
+       "product": {
+        "name": "NetScaler Gateway",
+        "vendor": {
+         "name": "Cloud Software Group"
+        }
+       },
+       "product_version": "13.0 <92.19"
+      },
+      {
+       "id": "c925e8de-fad3-3320-b102-96db5f5b0429",
+       "product": {
+        "name": "NetScaler ADC",
+        "vendor": {
+         "name": "Citrix"
+        }
+       },
+       "product_version": "13.0 <92.19"
+      },
+      {
+       "id": "e21fb545-60d6-35c1-a8e7-2e5577e3df00",
+       "product": {
+        "name": "NetScaler ADC",
+        "vendor": {
+         "name": "Citrix"
+        }
+       },
+       "product_version": "12.1-FIPS <55.300"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "640e6829-3e03-3d95-b29b-052dc93fe53c",
+       "vendor": {
+        "name": "Citrix"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "3181fe7b-3c88-3e69-9221-e156fb3691ba",
+  "epss": 100.0,
+  "exploitedSince": "Oct 18, 2023, 12:00:00 AM",
+  "id": "EUVD-2023-54802",
+  "references": "https://support.citrix.com/article/CTX579459\nhttp://packetstormsecurity.com/files/175323/Citrix-Bleed-Session-Token-Leakage-Proof-Of-Concept.html\n"
+ },
+ "honeypot": [
+  {
+   "avg30d": 10.0,
+   "avg7d": 9.0,
+   "avg90d": 13.0,
+   "cisaKevFlag": true,
+   "connections1d": 4400,
+   "cveId": "CVE-2023-4966",
+   "firstSeenAt": "Oct 25, 2023, 3:00:00 AM",
+   "isNew": false,
+   "lastSeenAt": "Nov 30, 2026, 7:16:45 AM",
+   "product": "Citrix ADC and Citrix Gateway",
+   "source": "shadowserver",
+   "trend": "UPTICK",
+   "uniqueIps1d": 26,
+   "vendor": "Citrix",
+   "vulnClass": "app-delivery-controller",
+   "vulnSeverity": "High"
+  }
+ ],
+ "id": "EUVD-2023-54802",
+ "kev_sources": [
+  {
+   "dateAdded": "Oct 18, 2023, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "NetScaler ADC",
+      "vendor": "Citrix",
+      "versions": [
+       {
+        "lessThan": "8.50",
+        "status": "affected",
+        "version": "14.1",
+        "versionType": "patch"
+       },
+       {
+        "lessThan": "49.15",
+        "status": "affected",
+        "version": "13.1",
+        "versionType": "patch"
+       },
+       {
+        "lessThan": "92.19",
+        "status": "affected",
+        "version": "13.0",
+        "versionType": "patch"
+       },
+       {
+        "lessThan": "37.164",
+        "status": "affected",
+        "version": "13.1-FIPS",
+        "versionType": "patch"
+       },
+       {
+        "lessThan": "55.300",
+        "status": "affected",
+        "version": "12.1-FIPS",
+        "versionType": "patch"
+       },
+       {
+        "lessThan": "55.300",
+        "status": "affected",
+        "version": "12.1-NDcPP",
+        "versionType": "patch"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "NetScaler Gateway",
+      "vendor": "Citrix",
+      "versions": [
+       {
+        "lessThan": "8.50",
+        "status": "affected",
+        "version": "14.1",
+        "versionType": "patch"
+       },
+       {
+        "lessThan": "49.15",
+        "status": "affected",
+        "version": "13.1",
+        "versionType": "patch"
+       },
+       {
+        "lessThan": "92.19",
+        "status": "affected",
+        "version": "13.0",
+        "versionType": "patch"
+       }
+      ]
+     }
+    ],
+    "source": "secure@citrix.com"
+   }
+  ],
+  "cisaActionDue": "2023-11-08",
+  "cisaExploitAdd": "2023-10-18",
+  "cisaRequiredAction": "Apply mitigations and kill all active and persistent sessions per vendor instructions [https://www.netscaler.com/blog/news/cve-2023-4966-critical-security-update-now-available-for-netscaler-adc-and-netscaler-gateway/] OR discontinue use of the product if mitigations are unavailable.",
+  "cisaVulnerabilityName": "Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:fips:*:*:*",
+        "matchCriteriaId": "492BEB4B-7A4B-47C2-93D1-2B0683AA3A20",
+        "versionEndExcluding": "12.1-55.300",
+        "versionStartIncluding": "12.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:ndcpp:*:*:*",
+        "matchCriteriaId": "81EF12C2-4197-4C0D-BE11-556F05DAD646",
+        "versionEndExcluding": "12.1-55.300",
+        "versionStartIncluding": "12.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "9EEC53B2-686A-4C6F-98DE-5D6AE804B0A8",
+        "versionEndExcluding": "13.0-92.19",
+        "versionStartIncluding": "13.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:fips:*:*:*",
+        "matchCriteriaId": "109301A8-9ADD-4A49-9C45-D21A4DA840E9",
+        "versionEndExcluding": "13.1-37.164",
+        "versionStartIncluding": "13.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "5C1739C5-48C1-46BC-A524-B4CC4C5B6436",
+        "versionEndExcluding": "13.1-49.15",
+        "versionStartIncluding": "13.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "9148C36D-98B4-4166-8B9A-449EA86BA4B1",
+        "versionEndExcluding": "14.1-8.50",
+        "versionStartIncluding": "14.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_gateway:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5FB1412D-F8D8-4592-A8A9-C1B841B93D5E",
+        "versionEndExcluding": "13.0-92.19",
+        "versionStartIncluding": "13.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_gateway:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "28A08B32-D145-499F-866E-BEEEDEBB2901",
+        "versionEndExcluding": "13.1-49.15",
+        "versionStartIncluding": "13.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:citrix:netscaler_gateway:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4F1610E6-FE48-4339-8E74-765E0517E33D",
+        "versionEndExcluding": "14.1-8.50",
+        "versionStartIncluding": "14.1",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Sensitive information disclosure in NetScaler ADC and NetScaler Gateway when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA  virtual server."
+   },
+   {
+    "lang": "es",
+    "value": "Divulgación de información confidencial en NetScaler ADC y NetScaler Gateway cuando se configura como Gateway (servidor virtual VPN, ICA Proxy, CVPN, RDP Proxy) o servidor \"virtual\" AAA."
+   }
+  ],
+  "id": "CVE-2023-4966",
+  "lastModified": "2026-07-31T04:16:44.230",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "LOW",
+      "baseScore": 9.4,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.5,
+     "source": "secure@citrix.com",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2023-4966",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2023-10-10T00:00:00+00:00",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2023-10-10T14:15:10.977",
+  "references": [
+   {
+    "source": "secure@citrix.com",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/175323/Citrix-Bleed-Session-Token-Leakage-Proof-Of-Concept.html"
+   },
+   {
+    "source": "secure@citrix.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://support.citrix.com/article/CTX579459"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/175323/Citrix-Bleed-Session-Token-Leakage-Proof-Of-Concept.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://support.citrix.com/article/CTX579459"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-4966"
+   }
+  ],
+  "sourceIdentifier": "secure@citrix.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-119"
+     }
+    ],
+    "source": "secure@citrix.com",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "NVD-CWE-noinfo"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

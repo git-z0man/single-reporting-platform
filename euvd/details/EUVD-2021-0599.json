@@ -1,0 +1,397 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-3129"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2021-3129",
+  "cwes": [],
+  "dateAdded": "2023-09-18",
+  "dueDate": "2023-10-09",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Known",
+  "notes": "https://github.com/facade/ignition/releases/tag/2.5.2; https://nvd.nist.gov/vuln/detail/CVE-2021-3129",
+  "product": "Ignition",
+  "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+  "shortDescription": "Laravel Ignition contains a file upload vulnerability that allows unauthenticated remote attackers to execute malicious code due to insecure usage of file_get_contents() and file_put_contents().",
+  "vendorProject": "Laravel",
+  "vulnerabilityName": "Laravel Ignition File Upload Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2021-3129\nGHSA-4qwp-7c67-jmcc\n",
+  "assigner": "mitre",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Jan 12, 2021, 2:07:38 PM",
+  "dateUpdated": "Oct 21, 2025, 11:35:30 PM",
+  "description": "Ignition before 2.5.2, as used in Laravel and other products, allows unauthenticated remote attackers to execute arbitrary code because of insecure usage of file_get_contents() and file_put_contents(). This is exploitable on sites using debug mode with Laravel before 8.4.2.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "220644f7-67d6-3b18-8b51-b8366e4a958e",
+    "product": {
+     "name": "n/a",
+     "vendor": {
+      "name": "n/a"
+     }
+    },
+    "product_version": "n/a"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "9a89b355-0929-3071-aa54-31e2bce9930b",
+    "vendor": {
+     "name": "n/a"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "6d7c8a24-acc5-3924-aebf-1cdcf133ed7b",
+    "vulnerability": {
+     "aliases": "CVE-2021-3129\nGHSA-4qwp-7c67-jmcc\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:07:33 AM",
+     "datePublished": "Mar 29, 2021, 8:23:46 PM",
+     "dateUpdated": "Oct 22, 2025, 5:58:58 PM",
+     "description": "Unauthenticated remote code execution in Ignition",
+     "enisa_id": "EUVD-2021-0599\n",
+     "epss": 0.0,
+     "id": "GHSA-4qwp-7c67-jmcc",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2021-3129\nhttps://github.com/facade/ignition/pull/334\nhttps://github.com/facade/ignition/commit/11ffca14abd22db779d90b12e193f8000f6d184b\nhttps://github.com/FriendsOfPHP/security-advisories/blob/master/facade/ignition/CVE-2021-3129.yaml\nhttps://github.com/facade/ignition\nhttps://www.ambionics.io/blog/laravel-debug-rce\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-3129\nhttp://packetstormsecurity.com/files/162094/Ignition-2.5.1-Remote-Code-Execution.html\nhttp://packetstormsecurity.com/files/165999/Ignition-Remote-Code-Execution.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "e3b0eaa3-d54b-30ff-a08d-4173fffc9761",
+    "vulnerability": {
+     "assigner": "mitre",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Jan 12, 2021, 2:07:38 PM",
+     "dateUpdated": "Oct 21, 2025, 11:35:30 PM",
+     "description": "Ignition before 2.5.2, as used in Laravel and other products, allows unauthenticated remote attackers to execute arbitrary code because of insecure usage of file_get_contents() and file_put_contents(). This is exploitable on sites using debug mode with Laravel before 8.4.2.",
+     "enisa_id": "EUVD-2021-0599\n",
+     "epss": 99.94,
+     "exploitedSince": "Sep 18, 2023, 12:00:00 AM",
+     "id": "CVE-2021-3129",
+     "references": "https://www.ambionics.io/blog/laravel-debug-rce\nhttps://github.com/facade/ignition/pull/334\nhttp://packetstormsecurity.com/files/162094/Ignition-2.5.1-Remote-Code-Execution.html\nhttp://packetstormsecurity.com/files/165999/Ignition-Remote-Code-Execution.html\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "ce59a65f-55b4-37bd-8d6c-53afc901e973",
+       "product": {
+        "name": "n/a",
+        "vendor": {
+         "name": "n/a"
+        }
+       },
+       "product_version": "n/a"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "87b7b933-35b2-319a-ac56-f5a956818527",
+       "vendor": {
+        "name": "n/a"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "f88851e5-95de-3d2d-936e-f2a5d60cdf23",
+  "epss": 99.94,
+  "exploitedSince": "Sep 18, 2023, 12:00:00 AM",
+  "id": "EUVD-2021-0599",
+  "references": "https://www.ambionics.io/blog/laravel-debug-rce\nhttps://github.com/facade/ignition/pull/334\nhttp://packetstormsecurity.com/files/162094/Ignition-2.5.1-Remote-Code-Execution.html\nhttp://packetstormsecurity.com/files/165999/Ignition-Remote-Code-Execution.html\n"
+ },
+ "honeypot": [
+  {
+   "avg30d": 3.0,
+   "avg7d": 4.0,
+   "avg90d": 4.0,
+   "cisaKevFlag": true,
+   "connections1d": 32,
+   "cveId": "CVE-2021-3129",
+   "firstSeenAt": "Jun 23, 2022, 3:00:00 AM",
+   "isNew": false,
+   "lastSeenAt": "Nov 30, 2026, 7:16:45 AM",
+   "product": "Ignition",
+   "source": "shadowserver",
+   "trend": "UPTICK",
+   "uniqueIps1d": 5,
+   "vendor": "Laravel",
+   "vulnClass": "web-app-framework",
+   "vulnSeverity": "Critical"
+  }
+ ],
+ "id": "EUVD-2021-0599",
+ "kev_sources": [
+  {
+   "dateAdded": "Sep 18, 2023, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "n/a",
+      "vendor": "n/a",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "n/a"
+       }
+      ]
+     }
+    ],
+    "source": "cve@mitre.org"
+   }
+  ],
+  "cisaActionDue": "2023-10-09",
+  "cisaExploitAdd": "2023-09-18",
+  "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+  "cisaVulnerabilityName": "Laravel Ignition File Upload Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:facade:ignition:*:*:*:*:*:laravel:*:*",
+        "matchCriteriaId": "959716CB-AD1B-4467-A9D2-E932BBE3817C",
+        "versionEndExcluding": "2.5.2",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:laravel:laravel:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "377E9FC6-8AE0-421B-A170-8BA894E34850",
+        "versionEndExcluding": "8.4.2",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Ignition before 2.5.2, as used in Laravel and other products, allows unauthenticated remote attackers to execute arbitrary code because of insecure usage of file_get_contents() and file_put_contents(). This is exploitable on sites using debug mode with Laravel before 8.4.2."
+   },
+   {
+    "lang": "es",
+    "value": "Ignition versiones anteriores a 2.5.2, como es usado en Laravel y otros productos, permite a atacantes remotos no autenticados ejecutar código arbitrario debido a un uso no seguro de las funciones file_get_contents() y file_put_contents().&#xa0;Esto es explotable en sitios que usan el modo de depuración con Laravel versiones anteriores a 8.4.2"
+   }
+  ],
+  "id": "CVE-2021-3129",
+  "lastModified": "2026-06-17T04:04:43.133",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "HIGH",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "PARTIAL",
+      "baseScore": 7.5,
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "PARTIAL",
+      "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 6.4,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2021-3129",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-02-04T20:16:41.015984Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2021-01-12T15:15:16.453",
+  "references": [
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/162094/Ignition-2.5.1-Remote-Code-Execution.html"
+   },
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/165999/Ignition-Remote-Code-Execution.html"
+   },
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "https://github.com/facade/ignition/pull/334"
+   },
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://www.ambionics.io/blog/laravel-debug-rce"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/162094/Ignition-2.5.1-Remote-Code-Execution.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/165999/Ignition-Remote-Code-Execution.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "https://github.com/facade/ignition/pull/334"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://www.ambionics.io/blog/laravel-debug-rce"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-3129"
+   }
+  ],
+  "sourceIdentifier": "cve@mitre.org",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "NVD-CWE-noinfo"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

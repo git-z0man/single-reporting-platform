@@ -1,0 +1,565 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-12987"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2024-12987",
+  "cwes": [
+   "CWE-78"
+  ],
+  "dateAdded": "2025-05-15",
+  "dueDate": "2025-06-05",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.5/DrayTek_Vigor2960_V1.5.1.5_01release-note.pdf ; https://fw.draytek.com.tw/Vigor300B/Firmware/v1.5.1.5/DrayTek_Vigor300B_V1.5.1.5_01release-note.pdf ; https://fw.draytek.com.tw/Vigor3900/Firmware/v1.5.1.5/DrayTek_Vigor3900_V1.5.1.5_01release-note.pdf ; https://nvd.nist.gov/vuln/detail/CVE-2024-12987",
+  "product": "Vigor Routers",
+  "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+  "shortDescription": "DrayTek Vigor2960, Vigor300B, and Vigor3900 routers contain an OS command injection vulnerability due to an unknown function of the file /cgi-bin/mainfunction.cgi/apmcfgupload of the component web management interface.",
+  "vendorProject": "DrayTek",
+  "vulnerabilityName": "DrayTek Vigor Routers OS Command Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2024-12987\nGHSA-3mp3-6fg3-7hxj\n",
+  "assigner": "VulDB",
+  "baseScore": 6.9,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 27, 2024, 4:00:13 PM",
+  "dateUpdated": "Oct 21, 2025, 10:55:33 PM",
+  "description": "A vulnerability, which was classified as critical, was found in DrayTek Vigor2960 and Vigor300B 1.5.1.4. Affected is an unknown function of the file /cgi-bin/mainfunction.cgi/apmcfgupload of the component Web Management Interface. The manipulation of the argument session leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 1.5.1.5 is able to address this issue. It is recommended to upgrade the affected component.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "359989ad-4643-3a14-851c-7b086082a67e",
+       "product": {
+        "name": "300B 1.5.1.5",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       }
+      },
+      {
+       "id": "7f4015f0-2afb-3fe0-9368-19189a0be159",
+       "product": {
+        "name": "DrayTek Vigor 2960 1.5.1.5",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       }
+      },
+      {
+       "id": "8ed21361-155f-3588-a57e-c1f30ba4470b",
+       "product": {
+        "name": "Vigor",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       }
+      },
+      {
+       "id": "cfc21557-6272-36fa-9f51-0d7c3ca0af08",
+       "product": {
+        "name": "DrayTek Vigor 300B 1.5.1.5",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       }
+      },
+      {
+       "id": "df6cdecc-02ab-3b65-b115-ab7185859300",
+       "product": {
+        "name": "2960 1.5.1.5",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       }
+      },
+      {
+       "id": "eb5210b2-0a34-3b00-b2a3-50953018be7f",
+       "product": {
+        "name": "DrayTek Vigor 2960 <1.5.1.5",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       }
+      },
+      {
+       "id": "f23cea9d-d36f-3a4f-b47a-aae87a537177",
+       "product": {
+        "name": "DrayTek Vigor 300B <1.5.1.5",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-12987\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 29, 2024, 11:00:00 PM",
+     "dateUpdated": "May 15, 2025, 10:00:00 PM",
+     "description": "DrayTek Vigor: Schwachstelle ermöglicht Codeausführung",
+     "id": "WID-SEC-W-2024-3757",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-3757.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3757\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in DrayTek Vigor ausnutzen, um beliebigen Programmcode auszuführen."
+    },
+    "id": "166d7195-bf68-31a2-aece-87f42e1da832"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "db07b877-2525-33ce-a9a4-e8bf5705a52c",
+    "product": {
+     "name": "Vigor2960",
+     "vendor": {
+      "name": "DrayTek"
+     }
+    },
+    "product_version": "1.5.1.4"
+   },
+   {
+    "id": "fecf321c-0b63-350a-b8c6-178bdfa75435",
+    "product": {
+     "name": "Vigor300B",
+     "vendor": {
+      "name": "DrayTek"
+     }
+    },
+    "product_version": "1.5.1.4"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "5e3a26e5-1651-3273-8ef4-c695836bb355",
+    "vendor": {
+     "name": "DrayTek"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "8bf0206c-26bc-324c-81dc-b162cf518047",
+    "vulnerability": {
+     "aliases": "CVE-2024-12987\nGHSA-3mp3-6fg3-7hxj\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:42:17 AM",
+     "datePublished": "Dec 27, 2024, 6:30:26 PM",
+     "dateUpdated": "Oct 22, 2025, 12:33:12 AM",
+     "description": "A vulnerability, which was classified as critical, was found in DrayTek Vigor2960 and Vigor300B 1.5.1.4. Affected is an unknown function of the file /cgi-bin/mainfunction.cgi/apmcfgupload of the component Web Management Interface. The manipulation of the argument session leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 1.5.1.5 is able to address this issue. It is recommended to upgrade the affected component.",
+     "enisa_id": "EUVD-2024-51246\n",
+     "epss": 0.0,
+     "id": "GHSA-3mp3-6fg3-7hxj",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2024-12987\nhttps://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.5/DrayTek_Vigor2960_V1.5.1.5_01release-note.pdf\nhttps://fw.draytek.com.tw/Vigor300B/Firmware/v1.5.1.5/DrayTek_Vigor300B_V1.5.1.5_01release-note.pdf\nhttps://fw.draytek.com.tw/Vigor3900/Firmware/v1.5.1.5/DrayTek_Vigor3900_V1.5.1.5_01release-note.pdf\nhttps://netsecfish.notion.site/Command-Injection-in-apmcfgupload-endpoint-for-DrayTek-Gateway-Devices-1676b683e67c8040b7f1f0ffe29ce18f\nhttps://netsecfish.notion.site/Command-Injection-in-apmcfgupload-endpoint-for-DrayTek-Gateway-Devices-1676b683e67c8040b7f1f0ffe29ce18f?pvs=4\nhttps://vuldb.com/?ctiid.289380\nhttps://vuldb.com/?id.289380\nhttps://vuldb.com/?submit.468795\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-12987\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "d56016e4-a8f4-3ee6-ae00-fe645d24eaaf",
+    "vulnerability": {
+     "assigner": "VulDB",
+     "baseScore": 6.9,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Dec 27, 2024, 4:00:13 PM",
+     "dateUpdated": "Oct 21, 2025, 10:55:33 PM",
+     "description": "A vulnerability, which was classified as critical, was found in DrayTek Vigor2960 and Vigor300B 1.5.1.4. Affected is an unknown function of the file /cgi-bin/mainfunction.cgi/apmcfgupload of the component Web Management Interface. The manipulation of the argument session leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 1.5.1.5 is able to address this issue. It is recommended to upgrade the affected component.",
+     "enisa_id": "EUVD-2024-51246\n",
+     "epss": 77.03,
+     "exploitedSince": "May 15, 2025, 12:00:00 AM",
+     "id": "CVE-2024-12987",
+     "references": "https://vuldb.com/?id.289380\nhttps://vuldb.com/?ctiid.289380\nhttps://vuldb.com/?submit.468795\nhttps://netsecfish.notion.site/Command-Injection-in-apmcfgupload-endpoint-for-DrayTek-Gateway-Devices-1676b683e67c8040b7f1f0ffe29ce18f?pvs=4\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "4cbd8fe3-8f81-38f1-a3b0-59c24b0865c9",
+       "product": {
+        "name": "Vigor2960",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       },
+       "product_version": "1.5.1.4"
+      },
+      {
+       "id": "ef89607d-e905-343f-81fc-a52ae6463d74",
+       "product": {
+        "name": "Vigor300B",
+        "vendor": {
+         "name": "DrayTek"
+        }
+       },
+       "product_version": "1.5.1.4"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "119567cf-f763-3ed4-b72a-d2cab5aaab38",
+       "vendor": {
+        "name": "DrayTek"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "24cf757d-65d1-3db4-9820-6f697bd39fe4",
+  "epss": 77.03,
+  "exploitedSince": "May 15, 2025, 12:00:00 AM",
+  "id": "EUVD-2024-51246",
+  "references": "https://vuldb.com/?id.289380\nhttps://vuldb.com/?ctiid.289380\nhttps://vuldb.com/?submit.468795\nhttps://netsecfish.notion.site/Command-Injection-in-apmcfgupload-endpoint-for-DrayTek-Gateway-Devices-1676b683e67c8040b7f1f0ffe29ce18f?pvs=4\n"
+ },
+ "honeypot": [
+  {
+   "cveId": "CVE-2024-12987",
+   "firstSeenAt": "Sep 29, 2026, 3:00:00 AM",
+   "isNew": false,
+   "source": "shadowserver",
+   "trend": "STEADY"
+  }
+ ],
+ "id": "EUVD-2024-51246",
+ "kev_sources": [
+  {
+   "dateAdded": "May 15, 2025, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "modules": [
+       "Web Management Interface"
+      ],
+      "product": "Vigor2960",
+      "vendor": "DrayTek",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "1.5.1.4"
+       }
+      ]
+     },
+     {
+      "modules": [
+       "Web Management Interface"
+      ],
+      "product": "Vigor300B",
+      "vendor": "DrayTek",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "1.5.1.4"
+       }
+      ]
+     }
+    ],
+    "source": "cna@vuldb.com"
+   }
+  ],
+  "cisaActionDue": "2025-06-05",
+  "cisaExploitAdd": "2025-05-15",
+  "cisaRequiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+  "cisaVulnerabilityName": "DrayTek Vigor Routers OS Command Injection Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:draytek:vigor300b_firmware:1.5.1.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D0357964-F484-4DB3-BCAD-1E02639357C4",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:draytek:vigor300b:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DA5B988D-ED1A-4CBF-8B34-C5B03A55ED52",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:draytek:vigor2960_firmware:1.5.1.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "564753CE-A701-4D76-94D8-C452AF0C5E82",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:draytek:vigor2960:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8FDA3905-67DD-4F31-AFCF-014F1D7CCC1F",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A vulnerability, which was classified as critical, was found in DrayTek Vigor2960 and Vigor300B 1.5.1.4. Affected is an unknown function of the file /cgi-bin/mainfunction.cgi/apmcfgupload of the component Web Management Interface. The manipulation of the argument session leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 1.5.1.5 is able to address this issue. It is recommended to upgrade the affected component."
+   },
+   {
+    "lang": "es",
+    "value": "Se ha encontrado una vulnerabilidad clasificada como crítica en DrayTek Vigor2960 y Vigor300B 1.5.1.4. Se trata de una función desconocida del archivo /cgi-bin/mainfunction.cgi/apmcfgupload del componente Web Management Interface. La manipulación del argumento session provoca la inyección de comandos del sistema operativo. Es posible lanzar el ataque de forma remota. El exploit se ha hecho público y puede utilizarse. La actualización a la versión 1.5.1.5 puede solucionar este problema. Se recomienda actualizar el componente afectado."
+   }
+  ],
+  "id": "CVE-2024-12987",
+  "lastModified": "2026-06-17T07:00:55.297",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "HIGH",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "PARTIAL",
+      "baseScore": 7.5,
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "PARTIAL",
+      "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 6.4,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "cna@vuldb.com",
+     "type": "Secondary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "LOW",
+      "baseScore": 7.3,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.4,
+     "source": "cna@vuldb.com",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 6.9,
+      "baseSeverity": "MEDIUM",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "LOW",
+      "vulnConfidentialityImpact": "LOW",
+      "vulnIntegrityImpact": "LOW",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "cna@vuldb.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2024-12987",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-05-17T03:56:02.764155Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2024-12-27T16:15:24.143",
+  "references": [
+   {
+    "source": "cna@vuldb.com",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://netsecfish.notion.site/Command-Injection-in-apmcfgupload-endpoint-for-DrayTek-Gateway-Devices-1676b683e67c8040b7f1f0ffe29ce18f?pvs=4"
+   },
+   {
+    "source": "cna@vuldb.com",
+    "tags": [
+     "Permissions Required",
+     "VDB Entry"
+    ],
+    "url": "https://vuldb.com/?ctiid.289380"
+   },
+   {
+    "source": "cna@vuldb.com",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://vuldb.com/?id.289380"
+   },
+   {
+    "source": "cna@vuldb.com",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://vuldb.com/?submit.468795"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.5/DrayTek_Vigor2960_V1.5.1.5_01release-note.pdf"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://fw.draytek.com.tw/Vigor300B/Firmware/v1.5.1.5/DrayTek_Vigor300B_V1.5.1.5_01release-note.pdf"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "https://fw.draytek.com.tw/Vigor3900/Firmware/v1.5.1.5/DrayTek_Vigor3900_V1.5.1.5_01release-note.pdf"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-12987"
+   }
+  ],
+  "sourceIdentifier": "cna@vuldb.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-77"
+     },
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "cna@vuldb.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

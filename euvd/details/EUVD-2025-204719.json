@@ -1,0 +1,343 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-68645"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2025-68645",
+  "cwes": [
+   "CWE-98"
+  ],
+  "dateAdded": "2026-01-22",
+  "dueDate": "2026-02-12",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://wiki.zimbra.com/wiki/Security_Center ; https://nvd.nist.gov/vuln/detail/CVE-2025-68645",
+  "product": "Zimbra Collaboration Suite (ZCS)",
+  "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+  "shortDescription": "Synacor Zimbra Collaboration Suite (ZCS) contains a PHP remote file inclusion vulnerability that could allow for remote attackers to craft requests to the /h/rest endpoint to influence internal request dispatching, allowing inclusion of arbitrary files from the WebRoot directory.",
+  "vendorProject": "Synacor",
+  "vulnerabilityName": "Synacor Zimbra Collaboration Suite (ZCS) PHP Remote File Inclusion Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2025-68645\nGHSA-xc78-3c4g-m5g9\n",
+  "assigner": "mitre",
+  "baseScore": 8.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 22, 2025, 12:00:00 AM",
+  "dateUpdated": "Feb 26, 2026, 4:07:24 PM",
+  "description": "A Local File Inclusion (LFI) vulnerability exists in the Webmail Classic UI of Zimbra Collaboration (ZCS) 10.0 and 10.1 because of improper handling of user-supplied request parameters in the RestFilter servlet. An unauthenticated remote attacker can craft requests to the /h/rest endpoint to influence internal request dispatching, allowing inclusion of arbitrary files from the WebRoot directory.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "16da4879-7a72-3594-a7e5-a31df4fee391",
+       "product": {
+        "name": "10.1.13",
+        "vendor": {
+         "name": "Synacor"
+        }
+       }
+      },
+      {
+       "id": "48d82572-f342-34f1-ad2a-63406f7f13c8",
+       "product": {
+        "name": "Zimbra",
+        "vendor": {
+         "name": "Zimbra"
+        }
+       }
+      },
+      {
+       "id": "5ee21a11-5372-3a09-8e7f-d05a9ea2f46e",
+       "product": {
+        "name": "10.0.18",
+        "vendor": {
+         "name": "eclipse"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-66376\nCVE-2025-67809\nCVE-2025-68645\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 22, 2025, 11:00:00 PM",
+     "dateUpdated": "Mar 18, 2026, 11:00:00 PM",
+     "description": "Synacor Zimbra: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2025-2911",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2025/wid-sec-w-2025-2911.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2911\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in Synacor Zimbra ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen, um Sicherheitsvorkehrungen zu umgehen, und um beliebigen Programmcode auszuführen."
+    },
+    "id": "ee01b945-585a-3289-b589-3d79d5f7acb7"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "6b7870d4-d618-3f1f-a6f5-cd3f4f067c18",
+    "product": {
+     "name": "n/a",
+     "vendor": {
+      "name": "n/a"
+     }
+    },
+    "product_version": "n/a"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "91e28963-7040-3b73-a56c-b5c45cf7806c",
+    "vendor": {
+     "name": "n/a"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "6323e888-8d5e-3aad-9048-c854240bf755",
+    "vulnerability": {
+     "assigner": "mitre",
+     "baseScore": 8.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Dec 22, 2025, 12:00:00 AM",
+     "dateUpdated": "Feb 26, 2026, 4:07:24 PM",
+     "description": "A Local File Inclusion (LFI) vulnerability exists in the Webmail Classic UI of Zimbra Collaboration (ZCS) 10.0 and 10.1 because of improper handling of user-supplied request parameters in the RestFilter servlet. An unauthenticated remote attacker can craft requests to the /h/rest endpoint to influence internal request dispatching, allowing inclusion of arbitrary files from the WebRoot directory.",
+     "enisa_id": "EUVD-2025-204719\n",
+     "epss": 4.19,
+     "exploitedSince": "Jan 22, 2026, 12:00:00 AM",
+     "id": "CVE-2025-68645",
+     "references": "https://wiki.zimbra.com/wiki/Security_Center\nhttps://wiki.zimbra.com/wiki/Zimbra_Responsible_Disclosure_Policy\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "40e71711-7f28-309a-b96c-09f901f60336",
+       "product": {
+        "name": "n/a",
+        "vendor": {
+         "name": "n/a"
+        }
+       },
+       "product_version": "n/a"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "9a93c970-e2b7-323a-be29-e98d23f3485d",
+       "vendor": {
+        "name": "n/a"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "9746f3a1-b1cb-380f-ad63-374046158cf1",
+    "vulnerability": {
+     "aliases": "CVE-2025-68645\nGHSA-xc78-3c4g-m5g9\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:49:08 AM",
+     "datePublished": "Dec 22, 2025, 6:30:25 PM",
+     "dateUpdated": "Jan 22, 2026, 9:33:43 PM",
+     "description": "A Local File Inclusion (LFI) vulnerability exists in the Webmail Classic UI of Zimbra Collaboration (ZCS) 10.0 and 10.1 because of improper handling of user-supplied request parameters in the RestFilter servlet. An unauthenticated remote attacker can craft requests to the /h/rest endpoint to influence internal request dispatching, allowing inclusion of arbitrary files from the WebRoot directory.",
+     "enisa_id": "EUVD-2025-204719\n",
+     "epss": 0.0,
+     "id": "GHSA-xc78-3c4g-m5g9",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2025-68645\nhttps://wiki.zimbra.com/wiki/Security_Center\nhttps://wiki.zimbra.com/wiki/Zimbra_Responsible_Disclosure_Policy\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-68645\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "99fa92d6-b2c2-3bf8-8d19-0e016a5e1759",
+  "epss": 4.19,
+  "exploitedSince": "Jan 22, 2026, 12:00:00 AM",
+  "id": "EUVD-2025-204719",
+  "references": "https://wiki.zimbra.com/wiki/Security_Center\nhttps://wiki.zimbra.com/wiki/Zimbra_Responsible_Disclosure_Policy\n"
+ },
+ "honeypot": [
+  {
+   "avg30d": 3.0,
+   "avg7d": 5.0,
+   "avg90d": 1.0,
+   "cisaKevFlag": true,
+   "connections1d": 5,
+   "cveId": "CVE-2025-68645",
+   "firstSeenAt": "Jul 30, 2026, 3:00:00 AM",
+   "isNew": false,
+   "lastSeenAt": "Nov 30, 2026, 7:16:45 AM",
+   "product": "Zimbra Collaboration Suite",
+   "source": "shadowserver",
+   "trend": "STEADY",
+   "uniqueIps1d": 1,
+   "vendor": "Synacor",
+   "vulnClass": "email",
+   "vulnSeverity": "High"
+  }
+ ],
+ "id": "EUVD-2025-204719",
+ "kev_sources": [
+  {
+   "dateAdded": "Jan 22, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "n/a",
+      "vendor": "n/a",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "n/a"
+       }
+      ]
+     }
+    ],
+    "source": "cve@mitre.org"
+   }
+  ],
+  "cisaActionDue": "2026-02-12",
+  "cisaExploitAdd": "2026-01-22",
+  "cisaRequiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+  "cisaVulnerabilityName": "Synacor Zimbra Collaboration Suite (ZCS) PHP Remote File Inclusion Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:synacor:zimbra_collaboration_suite:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7D423DB3-FCD4-445F-A778-BC5F83E01953",
+        "versionEndExcluding": "10.0.18",
+        "versionStartIncluding": "10.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:synacor:zimbra_collaboration_suite:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7C3F6B1E-1671-461B-A093-7B6854C227FE",
+        "versionEndExcluding": "10.1.13",
+        "versionStartIncluding": "10.1.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A Local File Inclusion (LFI) vulnerability exists in the Webmail Classic UI of Zimbra Collaboration (ZCS) 10.0 and 10.1 because of improper handling of user-supplied request parameters in the RestFilter servlet. An unauthenticated remote attacker can craft requests to the /h/rest endpoint to influence internal request dispatching, allowing inclusion of arbitrary files from the WebRoot directory."
+   },
+   {
+    "lang": "es",
+    "value": "Existe una vulnerabilidad de inclusión local de archivos (LFI) en la interfaz clásica de Webmail de Zimbra Collaboration (ZCS) 10.0 y 10.1 debido al manejo inadecuado de los parámetros de solicitud suministrados por el usuario en el servlet RestFilter. Un atacante remoto no autenticado puede elaborar solicitudes al endpoint /h/rest para influir en el despacho interno de solicitudes, permitiendo la inclusión de ficheros arbitrarios del directorio WebRoot."
+   }
+  ],
+  "id": "CVE-2025-68645",
+  "lastModified": "2026-11-04T22:10:00.210",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 8.8,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 5.9,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2025-68645",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-01-23T04:55:26.173107Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2025-12-22T18:16:17.070",
+  "references": [
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://wiki.zimbra.com/wiki/Security_Center"
+   },
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Product"
+    ],
+    "url": "https://wiki.zimbra.com/wiki/Zimbra_Responsible_Disclosure_Policy"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-68645"
+   }
+  ],
+  "sourceIdentifier": "cve@mitre.org",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-98"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

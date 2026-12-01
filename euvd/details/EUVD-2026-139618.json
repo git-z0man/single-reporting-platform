@@ -1,0 +1,437 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120705"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-120705",
+  "cwes": [
+   "CWE-91",
+   "CWE-611",
+   "CWE-918"
+  ],
+  "dateAdded": "2026-11-27",
+  "dueDate": "2026-11-30",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html ; https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+  "product": "GeoServer",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+  "vendorProject": "OSGeo",
+  "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-120705\n",
+  "assigner": "GitHub_M",
+  "baseScore": 8.6,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Nov 30, 2026, 5:39:13 PM",
+  "dateUpdated": "Nov 30, 2026, 5:49:49 PM",
+  "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "11e9b079-4e27-3249-bab3-cdc18c02e086",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "35.0, < 35.2"
+   },
+   {
+    "id": "2baa5d3f-dec3-315a-8ecd-f7a1b43848b3",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "< 33.7"
+   },
+   {
+    "id": "5e4bc516-52ac-3967-b291-e2d9fdf15886",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "3.0.0, < 3.0.2"
+   },
+   {
+    "id": "823a628b-9d91-35b8-ac6e-534e8e7145b0",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "2.28.0, < 2.28.6"
+   },
+   {
+    "id": "c08f5019-96b4-35d8-9f22-dee9edf336b2",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "< 2.27.7"
+   },
+   {
+    "id": "dd36e990-fbe2-3b59-a9be-efeafe7e5036",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "34.0, < 34.6"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "05cc7ef9-c3ae-3180-a90f-fba45ab7663e",
+    "vendor": {
+     "name": "geoserver"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "83f97bbe-c3e3-3d6c-804e-2b6bf8fe5e2e",
+    "vulnerability": {
+     "assigner": "GitHub_M",
+     "baseScore": 8.6,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 1, 2026, 6:00:42 AM",
+     "datePublished": "Nov 30, 2026, 5:39:13 PM",
+     "dateUpdated": "Nov 30, 2026, 5:49:49 PM",
+     "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2.",
+     "enisa_id": "EUVD-2026-139618\n",
+     "epss": 0.0,
+     "exploitedSince": "Nov 27, 2026, 12:00:00 AM",
+     "id": "CVE-2026-120705",
+     "references": "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47\nhttps://github.com/geoserver/geoserver/pull/9928\nhttps://github.com/geoserver/geoserver/releases/tag/2.27.7\nhttps://github.com/geoserver/geoserver/releases/tag/2.28.6\nhttps://github.com/geoserver/geoserver/releases/tag/3.0.2\nhttps://osgeo-org.atlassian.net/jira/browse/GEOS-12199\nhttps://osgeo-org.atlassian.net/jira/browse/GEOT-7938\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "17ba9f44-e641-35ac-9d47-2c8ee01418ad",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "34.0, < 34.6"
+      },
+      {
+       "id": "99286c96-48d9-371f-8613-5ebfc8cb7a91",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "< 2.27.7"
+      },
+      {
+       "id": "cf507e35-d3f7-3797-8172-c58a116668dd",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "3.0.0, < 3.0.2"
+      },
+      {
+       "id": "cf6eb6b2-3eba-36d7-a262-e77f97de8bd8",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "< 33.7"
+      },
+      {
+       "id": "dae1b465-8aea-38c0-ad4e-c60eda29be46",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "2.28.0, < 2.28.6"
+      },
+      {
+       "id": "db3bcf32-6e98-343d-a28f-2fba4a3aadd9",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "35.0, < 35.2"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "d1fb46cb-2448-3601-bd6e-787dc8e98fc0",
+       "vendor": {
+        "name": "geoserver"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "8720aabe-3a1e-32b1-8f10-ed6fda55faf7",
+  "epss": 0.0,
+  "exploitedSince": "Nov 27, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-139618",
+  "references": "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47\nhttps://github.com/geoserver/geoserver/pull/9928\nhttps://github.com/geoserver/geoserver/releases/tag/2.27.7\nhttps://github.com/geoserver/geoserver/releases/tag/2.28.6\nhttps://github.com/geoserver/geoserver/releases/tag/3.0.2\nhttps://osgeo-org.atlassian.net/jira/browse/GEOS-12199\nhttps://osgeo-org.atlassian.net/jira/browse/GEOT-7938\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-139618",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 27, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "geoserver",
+      "vendor": "geoserver",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "< 33.7"
+       },
+       {
+        "status": "affected",
+        "version": ">= 34.0, < 34.6"
+       },
+       {
+        "status": "affected",
+        "version": ">= 35.0, < 35.2"
+       },
+       {
+        "status": "affected",
+        "version": "< 2.27.7"
+       },
+       {
+        "status": "affected",
+        "version": ">= 2.28.0, < 2.28.6"
+       },
+       {
+        "status": "affected",
+        "version": ">= 3.0.0, < 3.0.2"
+       }
+      ]
+     }
+    ],
+    "source": "security-advisories@github.com"
+   }
+  ],
+  "cisaActionDue": "2026-11-30",
+  "cisaExploitAdd": "2026-11-27",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "78E8AA76-1175-4AA7-8649-5CBA6CD16F1A",
+        "versionEndExcluding": "2.27.7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "41F2D853-F699-4473-BF10-A07EF010C525",
+        "versionEndExcluding": "2.28.6",
+        "versionStartIncluding": "2.28.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2AC572E0-0DF8-4316-A38C-2994A654B90E",
+        "versionEndExcluding": "3.0.2",
+        "versionStartIncluding": "3.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:osgeo:geotools:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2AD89E6B-769D-40AF-B2A8-8C703DE23A50",
+        "versionEndExcluding": "33.7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:osgeo:geotools:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4C6C4D18-E77D-4472-B7F2-665F411C093E",
+        "versionEndExcluding": "34.6",
+        "versionStartIncluding": "34.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:osgeo:geotools:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "ADF0286F-7861-4E4F-88FF-0DB29E7A7E5B",
+        "versionEndExcluding": "35.2",
+        "versionStartIncluding": "35.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2."
+   }
+  ],
+  "id": "CVE-2026-120705",
+  "lastModified": "2026-11-30T20:55:31.557",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 8.6,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 4.0,
+     "source": "security-advisories@github.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-120705",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-11-30T17:49:46.325210Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-11-30T18:18:29.670",
+  "references": [
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Issue Tracking",
+     "Patch"
+    ],
+    "url": "https://github.com/geoserver/geoserver/pull/9928"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://github.com/geoserver/geoserver/releases/tag/2.27.7"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://github.com/geoserver/geoserver/releases/tag/2.28.6"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://github.com/geoserver/geoserver/releases/tag/3.0.2"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Issue Tracking",
+     "Vendor Advisory"
+    ],
+    "url": "https://osgeo-org.atlassian.net/jira/browse/GEOS-12199"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Issue Tracking"
+    ],
+    "url": "https://osgeo-org.atlassian.net/jira/browse/GEOT-7938"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120705"
+   }
+  ],
+  "sourceIdentifier": "security-advisories@github.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-91"
+     }
+    ],
+    "source": "security-advisories@github.com",
+    "type": "Primary"
+   }
+  ]
+ }
+}

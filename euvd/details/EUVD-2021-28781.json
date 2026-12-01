@@ -1,0 +1,1022 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-41773"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2021-41773",
+  "cwes": [
+   "CWE-22"
+  ],
+  "dateAdded": "2021-11-03",
+  "dueDate": "2021-11-17",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Known",
+  "notes": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773",
+  "product": "HTTP Server",
+  "requiredAction": "Apply updates per vendor instructions.",
+  "shortDescription": "Apache HTTP Server contains a path traversal vulnerability that allows an attacker to perform remote code execution if files outside directories configured by Alias-like directives are not under default �require all denied� or if CGI scripts are enabled. The original patch issued under this CVE ID is insufficient, please review remediation information under CVE-2021-42013.",
+  "vendorProject": "Apache",
+  "vulnerabilityName": "Apache HTTP Server Path Traversal Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2021-41773\nGHSA-29h7-gr57-5f8r\n",
+  "assigner": "apache",
+  "baseScore": 7.5,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Oct 5, 2021, 8:40:12 AM",
+  "dateUpdated": "Oct 21, 2025, 11:25:30 PM",
+  "description": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "054f09a9-6c94-3326-9f8b-fee834416f37",
+       "product": {
+        "name": "cm1 httpd 2.4.51-1",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "3bcc37ea-106a-3e39-8ea9-bb45fe28048d",
+       "product": {
+        "name": "<cm1 httpd 2.4.51-1",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "5aeb0a05-38ec-32b2-b79e-f57bbe3e0cbf",
+       "product": {
+        "name": "1.0",
+        "vendor": {
+         "name": "GE"
+        }
+       }
+      },
+      {
+       "id": "5ccc314c-af20-30ab-9e6f-f8e31c8b4ef9",
+       "product": {
+        "name": "Azure Linux",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "e46d443e-5e9f-32a6-82f9-d633cf9885f6",
+       "product": {
+        "name": "httpd",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2021-41773\n",
+     "baseScore": 0.0,
+     "datePublished": "Oct 2, 2021, 12:00:00 AM",
+     "dateUpdated": "Oct 13, 2021, 12:00:00 AM",
+     "description": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49",
+     "id": "msrc_CVE-2021-41773",
+     "references": "https://msrc.microsoft.com/csaf/vex/2021/msrc_cve-2021-41773.json\n",
+     "source": {
+      "id": 20,
+      "name": "csaf_microsoft"
+     }
+    },
+    "id": "11e677d7-d05b-3278-b32f-c3ef265e9c1e"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "382bc958-a611-34ca-b069-2b8395263888",
+       "product": {
+        "name": "apache2-2.4.51-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "63e5281d-e59f-38ce-a686-9c0599f51125",
+       "product": {
+        "name": "apache2-0:2.4.51-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "66fdac00-7373-39dc-a9b8-f11c70fc60df",
+       "product": {
+        "name": "apache2-2.4.51-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "87bc0f08-2c68-3004-b83a-e850b758c409",
+       "product": {
+        "name": "apache2-2.4.51-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9b9f3209-25cb-36a6-aabe-aa1d5f26e82a",
+       "product": {
+        "name": "apache2-2.4.51-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cf68af86-0422-3a34-857b-82fdf532d340",
+       "product": {
+        "name": "apache2-0:2.4.51-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "dc7734e3-c90a-3a85-b44a-c745b47f0308",
+       "product": {
+        "name": "openSUSE Tumbleweed",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f5be6f90-97e9-33b0-945b-e467ebd8e435",
+       "product": {
+        "name": "apache2-0:2.4.51-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fa73a449-aa53-34dd-8109-5668aedf8f08",
+       "product": {
+        "name": "apache2-0:2.4.51-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2021-41773\nCVE-2021-42013\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 15, 2024, 12:00:00 AM",
+     "dateUpdated": "Nov 15, 2026, 7:34:10 PM",
+     "description": "apache2-2.4.51-1.1 on GA media",
+     "id": "openSUSE-SU-2024:11560-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_11560-1.json\nhttps://www.suse.com/security/cve/CVE-2021-41773/\nhttps://www.suse.com/security/cve/CVE-2021-42013/\n",
+     "source": {
+      "id": 21,
+      "name": "csaf_opensuse"
+     },
+     "summary": "apache2-2.4.51-1.1 on GA media"
+    },
+    "id": "1c1e4ebc-e510-3a48-b7bf-ca2dbd6d9b01"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "9f49fc53-1da3-3295-9e15-1749aec07ab8",
+       "product": {
+        "name": "Juniper JUNOS",
+        "vendor": {
+         "name": "Juniper"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2006-20001\nCVE-2007-5846\nCVE-2008-6123\nCVE-2011-1473\nCVE-2011-5094\nCVE-2012-6151\nCVE-2014-10064\nCVE-2014-2285\nCVE-2014-2310\nCVE-2014-3565\nCVE-2014-7191\nCVE-2014-8882\nCVE-2015-5621\nCVE-2015-8100\nCVE-2015-9262\nCVE-2016-1000232\nCVE-2016-10540\nCVE-2016-4658\nCVE-2017-1000048\nCVE-2017-15010\nCVE-2018-18065\nCVE-2018-20834\nCVE-2018-3737\nCVE-2018-7408\nCVE-2019-10081\nCVE-2019-10082\nCVE-2019-10092\nCVE-2019-10097\nCVE-2019-10098\nCVE-2019-11719\nCVE-2019-11727\nCVE-2019-11756\nCVE-2019-16775\nCVE-2019-16776\nCVE-2019-16777\nCVE-2019-17006\nCVE-2019-17023\nCVE-2019-17567\nCVE-2019-20149\nCVE-2019-20892\nCVE-2019-9517\nCVE-2020-11668\nCVE-2020-11984\nCVE-2020-11993\nCVE-2020-12362\nCVE-2020-12400\nCVE-2020-12401\nCVE-2020-12402\nCVE-2020-12403\nCVE-2020-13938\nCVE-2020-13950\nCVE-2020-14145\nCVE-2020-15861\nCVE-2020-15862\nCVE-2020-1927\nCVE-2020-1934\nCVE-2020-28469\nCVE-2020-28502\nCVE-2020-35452\nCVE-2020-36049\nCVE-2020-6829\nCVE-2020-7660\nCVE-2020-7754\nCVE-2020-7774\nCVE-2020-8648\nCVE-2020-9490\nCVE-2021-22543\nCVE-2021-2342\nCVE-2021-23440\nCVE-2021-2356\nCVE-2021-2372\nCVE-2021-2385\nCVE-2021-2389\nCVE-2021-2390\nCVE-2021-25745\nCVE-2021-25746\nCVE-2021-25748\nCVE-2021-26690\nCVE-2021-26691\nCVE-2021-27290\nCVE-2021-29469\nCVE-2021-30641\nCVE-2021-31535\nCVE-2021-31618\nCVE-2021-3177\nCVE-2021-32803\nCVE-2021-32804\nCVE-2021-33033\nCVE-2021-33034\nCVE-2021-33193\nCVE-2021-3347\nCVE-2021-33909\nCVE-2021-34798\nCVE-2021-35604\nCVE-2021-35624\nCVE-2021-36160\nCVE-2021-37701\nCVE-2021-37712\nCVE-2021-37713\nCVE-2021-3803\nCVE-2021-39275\nCVE-2021-40438\nCVE-2021-41524\nCVE-2021-41773\nCVE-2021-42013\nCVE-2021-43527\nCVE-2021-44224\nCVE-2021-44225\nCVE-2021-44790\nCVE-2021-44906\nCVE-2022-21245\nCVE-2022-21270\nCVE-2022-21303\nCVE-2022-21304\nCVE-2022-21344\nCVE-2022-21367\nCVE-2022-21417\nCVE-2022-21427\nCVE-2022-21444\nCVE-2022-21451\nCVE-2022-21454\nCVE-2022-21460\nCVE-2022-21589\nCVE-2022-21592\nCVE-2022-21595\nCVE-2022-21608\nCVE-2022-21617\nCVE-2022-22719\nCVE-2022-22720\nCVE-2022-22721\nCVE-2022-22822\nCVE-2022-22823\nCVE-2022-22824\nCVE-2022-23471\nCVE-2022-23524\nCVE-2022-23525\nCVE-2022-23526\nCVE-2022-23852\nCVE-2022-23943\nCVE-2022-25147\nCVE-2022-25235\nCVE-2022-25236\nCVE-2022-2526\nCVE-2022-25315\nCVE-2022-26377\nCVE-2022-28330\nCVE-2022-28614\nCVE-2022-28615\nCVE-2022-29167\nCVE-2022-29404\nCVE-2022-30522\nCVE-2022-30556\nCVE-2022-31813\nCVE-2022-3517\nCVE-2022-3564\nCVE-2022-36760\nCVE-2022-37434\nCVE-2022-37436\nCVE-2022-40674\nCVE-2022-41741\nCVE-2022-41742\nCVE-2022-4203\nCVE-2022-4304\nCVE-2022-4450\nCVE-2022-46663\nCVE-2022-4886\nCVE-2023-0215\nCVE-2023-0216\nCVE-2023-0217\nCVE-2023-0286\nCVE-2023-0401\nCVE-2023-0464\nCVE-2023-0465\nCVE-2023-0466\nCVE-2023-0767\nCVE-2023-1255\nCVE-2023-2002\nCVE-2023-20593\nCVE-2023-21830\nCVE-2023-21840\nCVE-2023-21843\nCVE-2023-21912\nCVE-2023-21963\nCVE-2023-21980\nCVE-2023-22025\nCVE-2023-22067\nCVE-2023-22081\nCVE-2023-22652\nCVE-2023-24329\nCVE-2023-25153\nCVE-2023-25173\nCVE-2023-25690\nCVE-2023-2700\nCVE-2023-27522\nCVE-2023-2828\nCVE-2023-28840\nCVE-2023-28841\nCVE-2023-28842\nCVE-2023-2975\nCVE-2023-30079\nCVE-2023-30630\nCVE-2023-3090\nCVE-2023-32067\nCVE-2023-32360\nCVE-2023-32435\nCVE-2023-32439\nCVE-2023-32732\nCVE-2023-3341\nCVE-2023-3390\nCVE-2023-33953\nCVE-2023-34058\nCVE-2023-34059\nCVE-2023-3446\nCVE-2023-34969\nCVE-2023-35001\nCVE-2023-35788\nCVE-2023-3611\nCVE-2023-37450\nCVE-2023-3776\nCVE-2023-3817\nCVE-2023-4004\nCVE-2023-4206\nCVE-2023-4207\nCVE-2023-4208\nCVE-2023-42753\nCVE-2023-4785\nCVE-2023-4807\nCVE-2023-4863\nCVE-2023-5043\nCVE-2023-5129\nCVE-2023-5363\nCVE-2024-20918\nCVE-2024-20919\nCVE-2024-20921\nCVE-2024-20926\nCVE-2024-20932\nCVE-2024-20945\nCVE-2024-20952\nCVE-2024-39511\nCVE-2024-39512\nCVE-2024-39513\nCVE-2024-39514\nCVE-2024-39517\nCVE-2024-39518\nCVE-2024-39519\nCVE-2024-39520\nCVE-2024-39521\nCVE-2024-39522\nCVE-2024-39523\nCVE-2024-39524\nCVE-2024-39528\nCVE-2024-39529\nCVE-2024-39530\nCVE-2024-39531\nCVE-2024-39532\nCVE-2024-39533\nCVE-2024-39535\nCVE-2024-39536\nCVE-2024-39537\nCVE-2024-39538\nCVE-2024-39539\nCVE-2024-39540\nCVE-2024-39541\nCVE-2024-39542\nCVE-2024-39543\nCVE-2024-39545\nCVE-2024-39546\nCVE-2024-39548\nCVE-2024-39549\nCVE-2024-39550\nCVE-2024-39551\nCVE-2024-39553\nCVE-2024-39554\nCVE-2024-39555\nCVE-2024-39556\nCVE-2024-39557\nCVE-2024-39558\nCVE-2024-39559\nCVE-2024-39560\nCVE-2024-39561\nCVE-2024-39565\n",
+     "baseScore": 0.0,
+     "datePublished": "Jul 10, 2024, 10:00:00 PM",
+     "dateUpdated": "Nov 11, 2024, 11:00:00 PM",
+     "description": "Juniper JUNOS: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2024-1591",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-1591.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1591\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in Juniper JUNOS ausnutzen, um einen Denial of Service  zu verursachen, Informationen offenzulegen, Privilegien zu erweitern und Sicherheitsmechanismen inklusive zu umgehen."
+    },
+    "id": "c9500b8a-f7d8-3335-afd3-45f326b64ca4"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "6f2bf71c-ee47-3e7c-93d6-5191cff22481",
+    "product": {
+     "name": "Apache HTTP Server",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "Apache HTTP Server 2.4 2.4.49"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "987dd27d-7d86-3ecc-90cc-113bcb4263db",
+    "vendor": {
+     "name": "Apache Software Foundation"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "474919b7-7694-3035-b0cd-2f2e55630b0f",
+    "vulnerability": {
+     "assigner": "apache",
+     "baseScore": 7.5,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Oct 5, 2021, 8:40:12 AM",
+     "dateUpdated": "Oct 21, 2025, 11:25:30 PM",
+     "description": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013.",
+     "enisa_id": "EUVD-2021-28781\n",
+     "epss": 99.99,
+     "exploitedSince": "Nov 3, 2021, 12:00:00 AM",
+     "id": "CVE-2021-41773",
+     "references": "https://httpd.apache.org/security/vulnerabilities_24.html\nhttps://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E\nhttp://www.openwall.com/lists/oss-security/2021/10/05/2\nhttp://www.openwall.com/lists/oss-security/2021/10/07/1\nhttps://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E\nhttps://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E\nhttp://www.openwall.com/lists/oss-security/2021/10/07/6\nhttps://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ\nhttp://www.openwall.com/lists/oss-security/2021/10/08/1\nhttps://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E\nhttp://www.openwall.com/lists/oss-security/2021/10/08/2\nhttp://www.openwall.com/lists/oss-security/2021/10/08/3\nhttp://www.openwall.com/lists/oss-security/2021/10/08/4\nhttp://www.openwall.com/lists/oss-security/2021/10/08/6\nhttp://www.openwall.com/lists/oss-security/2021/10/08/5\nhttp://www.openwall.com/lists/oss-security/2021/10/09/1\nhttp://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html\nhttp://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html\nhttp://www.openwall.com/lists/oss-security/2021/10/11/4\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/\nhttp://www.openwall.com/lists/oss-security/2021/10/15/3\nhttp://www.openwall.com/lists/oss-security/2021/10/16/1\nhttps://www.oracle.com/security-alerts/cpujan2022.html\nhttps://security.netapp.com/advisory/ntap-20211029-0009/\nhttp://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html\nhttp://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html\nhttps://security.gentoo.org/glsa/202208-20\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "54fb45a9-4fd0-3e82-8888-508ed070b281",
+       "product": {
+        "name": "Apache HTTP Server",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "Apache HTTP Server 2.4 2.4.49"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "42eb7868-ecfd-347d-a579-742b04743db4",
+       "vendor": {
+        "name": "Apache Software Foundation"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "f1271592-0226-33e1-b6e4-91499c0e7a2c",
+    "vulnerability": {
+     "aliases": "GHSA-29h7-gr57-5f8r\nCVE-2021-41773\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:30:41 AM",
+     "datePublished": "May 24, 2022, 7:16:37 PM",
+     "dateUpdated": "Oct 22, 2025, 12:32:26 AM",
+     "description": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the expected document root. If files outside of the document root are not protected by \"require all denied\" these requests can succeed. Additionally this flaw could leak the source of interpreted files like CGI scripts. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions.",
+     "enisa_id": "EUVD-2021-28781\n",
+     "epss": 0.0,
+     "id": "GHSA-29h7-gr57-5f8r",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773\nhttps://www.oracle.com/security-alerts/cpujan2022.html\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-41773\nhttps://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ\nhttps://security.netapp.com/advisory/ntap-20211029-0009\nhttps://security.gentoo.org/glsa/202208-20\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC\nhttps://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb@%3Cusers.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45@%3Cannounce.apache.org%3E\nhttps://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E\nhttps://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837@%3Cannounce.apache.org%3E\nhttps://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E\nhttps://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f@%3Cusers.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E\nhttps://httpd.apache.org/security/vulnerabilities_24.html\nhttp://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html\nhttp://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html\nhttp://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html\nhttp://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html\nhttp://www.openwall.com/lists/oss-security/2021/10/05/2\nhttp://www.openwall.com/lists/oss-security/2021/10/07/1\nhttp://www.openwall.com/lists/oss-security/2021/10/07/6\nhttp://www.openwall.com/lists/oss-security/2021/10/08/1\nhttp://www.openwall.com/lists/oss-security/2021/10/08/2\nhttp://www.openwall.com/lists/oss-security/2021/10/08/3\nhttp://www.openwall.com/lists/oss-security/2021/10/08/4\nhttp://www.openwall.com/lists/oss-security/2021/10/08/5\nhttp://www.openwall.com/lists/oss-security/2021/10/08/6\nhttp://www.openwall.com/lists/oss-security/2021/10/09/1\nhttp://www.openwall.com/lists/oss-security/2021/10/11/4\nhttp://www.openwall.com/lists/oss-security/2021/10/15/3\nhttp://www.openwall.com/lists/oss-security/2021/10/16/1\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "cb6b4963-e0ac-33ed-a408-6f978f28b4ff",
+  "epss": 99.99,
+  "exploitedSince": "Nov 3, 2021, 12:00:00 AM",
+  "id": "EUVD-2021-28781",
+  "references": "https://httpd.apache.org/security/vulnerabilities_24.html\nhttps://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E\nhttp://www.openwall.com/lists/oss-security/2021/10/05/2\nhttp://www.openwall.com/lists/oss-security/2021/10/07/1\nhttps://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E\nhttps://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E\nhttp://www.openwall.com/lists/oss-security/2021/10/07/6\nhttps://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ\nhttp://www.openwall.com/lists/oss-security/2021/10/08/1\nhttps://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E\nhttp://www.openwall.com/lists/oss-security/2021/10/08/2\nhttp://www.openwall.com/lists/oss-security/2021/10/08/3\nhttp://www.openwall.com/lists/oss-security/2021/10/08/4\nhttp://www.openwall.com/lists/oss-security/2021/10/08/6\nhttp://www.openwall.com/lists/oss-security/2021/10/08/5\nhttp://www.openwall.com/lists/oss-security/2021/10/09/1\nhttp://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html\nhttp://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html\nhttp://www.openwall.com/lists/oss-security/2021/10/11/4\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/\nhttp://www.openwall.com/lists/oss-security/2021/10/15/3\nhttp://www.openwall.com/lists/oss-security/2021/10/16/1\nhttps://www.oracle.com/security-alerts/cpujan2022.html\nhttps://security.netapp.com/advisory/ntap-20211029-0009/\nhttp://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html\nhttp://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html\nhttps://security.gentoo.org/glsa/202208-20\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2021-28781",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 3, 2021, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "Apache HTTP Server",
+      "vendor": "Apache Software Foundation",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "Apache HTTP Server 2.4 2.4.49"
+       }
+      ]
+     }
+    ],
+    "source": "security@apache.org"
+   }
+  ],
+  "cisaActionDue": "2021-11-17",
+  "cisaExploitAdd": "2021-11-03",
+  "cisaRequiredAction": "Apply updates per vendor instructions.",
+  "cisaVulnerabilityName": "Apache HTTP Server Path Traversal Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B201CFB2-F626-4DD0-9F6A-DFE8F64203E2",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:fedoraproject:fedora:34:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A930E247-0B43-43CB-98FF-6CE7B8189835",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*",
+        "matchCriteriaId": "80E516C0-98A4-4ADE-B69F-66A772E2BAAA",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "82EA4BA7-C38B-4AF3-8914-9E3D089EBDD4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B9C9BC66-FA5F-4774-9BDA-7AB88E2839C4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7F69B9A5-F21B-4904-9F27-95C0F7A628E3",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:netapp:cloud_backup:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5C2089EE-5D7F-47EC-8EA5-0F69790564C4",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013."
+   },
+   {
+    "lang": "es",
+    "value": "Se ha encontrado un fallo en un cambio realizado en la normalización de rutas en Apache HTTP Server 2.4.49. Un atacante podría utilizar un ataque de recorrido para asignar URLs a archivos fuera de los directorios configurados por las directivas tipo Alias. Si los archivos fuera de estos directorios no están protegidos por la configuración habitual por defecto \"require all denied\", estas peticiones pueden tener éxito. Si los scripts CGI también están habilitados para estas rutas alias, esto podría permitir la ejecución remota de código. Se sabe que este problema ha sido explotado en la naturaleza. Este problema sólo afecta a Apache 2.4.49 y no a versiones anteriores. La corrección en Apache HTTP Server 2.4.50 es incompleta, véase CVE-2021-42013"
+   }
+  ],
+  "id": "CVE-2021-41773",
+  "lastModified": "2026-06-17T04:08:53.933",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "MEDIUM",
+     "cvssData": {
+      "accessComplexity": "MEDIUM",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "NONE",
+      "baseScore": 4.3,
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "NONE",
+      "vectorString": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 8.6,
+     "impactScore": 2.9,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2021-41773",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-02-04T14:41:10.766482Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2021-10-05T09:15:07.593",
+  "references": [
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Exploit",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Exploit",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List",
+     "Patch"
+    ],
+    "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://security.gentoo.org/glsa/202208-20"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://security.netapp.com/advisory/ntap-20211029-0009/"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ"
+   },
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "https://www.oracle.com/security-alerts/cpujan2022.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Patch"
+    ],
+    "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://security.gentoo.org/glsa/202208-20"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://security.netapp.com/advisory/ntap-20211029-0009/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "https://www.oracle.com/security-alerts/cpujan2022.html"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-41773"
+   }
+  ],
+  "sourceIdentifier": "security@apache.org",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-22"
+     }
+    ],
+    "source": "security@apache.org",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-22"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

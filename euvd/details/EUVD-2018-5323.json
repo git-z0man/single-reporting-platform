@@ -1,0 +1,384 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-13379"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2018-13379",
+  "cwes": [
+   "CWE-22"
+  ],
+  "dateAdded": "2021-11-03",
+  "dueDate": "2022-05-03",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Known",
+  "notes": "https://nvd.nist.gov/vuln/detail/CVE-2018-13379",
+  "product": "FortiOS",
+  "requiredAction": "Apply updates per vendor instructions.",
+  "shortDescription": "Fortinet FortiOS SSL VPN web portal contains a path traversal vulnerability that may allow an unauthenticated attacker to download FortiOS system files through specially crafted HTTP resource requests.",
+  "vendorProject": "Fortinet",
+  "vulnerabilityName": "Fortinet FortiOS SSL VPN Path Traversal Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2018-13379\nGHSA-2q79-m25p-r2q3\n",
+  "assigner": "fortinet",
+  "baseScore": 9.1,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Jun 4, 2019, 8:18:08 PM",
+  "dateUpdated": "Oct 21, 2025, 11:45:35 PM",
+  "description": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "adc18e87-a9b3-3ffb-86cd-d165e58005f8",
+    "product": {
+     "name": "Fortinet FortiOS, FortiProxy",
+     "vendor": {
+      "name": "Fortinet"
+     }
+    },
+    "product_version": "FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12, FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "43e934d8-c0b3-31fc-adf5-e5f67b0bc25d",
+    "vendor": {
+     "name": "Fortinet"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "5bb36f5d-beee-3418-a366-b88a50a9d850",
+    "vulnerability": {
+     "aliases": "GHSA-2q79-m25p-r2q3\nCVE-2018-13379\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:25:15 AM",
+     "datePublished": "May 24, 2022, 4:47:08 PM",
+     "dateUpdated": "Oct 22, 2025, 12:31:41 AM",
+     "description": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests.",
+     "enisa_id": "EUVD-2018-5323\n",
+     "epss": 0.0,
+     "id": "GHSA-2q79-m25p-r2q3",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2018-13379\nhttps://devco.re/blog/2019/08/09/attacking-ssl-vpn-part-2-breaking-the-Fortigate-ssl-vpn\nhttps://fortiguard.com/advisory/FG-IR-18-384\nhttps://github.com/blacklotuslabs/Development/blob/master/Mitigations/CVE/CVE-2018-13379/CVE-2018-13379%20-%20Summary%20%26%20Emergency%20Mitigations.pdf\nhttps://i.blackhat.com/USA-19/Wednesday/us-19-Tsai-Infiltrating-Corporate-Intranet-Like-NSA.pdf\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-13379\nhttps://www.fortiguard.com/psirt/FG-IR-20-233\nhttp://packetstormsecurity.com/files/154146/FortiOS-5.6.7-6.0.4-Credential-Disclosure.html\nhttp://packetstormsecurity.com/files/154147/FortiOS-5.6.7-6.0.4-Credential-Disclosure.html\nhttp://www.securityfocus.com/bid/108693\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "83a644e9-e4ee-34ac-9b1a-c528ae24108e",
+    "vulnerability": {
+     "assigner": "fortinet",
+     "baseScore": 9.1,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Jun 4, 2019, 8:18:08 PM",
+     "dateUpdated": "Oct 21, 2025, 11:45:35 PM",
+     "description": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests.",
+     "enisa_id": "EUVD-2018-5323\n",
+     "epss": 100.0,
+     "exploitedSince": "Nov 3, 2021, 12:00:00 AM",
+     "id": "CVE-2018-13379",
+     "references": "https://fortiguard.com/advisory/FG-IR-18-384\nhttps://www.fortiguard.com/psirt/FG-IR-20-233\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "16214346-c8f8-38d7-bcc5-e4f0d70f7daa",
+       "product": {
+        "name": "Fortinet FortiOS, FortiProxy",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       },
+       "product_version": "FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12, FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "4d70dd06-9420-3e92-8740-f4c49052d0cc",
+       "vendor": {
+        "name": "Fortinet"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "33ae4b85-3196-386a-9b51-064a4f9e4e36",
+  "epss": 100.0,
+  "exploitedSince": "Nov 3, 2021, 12:00:00 AM",
+  "id": "EUVD-2018-5323",
+  "references": "https://fortiguard.com/advisory/FG-IR-18-384\nhttps://www.fortiguard.com/psirt/FG-IR-20-233\n"
+ },
+ "honeypot": [
+  {
+   "avg30d": 109.0,
+   "avg7d": 26.0,
+   "avg90d": 71.0,
+   "cisaKevFlag": true,
+   "connections1d": 29601,
+   "cveId": "CVE-2018-13379",
+   "firstSeenAt": "Jun 23, 2022, 3:00:00 AM",
+   "isNew": false,
+   "lastSeenAt": "Nov 30, 2026, 7:16:45 AM",
+   "product": "FortiOS",
+   "source": "shadowserver",
+   "trend": "UPTICK",
+   "uniqueIps1d": 20,
+   "vendor": "Fortinet",
+   "vulnClass": "firewall",
+   "vulnSeverity": "Critical"
+  }
+ ],
+ "id": "EUVD-2018-5323",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 3, 2021, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "Fortinet FortiOS, FortiProxy",
+      "vendor": "Fortinet",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12, FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7"
+       }
+      ]
+     }
+    ],
+    "source": "psirt@fortinet.com"
+   }
+  ],
+  "cisaActionDue": "2022-05-03",
+  "cisaExploitAdd": "2021-11-03",
+  "cisaRequiredAction": "Apply updates per vendor instructions.",
+  "cisaVulnerabilityName": "Fortinet FortiOS SSL VPN Path Traversal Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:fortinet:fortiproxy:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4B47708E-8A92-4767-8685-49C3143D0920",
+        "versionEndExcluding": "1.2.9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:fortinet:fortiproxy:2.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F3DD97EA-92AD-4EB1-B731-261F40BFC4BB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B7016D5F-23EE-4922-B6ED-312522776B25",
+        "versionEndExcluding": "5.4.13",
+        "versionStartIncluding": "5.4.6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "44120B30-029A-4283-9441-A815A96ADD9D",
+        "versionEndExcluding": "5.6.8",
+        "versionStartIncluding": "5.6.3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D37F1481-E7A7-4428-89C9-5DF9D206D056",
+        "versionEndExcluding": "6.0.5",
+        "versionStartIncluding": "6.0.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests."
+   },
+   {
+    "lang": "es",
+    "value": "Una limitación inadecuada de un nombre de ruta a un directorio restringido (\"Path Traversal\") en Fortinet FortiOS versiones 6.0.0 a 6.0.4, 5.6.3 a 5.6.7 y 5.4.6 a 5.4.12 y FortiProxy versiones 2.0.0, 1. 2.0 a 1.2.8, 1.1.0 a 1.1.6, 1.0.0 a 1.0.7 bajo el portal web SSL VPN permite a un atacante no autenticado descargar archivos del sistema a través de solicitudes de recursos HTTP especialmente diseñadas"
+   }
+  ],
+  "id": "CVE-2018-13379",
+  "lastModified": "2026-06-17T01:39:18.123",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "MEDIUM",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "NONE",
+      "baseScore": 5.0,
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "NONE",
+      "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 2.9,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.2,
+     "source": "psirt@fortinet.com",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2018-13379",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2024-10-23T13:32:05.098252Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2019-06-04T21:29:00.233",
+  "references": [
+   {
+    "source": "psirt@fortinet.com",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://fortiguard.com/advisory/FG-IR-18-384"
+   },
+   {
+    "source": "psirt@fortinet.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.fortiguard.com/psirt/FG-IR-20-233"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://fortiguard.com/advisory/FG-IR-18-384"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.fortiguard.com/psirt/FG-IR-20-233"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-13379"
+   }
+  ],
+  "sourceIdentifier": "psirt@fortinet.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-22"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-22"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

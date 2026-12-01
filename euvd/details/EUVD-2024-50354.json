@@ -1,0 +1,1035 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-9474"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2024-9474",
+  "cwes": [
+   "CWE-77"
+  ],
+  "dateAdded": "2024-11-18",
+  "dueDate": "2024-12-09",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Known",
+  "notes": "https://security.paloaltonetworks.com/CVE-2024-9474 ; https://nvd.nist.gov/vuln/detail/CVE-2024-9474",
+  "product": "PAN-OS",
+  "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable. Additionally, the management interfaces for affected devices should not be exposed to untrusted networks, including the internet.",
+  "shortDescription": "Palo Alto Networks PAN-OS contains an OS command injection vulnerability that allows for privilege escalation through the web-based management interface for several PAN products, including firewalls and VPN concentrators.",
+  "vendorProject": "Palo Alto Networks",
+  "vulnerabilityName": "Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2024-9474\nGHSA-cgvw-jh5j-mgq3\n",
+  "assigner": "palo_alto",
+  "baseScore": 6.9,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/AU:N/R:U/V:C/RE:H/U:Red",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Nov 18, 2024, 3:48:23 PM",
+  "dateUpdated": "Aug 4, 2026, 3:55:32 AM",
+  "description": "A privilege escalation vulnerability in Palo Alto Networks PAN-OS software allows a PAN-OS administrator with access to the management web interface to perform actions on the firewall with root privileges.\n\nCloud NGFW and Prisma Access are not impacted by this vulnerability.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1b10300d-b434-306a-b358-76d78912e94b",
+       "product": {
+        "name": "RUGGEDCOM APE1808",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-0012\nCVE-2024-2550\nCVE-2024-2552\nCVE-2024-3393\nCVE-2024-9474\nCVE-2025-0108\nCVE-2025-0109\nCVE-2025-0110\nCVE-2025-0111\nCVE-2025-0115\nCVE-2025-0116\nCVE-2025-0123\nCVE-2025-0124\nCVE-2025-0125\nCVE-2025-0126\nCVE-2025-0128\nCVE-2025-0130\nCVE-2025-0137\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 22, 2024, 12:00:00 AM",
+     "dateUpdated": "Jun 10, 2025, 12:00:00 AM",
+     "description": "Siemens RUGGEDCOM APE1808",
+     "id": "ICSA-24-338-02",
+     "references": "https://cert-portal.siemens.com/productcert/csaf/ssa-354569.json\nhttps://cert-portal.siemens.com/productcert/html/ssa-354569.html\nhttps://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-338-02.json\nhttps://www.cisa.gov/news-events/ics-advisories/icsa-24-338-02\n",
+     "source": {
+      "id": 6,
+      "name": "csaf_cisa"
+     },
+     "summary": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS. This advisory lists the related Siemens Industrial products affected by these vulnerabilities.\n\nSiemens is preparing fix versions and recommends countermeasures for products where fixes are not, or not yet available.\n\n[1]  https://security.paloaltonetworks.com/"
+    },
+    "id": "4093e453-c94d-3688-a44c-2753ea0a0cd9"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "ac90fd63-2a7f-31a8-b7c8-1c729a2cf6d2",
+       "product": {
+        "name": "RUGGEDCOM APE1808",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-0012\nCVE-2024-2550\nCVE-2024-2552\nCVE-2024-3393\nCVE-2024-9474\nCVE-2025-0108\nCVE-2025-0109\nCVE-2025-0110\nCVE-2025-0111\nCVE-2025-0115\nCVE-2025-0116\nCVE-2025-0123\nCVE-2025-0124\nCVE-2025-0125\nCVE-2025-0126\nCVE-2025-0128\nCVE-2025-0130\nCVE-2025-0137\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 22, 2024, 12:00:00 AM",
+     "dateUpdated": "Jun 10, 2025, 12:00:00 AM",
+     "description": "SSA-354569: Multiple Vulnerabilities in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
+     "id": "SSA-354569",
+     "references": "https://cert-portal.siemens.com/productcert/html/ssa-354569.html\nhttps://cert-portal.siemens.com/productcert/csaf/ssa-354569.json\n",
+     "source": {
+      "id": 7,
+      "name": "csaf_siemens"
+     },
+     "summary": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS. This advisory lists the related Siemens Industrial products affected by these vulnerabilities.\n\nSiemens is preparing fix versions and recommends countermeasures for products where fixes are not, or not yet available.\n\n[1]  https://security.paloaltonetworks.com/"
+    },
+    "id": "4ec0fce1-3087-352f-bd86-ed5d4e3a6262"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "2b473cf5-5ed2-3f85-b788-d851ab4895d1",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS 11.0.6-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "36cd36ba-15b9-39e5-845a-273a290a9ce0",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS 10.1.14-h6",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "470d7e08-1bfb-35d4-a6c8-47424da28e34",
+       "product": {
+        "name": "11.1.5-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "5560fa1c-b13e-3eba-95ae-d5b64c6f1199",
+       "product": {
+        "name": "10.1.14-h6",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "5d0d5be8-06ff-31b6-b588-f370e968623c",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS <10.2.12-h2",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "64673207-69fd-36ed-a0d5-23b99e9aea92",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS 11.2.4-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "718cdd0d-072a-375b-85a3-062989d5af83",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS <10.1.14-h6",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "8df99994-170d-3236-a643-68f4ed95b821",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS <11.2.4-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "987f108f-713f-342d-9f54-9969b84e9828",
+       "product": {
+        "name": "11.2.4-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "a0e12475-7412-35d2-8a8c-8029240f7125",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS <11.0.6-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "abd1edfa-1522-37c8-a8b9-b891181c559e",
+       "product": {
+        "name": "PAN-OS",
+        "vendor": {
+         "name": "Palo Alto Networks"
+        }
+       }
+      },
+      {
+       "id": "b2b7af84-b525-30bc-b2bc-f1f42d2c6c4f",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "bb49eb72-24c5-33bf-b9a5-b11118a43df6",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS <11.1.5-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "bee1660c-a203-38a3-be49-440246f54fd2",
+       "product": {
+        "name": "10.2.12-h2",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "c249456b-1e1b-3a16-bba7-a7098b870015",
+       "product": {
+        "name": "11.0.6-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "e5b292bf-1289-3b79-a50b-4b122ef1e826",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS 10.2.12-h2",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      },
+      {
+       "id": "fe9085fb-0888-372e-9996-af0b2aa3d684",
+       "product": {
+        "name": "PaloAlto Networks PAN-OS 11.1.5-h1",
+        "vendor": {
+         "name": "PaloAlto Networks"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-0012\nCVE-2024-9474\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 10, 2024, 11:00:00 PM",
+     "dateUpdated": "Nov 21, 2024, 11:00:00 PM",
+     "description": "PaloAlto Networks PAN-OS: Mehrere Schwachstellen ermöglichen Privilegieneskalation",
+     "id": "WID-SEC-W-2024-3398",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-3398.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3398\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in PaloAlto Networks PAN-OS ausnutzen, um die Authentisierung zu umgehen und anschließend Root-Rechte zu erlangen."
+    },
+    "id": "c0f7e2b7-2008-382d-9f11-0a7a226001d7"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "ec2bce83-95e2-3854-8340-8f5785ce7ad9",
+       "product": {
+        "name": "PAN-OS",
+        "vendor": {
+         "name": "Palo Alto Networks"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-9474\nCVE-2024-0012\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 18, 2024, 4:00:29 PM",
+     "dateUpdated": "Nov 20, 2024, 8:41:37 AM",
+     "description": "Kwetsbaarheden verholpen in Palo Alto PAN-OS",
+     "id": "NCSC-2024-0451",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "fc291d1a-e8a9-30fc-8a53-638be69d41c8"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "56c0c209-51e3-3841-b62d-d67e5060f1ea",
+    "product": {
+     "name": "PAN-OS",
+     "vendor": {
+      "name": "Palo Alto Networks"
+     }
+    },
+    "product_version": "11.0.0 <11.0.6-h1"
+   },
+   {
+    "id": "9fa92c77-ad18-3e0f-8330-f760c8c0683f",
+    "product": {
+     "name": "PAN-OS",
+     "vendor": {
+      "name": "Palo Alto Networks"
+     }
+    },
+    "product_version": "11.2.0 <11.2.4-h1"
+   },
+   {
+    "id": "a6a60e2d-2fec-38e8-838b-cfe9a87c6e51",
+    "product": {
+     "name": "PAN-OS",
+     "vendor": {
+      "name": "Palo Alto Networks"
+     }
+    },
+    "product_version": "11.1.0 <11.1.5-h1"
+   },
+   {
+    "id": "cfcc8603-0b2a-30a4-bd34-fdde447970ad",
+    "product": {
+     "name": "PAN-OS",
+     "vendor": {
+      "name": "Palo Alto Networks"
+     }
+    },
+    "product_version": "10.1.0 <10.1.14-h6"
+   },
+   {
+    "id": "f04bac6d-5855-3530-82ad-df1e9031ba13",
+    "product": {
+     "name": "PAN-OS",
+     "vendor": {
+      "name": "Palo Alto Networks"
+     }
+    },
+    "product_version": "10.2.0 <10.2.12-h2"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "a3971355-ff5e-393f-8cc3-d17369446361",
+    "vendor": {
+     "name": "Palo Alto Networks"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "8df0f34a-c222-3050-84c4-53f5c73606e0",
+    "vulnerability": {
+     "aliases": "CVE-2024-9474\nGHSA-cgvw-jh5j-mgq3\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:42:17 AM",
+     "datePublished": "Nov 18, 2024, 6:30:58 PM",
+     "dateUpdated": "Oct 22, 2025, 12:33:11 AM",
+     "description": "A privilege escalation vulnerability in Palo Alto Networks PAN-OS software allows a PAN-OS administrator with access to the management web interface to perform actions on the firewall with root privileges.\n\nCloud NGFW and Prisma Access are not impacted by this vulnerability.",
+     "enisa_id": "EUVD-2024-50354\n",
+     "epss": 0.0,
+     "id": "GHSA-cgvw-jh5j-mgq3",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2024-9474\nhttps://github.com/k4nfr3/CVE-2024-9474\nhttps://labs.watchtowr.com/pots-and-pans-aka-an-sslvpn-palo-alto-pan-os-cve-2024-0012-and-cve-2024-9474\nhttps://security.paloaltonetworks.com/CVE-2024-9474\nhttps://unit42.paloaltonetworks.com/cve-2024-0012-cve-2024-9474\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-9474\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "d0c3c512-6a9f-375d-89e7-5a82081caa98",
+    "vulnerability": {
+     "assigner": "palo_alto",
+     "baseScore": 6.9,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/AU:N/R:U/V:C/RE:H/U:Red",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Nov 18, 2024, 3:48:23 PM",
+     "dateUpdated": "Aug 4, 2026, 3:55:32 AM",
+     "description": "A privilege escalation vulnerability in Palo Alto Networks PAN-OS software allows a PAN-OS administrator with access to the management web interface to perform actions on the firewall with root privileges.\n\nCloud NGFW and Prisma Access are not impacted by this vulnerability.",
+     "enisa_id": "EUVD-2024-50354\n",
+     "epss": 56.78,
+     "exploitedSince": "Nov 18, 2024, 12:00:00 AM",
+     "id": "CVE-2024-9474",
+     "references": "https://security.paloaltonetworks.com/CVE-2024-9474\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "3f5658d4-0ed7-341f-a539-a0b7767e9333",
+       "product": {
+        "name": "PAN-OS",
+        "vendor": {
+         "name": "Palo Alto Networks"
+        }
+       },
+       "product_version": "11.0.0 <11.0.6-h1"
+      },
+      {
+       "id": "6be67e2d-01fc-3cfa-92f4-d9a426a16b4c",
+       "product": {
+        "name": "PAN-OS",
+        "vendor": {
+         "name": "Palo Alto Networks"
+        }
+       },
+       "product_version": "10.1.0 <10.1.14-h6"
+      },
+      {
+       "id": "a8855b81-a624-3668-8bfb-06644943c98a",
+       "product": {
+        "name": "PAN-OS",
+        "vendor": {
+         "name": "Palo Alto Networks"
+        }
+       },
+       "product_version": "11.1.0 <11.1.5-h1"
+      },
+      {
+       "id": "e5cc8bd9-ca81-3867-bb3d-1e98ed9edbe4",
+       "product": {
+        "name": "PAN-OS",
+        "vendor": {
+         "name": "Palo Alto Networks"
+        }
+       },
+       "product_version": "11.2.0 <11.2.4-h1"
+      },
+      {
+       "id": "ea10e3c1-0bfd-3863-b858-ee84e7d5f828",
+       "product": {
+        "name": "PAN-OS",
+        "vendor": {
+         "name": "Palo Alto Networks"
+        }
+       },
+       "product_version": "10.2.0 <10.2.12-h2"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "16819db3-e4f5-3747-9d15-99d48085b85f",
+       "vendor": {
+        "name": "Palo Alto Networks"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "31db5a50-83ab-3032-a798-3ef923204df9",
+  "epss": 56.78,
+  "exploitedSince": "Nov 18, 2024, 12:00:00 AM",
+  "id": "EUVD-2024-50354",
+  "references": "https://security.paloaltonetworks.com/CVE-2024-9474\n"
+ },
+ "honeypot": [
+  {
+   "cveId": "CVE-2024-9474",
+   "firstSeenAt": "Nov 19, 2024, 2:00:00 AM",
+   "isNew": false,
+   "source": "shadowserver",
+   "trend": "STEADY"
+  }
+ ],
+ "id": "EUVD-2024-50354",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 18, 2024, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "Cloud NGFW",
+      "vendor": "Palo Alto Networks",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "All"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "PAN-OS",
+      "vendor": "Palo Alto Networks",
+      "versions": [
+       {
+        "changes": [
+         {
+          "at": "11.2.4-h1",
+          "status": "unaffected"
+         }
+        ],
+        "lessThan": "11.2.4-h1",
+        "status": "affected",
+        "version": "11.2.0",
+        "versionType": "custom"
+       },
+       {
+        "changes": [
+         {
+          "at": "11.1.5-h1",
+          "status": "unaffected"
+         }
+        ],
+        "lessThan": "11.1.5-h1",
+        "status": "affected",
+        "version": "11.1.0",
+        "versionType": "custom"
+       },
+       {
+        "changes": [
+         {
+          "at": "11.0.6-h1",
+          "status": "unaffected"
+         }
+        ],
+        "lessThan": "11.0.6-h1",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "custom"
+       },
+       {
+        "changes": [
+         {
+          "at": "10.2.12-h2",
+          "status": "unaffected"
+         }
+        ],
+        "lessThan": "10.2.12-h2",
+        "status": "affected",
+        "version": "10.2.0",
+        "versionType": "custom"
+       },
+       {
+        "changes": [
+         {
+          "at": "10.1.14-h6",
+          "status": "unaffected"
+         }
+        ],
+        "lessThan": "10.1.14-h6",
+        "status": "affected",
+        "version": "10.1.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "Prisma Access",
+      "vendor": "Palo Alto Networks",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "All"
+       }
+      ]
+     }
+    ],
+    "source": "psirt@paloaltonetworks.com"
+   },
+   {
+    "affectedData": [
+     {
+      "cpes": [
+       "cpe:2.3:o:paloaltonetworks:pan-os:-:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "pan-os",
+      "vendor": "paloaltonetworks",
+      "versions": [
+       {
+        "lessThan": "11.2.4-h1",
+        "status": "affected",
+        "version": "11.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.1.5-h1",
+        "status": "affected",
+        "version": "11.1.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.0.6-h1",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.2.12-h2",
+        "status": "affected",
+        "version": "10.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.1.14-h6",
+        "status": "affected",
+        "version": "10.1.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "cpes": [
+       "cpe:2.3:o:paloaltonetworks:pan-os:-:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "pan-os",
+      "vendor": "paloaltonetworks",
+      "versions": [
+       {
+        "lessThan": "11.2.4-h1",
+        "status": "affected",
+        "version": "11.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.1.5-h1",
+        "status": "affected",
+        "version": "11.1.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.0.6-h1",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.2.12-h2",
+        "status": "affected",
+        "version": "10.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.1.14-h6",
+        "status": "affected",
+        "version": "10.1.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "cpes": [
+       "cpe:2.3:o:paloaltonetworks:pan-os:-:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "pan-os",
+      "vendor": "paloaltonetworks",
+      "versions": [
+       {
+        "lessThan": "11.2.4-h1",
+        "status": "affected",
+        "version": "11.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.1.5-h1",
+        "status": "affected",
+        "version": "11.1.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.0.6-h1",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.2.12-h2",
+        "status": "affected",
+        "version": "10.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.1.14-h6",
+        "status": "affected",
+        "version": "10.1.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "cpes": [
+       "cpe:2.3:o:paloaltonetworks:pan-os:-:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "pan-os",
+      "vendor": "paloaltonetworks",
+      "versions": [
+       {
+        "lessThan": "11.2.4-h1",
+        "status": "affected",
+        "version": "11.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.1.5-h1",
+        "status": "affected",
+        "version": "11.1.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.0.6-h1",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.2.12-h2",
+        "status": "affected",
+        "version": "10.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.1.14-h6",
+        "status": "affected",
+        "version": "10.1.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "cpes": [
+       "cpe:2.3:o:paloaltonetworks:pan-os:-:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "pan-os",
+      "vendor": "paloaltonetworks",
+      "versions": [
+       {
+        "lessThan": "11.2.4-h1",
+        "status": "affected",
+        "version": "11.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.1.5-h1",
+        "status": "affected",
+        "version": "11.1.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "11.0.6-h1",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.2.12-h2",
+        "status": "affected",
+        "version": "10.2.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "10.1.14-h6",
+        "status": "affected",
+        "version": "10.1.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+   }
+  ],
+  "cisaActionDue": "2024-12-09",
+  "cisaExploitAdd": "2024-11-18",
+  "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable. Additionally, the management interfaces for affected devices should not be exposed to untrusted networks, including the internet.",
+  "cisaVulnerabilityName": "Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "19D52DC1-4441-4C88-B209-9B86FCC2162F",
+        "versionEndExcluding": "10.1.14",
+        "versionStartIncluding": "10.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7D294CCB-C898-444E-BD41-D423B96F8E23",
+        "versionEndExcluding": "10.2.12",
+        "versionStartIncluding": "10.2.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "47CBEECE-EA41-4A58-8AE9-D695C76D4019",
+        "versionEndExcluding": "11.0.6",
+        "versionStartIncluding": "11.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "413284AC-F55E-4037-90D4-D63A5FFC20C3",
+        "versionEndExcluding": "11.1.5",
+        "versionStartIncluding": "11.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7E4D3A51-0A40-4B19-AAFC-A2484B1CF5D7",
+        "versionEndExcluding": "11.2.4",
+        "versionStartIncluding": "11.2.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:10.1.14:-:*:*:*:*:*:*",
+        "matchCriteriaId": "B41A7115-A370-49E1-B162-24803E6DD2CB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:10.1.14:h2:*:*:*:*:*:*",
+        "matchCriteriaId": "65949A49-03A7-491C-B327-127F050AC4F6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:10.1.14:h4:*:*:*:*:*:*",
+        "matchCriteriaId": "E8ACB147-B4C1-4964-B538-EAA117CC6DC1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:10.2.12:-:*:*:*:*:*:*",
+        "matchCriteriaId": "3D33A0FB-7538-42BF-84E8-7CCD7EEF9355",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:10.2.12:h1:*:*:*:*:*:*",
+        "matchCriteriaId": "FB95D77F-1263-4D47-A0BB-94A6DA937115",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:11.0.6:-:*:*:*:*:*:*",
+        "matchCriteriaId": "2B6C3AFF-3649-484C-A2FB-B71EE02FF176",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:11.1.5:-:*:*:*:*:*:*",
+        "matchCriteriaId": "7B2C0E11-A6CE-419D-86A0-3930DE25B544",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:11.2.4:-:*:*:*:*:*:*",
+        "matchCriteriaId": "C01AD190-F3C2-4349-A063-8C5C78B725B9",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A privilege escalation vulnerability in Palo Alto Networks PAN-OS software allows a PAN-OS administrator with access to the management web interface to perform actions on the firewall with root privileges.\n\nCloud NGFW and Prisma Access are not impacted by this vulnerability."
+   },
+   {
+    "lang": "es",
+    "value": "Una vulnerabilidad de escalada de privilegios en el software PAN-OS de Palo Alto Networks permite que un administrador de PAN-OS con acceso a la interfaz web de administración realice acciones en el firewall con privilegios de superusuario. Cloud NGFW y Prisma Access no se ven afectados por esta vulnerabilidad."
+   }
+  ],
+  "id": "CVE-2024-9474",
+  "lastModified": "2026-08-04T05:16:32.247",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 7.2,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "HIGH",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 1.2,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NO",
+      "Recovery": "USER",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 6.9,
+      "baseSeverity": "MEDIUM",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "HIGH",
+      "providerUrgency": "RED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "CONCENTRATED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:N/R:U/V:C/RE:H/U:Red",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "NONE",
+      "vulnConfidentialityImpact": "NONE",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "HIGH"
+     },
+     "source": "psirt@paloaltonetworks.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2024-9474",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2024-11-18T00:00:00+00:00",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2024-11-18T16:15:29.780",
+  "references": [
+   {
+    "source": "psirt@paloaltonetworks.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://security.paloaltonetworks.com/CVE-2024-9474"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Press/Media Coverage",
+     "Vendor Advisory"
+    ],
+    "url": "https://unit42.paloaltonetworks.com/cve-2024-0012-cve-2024-9474/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Exploit"
+    ],
+    "url": "https://github.com/k4nfr3/CVE-2024-9474"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://labs.watchtowr.com/pots-and-pans-aka-an-sslvpn-palo-alto-pan-os-cve-2024-0012-and-cve-2024-9474/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-9474"
+   }
+  ],
+  "sourceIdentifier": "psirt@paloaltonetworks.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "psirt@paloaltonetworks.com",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

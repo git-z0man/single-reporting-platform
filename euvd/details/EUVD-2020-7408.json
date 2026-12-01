@@ -1,0 +1,477 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15415"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2020-15415",
+  "cwes": [
+   "CWE-78"
+  ],
+  "dateAdded": "2024-09-30",
+  "dueDate": "2024-10-21",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.draytek.com/about/security-advisory/vigor3900-/-vigor2960-/-vigor300b-remote-code-injection/execution-vulnerability-(cve-2020-14472) ; https://nvd.nist.gov/vuln/detail/CVE-2020-15415",
+  "product": "Multiple Vigor Routers",
+  "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+  "shortDescription": "DrayTek Vigor3900, Vigor2960, and Vigor300B devices contain an OS command injection vulnerability in cgi-bin/mainfunction.cgi/cvmcfgupload that allows for remote code execution via shell metacharacters in a filename when the text/x-python-script content type is used.",
+  "vendorProject": "DrayTek",
+  "vulnerabilityName": "DrayTek Multiple Vigor Routers OS Command Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2020-15415\nGHSA-65hg-r7rx-55rg\n",
+  "assigner": "mitre",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Jun 30, 2020, 1:37:56 PM",
+  "dateUpdated": "Oct 21, 2025, 11:35:41 PM",
+  "description": "On DrayTek Vigor3900, Vigor2960, and Vigor300B devices before 1.5.1, cgi-bin/mainfunction.cgi/cvmcfgupload allows remote command execution via shell metacharacters in a filename when the text/x-python-script content type is used, a different issue than CVE-2020-14472.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "f5fe67ef-65b3-392e-80d4-a6e836b06d1d",
+    "product": {
+     "name": "n/a",
+     "vendor": {
+      "name": "n/a"
+     }
+    },
+    "product_version": "n/a"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "8000e425-afd1-3746-bd51-7a8f6b66face",
+    "vendor": {
+     "name": "n/a"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "373e9b3e-ee2f-3c1c-8a65-a96e7c7141d6",
+    "vulnerability": {
+     "assigner": "mitre",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Jun 30, 2020, 1:37:56 PM",
+     "dateUpdated": "Oct 21, 2025, 11:35:41 PM",
+     "description": "On DrayTek Vigor3900, Vigor2960, and Vigor300B devices before 1.5.1, cgi-bin/mainfunction.cgi/cvmcfgupload allows remote command execution via shell metacharacters in a filename when the text/x-python-script content type is used, a different issue than CVE-2020-14472.",
+     "enisa_id": "EUVD-2020-7408\n",
+     "epss": 84.48,
+     "exploitedSince": "Sep 30, 2024, 12:00:00 AM",
+     "id": "CVE-2020-15415",
+     "references": "https://www.draytek.com/about/security-advisory\nhttps://github.com/CLP-team/Vigor-Commond-Injection\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "178d4538-a32a-361c-9edf-78c7bf7f06cd",
+       "product": {
+        "name": "n/a",
+        "vendor": {
+         "name": "n/a"
+        }
+       },
+       "product_version": "n/a"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "de07926a-06b0-37e7-bf0d-c18a0b00bd31",
+       "vendor": {
+        "name": "n/a"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "91abe95e-6ad7-379d-b42c-ff05a5c934e2",
+    "vulnerability": {
+     "aliases": "CVE-2020-15415\nGHSA-65hg-r7rx-55rg\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:28:00 AM",
+     "datePublished": "May 24, 2022, 5:22:07 PM",
+     "dateUpdated": "Oct 22, 2025, 12:31:56 AM",
+     "description": "On DrayTek Vigor3900, Vigor2960, and Vigor300B devices before 1.5.1, cgi-bin/mainfunction.cgi/cvmcfgupload allows remote command execution via shell metacharacters in a filename when the text/x-python-script content type is used, a different issue than CVE-2020-14472.",
+     "enisa_id": "EUVD-2020-7408\n",
+     "epss": 0.0,
+     "id": "GHSA-65hg-r7rx-55rg",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2020-15415\nhttps://github.com/CLP-team/Vigor-Commond-Injection\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15415\nhttps://www.draytek.com/about/security-advisory\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "c0118eb3-aec7-33f5-9491-5c9071691f76",
+  "epss": 84.48,
+  "exploitedSince": "Sep 30, 2024, 12:00:00 AM",
+  "id": "EUVD-2020-7408",
+  "references": "https://www.draytek.com/about/security-advisory\nhttps://github.com/CLP-team/Vigor-Commond-Injection\n"
+ },
+ "honeypot": [
+  {
+   "avg30d": 2.0,
+   "avg7d": 3.0,
+   "avg90d": 3.0,
+   "cisaKevFlag": true,
+   "connections1d": 209,
+   "cveId": "CVE-2020-15415",
+   "firstSeenAt": "Mar 8, 2023, 2:00:00 AM",
+   "isNew": false,
+   "lastSeenAt": "Nov 30, 2026, 7:16:45 AM",
+   "product": "Vigor3900, Vigor2960, Vigor300B",
+   "source": "shadowserver",
+   "trend": "UPTICK",
+   "uniqueIps1d": 3,
+   "vendor": "Draytek",
+   "vulnClass": "router",
+   "vulnSeverity": "Critical"
+  }
+ ],
+ "id": "EUVD-2020-7408",
+ "kev_sources": [
+  {
+   "dateAdded": "Sep 30, 2024, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "n/a",
+      "vendor": "n/a",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "n/a"
+       }
+      ]
+     }
+    ],
+    "source": "cve@mitre.org"
+   },
+   {
+    "affectedData": [
+     {
+      "cpes": [
+       "cpe:2.3:o:draytek:vigor3900_firmware:*:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "vigor3900_firmware",
+      "vendor": "draytek",
+      "versions": [
+       {
+        "lessThan": "1.5.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "cpes": [
+       "cpe:2.3:o:draytek:vigor2960_firmware:*:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "vigor2960_firmware",
+      "vendor": "draytek",
+      "versions": [
+       {
+        "lessThan": "1.5.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "cpes": [
+       "cpe:2.3:o:draytek:vigor300b_firmware:*:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "vigor300b_firmware",
+      "vendor": "draytek",
+      "versions": [
+       {
+        "lessThan": "1.5.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+   }
+  ],
+  "cisaActionDue": "2024-10-21",
+  "cisaExploitAdd": "2024-09-30",
+  "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+  "cisaVulnerabilityName": "DrayTek Multiple Vigor Routers OS Command Injection Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:draytek:vigor3900_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D22BB1B3-6C91-474A-86E1-F3E8B682A983",
+        "versionEndExcluding": "1.5.1",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:draytek:vigor3900:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FEECFBBC-5551-4135-9194-4216A39B04B9",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:draytek:vigor2960_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E1E84F07-5DBA-4D3C-930F-9C3F73C70EA1",
+        "versionEndExcluding": "1.5.1",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:draytek:vigor2960:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8FDA3905-67DD-4F31-AFCF-014F1D7CCC1F",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:draytek:vigor300b_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C11C7526-608D-4C7F-B75D-B7571C4CC6C3",
+        "versionEndExcluding": "1.5.1",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:draytek:vigor300b:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DA5B988D-ED1A-4CBF-8B34-C5B03A55ED52",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "On DrayTek Vigor3900, Vigor2960, and Vigor300B devices before 1.5.1, cgi-bin/mainfunction.cgi/cvmcfgupload allows remote command execution via shell metacharacters in a filename when the text/x-python-script content type is used, a different issue than CVE-2020-14472."
+   },
+   {
+    "lang": "es",
+    "value": "En los dispositivos DrayTek Vigor3900, Vigor2960 y Vigor300B versiones anteriores a 1.5.1, en el archivo cgi-bin/mainfunction.cgi/cvmcfgupload permite una ejecución de comandos remota por medio de metacaracteres de shell en un nombre de archivo cuando es usado el tipo de contenido text/x-python-script, un problema diferente de CVE-2020-14472"
+   }
+  ],
+  "id": "CVE-2020-15415",
+  "lastModified": "2026-06-17T02:56:38.220",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "HIGH",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "PARTIAL",
+      "baseScore": 7.5,
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "PARTIAL",
+      "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 6.4,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2020-15415",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2024-10-04T13:26:07.263404Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2020-06-30T14:15:11.953",
+  "references": [
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Exploit"
+    ],
+    "url": "https://github.com/CLP-team/Vigor-Commond-Injection"
+   },
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.draytek.com/about/security-advisory"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit"
+    ],
+    "url": "https://github.com/CLP-team/Vigor-Commond-Injection"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.draytek.com/about/security-advisory"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15415"
+   }
+  ],
+  "sourceIdentifier": "cve@mitre.org",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

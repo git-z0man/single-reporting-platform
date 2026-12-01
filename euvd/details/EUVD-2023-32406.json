@@ -1,0 +1,1010 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-28771"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2023-28771",
+  "cwes": [
+   "CWE-78"
+  ],
+  "dateAdded": "2023-05-31",
+  "dueDate": "2023-06-21",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-remote-command-injection-vulnerability-of-firewalls;   https://nvd.nist.gov/vuln/detail/CVE-2023-28771",
+  "product": "Multiple Firewalls",
+  "requiredAction": "Apply updates per vendor instructions.",
+  "shortDescription": "Zyxel ATP, USG FLEX, VPN, and ZyWALL/USG firewalls allow for improper error message handling which could allow an unauthenticated attacker to execute OS commands remotely by sending crafted packets to an affected device.",
+  "vendorProject": "Zyxel",
+  "vulnerabilityName": "Zyxel Multiple Firewalls OS Command Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2023-28771\nGHSA-3xvp-8qg2-x43w\n",
+  "assigner": "Zyxel",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Apr 25, 2023, 12:00:00 AM",
+  "dateUpdated": "Oct 21, 2025, 11:05:48 PM",
+  "description": "Improper error message handling in Zyxel ZyWALL/USG series firmware versions 4.60 through 4.73, VPN series firmware versions 4.60 through 5.35, USG FLEX series firmware versions 4.60 through 5.35, and ATP series firmware versions 4.60 through 5.35, which could allow an unauthenticated attacker to execute some OS commands remotely by sending crafted packets to an affected device.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "b4bfbd5b-8d23-3bb8-a916-4ca6d6e9ba26",
+       "product": {
+        "name": "Zyxel Firewall < ZLD V5.36",
+        "vendor": {
+         "name": "Zyxel"
+        }
+       }
+      },
+      {
+       "id": "d0d4e425-3f75-3e06-9de7-ba2785bf5b10",
+       "product": {
+        "name": "Firewall",
+        "vendor": {
+         "name": "Comodo"
+        }
+       }
+      },
+      {
+       "id": "e2dcb4c7-3396-3165-baf7-e3361492ce12",
+       "product": {
+        "name": "Zyxel Firewall < ZLD V4.73 Patch 1",
+        "vendor": {
+         "name": "Zyxel"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-28771\nCVE-2023-27991\nCVE-2023-27990\nCVE-2023-22918\nCVE-2023-22917\nCVE-2023-22916\nCVE-2023-22915\nCVE-2023-22914\nCVE-2023-22913\n",
+     "baseScore": 0.0,
+     "datePublished": "Apr 24, 2023, 10:00:00 PM",
+     "dateUpdated": "Jun 1, 2023, 10:00:00 PM",
+     "description": "Zyxel Firewalls: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2023-1070",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2023/wid-sec-w-2023-1070.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1070\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in Zyxel Firewall ausnutzen, um beliebigen Programmcode auszuführen, Informationen offenzulegen, einen Denial of Service zu verursachen, einen Cross Site Scripting Angriff durchzuführen oder die Konfiguration zu manipulieren."
+    },
+    "id": "434e93d5-45dd-3650-9bb6-078a868b6a69"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "1f35e088-5169-3cb6-9412-5531292c4d83",
+    "product": {
+     "name": "USG FLEX series firmware",
+     "vendor": {
+      "name": "Zyxel"
+     }
+    },
+    "product_version": "4.60 through 5.35"
+   },
+   {
+    "id": "473406fb-545b-3ced-854b-f80827ba074b",
+    "product": {
+     "name": "VPN series Firmware",
+     "vendor": {
+      "name": "Zyxel"
+     }
+    },
+    "product_version": "4.60 through 5.35"
+   },
+   {
+    "id": "8ae84cbd-14ea-3d24-a267-dff060c71128",
+    "product": {
+     "name": "ATP series firmware",
+     "vendor": {
+      "name": "Zyxel"
+     }
+    },
+    "product_version": "4.60 through 5.35"
+   },
+   {
+    "id": "8ce41399-9161-3f7d-8378-7e1e0c8957d8",
+    "product": {
+     "name": "ZyWALL/USG series firmware",
+     "vendor": {
+      "name": "Zyxel"
+     }
+    },
+    "product_version": "4.60 through 4.73"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "88e4a1d5-3a44-3e93-837c-09199a4bcbed",
+    "vendor": {
+     "name": "Zyxel"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "46d18eaf-4d3a-3c2e-a73e-b80fc1220913",
+    "vulnerability": {
+     "aliases": "GHSA-3xvp-8qg2-x43w\nCVE-2023-28771\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:34:49 AM",
+     "datePublished": "Apr 25, 2023, 3:30:15 AM",
+     "dateUpdated": "Oct 22, 2025, 12:32:44 AM",
+     "description": "Improper error message handling in Zyxel ZyWALL/USG series firmware versions 4.60 through 4.73, VPN series firmware versions 4.60 through 5.35, USG FLEX series firmware versions 4.60 through 5.35, and ATP series firmware versions 4.60 through 5.35, which could allow an unauthenticated attacker to execute some OS commands remotely by sending crafted packets to an affected device.",
+     "enisa_id": "EUVD-2023-32406\n",
+     "epss": 0.0,
+     "id": "GHSA-3xvp-8qg2-x43w",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2023-28771\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-28771\nhttps://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-remote-command-injection-vulnerability-of-firewalls\nhttp://packetstormsecurity.com/files/172820/Zyxel-IKE-Packet-Decoder-Unauthenticated-Remote-Code-Execution.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "66f76b44-65a8-30bd-89af-9f75d6ecc52f",
+    "vulnerability": {
+     "assigner": "Zyxel",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Apr 25, 2023, 12:00:00 AM",
+     "dateUpdated": "Oct 21, 2025, 11:05:48 PM",
+     "description": "Improper error message handling in Zyxel ZyWALL/USG series firmware versions 4.60 through 4.73, VPN series firmware versions 4.60 through 5.35, USG FLEX series firmware versions 4.60 through 5.35, and ATP series firmware versions 4.60 through 5.35, which could allow an unauthenticated attacker to execute some OS commands remotely by sending crafted packets to an affected device.",
+     "enisa_id": "EUVD-2023-32406\n",
+     "epss": 63.61,
+     "exploitedSince": "May 31, 2023, 12:00:00 AM",
+     "id": "CVE-2023-28771",
+     "references": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-remote-command-injection-vulnerability-of-firewalls\nhttp://packetstormsecurity.com/files/172820/Zyxel-IKE-Packet-Decoder-Unauthenticated-Remote-Code-Execution.html\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "32a040be-a2cc-388a-b256-39d011368c81",
+       "product": {
+        "name": "VPN series Firmware",
+        "vendor": {
+         "name": "Zyxel"
+        }
+       },
+       "product_version": "4.60 through 5.35"
+      },
+      {
+       "id": "d873b13f-4454-37c4-85ed-b88654bc35e7",
+       "product": {
+        "name": "ZyWALL/USG series firmware",
+        "vendor": {
+         "name": "Zyxel"
+        }
+       },
+       "product_version": "4.60 through 4.73"
+      },
+      {
+       "id": "df516d91-ef36-37a0-87e6-863b0a8a1603",
+       "product": {
+        "name": "USG FLEX series firmware",
+        "vendor": {
+         "name": "Zyxel"
+        }
+       },
+       "product_version": "4.60 through 5.35"
+      },
+      {
+       "id": "f86b6d68-9de8-3236-98e9-3411c73dcd0d",
+       "product": {
+        "name": "ATP series firmware",
+        "vendor": {
+         "name": "Zyxel"
+        }
+       },
+       "product_version": "4.60 through 5.35"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "163c8ea0-d2bd-37a6-9acf-5bed526c56ef",
+       "vendor": {
+        "name": "Zyxel"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "5e2a5f15-d070-3eff-9f98-f542054f0bcf",
+  "epss": 63.61,
+  "exploitedSince": "May 31, 2023, 12:00:00 AM",
+  "id": "EUVD-2023-32406",
+  "references": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-remote-command-injection-vulnerability-of-firewalls\nhttp://packetstormsecurity.com/files/172820/Zyxel-IKE-Packet-Decoder-Unauthenticated-Remote-Code-Execution.html\n"
+ },
+ "honeypot": [
+  {
+   "avg30d": 0.0,
+   "avg7d": 0.0,
+   "avg90d": 0.0,
+   "cisaKevFlag": true,
+   "connections1d": 177,
+   "cveId": "CVE-2023-28771",
+   "firstSeenAt": "Jul 27, 2026, 3:00:00 AM",
+   "isNew": false,
+   "lastSeenAt": "Nov 30, 2026, 7:16:45 AM",
+   "source": "shadowserver",
+   "trend": "STEADY",
+   "uniqueIps1d": 1,
+   "vendor": "Zyxel",
+   "vulnClass": "CVSS",
+   "vulnSeverity": "Critical"
+  }
+ ],
+ "id": "EUVD-2023-32406",
+ "kev_sources": [
+  {
+   "dateAdded": "May 31, 2023, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "ZyWALL/USG series firmware",
+      "vendor": "Zyxel",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "4.60 through 4.73"
+       }
+      ]
+     },
+     {
+      "product": "VPN series firmware",
+      "vendor": "Zyxel",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "4.60 through 5.35"
+       }
+      ]
+     },
+     {
+      "product": "USG FLEX series firmware",
+      "vendor": "Zyxel",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "4.60 through 5.35"
+       }
+      ]
+     },
+     {
+      "product": "ATP series firmware",
+      "vendor": "Zyxel",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "4.60 through 5.35"
+       }
+      ]
+     }
+    ],
+    "source": "security@zyxel.com.tw"
+   }
+  ],
+  "cisaActionDue": "2023-06-21",
+  "cisaExploitAdd": "2023-05-31",
+  "cisaRequiredAction": "Apply updates per vendor instructions.",
+  "cisaVulnerabilityName": "Zyxel Multiple Firewalls OS Command Injection Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:atp100_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "558978AD-8153-4C1F-A6DE-CCFBF69F754D",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:atp100:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7F7654A1-3806-41C7-82D4-46B0CD7EE53B",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:atp100w_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B150462B-6A4A-4B8C-800D-A83E24C79819",
+        "versionEndExcluding": "5.35",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:atp100w:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "47398FD0-6C5E-4625-9EFD-DE08C9AB7DB2",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:atp200_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A32A52F5-5406-4A44-A5C1-42FCDC8C6B22",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:atp200:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D68A36FF-8CAF-401C-9F18-94F3A2405CF4",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:atp500_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "320FC232-D76C-4D8A-8003-7C9A7A287A4C",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:atp500:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2818E8AC-FFEE-4DF9-BF3F-C75166C0E851",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:atp700_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2360F0CC-6958-47B6-87A9-B03D52DEBAF8",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:atp700:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "0B41F437-855B-4490-8011-DF59887BE6D5",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:atp800_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6C4EE067-E0F0-49B7-8698-8B1AD8E346F0",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:atp800:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "66B99746-0589-46E6-9CBD-F38619AD97DC",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:usg_flex_100_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D96CB09A-9AB3-4360-ACFC-A917E7EEC460",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:usg_flex_100:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2B30A4C0-9928-46AD-9210-C25656FB43FB",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:usg_flex_100w_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F0226DAD-492B-493D-B15E-90AA593BAAAB",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:usg_flex_100w:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D74ABA7E-AA78-4A13-A64E-C44021591B42",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:usg_flex_200_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "030F29C9-5435-4EA5-B009-895BB2259C19",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:usg_flex_200:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F93B6A06-2951-46D2-A7E1-103D7318D612",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:usg_flex_50_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3CF08551-BA8E-47BC-985D-D5ED76A46793",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:usg_flex_50:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "646C1F07-B553-47B0-953B-DC7DE7FD0F8B",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:usg_flex_500_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "62ACD903-AC40-451C-B2AB-6F843B3C8897",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:usg_flex_500:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "92C697A5-D1D3-4FF0-9C43-D27B18181958",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:usg_flex_50w_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BE7B066A-5AF0-42AF-A341-A91802F588F1",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:usg_flex_50w:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "110A1CA4-0170-4834-8281-0A3E14FC5584",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:usg_flex_700_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "04A828C5-B71C-43EE-8132-C14C58A52360",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:usg_flex_700:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9D1396E3-731B-4D05-A3F8-F3ABB80D5C29",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:vpn100_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "42F4D9F3-BCBF-4990-B270-3592D69FCC22",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:vpn100:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "81D90A7B-174F-40A1-8AF4-08B15B7BAC40",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:vpn1000_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E136FA9E-48A2-428C-9F0A-CD9DB7F91581",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:vpn1000:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EECD311A-4E96-4576-AADF-47291EDE3559",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:vpn300_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5DCFD02F-5884-4A96-957D-4CEEDB3826BE",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:vpn300:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3C45C303-1A95-4245-B242-3AB9B9106CD4",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:vpn50_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9C6AFD50-926C-4579-A951-4EFDCBA512F0",
+        "versionEndExcluding": "5.36",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:vpn50:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9E3AC823-0ECA-42D8-8312-2FBE5914E4C0",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:zywall_usg_310_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D84D915E-8075-4DFC-8C83-D7E6A65D7AFC",
+        "versionEndExcluding": "4.73",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:zyxel:zywall_usg_310_firmware:4.73:-:*:*:*:*:*:*",
+        "matchCriteriaId": "34699536-4CA4-4F87-8E69-A16F2C88A1E8",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:zywall_usg_310:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A983A8D5-1B1E-4DE5-93FE-DED5B2DDCB83",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:zyxel:zywall_usg_100_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "81F20DFB-ED71-4D6F-9B15-4F86341550A9",
+        "versionEndExcluding": "4.73",
+        "versionStartIncluding": "4.60",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:zyxel:zywall_usg_100_firmware:4.73:-:*:*:*:*:*:*",
+        "matchCriteriaId": "5D5DCBFB-AB12-4525-ADD4-F85059E59177",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:zyxel:zywall_usg_100:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BB902356-D134-434B-8BAF-2CB366F32050",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Improper error message handling in Zyxel ZyWALL/USG series firmware versions 4.60 through 4.73, VPN series firmware versions 4.60 through 5.35, USG FLEX series firmware versions 4.60 through 5.35, and ATP series firmware versions 4.60 through 5.35, which could allow an unauthenticated attacker to execute some OS commands remotely by sending crafted packets to an affected device."
+   }
+  ],
+  "id": "CVE-2023-28771",
+  "lastModified": "2026-06-17T05:48:44.217",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "security@zyxel.com.tw",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2023-28771",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2023-11-18T05:00:32.985076Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2023-04-25T02:15:08.743",
+  "references": [
+   {
+    "source": "security@zyxel.com.tw",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "http://packetstormsecurity.com/files/172820/Zyxel-IKE-Packet-Decoder-Unauthenticated-Remote-Code-Execution.html"
+   },
+   {
+    "source": "security@zyxel.com.tw",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-remote-command-injection-vulnerability-of-firewalls"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "http://packetstormsecurity.com/files/172820/Zyxel-IKE-Packet-Decoder-Unauthenticated-Remote-Code-Execution.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-remote-command-injection-vulnerability-of-firewalls"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-28771"
+   }
+  ],
+  "sourceIdentifier": "security@zyxel.com.tw",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "security@zyxel.com.tw",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

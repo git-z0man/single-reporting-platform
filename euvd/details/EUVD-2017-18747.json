@@ -1,0 +1,266 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2017-9833\nGHSA-cr2r-r2fp-h658\n",
+  "assigner": "mitre",
+  "baseScore": null,
+  "datePublished": "Jun 24, 2017, 12:00:00 AM",
+  "dateUpdated": "Aug 5, 2024, 5:18:02 PM",
+  "description": "/cgi-bin/wapopen in Boa 0.94.14rc21 allows the injection of \"../..\" using the FILECAMERA variable (sent by GET) to read files with root privileges. NOTE: multiple third parties report that this is a system-integrator issue (e.g., a vulnerability on one type of camera) because Boa does not include any wapopen program or any code to read a FILECAMERA variable.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "7a03d8ec-4e53-3de2-8549-9d52a0ea3a42",
+    "product": {
+     "name": "n/a",
+     "vendor": {
+      "name": "n/a"
+     }
+    },
+    "product_version": "n/a"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "acac98e0-1aa9-3b2d-85d8-9aeb1d61677d",
+    "vendor": {
+     "name": "n/a"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "21bbd6c8-5370-399c-8ed9-d35d33df9e14",
+    "vulnerability": {
+     "aliases": "CVE-2017-9833\nGHSA-cr2r-r2fp-h658\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:18:26 AM",
+     "datePublished": "May 14, 2022, 1:09:19 AM",
+     "dateUpdated": "Mar 21, 2024, 3:33:13 AM",
+     "description": "/cgi-bin/wapopen in BOA Webserver 0.94.14rc21 allows the injection of \"../..\" using the FILECAMERA variable (sent by GET) to read files with root privileges.",
+     "enisa_id": "EUVD-2017-18747\n",
+     "epss": 0.0,
+     "id": "GHSA-cr2r-r2fp-h658",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2017-9833\nhttps://pastebin.com/raw/rt7LJvyF\nhttps://www.exploit-db.com/exploits/42290\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "7b058e32-89d2-3c3b-8ae5-1e60380f5644",
+    "vulnerability": {
+     "assigner": "mitre",
+     "baseScore": null,
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Jun 24, 2017, 12:00:00 AM",
+     "dateUpdated": "Aug 5, 2024, 5:18:02 PM",
+     "description": "/cgi-bin/wapopen in Boa 0.94.14rc21 allows the injection of \"../..\" using the FILECAMERA variable (sent by GET) to read files with root privileges. NOTE: multiple third parties report that this is a system-integrator issue (e.g., a vulnerability on one type of camera) because Boa does not include any wapopen program or any code to read a FILECAMERA variable.",
+     "enisa_id": "EUVD-2017-18747\n",
+     "epss": 66.93,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2017-9833",
+     "references": "https://pastebin.com/raw/rt7LJvyF\nhttps://www.exploit-db.com/exploits/42290/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "d66959f6-5357-3a8b-8d31-8654d2eab64f",
+       "product": {
+        "name": "n/a",
+        "vendor": {
+         "name": "n/a"
+        }
+       },
+       "product_version": "n/a"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "96b6cdd8-390c-303e-b9e0-4738a4d8a3b3",
+       "vendor": {
+        "name": "n/a"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "2009cc24-5fb8-32e4-a1a4-3fdb81afb93d",
+  "epss": 66.93,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2017-18747",
+  "references": "https://pastebin.com/raw/rt7LJvyF\nhttps://www.exploit-db.com/exploits/42290/\n"
+ },
+ "honeypot": [
+  {
+   "cveId": "CVE-2017-9833",
+   "firstSeenAt": "Aug 17, 2026, 3:00:00 AM",
+   "isNew": false,
+   "source": "shadowserver",
+   "trend": "STEADY"
+  }
+ ],
+ "id": "EUVD-2017-18747",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "n/a",
+      "vendor": "n/a",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "n/a"
+       }
+      ]
+     }
+    ],
+    "source": "cve@mitre.org"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:boa:boa:0.94.14.21:*:*:*:*:*:*:*",
+        "matchCriteriaId": "26C2FF9B-C1CB-4B00-ADD4-1F7FD6F72C71",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [
+   {
+    "sourceIdentifier": "cve@mitre.org",
+    "tags": [
+     "disputed"
+    ]
+   }
+  ],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "/cgi-bin/wapopen in Boa 0.94.14rc21 allows the injection of \"../..\" using the FILECAMERA variable (sent by GET) to read files with root privileges. NOTE: multiple third parties report that this is a system-integrator issue (e.g., a vulnerability on one type of camera) because Boa does not include any wapopen program or any code to read a FILECAMERA variable."
+   },
+   {
+    "lang": "es",
+    "value": "/cgi-bin/wapopen in BOA Webserver 0.94.14rc21 permite la inyección de \"../..\" usando la variable FILECAMERA (enviada por GET) para leer archivos con privilegios root."
+   }
+  ],
+  "id": "CVE-2017-9833",
+  "lastModified": "2026-06-17T01:29:00.610",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "HIGH",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.8,
+      "confidentialityImpact": "COMPLETE",
+      "integrityImpact": "NONE",
+      "vectorString": "AV:N/AC:L/Au:N/C:C/I:N/A:N",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 6.9,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ]
+  },
+  "published": "2017-06-24T02:29:00.207",
+  "references": [
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://pastebin.com/raw/rt7LJvyF"
+   },
+   {
+    "source": "cve@mitre.org",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://www.exploit-db.com/exploits/42290/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://pastebin.com/raw/rt7LJvyF"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://www.exploit-db.com/exploits/42290/"
+   }
+  ],
+  "sourceIdentifier": "cve@mitre.org",
+  "vulnStatus": "Modified",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-22"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

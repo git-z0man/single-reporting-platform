@@ -1,0 +1,1003 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-22536"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2022-22536",
+  "cwes": [
+   "CWE-444"
+  ],
+  "dateAdded": "2022-08-18",
+  "dueDate": "2022-09-08",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "SAP users must have an account in order to login and access the patch. https://accounts.sap.com/saml2/idp/sso;  https://nvd.nist.gov/vuln/detail/CVE-2022-22536",
+  "product": "Multiple Products",
+  "requiredAction": "Apply updates per vendor instructions.",
+  "shortDescription": "SAP NetWeaver Application Server ABAP, SAP NetWeaver Application Server Java, ABAP Platform, SAP Content Server and SAP Web Dispatcher allow HTTP request smuggling. An unauthenticated attacker can prepend a victim's request with arbitrary data, allowing for function execution impersonating the victim or poisoning intermediary Web caches.",
+  "vendorProject": "SAP",
+  "vulnerabilityName": "SAP Multiple Products HTTP Request Smuggling Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2022-22536\nGHSA-6hc3-539h-6xc6\n",
+  "assigner": "sap",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Feb 9, 2022, 10:05:24 PM",
+  "dateUpdated": "Oct 21, 2025, 11:15:47 PM",
+  "description": "SAP NetWeaver Application Server ABAP, SAP NetWeaver Application Server Java, ABAP Platform, SAP Content Server 7.53 and SAP Web Dispatcher are vulnerable for request smuggling and request concatenation. An unauthenticated attacker can prepend a victim's request with arbitrary data. This way, the attacker can execute functions impersonating the victim or poison intermediary Web caches. A successful attack could result in complete compromise of Confidentiality, Integrity and Availability of the system.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "1a64720d-55b0-3a30-96e7-e887d95eca48",
+    "product": {
+     "name": "SAP Web Dispatcher",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.53"
+   },
+   {
+    "id": "398382dc-9b2f-3e8f-8eec-57a9cddf0c8b",
+    "product": {
+     "name": "SAP Web Dispatcher",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.49"
+   },
+   {
+    "id": "3c7a5bb2-88c3-3ef6-bff9-faad3c1e58b1",
+    "product": {
+     "name": "SAP Web Dispatcher",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.86"
+   },
+   {
+    "id": "4b062e51-5f3a-3d00-a042-516be638e93f",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.22EXT"
+   },
+   {
+    "id": "4bc7d6cd-2fa8-3beb-8f9d-f95623e154d3",
+    "product": {
+     "name": "SAP Content Server",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.53"
+   },
+   {
+    "id": "508bfb63-02a8-3e32-bc43-eff2c8d6461d",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "KRNL64NUC 7.22"
+   },
+   {
+    "id": "57840ab8-5517-34df-80f0-bf2d4b4b71f4",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.49"
+   },
+   {
+    "id": "58357fd9-a8d2-3fcf-ba81-117b272e6545",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "KERNEL 7.22"
+   },
+   {
+    "id": "6536a14f-30fa-3c7d-acdb-76d859a5aa94",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.53"
+   },
+   {
+    "id": "661e807e-45b0-3ff5-879f-146faa5edad5",
+    "product": {
+     "name": "SAP Web Dispatcher",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.77"
+   },
+   {
+    "id": "699a3fd0-a0a3-327e-985a-8f0b9dc87b7c",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.86"
+   },
+   {
+    "id": "772f82b0-c607-3096-a162-75168d90f4b0",
+    "product": {
+     "name": "SAP Web Dispatcher",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.22EXT"
+   },
+   {
+    "id": "7f0d445e-fe29-393e-a24e-a8e1cc6bda52",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.77"
+   },
+   {
+    "id": "955ee5e4-932d-3415-b894-2b40fc6befce",
+    "product": {
+     "name": "SAP Web Dispatcher",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.85"
+   },
+   {
+    "id": "bdcc07be-50d8-3863-8530-e76122740023",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "KRNL64UC 8.04"
+   },
+   {
+    "id": "c16fee23-5302-302f-96b4-a27edc36450a",
+    "product": {
+     "name": "SAP Web Dispatcher",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.87"
+   },
+   {
+    "id": "c3b61c5b-4b8c-3750-947a-69bae633e734",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.87"
+   },
+   {
+    "id": "e98d18f7-b734-3ebf-af2d-90c9bf119c92",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.85"
+   },
+   {
+    "id": "f3411686-cd12-3fc5-88aa-6a6d0bf16b67",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.22"
+   },
+   {
+    "id": "f5a1f426-5a4f-3f51-91ce-d78c84b773bd",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.81"
+   },
+   {
+    "id": "f7afe20d-04b0-3c2f-b3ac-00ddf6df8760",
+    "product": {
+     "name": "SAP Web Dispatcher",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "7.81"
+   },
+   {
+    "id": "feb8129c-cac4-3ec1-903d-57c182f119ed",
+    "product": {
+     "name": "SAP NetWeaver and ABAP Platform",
+     "vendor": {
+      "name": "SAP SE"
+     }
+    },
+    "product_version": "8.04"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "3673e04f-fb11-3378-a947-8a6e8b307c6e",
+    "vendor": {
+     "name": "SAP SE"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "48743fcf-97ab-3351-abdc-0f6d50a473b0",
+    "vulnerability": {
+     "aliases": "CVE-2022-22536\nGHSA-6hc3-539h-6xc6\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:08:57 AM",
+     "datePublished": "Feb 11, 2022, 12:00:50 AM",
+     "dateUpdated": "Oct 22, 2025, 12:32:29 AM",
+     "description": "SAP NetWeaver Application Server ABAP, SAP NetWeaver Application Server Java, ABAP Platform, SAP Content Server 7.53 and SAP Web Dispatcher are vulnerable for request smuggling and request concatenation. An unauthenticated attacker can prepend a victim's request with arbitrary data. This way, the attacker can execute functions impersonating the victim or poison intermediary Web caches. A successful attack could result in complete compromise of Confidentiality, Integrity and Availability of the system.",
+     "enisa_id": "EUVD-2022-27682\n",
+     "epss": 0.0,
+     "id": "GHSA-6hc3-539h-6xc6",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2022-22536\nhttps://launchpad.support.sap.com/#/notes/3123396\nhttps://wiki.scn.sap.com/wiki/display/PSR/SAP+Security+Patch+Day+-+February+2022\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-22536\nhttps://www.sap.com/documents/2022/02/fa865ea4-167e-0010-bca6-c68f7e60039b.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "4f60c8d8-9691-3115-9e9c-f7a1ceaf6c1e",
+    "vulnerability": {
+     "assigner": "sap",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Feb 9, 2022, 10:05:24 PM",
+     "dateUpdated": "Oct 21, 2025, 11:15:47 PM",
+     "description": "SAP NetWeaver Application Server ABAP, SAP NetWeaver Application Server Java, ABAP Platform, SAP Content Server 7.53 and SAP Web Dispatcher are vulnerable for request smuggling and request concatenation. An unauthenticated attacker can prepend a victim's request with arbitrary data. This way, the attacker can execute functions impersonating the victim or poison intermediary Web caches. A successful attack could result in complete compromise of Confidentiality, Integrity and Availability of the system.",
+     "enisa_id": "EUVD-2022-27682\n",
+     "epss": 97.95,
+     "exploitedSince": "Aug 18, 2022, 12:00:00 AM",
+     "id": "CVE-2022-22536",
+     "references": "https://launchpad.support.sap.com/#/notes/3123396\nhttps://www.sap.com/documents/2022/02/fa865ea4-167e-0010-bca6-c68f7e60039b.html\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "04ab1f3b-6e39-352a-940a-d05e80f45e1f",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.49"
+      },
+      {
+       "id": "1aabd041-f8b0-3eca-bc03-41b3645f30f6",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.87"
+      },
+      {
+       "id": "287c4307-a70d-3d6f-8a8b-f8f47df69949",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.53"
+      },
+      {
+       "id": "2a183d4d-1848-363a-b974-9635e59a2b69",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.87"
+      },
+      {
+       "id": "3d7fb683-81ea-30d0-97ef-3030a5335947",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.22EXT"
+      },
+      {
+       "id": "3df18d52-f41d-3c59-9ad3-f844d46d28fb",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.86"
+      },
+      {
+       "id": "419c8447-6840-3e93-8e0d-5a9647351298",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.53"
+      },
+      {
+       "id": "575f3f92-bc28-3912-b65d-10d23f0ee4dd",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.85"
+      },
+      {
+       "id": "5ac808d8-cd65-39b4-9e6e-80b7a56593a0",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.77"
+      },
+      {
+       "id": "63805dae-3397-33fc-8db8-ce60f9d2e886",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.85"
+      },
+      {
+       "id": "76aee753-12ab-3003-9210-7938fe9dfb18",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.77"
+      },
+      {
+       "id": "92c60371-8696-31c2-81d0-4ad8e1b33dc1",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "8.04"
+      },
+      {
+       "id": "9f4685cb-2977-30e1-a6bd-cc962dfb7685",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "KRNL64NUC 7.22"
+      },
+      {
+       "id": "a2915e3e-8bb1-3a01-bcb9-65093af4ce09",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "KERNEL 7.22"
+      },
+      {
+       "id": "a7ec06bb-6031-3697-907d-9222b7ce2faf",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.49"
+      },
+      {
+       "id": "b14aa0b2-9d00-38ac-bb82-df4ad18f8f29",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.81"
+      },
+      {
+       "id": "b52662e2-9f8c-3e1e-91b1-b2d5146cd104",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.22EXT"
+      },
+      {
+       "id": "b9cb1638-f6ea-3a46-9339-2e4868f192ab",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "KRNL64UC 8.04"
+      },
+      {
+       "id": "cdff8a74-8020-3db8-ae55-71f5c4d1ea8c",
+       "product": {
+        "name": "SAP Content Server",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.53"
+      },
+      {
+       "id": "ce355c41-03c0-3582-8160-813852ab8c6e",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.22"
+      },
+      {
+       "id": "d32b6ffa-825e-3921-9019-4e452c801741",
+       "product": {
+        "name": "SAP NetWeaver and ABAP Platform",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.81"
+      },
+      {
+       "id": "e728d10f-4097-377d-a978-a64aa2ec5f4f",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       },
+       "product_version": "7.86"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "8060fe10-513f-3787-b879-4bc9ee20f028",
+       "vendor": {
+        "name": "SAP SE"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "06c5c047-94a3-3d03-b54b-89fd1fee7494",
+  "epss": 97.95,
+  "exploitedSince": "Aug 18, 2022, 12:00:00 AM",
+  "id": "EUVD-2022-27682",
+  "references": "https://launchpad.support.sap.com/#/notes/3123396\nhttps://www.sap.com/documents/2022/02/fa865ea4-167e-0010-bca6-c68f7e60039b.html\n"
+ },
+ "honeypot": [
+  {
+   "avg30d": 1.0,
+   "avg7d": 1.0,
+   "avg90d": 2.0,
+   "cisaKevFlag": true,
+   "connections1d": 4,
+   "cveId": "CVE-2022-22536",
+   "firstSeenAt": "Jul 8, 2022, 3:00:00 AM",
+   "isNew": false,
+   "lastSeenAt": "Nov 30, 2026, 7:16:45 AM",
+   "product": "NetWeaver Application Server ABAP, SAP NetWeaver Application Server Java, ABAP Platform, SAP Content Server 7.53 and SAP Web Dispatcher",
+   "source": "shadowserver",
+   "trend": "UPTICK",
+   "uniqueIps1d": 1,
+   "vendor": "SAP",
+   "vulnClass": "app-server",
+   "vulnSeverity": "Critical"
+  }
+ ],
+ "id": "EUVD-2022-27682",
+ "kev_sources": [
+  {
+   "dateAdded": "Aug 18, 2022, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "SAP NetWeaver and ABAP Platform",
+      "vendor": "SAP SE",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "KERNEL 7.22"
+       },
+       {
+        "status": "affected",
+        "version": "8.04"
+       },
+       {
+        "status": "affected",
+        "version": "7.49"
+       },
+       {
+        "status": "affected",
+        "version": "7.53"
+       },
+       {
+        "status": "affected",
+        "version": "7.77"
+       },
+       {
+        "status": "affected",
+        "version": "7.81"
+       },
+       {
+        "status": "affected",
+        "version": "7.85"
+       },
+       {
+        "status": "affected",
+        "version": "7.86"
+       },
+       {
+        "status": "affected",
+        "version": "7.87"
+       },
+       {
+        "status": "affected",
+        "version": "KRNL64UC 8.04"
+       },
+       {
+        "status": "affected",
+        "version": "7.22"
+       },
+       {
+        "status": "affected",
+        "version": "7.22EXT"
+       },
+       {
+        "status": "affected",
+        "version": "KRNL64NUC 7.22"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "SAP Web Dispatcher",
+      "vendor": "SAP SE",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "7.49"
+       },
+       {
+        "status": "affected",
+        "version": "7.53"
+       },
+       {
+        "status": "affected",
+        "version": "7.77"
+       },
+       {
+        "status": "affected",
+        "version": "7.81"
+       },
+       {
+        "status": "affected",
+        "version": "7.85"
+       },
+       {
+        "status": "affected",
+        "version": "7.22EXT"
+       },
+       {
+        "status": "affected",
+        "version": "7.86"
+       },
+       {
+        "status": "affected",
+        "version": "7.87"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "SAP Content Server",
+      "vendor": "SAP SE",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "7.53"
+       }
+      ]
+     }
+    ],
+    "source": "cna@sap.com"
+   }
+  ],
+  "cisaActionDue": "2022-09-08",
+  "cisaExploitAdd": "2022-08-18",
+  "cisaRequiredAction": "Apply updates per vendor instructions.",
+  "cisaVulnerabilityName": "SAP Multiple Products HTTP Request Smuggling Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:sap:content_server:7.53:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A02FB973-7FA0-4881-B912-27F4CFBDC673",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:7.22:*:*:*:*:*:*:*",
+        "matchCriteriaId": "16B3C589-DF11-459D-8A3F-1A1FD2265022",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:7.49:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9FBC5614-7C3F-4AD8-8640-0499B8B03C64",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:7.53:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9E8CB869-C342-4362-9A4A-298F0B5F4003",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:7.77:*:*:*:*:*:*:*",
+        "matchCriteriaId": "89E7439E-F4D6-45EA-99FC-C9B34D4D590E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:7.81:*:*:*:*:*:*:*",
+        "matchCriteriaId": "252DCEF2-8DDF-467F-8869-B69A0A3426F8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:7.85:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9BC578BE-2308-491E-9D56-6B45AFF0FCFA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:7.86:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7C0E10A3-591A-4FA7-9B98-D54C3D6C63FA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:7.87:*:*:*:*:*:*:*",
+        "matchCriteriaId": "150B6370-F18A-4657-95ED-D969BF7C39CE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:8.04:*:*:*:*:*:*:*",
+        "matchCriteriaId": "12974FFA-3168-4A80-ACFB-D5E065A89383",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:krnl64nuc_7.22:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C2D5BECF-C4BA-44C7-9AD7-56865DD9AD60",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:krnl64nuc_7.22ext:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AB7E91DE-A52F-4E57-8397-7670E30C8B5C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:krnl64nuc_7.49:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AB478A3C-4DD5-4F42-B2F1-9B7CCBA1B995",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:krnl64uc_7.22:*:*:*:*:*:*:*",
+        "matchCriteriaId": "23257C18-B75C-471C-9EAF-1E86DEE845FA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:krnl64uc_7.22ext:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A01290A1-3C1B-4AF7-9284-C164BDEC85A2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:krnl64uc_7.49:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6D5F8B53-ECAD-4CD2-8F91-25112569C056",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:krnl64uc_7.53:*:*:*:*:*:*:*",
+        "matchCriteriaId": "ADE160BD-659F-4517-B625-61CFB2FBD456",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:krnl64uc_8.04:*:*:*:*:*:*:*",
+        "matchCriteriaId": "88CD861F-08FB-4CE1-923C-79D1480A2259",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:web_dispatcher:7.22ext:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D3F76E6A-2F27-450C-AAB5-E49A64079CAC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:web_dispatcher:7.49:*:*:*:*:*:*:*",
+        "matchCriteriaId": "0B4A7850-377C-4463-A5D7-07F516FBD74A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:web_dispatcher:7.53:*:*:*:*:*:*:*",
+        "matchCriteriaId": "47D4D542-2EC2-490B-B4E9-3E7BB8D59B77",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:web_dispatcher:7.77:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E33D9481-3CF6-4AA3-B115-7903AC6DAE25",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:web_dispatcher:7.81:*:*:*:*:*:*:*",
+        "matchCriteriaId": "49FF2A5B-E5F0-4991-9AA3-7CB3B8C62941",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:web_dispatcher:7.85:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F74EE4D5-E968-4851-89E6-4152F64930F2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:web_dispatcher:7.86:*:*:*:*:*:*:*",
+        "matchCriteriaId": "327A87AD-6635-4511-8505-F4418CD9D49C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:web_dispatcher:7.87:*:*:*:*:*:*:*",
+        "matchCriteriaId": "324C32FF-6F89-401F-9ADD-57A68320E06D",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "SAP NetWeaver Application Server ABAP, SAP NetWeaver Application Server Java, ABAP Platform, SAP Content Server 7.53 and SAP Web Dispatcher are vulnerable for request smuggling and request concatenation. An unauthenticated attacker can prepend a victim's request with arbitrary data. This way, the attacker can execute functions impersonating the victim or poison intermediary Web caches. A successful attack could result in complete compromise of Confidentiality, Integrity and Availability of the system."
+   },
+   {
+    "lang": "es",
+    "value": "SAP NetWeaver Application Server ABAP, SAP NetWeaver Application Server Java, ABAP Platform, SAP Content Server 7.53 y SAP Web Dispatcher son vulnerables para el contrabando de peticiones y la concatenación de peticiones. Un atacante no autenticado puede añadir datos arbitrarios a la petición de la víctima. De este modo, el atacante puede ejecutar funciones suplantando a la víctima o envenenar las cachés web intermediarias. Un ataque con éxito podría resultar en el compromiso completo de la Confidencialidad, Integridad y Disponibilidad del sistema"
+   }
+  ],
+  "id": "CVE-2022-22536",
+  "lastModified": "2026-06-17T04:28:33.183",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "HIGH",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "COMPLETE",
+      "baseScore": 10.0,
+      "confidentialityImpact": "COMPLETE",
+      "integrityImpact": "COMPLETE",
+      "vectorString": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 10.0,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 10.0,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 6.0,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2022-22536",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-01-29T20:20:36.420396Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2022-02-09T23:15:18.620",
+  "references": [
+   {
+    "source": "cna@sap.com",
+    "tags": [
+     "Permissions Required"
+    ],
+    "url": "https://launchpad.support.sap.com/#/notes/3123396"
+   },
+   {
+    "source": "cna@sap.com",
+    "tags": [
+     "Broken Link",
+     "Not Applicable",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.sap.com/documents/2022/02/fa865ea4-167e-0010-bca6-c68f7e60039b.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Permissions Required"
+    ],
+    "url": "https://launchpad.support.sap.com/#/notes/3123396"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link",
+     "Not Applicable",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.sap.com/documents/2022/02/fa865ea4-167e-0010-bca6-c68f7e60039b.html"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-22536"
+   }
+  ],
+  "sourceIdentifier": "cna@sap.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-444"
+     }
+    ],
+    "source": "cna@sap.com",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-444"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}
