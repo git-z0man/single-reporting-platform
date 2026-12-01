@@ -1,0 +1,4107 @@
+{
+ "cert_links": [
+  [
+   "CERT/CC",
+   "http://www.kb.cert.org/vuls/id/405811"
+  ]
+ ],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2011-3192\nGHSA-r3pv-69hm-fcjw\n",
+  "assigner": "redhat",
+  "baseScore": null,
+  "datePublished": "Aug 29, 2011, 3:00:00 PM",
+  "dateUpdated": "Aug 6, 2024, 11:29:55 PM",
+  "description": "The byterange filter in the Apache HTTP Server 1.3.x, 2.0.x through 2.0.64, and 2.2.x through 2.2.19 allows remote attackers to cause a denial of service (memory and CPU consumption) via a Range header that expresses multiple overlapping ranges, as exploited in the wild in August 2011, a different vulnerability than CVE-2007-0086.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0a3bd42d-c7e6-3210-bd6e-219ecd5ee963",
+       "product": {
+        "name": "httpd-devel-0:2.0.46-78.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "279a13eb-94d7-3a41-bfd9-993d2f85ee6a",
+       "product": {
+        "name": "httpd-0:2.0.46-78.ent.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "443579f9-9c71-3733-b7e9-f004a1194af4",
+       "product": {
+        "name": "httpd-debuginfo-0:2.0.46-78.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "94500072-e86e-35f0-ba34-cf79f39af367",
+       "product": {
+        "name": "httpd-0:2.0.46-78.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9f3a42bb-6a8d-3513-9c07-1cbf7b65135b",
+       "product": {
+        "name": "mod_ssl-1:2.0.46-78.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e258cfcf-4191-3490-bc94-5e87a8715471",
+       "product": {
+        "name": "Red Hat Enterprise Linux ES (v. 3 ELS)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ed999ba3-e4d6-341f-b172-1652c0cf6cd8",
+       "product": {
+        "name": "Red Hat Enterprise Linux AS (v. 3 ELS)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2011-3192\n",
+     "baseScore": 0.0,
+     "datePublished": "Sep 15, 2011, 5:42:00 PM",
+     "dateUpdated": "Nov 26, 2026, 3:16:54 PM",
+     "description": "Red Hat Security Advisory: httpd security update",
+     "id": "RHSA-2011:1300",
+     "references": "https://access.redhat.com/errata/RHSA-2011:1300\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2011/rhsa-2011_1300.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "Updated httpd packages that fix one security issue are now available for\nRed Hat Enterprise Linux 3 Extended Life Cycle Support.\n\nThe Red Hat Security Response Team has rated this update as having\nimportant security impact. A Common Vulnerability Scoring System (CVSS)\nbase score, which gives a detailed severity rating, is available from the\nCVE link in the References section."
+    },
+    "id": "104e6f4b-48cb-31f3-836e-05e46a3501d3"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "03e9a5d1-dbc7-3033-beaf-552e43ff8560",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-45.el5_6.2.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "132e290c-372e-3154-a418-4e8009e3abc0",
+       "product": {
+        "name": "httpd-tools-0:2.2.15-5.el6_0.1.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1411da8e-7843-35ef-928b-c93055dd3925",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-22.el5_3.3.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1819743f-1c3a-3271-a3a8-37509e832863",
+       "product": {
+        "name": "Red Hat Enterprise Linux Server EUS (v. 6.0)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "19954f94-4afc-3f65-9de7-d2e16a5be949",
+       "product": {
+        "name": "httpd-0:2.2.3-22.el5_3.3.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1a0c7aec-0708-3588-8080-ec9ad0df84bd",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-45.el5_6.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1b1e9741-1d6e-32ce-bff3-e03dafe0c68a",
+       "product": {
+        "name": "httpd-0:2.2.3-22.el5_3.3.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1d2b0c23-f43e-3bb7-a055-2e9d5ac23990",
+       "product": {
+        "name": "httpd-tools-0:2.2.15-5.el6_0.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2302224c-8ac8-3797-8bbd-a28ac5374e01",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-45.el5_6.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "24d343fa-7aef-348a-9854-ddf4840a96cc",
+       "product": {
+        "name": "httpd-tools-0:2.2.15-5.el6_0.1.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2592f817-a96e-3c52-9095-688468b46ae7",
+       "product": {
+        "name": "httpd-0:2.2.3-45.el5_6.2.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "27618aaa-bbcf-353e-94b2-99e180db9c77",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-22.el5_3.3.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2a0e6612-26fc-3917-a8b1-2a85105829d7",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-45.el5_6.2.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2bc4dd72-78c4-3377-8a42-c069bfdf7e04",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-5.el6_0.1.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3442ad68-4813-356e-b3d9-b34585c8fc93",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-22.el5_3.3.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "381a8acb-613a-3b36-b2e6-f13cc0e872a5",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-45.el5_6.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3d448c5b-50cf-3bee-af25-ddb47a642691",
+       "product": {
+        "name": "httpd-0:2.2.3-22.el5_3.3.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "43baf34b-ce5c-3df7-965b-27589a9c9eb5",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-45.el5_6.2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4ea480c0-7e18-38dc-8cda-7e0b3eb7484e",
+       "product": {
+        "name": "httpd-0:2.2.3-45.el5_6.2.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "518885d0-ed9c-3af2-b4a0-7bd1479562b3",
+       "product": {
+        "name": "httpd-tools-0:2.2.15-5.el6_0.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "52ab888d-241b-36f9-abc6-f86ec614e5c1",
+       "product": {
+        "name": "httpd-0:2.2.3-45.el5_6.2.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "52b6acf8-e8bf-355a-bdb7-fde6ea99aacc",
+       "product": {
+        "name": "Red Hat Enterprise Linux (v. 5.6.z server)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "554864c2-0259-30f8-9d68-23c952c9daff",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-45.el5_6.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5cb61d2b-e0d3-3838-b299-bbd56e274429",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-45.el5_6.2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5cf50457-fbc3-3660-8c1c-bf15ff9bb15d",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-45.el5_6.2.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "67ccf924-473a-3a6f-a3d8-81f4ebef6dfe",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-5.el6_0.1.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "67fd4059-55f3-3c37-a7e3-230a68993aed",
+       "product": {
+        "name": "mod_ssl-1:2.2.15-5.el6_0.1.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6961b747-2d0d-30f5-bf95-aa9878fd0d39",
+       "product": {
+        "name": "mod_ssl-1:2.2.15-5.el6_0.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6a4c70c3-4c00-33be-9eff-ace426a6a448",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-5.el6_0.1.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6a64d5bd-ea39-3f2c-9934-f0a062a87aea",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-45.el5_6.2.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6bc3eafe-c207-30c7-938b-3ceec318e59a",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-5.el6_0.1.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7232909f-9b33-3960-aa1f-f37428608b36",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-45.el5_6.2.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "75d102a0-f790-384c-80f4-8cf2039578c9",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-5.el6_0.1.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7c0c0eff-1658-3826-9707-72061e4fc0a2",
+       "product": {
+        "name": "mod_ssl-1:2.2.15-5.el6_0.1.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7e43f09f-8238-3ac3-ac05-4f9b4d2edac9",
+       "product": {
+        "name": "Red Hat Enterprise Linux Long Life (v. 5.3 server)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7fe112a0-a2a9-38d3-b997-16c819bc8847",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-45.el5_6.2.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8423ae92-b757-3c18-b8eb-372ed8fbab21",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-45.el5_6.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "86d1b9a7-16d5-3064-83f0-4df9213c1b4b",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-45.el5_6.2.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "91eb76c3-9106-3e9e-b2df-cc4da05b9985",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-45.el5_6.2.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "941ea7c5-a403-38fe-8ff1-5c27b2a51379",
+       "product": {
+        "name": "httpd-0:2.2.15-5.el6_0.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9488f223-1aee-3f3f-af55-3100e5e52867",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-22.el5_3.3.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "96e7c8c2-f7ae-3873-92b4-28088997dbeb",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-5.el6_0.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9d9b6153-5071-3c55-a6b3-a5c1e23d9f6a",
+       "product": {
+        "name": "mod_ssl-1:2.2.15-5.el6_0.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a0904b01-b08e-3249-9a2a-c1ac3194510d",
+       "product": {
+        "name": "httpd-0:2.2.3-45.el5_6.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a0cfba1b-e001-321e-ad84-d385089b51c2",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-5.el6_0.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a5afb114-c929-323d-96cf-1521c994fed6",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-22.el5_3.3.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a8213c33-26d7-3ccf-91b0-c56eddf024d7",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-45.el5_6.2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a9886e03-04b9-33b5-bbcf-77ac0c8606c6",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-45.el5_6.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "aaad85ab-aaa1-3e62-928e-43ecca90e4c6",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-45.el5_6.2.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "adb0081a-1456-395a-9190-d217040f1c0b",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-5.el6_0.1.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "af8ab313-6ec7-3dea-913b-74d8a284f1b9",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-45.el5_6.2.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b3488a0a-ff5b-3dae-b230-776afe51903c",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-5.el6_0.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b6b4d47d-db62-32c4-b966-d9eb51badd83",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-22.el5_3.3.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b7540c6c-b052-3dcd-9854-ebe4ed63413f",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-22.el5_3.3.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b99b0afc-6133-39cb-b0b2-e75987ecf7a1",
+       "product": {
+        "name": "httpd-0:2.2.15-5.el6_0.1.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bc71ef55-9cd3-30d1-89d6-5840acc3734e",
+       "product": {
+        "name": "httpd-0:2.2.15-5.el6_0.1.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "befe0724-5431-3c11-bda5-3d8cb51ca034",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-22.el5_3.3.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bf30a123-6e7c-3341-a2a1-618f91657374",
+       "product": {
+        "name": "httpd-0:2.2.3-45.el5_6.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c0f8e187-fad5-3402-8b54-6da07ccf1192",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-45.el5_6.2.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c3db72c3-66ca-31ba-95a1-41c469c90b04",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-45.el5_6.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c9bebe4a-2337-3e23-b451-4e51ccca6b21",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-22.el5_3.3.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ca681875-10bc-392e-a77e-142ea6a38627",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-22.el5_3.3.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d0cd6cc5-2abb-3159-b32a-fce7c9048b76",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-45.el5_6.2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d252d0ac-54ce-3ac5-b4d7-588d4ee90a5f",
+       "product": {
+        "name": "httpd-manual-0:2.2.15-5.el6_0.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d2e2fc6d-fcca-3509-ba05-c3392d361937",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-5.el6_0.1.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d33de5bd-1740-37a7-aa03-18e3bb295a7f",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-22.el5_3.3.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d9085124-ac91-3efe-a404-a8c1b16ab90c",
+       "product": {
+        "name": "httpd-0:2.2.15-5.el6_0.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "dc659b2c-20f9-3af1-8d22-3de2e991ee39",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-5.el6_0.1.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e2a98f2d-e3f8-37f0-97cf-43277df7e7d7",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-5.el6_0.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e3052276-0ba2-3324-b96f-da8b2a23941a",
+       "product": {
+        "name": "httpd-0:2.2.15-5.el6_0.1.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e77fffa6-5a6f-3f9b-bdbd-a5cf31e19fdd",
+       "product": {
+        "name": "httpd-0:2.2.3-45.el5_6.2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ed907d86-610a-3694-b9ce-88ceede56cec",
+       "product": {
+        "name": "httpd-0:2.2.3-22.el5_3.3.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f1754ec0-02ad-370a-a889-7e382eef674f",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-45.el5_6.2.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f9f25174-f4a6-310f-a546-2edcc974d7fa",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-22.el5_3.3.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "feb36b5d-f713-3875-99d2-be5962bfa31b",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-45.el5_6.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2011-3192\n",
+     "baseScore": 0.0,
+     "datePublished": "Sep 14, 2011, 6:59:00 PM",
+     "dateUpdated": "Nov 26, 2026, 3:16:54 PM",
+     "description": "Red Hat Security Advisory: httpd security update",
+     "id": "RHSA-2011:1294",
+     "references": "https://access.redhat.com/errata/RHSA-2011:1294\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2011/rhsa-2011_1294.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "Updated httpd packages that fix one security issue are now available for\nRed Hat Enterprise Linux 5.3 Long Life, 5.6 Extended Update Support, and\n6.0 Extended Update Support.\n\nThe Red Hat Security Response Team has rated this update as having\nimportant security impact. A Common Vulnerability Scoring System (CVSS)\nbase score, which gives a detailed severity rating, is available from the\nCVE link in the References section."
+    },
+    "id": "106c34c7-4026-3454-94ea-8469938f4f34"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "001910e5-8d73-3f50-8237-3806cebe21fe",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-53.el5_7.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "049448a4-216c-3d0e-88ac-58259073a15c",
+       "product": {
+        "name": "mod_ssl-1:2.2.15-9.el6_1.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "054248d3-cd9c-38c3-9911-538d072291ef",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-53.el5_7.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "082d7cc5-2dd5-30d8-9699-742fc8ea9bea",
+       "product": {
+        "name": "mod_ssl-1:2.0.52-48.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "0ab267ae-4a7d-3175-8ad4-7aae18bc9141",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-53.el5_7.1.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "0ce5d522-13be-3448-b841-db91d43a250c",
+       "product": {
+        "name": "httpd-0:2.0.52-48.ent.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "132d0d9e-55c8-3384-833a-a87cc6fbc9fe",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-53.el5_7.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1894bc46-d01a-387b-8f64-8e692b05cb25",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-9.el6_1.2.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "18f18bed-2876-37e2-9eb8-6b52f417d311",
+       "product": {
+        "name": "httpd-suexec-0:2.0.52-48.ent.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1e8452be-b4c7-32d5-853e-4453457c8b76",
+       "product": {
+        "name": "Red Hat Enterprise Linux ES version 4",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1e9627e8-6a70-30e0-b0a1-6cfec6170eb1",
+       "product": {
+        "name": "Red Hat Enterprise Linux (v. 5 server)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1f256e3e-bd1f-382c-8d51-6886cba185b3",
+       "product": {
+        "name": "httpd-0:2.0.52-48.ent.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "207a3a40-41b4-3b83-b8dd-3a0d93173882",
+       "product": {
+        "name": "httpd-0:2.0.52-48.ent.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "20d8ff6f-0579-3a9a-a198-64a36c8f9ba1",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-9.el6_1.2.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "20fbe4dc-c4b3-3b73-b190-e22e420dc599",
+       "product": {
+        "name": "httpd-0:2.2.3-53.el5_7.1.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "21592e8d-e3cc-349d-b95b-4f5c518e0be8",
+       "product": {
+        "name": "Red Hat Enterprise Linux Desktop (v. 5 client)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "270a089f-a7d8-333b-b78b-f3be877a3ac2",
+       "product": {
+        "name": "httpd-manual-0:2.0.52-48.ent.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2797f656-a758-3915-b839-9446b9ddd70a",
+       "product": {
+        "name": "httpd-manual-0:2.2.15-9.el6_1.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2829fab0-e4c1-3962-9307-218be8ce1a76",
+       "product": {
+        "name": "httpd-0:2.0.52-48.ent.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2c22c134-3442-3b65-b1c3-08849e3de43b",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-53.el5_7.1.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2c47d63c-de49-34e3-a5d2-4abbaf6cbfda",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-53.el5_7.1.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2cfba81a-ce52-3db4-b535-25f4d073a0b3",
+       "product": {
+        "name": "Red Hat Enterprise Linux WS version 4",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2e3bcca1-fbf6-32df-9868-b70c7dbc1aef",
+       "product": {
+        "name": "mod_ssl-1:2.0.52-48.ent.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2f0538f9-680e-3b7a-86f2-6f0d5e4a0135",
+       "product": {
+        "name": "httpd-devel-0:2.0.52-48.ent.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "32ac0f95-369c-348f-a6c3-63b0bb350db2",
+       "product": {
+        "name": "httpd-0:2.2.3-53.el5_7.1.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3746ead6-5534-3c0e-bcfc-9bce2549e3b1",
+       "product": {
+        "name": "httpd-manual-0:2.0.52-48.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3920e6c2-d085-3d96-9e67-980a8e89d4a2",
+       "product": {
+        "name": "mod_ssl-1:2.2.15-9.el6_1.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3998b406-c562-3c47-9b6f-4b7a74d7c1c4",
+       "product": {
+        "name": "httpd-devel-0:2.0.52-48.ent.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3b0f44f8-dabf-3c3d-a685-4419aa5595c4",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-53.el5_7.1.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3fb0059a-ccf4-3ec0-b7c7-970392833835",
+       "product": {
+        "name": "httpd-debuginfo-0:2.0.52-48.ent.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "40930eac-6be6-3f75-bf08-900d007d5362",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-9.el6_1.2.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4117a7da-e3c9-3230-9fe3-cdec89c459d9",
+       "product": {
+        "name": "httpd-0:2.2.15-9.el6_1.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "44549e35-e6c4-3948-be22-5c1dfc1a5744",
+       "product": {
+        "name": "httpd-suexec-0:2.0.52-48.ent.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "48d24d9c-518e-3528-9c2d-6b3dbf8823c5",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-53.el5_7.1.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4c85e582-d5bd-39af-9e2f-63314e818562",
+       "product": {
+        "name": "httpd-0:2.0.52-48.ent.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4c9bee25-4765-30f9-a5a7-20b7a6306740",
+       "product": {
+        "name": "Red Hat Enterprise Linux AS version 4",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5188d7da-914e-32aa-876a-87a087f7ad02",
+       "product": {
+        "name": "httpd-debuginfo-0:2.0.52-48.ent.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "53953cea-9513-3183-8afa-604a7590105f",
+       "product": {
+        "name": "httpd-0:2.0.52-48.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "578338ea-3ec6-3373-93b9-3fe1b0ac1a9f",
+       "product": {
+        "name": "Red Hat Enterprise Linux Server (v. 6)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "58b0a0f3-7bfb-376b-ac3a-99e23a9cc38e",
+       "product": {
+        "name": "httpd-suexec-0:2.0.52-48.ent.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5d491b89-055f-3dd5-b03d-e79b4dc9e29e",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-9.el6_1.2.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5f1eef19-b566-3ab8-9658-0c0a714bced0",
+       "product": {
+        "name": "httpd-suexec-0:2.0.52-48.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "64552b37-44a0-3073-b0fa-da8d52302b7d",
+       "product": {
+        "name": "httpd-0:2.2.3-53.el5_7.1.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "679c8bb4-80b9-3ccf-9f5f-c94bbd755e23",
+       "product": {
+        "name": "httpd-devel-0:2.0.52-48.ent.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "68b1f1f0-2c48-3a2c-89d2-6e28bacd5df9",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-53.el5_7.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "695c00a3-e331-3fa7-8c4e-2667b919f1e0",
+       "product": {
+        "name": "httpd-0:2.2.15-9.el6_1.2.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6fc00c5f-6bfc-32f9-80a3-2cad9adc6fae",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-9.el6_1.2.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7280cd90-0404-3c66-a941-159d82e28638",
+       "product": {
+        "name": "httpd-suexec-0:2.0.52-48.ent.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "850d98e6-464d-3731-bbbb-fb6e9cfbc9bc",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-53.el5_7.1.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "858c5683-b422-36bb-be6b-1f438f66766e",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-53.el5_7.1.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "86416571-0ba7-321e-8bd7-84de9a97669b",
+       "product": {
+        "name": "mod_ssl-1:2.2.3-53.el5_7.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8779dfea-b684-3197-82ee-eb82fbd5fe37",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-53.el5_7.1.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "89e4d0da-981c-3912-b872-d619b0aef3ce",
+       "product": {
+        "name": "httpd-0:2.2.3-53.el5_7.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8a0fd349-b1d0-3950-bc8c-87226690a352",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-53.el5_7.1.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8d2b7054-a7a3-3fb2-a2bf-d084f00ae5d0",
+       "product": {
+        "name": "httpd-manual-0:2.0.52-48.ent.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8f5652d8-b371-37fb-b1ad-7ef0e28d7680",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-53.el5_7.1.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8f9f5df9-f627-36e7-a1a7-c063e1580882",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-9.el6_1.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9843ea53-e197-3102-8b1e-aa774c934f0e",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-53.el5_7.1.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9da021db-9c02-3a3e-8e02-09fe625a9375",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-9.el6_1.2.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a0cf8b1b-3476-376c-80cb-217fc79f3454",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-53.el5_7.1.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a454bc7e-bbe5-38c1-a8c3-50989b5dfcba",
+       "product": {
+        "name": "mod_ssl-1:2.2.15-9.el6_1.2.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a9d1220c-2539-3f17-ab03-3513e0e41e59",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-53.el5_7.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a9ff22fa-5dfb-3baf-97ef-57935f4de67a",
+       "product": {
+        "name": "httpd-debuginfo-0:2.0.52-48.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "af601dc4-3303-3ba0-ac04-542724c0213a",
+       "product": {
+        "name": "mod_ssl-1:2.2.15-9.el6_1.2.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b032ac3a-b5c9-399a-b606-859d07289c31",
+       "product": {
+        "name": "httpd-manual-0:2.0.52-48.ent.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b4d20a26-8a62-339a-8e4a-22c626ad735a",
+       "product": {
+        "name": "mod_ssl-1:2.0.52-48.ent.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b95ade3b-83c4-396d-b134-7e226a724bed",
+       "product": {
+        "name": "httpd-devel-0:2.0.52-48.ent.s390",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bcb3618c-b968-3a62-bd24-e1d81407efea",
+       "product": {
+        "name": "httpd-tools-0:2.2.15-9.el6_1.2.i686",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bcbcf299-2a35-3c0d-a2ac-cae22ed3f437",
+       "product": {
+        "name": "httpd-tools-0:2.2.15-9.el6_1.2.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bd1ea70f-4dcf-3581-a430-bf3f6014981e",
+       "product": {
+        "name": "httpd-0:2.2.3-53.el5_7.1.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "be32a32e-a3f5-3f68-82cb-3ac8343a50b9",
+       "product": {
+        "name": "httpd-debuginfo-0:2.0.52-48.ent.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c116687e-4e1e-3041-8859-fe9bdbdaabee",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-9.el6_1.2.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c1f52b80-e0ff-3b15-9671-f9835aca48a3",
+       "product": {
+        "name": "httpd-suexec-0:2.0.52-48.ent.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c28f87df-3c35-3508-b28f-54446de56496",
+       "product": {
+        "name": "httpd-0:2.0.52-48.ent.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c708ae7f-2b0a-30b6-931f-e7dfbc121df3",
+       "product": {
+        "name": "mod_ssl-1:2.0.52-48.ent.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c796c074-0bdf-3e97-a9a8-6b65c987aacd",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-53.el5_7.1.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c8549429-4657-3721-80e3-9aa4a7126ba0",
+       "product": {
+        "name": "httpd-devel-0:2.0.52-48.ent.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c8c66eb9-6da1-3874-9aea-d44460a4ba4a",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-9.el6_1.2.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c8f19b61-52c2-36bf-8f89-4bb41392eb5d",
+       "product": {
+        "name": "httpd-0:2.2.15-9.el6_1.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "caa48a79-0517-3906-8196-2422afa481ef",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.3-53.el5_7.1.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "caf842b5-04d4-3d6d-b264-5ecb2d82f0bd",
+       "product": {
+        "name": "mod_ssl-1:2.0.52-48.ent.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ccc9e7bf-9d29-3bb2-a397-ea6c34fcddee",
+       "product": {
+        "name": "httpd-devel-0:2.2.15-9.el6_1.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ce1049c8-54fd-37d0-b0cb-2f1ba50e497d",
+       "product": {
+        "name": "httpd-debuginfo-0:2.0.52-48.ent.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "cf84f8a1-6742-316c-b74e-f2dee426b445",
+       "product": {
+        "name": "RHEL Desktop Workstation (v. 5 client)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "cf877c34-4c2b-3c41-af30-fa54e197a625",
+       "product": {
+        "name": "httpd-devel-0:2.2.3-53.el5_7.1.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d10f27fc-7a4d-3b7d-8a1b-e1efd9ba5573",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-53.el5_7.1.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d978ddd5-4ea9-347f-983d-6d050a836f4c",
+       "product": {
+        "name": "httpd-0:2.2.3-53.el5_7.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "dc4ea9d5-ab64-3cbe-8b25-732b30275332",
+       "product": {
+        "name": "mod_ssl-1:2.0.52-48.ent.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ddcf960d-3b33-3e19-9e25-877e629ec3f8",
+       "product": {
+        "name": "httpd-manual-0:2.0.52-48.ent.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e6e4fecd-9af3-37af-abaf-368e3fe0813e",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-53.el5_7.1.ppc",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ea099173-3485-3adf-8fc5-437ab1bcae58",
+       "product": {
+        "name": "httpd-0:2.2.15-9.el6_1.2.ppc64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ea4d6698-37f1-353a-86bd-fae6457229a1",
+       "product": {
+        "name": "httpd-0:2.2.15-9.el6_1.2.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ec8f3891-ee5f-3656-abb2-8204f9aadb3b",
+       "product": {
+        "name": "httpd-manual-0:2.0.52-48.ent.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f061807d-164b-33ab-9425-d91833a10124",
+       "product": {
+        "name": "Red Hat Enterprise Linux Desktop version 4",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f2c66b67-e247-366c-9c48-e8d8c38d6f92",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-9.el6_1.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f572a0af-0ae8-32a8-a203-293863716da9",
+       "product": {
+        "name": "httpd-devel-0:2.0.52-48.ent.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f72a3fde-db41-3677-9311-73e1a3997448",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.15-9.el6_1.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fb9277e8-fa9b-3906-8eca-3220bc17c429",
+       "product": {
+        "name": "httpd-debuginfo-0:2.0.52-48.ent.ia64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fc69d51a-8d4f-35df-95cc-a0fd74088205",
+       "product": {
+        "name": "httpd-tools-0:2.2.15-9.el6_1.2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fd3feb12-c1d6-3276-a07e-2a3c568a51dd",
+       "product": {
+        "name": "httpd-manual-0:2.2.3-53.el5_7.1.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ff53640c-fe7f-3681-8f61-f0a5dc54cf0b",
+       "product": {
+        "name": "httpd-tools-0:2.2.15-9.el6_1.2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2011-3192\n",
+     "baseScore": 0.0,
+     "datePublished": "Aug 31, 2011, 10:43:00 PM",
+     "dateUpdated": "Nov 26, 2026, 3:16:52 PM",
+     "description": "Red Hat Security Advisory: httpd security update",
+     "id": "RHSA-2011:1245",
+     "references": "https://access.redhat.com/errata/RHSA-2011:1245\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2011/rhsa-2011_1245.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "Updated httpd packages that fix one security issue are now available for\nRed Hat Enterprise Linux 4, 5, and 6.\n\nThe Red Hat Security Response Team has rated this update as having\nimportant security impact. A Common Vulnerability Scoring System (CVSS)\nbase score, which gives a detailed severity rating, is available from the\nCVE link in the References section."
+    },
+    "id": "5828d3c3-70c4-31d6-9f56-a29c3caea679"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "03c1ccb9-ac5c-3589-8f06-9d089dd39c1b",
+       "product": {
+        "name": "Red Hat JBoss Enterprise Web Server 1 for RHEL 5 Server",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "0a70d435-5a5d-32d3-abd4-8eadc6b2eea7",
+       "product": {
+        "name": "httpd22-apr-util-devel-0:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "10d15da3-b2ee-3b85-924e-59d6f1c4652d",
+       "product": {
+        "name": "mod_ssl-1:2.2.17-13.2.ep5.el6.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1b40ead8-e6ae-34d2-a68a-775a62f0f672",
+       "product": {
+        "name": "Red Hat JBoss Enterprise Web Server 1 for RHEL 6 Server",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "294f3061-5524-3242-ac88-fc975e24650d",
+       "product": {
+        "name": "httpd-devel-0:2.2.17-13.2.ep5.el6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "36e0bb4c-ec56-3b0a-bda1-f50a4abbac75",
+       "product": {
+        "name": "httpd-tools-0:2.2.17-13.2.ep5.el6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3aaeb52f-01f5-3c6e-bec8-b55526cd72cc",
+       "product": {
+        "name": "mod_ssl-1:2.2.17-14.1.ep5.el5.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3b201e6d-c848-3c05-a8f6-06df3485d6a6",
+       "product": {
+        "name": "httpd-0:2.2.17-14.1.ep5.el5.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3ff2347e-62d3-356e-81a2-cfa002111096",
+       "product": {
+        "name": "httpd22-debuginfo-0:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "40caee7e-7136-3be4-a99a-08045bfb48ca",
+       "product": {
+        "name": "httpd22-0:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "487b449b-eb9b-3fe1-9e24-705f3c77937a",
+       "product": {
+        "name": "httpd-0:2.2.17-13.2.ep5.el6.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4a0ea81d-cc75-330b-8cf6-381257dcc6ed",
+       "product": {
+        "name": "httpd22-apr-0:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5378d147-0cee-3bfd-83b6-bfb3e3fd4573",
+       "product": {
+        "name": "httpd22-apr-devel-0:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "56a7f888-e783-3bfc-8ac7-ae3f0db1cdb3",
+       "product": {
+        "name": "mod_ssl22-1:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5b74f1f7-3a58-346f-a1a9-d5883998cdb5",
+       "product": {
+        "name": "httpd22-0:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5bca5712-3821-33db-94fb-799ec53fc63a",
+       "product": {
+        "name": "httpd-0:2.2.17-14.1.ep5.el5.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "639f9067-db0f-3551-b97a-63edb14eb64c",
+       "product": {
+        "name": "Red Hat JBoss Web Server 1.0 for RHEL 4 AS",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6f626094-b65f-3f92-961a-9ea4bf1bc434",
+       "product": {
+        "name": "mod_ssl22-1:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "75362220-d073-3ac1-9231-f56900f02e32",
+       "product": {
+        "name": "httpd-manual-0:2.2.17-14.1.ep5.el5.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "823e0217-2f1e-3f09-87e6-f89fd37e3178",
+       "product": {
+        "name": "httpd-0:2.2.17-13.2.ep5.el6.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "85562ad6-d140-3226-a03f-ba08357b1bfa",
+       "product": {
+        "name": "httpd22-apr-0:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8e5be233-d49f-3fe1-a10b-461571b32d25",
+       "product": {
+        "name": "httpd-manual-0:2.2.17-13.2.ep5.el6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "96eaf988-97e3-3654-9a15-10de4842fd03",
+       "product": {
+        "name": "Red Hat JBoss Web Server 1.0 for RHEL 4 ES",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "988a8e13-cdaa-3e87-a62e-de76af17a96a",
+       "product": {
+        "name": "httpd22-apr-devel-0:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9d00be02-fc5a-394e-bbc3-d7bbcfd46b73",
+       "product": {
+        "name": "httpd-0:2.2.17-14.1.ep5.el5.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9d461f36-adb8-35f4-b237-47c017a01393",
+       "product": {
+        "name": "httpd-devel-0:2.2.17-14.1.ep5.el5.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a1987cf9-c5fb-37b2-b5b3-5521eb61c61f",
+       "product": {
+        "name": "httpd22-0:2.2.17-16.ep5.el4.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ae5460cf-58ae-3bca-b982-c8bdc6526688",
+       "product": {
+        "name": "httpd22-debuginfo-0:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b014d50b-70a7-3547-8718-f7eed0252445",
+       "product": {
+        "name": "httpd22-manual-0:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b4aaee28-2b05-35f6-9f33-3c9bb7fc70ae",
+       "product": {
+        "name": "mod_ssl-1:2.2.17-13.2.ep5.el6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bd20d9fe-c9f0-3c4b-9442-00a895b22b0e",
+       "product": {
+        "name": "httpd-devel-0:2.2.17-13.2.ep5.el6.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bfe6d27e-7bc1-3643-84e0-d57b2407c65b",
+       "product": {
+        "name": "httpd-manual-0:2.2.17-13.2.ep5.el6.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c70c30d3-7420-3f05-aa8a-58fcf41a0d60",
+       "product": {
+        "name": "httpd22-apr-util-devel-0:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d011cc3e-0cb3-3fed-9798-b2d932680137",
+       "product": {
+        "name": "httpd22-devel-0:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "da15aa11-8f1d-33d7-85b9-3d66ea1073ff",
+       "product": {
+        "name": "httpd22-apr-util-0:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "dfa45d07-bbe9-3c0f-8d9b-192d2424d1b1",
+       "product": {
+        "name": "httpd-0:2.2.17-13.2.ep5.el6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e0d572a2-8380-37b7-9ac4-259662398405",
+       "product": {
+        "name": "httpd-devel-0:2.2.17-14.1.ep5.el5.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e41c943a-a031-3b5d-8966-f26644dc3504",
+       "product": {
+        "name": "httpd22-devel-0:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e9ee43d2-d818-3577-9df1-1487c2d42238",
+       "product": {
+        "name": "httpd22-manual-0:2.2.17-16.ep5.el4.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ec276c75-4e46-363e-af71-71b42ec6cfd9",
+       "product": {
+        "name": "httpd-manual-0:2.2.17-14.1.ep5.el5.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ee1e5a04-dc40-3b46-a788-191a2aaf377b",
+       "product": {
+        "name": "httpd-tools-0:2.2.17-13.2.ep5.el6.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fa1fbc76-ef26-37a5-bae7-1cdc75c99fa0",
+       "product": {
+        "name": "httpd22-apr-util-0:2.2.17-16.ep5.el4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fb81ca3c-d106-3a38-9a26-1ac738de69f3",
+       "product": {
+        "name": "mod_ssl-1:2.2.17-14.1.ep5.el5.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2011-3192\n",
+     "baseScore": 0.0,
+     "datePublished": "Sep 21, 2011, 7:50:00 PM",
+     "dateUpdated": "Nov 26, 2026, 3:16:54 PM",
+     "description": "Red Hat Security Advisory: httpd and httpd22 security update",
+     "id": "RHSA-2011:1329",
+     "references": "https://access.redhat.com/errata/RHSA-2011:1329\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2011/rhsa-2011_1329.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "Updated httpd and httpd22 packages that fix one security issue are now\navailable for JBoss Enterprise Web Server 1.0.2 for Red Hat Enterprise\nLinux 4, 5, and 6.\n\nThe Red Hat Security Response Team has rated this update as having\nimportant security impact. A Common Vulnerability Scoring System (CVSS)\nbase score, which gives a detailed severity rating, is available from the\nCVE link in the References section."
+    },
+    "id": "7116b373-bdb4-3eb4-9c65-34974eddf751"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "002c5b57-da40-3ac3-af54-758ef5a44a95",
+       "product": {
+        "name": "mod_ssl-1:2.2.13-3.el5s2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2597711b-bc06-32a9-b244-99ca8916cf94",
+       "product": {
+        "name": "httpd-manual-0:2.2.13-3.el5s2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4bb835e6-06ca-3ed7-8558-c593e182ed23",
+       "product": {
+        "name": "httpd-devel-0:2.2.13-3.el5s2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4de87062-8ef2-3d24-b5d8-aa354c5b4dba",
+       "product": {
+        "name": "mod_ssl-1:2.2.13-3.el5s2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "63e4100c-8708-3b36-ab36-08e753becbdb",
+       "product": {
+        "name": "httpd-0:2.2.13-3.el5s2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "76bfc7f3-9c41-370e-8552-cdec55ed55ff",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.13-3.el5s2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8c233119-d97d-398d-8d52-90b795b6f457",
+       "product": {
+        "name": "httpd-devel-0:2.2.13-3.el5s2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a120251b-0791-3abb-8b83-3164a1759633",
+       "product": {
+        "name": "httpd-0:2.2.13-3.el5s2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a678b29e-f803-3f66-9c6c-089fe7f5c519",
+       "product": {
+        "name": "Red Hat Application Stack v2 for Enterprise Linux (v.5)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e303bb88-38e3-3ab0-967d-8ef8d0c0f1a4",
+       "product": {
+        "name": "httpd-manual-0:2.2.13-3.el5s2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fd095d81-28b2-3315-90bc-1737d0764250",
+       "product": {
+        "name": "httpd-debuginfo-0:2.2.13-3.el5s2.i386",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ffb0130c-68e0-3134-aa0a-200cbae4b3f3",
+       "product": {
+        "name": "httpd-0:2.2.13-3.el5s2.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2011-3192\n",
+     "baseScore": 0.0,
+     "datePublished": "Oct 13, 2011, 7:33:00 PM",
+     "dateUpdated": "Nov 26, 2026, 3:16:56 PM",
+     "description": "Red Hat Security Advisory: httpd security update",
+     "id": "RHSA-2011:1369",
+     "references": "https://access.redhat.com/errata/RHSA-2011:1369\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2011/rhsa-2011_1369.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "Updated httpd packages that fix one security issue are now available for\nRed Hat Application Stack v2.\n\nThe Red Hat Security Response Team has rated this update as having\nimportant security impact. A Common Vulnerability Scoring System (CVSS)\nbase score, which gives a detailed severity rating, is available from the\nCVE link in the References section."
+    },
+    "id": "cd6cd076-872b-3f2c-8d7d-00d3196d88ee"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "042f4134-bf3c-30f3-aabc-c9d039f6b08d",
+       "product": {
+        "name": "apache2-utils-0:2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "061e67da-98f8-31bb-85a0-5f890e8d4f84",
+       "product": {
+        "name": "apache2-utils-2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0a1450a7-66f5-3220-bc7f-0d4279072c7e",
+       "product": {
+        "name": "apache2-0:2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0bb56ab3-1000-30ee-9b21-bbb6f449aa0d",
+       "product": {
+        "name": "apache2-0:2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0ef012e3-d379-3986-82d1-92632211edb6",
+       "product": {
+        "name": "apache2-doc-2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "122b99a9-e42f-3a67-8992-92b516eeba77",
+       "product": {
+        "name": "openSUSE Tumbleweed",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1e0d2724-66c4-353d-ad9b-a0d63932d3cd",
+       "product": {
+        "name": "apache2-worker-2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1f4a32c9-5aab-39b5-8c51-e18e85a34dcd",
+       "product": {
+        "name": "apache2-devel-0:2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2035a4dd-c090-3b3d-99ac-ad571a7e4fbe",
+       "product": {
+        "name": "apache2-doc-2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2c9c50cf-df54-3458-bca1-e45e843f8c9a",
+       "product": {
+        "name": "apache2-2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2d20eaf4-d934-3601-a08d-fa9bd6489849",
+       "product": {
+        "name": "apache2-example-pages-2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2dbfc2eb-29c5-39e1-a67c-febd52c420c1",
+       "product": {
+        "name": "apache2-prefork-0:2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2edf8454-f676-3331-8056-dafd8e0dc3a6",
+       "product": {
+        "name": "apache2-utils-2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2f890964-a36b-34c5-8889-03b0dcb85b71",
+       "product": {
+        "name": "apache2-example-pages-2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "35d5906b-0915-34d4-853b-db5358e726ae",
+       "product": {
+        "name": "apache2-prefork-2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "35f25aef-45ca-364f-9382-e4968a81dab5",
+       "product": {
+        "name": "apache2-worker-0:2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "39cb7441-9dd2-30d8-9971-a05be5097ac4",
+       "product": {
+        "name": "apache2-2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "3a9cb4c5-150f-3346-ac2f-542de7b68fb9",
+       "product": {
+        "name": "apache2-worker-2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "42b1d8ff-135c-39f9-9fce-7f7e2bf13b27",
+       "product": {
+        "name": "apache2-doc-0:2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "46c3af27-e254-33a0-b05a-ab92d3837df7",
+       "product": {
+        "name": "apache2-devel-0:2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4a7efc7f-3474-30c9-997c-d5fd14415dac",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4e7fd23e-61d0-34ce-a2d7-31fa0ff87298",
+       "product": {
+        "name": "apache2-event-2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "53313e6f-6bad-312e-88b1-eaf4acfec299",
+       "product": {
+        "name": "apache2-prefork-0:2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "554e41f3-8bf3-33d1-a377-62ee20d33e92",
+       "product": {
+        "name": "apache2-event-0:2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "57d892b1-dbf0-3367-b09b-37f142a2dede",
+       "product": {
+        "name": "apache2-0:2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5affb0b4-1b25-378b-ae82-0b64b648f171",
+       "product": {
+        "name": "apache2-utils-0:2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5d5967bc-af1e-3b7c-9366-5ad9abec1e83",
+       "product": {
+        "name": "apache2-devel-0:2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "66dde409-d8e8-3a32-8910-7f12040c2a17",
+       "product": {
+        "name": "apache2-example-pages-2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "702ecac2-954d-35ef-96b0-2ff756165396",
+       "product": {
+        "name": "apache2-prefork-0:2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "764b35ee-2822-3714-87e0-b000506f4d3c",
+       "product": {
+        "name": "apache2-doc-2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "77a9739b-cc47-3d2e-b0af-c0714c4311b8",
+       "product": {
+        "name": "apache2-utils-0:2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "80890b09-7fda-3c92-a8d1-22283bbcefe5",
+       "product": {
+        "name": "apache2-example-pages-2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "81836f1e-f68e-33fd-8b4d-56b40a8828b8",
+       "product": {
+        "name": "apache2-devel-0:2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "854e868d-07c0-36b5-a2a8-e3eeb33faf80",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8720f170-1021-3ce8-bc59-82e6500ff6b1",
+       "product": {
+        "name": "apache2-utils-2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "91bafa80-76a7-361b-ace4-8d5cad16059a",
+       "product": {
+        "name": "apache2-prefork-2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "91e8c17c-1aee-3acd-8aeb-27476e7dc131",
+       "product": {
+        "name": "apache2-event-0:2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "95620666-3e53-364a-ae16-6981a6c84d4d",
+       "product": {
+        "name": "apache2-worker-0:2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "97d07f26-db98-33c8-a8b9-16ed5249e054",
+       "product": {
+        "name": "apache2-2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "a6046c60-308a-3b04-b1c6-05086de3165f",
+       "product": {
+        "name": "apache2-doc-0:2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b0b552aa-9828-3ef5-80ce-858390bd3f19",
+       "product": {
+        "name": "apache2-doc-0:2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b2525a0a-9625-3055-9ca8-366bd16ae267",
+       "product": {
+        "name": "apache2-event-2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b9ecaa16-05f8-397c-9251-1555473d57fa",
+       "product": {
+        "name": "apache2-worker-2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "be1ef2d4-6636-37fd-ad37-04c65ff38da3",
+       "product": {
+        "name": "apache2-event-0:2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c1611731-415d-3443-a327-ad0cbf03a68c",
+       "product": {
+        "name": "apache2-devel-2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c24e178e-8381-3b21-b5ab-90fbdd719ac7",
+       "product": {
+        "name": "apache2-event-0:2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c47524b3-ddb6-3b00-893b-6942d6cb7404",
+       "product": {
+        "name": "apache2-utils-0:2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c6cd6695-9abb-30e7-959b-82d61cca62d0",
+       "product": {
+        "name": "apache2-worker-0:2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c885eb02-2843-3e41-9a2d-df3ddd8746fc",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cb2c25c4-9cdc-35be-864f-52f529ce2615",
+       "product": {
+        "name": "apache2-event-2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ce54607d-f602-3dfe-bde6-7b9382d8bb7b",
+       "product": {
+        "name": "apache2-doc-0:2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d07cd7e2-0610-3dfa-8001-2649fa6aa15f",
+       "product": {
+        "name": "apache2-prefork-2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d12d6236-b5aa-3ed9-b215-720cb3756369",
+       "product": {
+        "name": "apache2-worker-0:2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d5f66315-fba3-3e22-a214-4b1155fe1110",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e028be73-a0f7-32d7-90df-ad3a1362d77c",
+       "product": {
+        "name": "apache2-devel-2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e66caaa7-a35e-3e3f-8db6-8bb8445f78a0",
+       "product": {
+        "name": "apache2-event-2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e7a9f22c-f031-3c61-a866-531cbf9abc90",
+       "product": {
+        "name": "apache2-prefork-2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e7e12826-fc9a-3d5e-a72c-a950e6c58af9",
+       "product": {
+        "name": "apache2-utils-2.4.23-4.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "eb40bfc7-e8b0-3bb5-8ad3-316d5bb8a25a",
+       "product": {
+        "name": "apache2-devel-2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ec0a20f4-c457-3dea-b25b-8a4d84b009f4",
+       "product": {
+        "name": "apache2-prefork-0:2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f2729e49-442c-38d6-a4b5-98ddad625961",
+       "product": {
+        "name": "apache2-2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f744a1c9-6006-3749-bf3c-21a18b4ca641",
+       "product": {
+        "name": "apache2-worker-2.4.23-4.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f74d69a5-1b52-3356-8ff1-51174ba1cb20",
+       "product": {
+        "name": "apache2-doc-2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fc00b1f5-906e-39e4-a5fb-9c58b628fbf9",
+       "product": {
+        "name": "apache2-devel-2.4.23-4.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fff10010-a505-35cd-876c-1a73befa9e40",
+       "product": {
+        "name": "apache2-0:2.4.23-4.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2009-0023\nCVE-2009-1191\nCVE-2009-1195\nCVE-2009-1890\nCVE-2009-1891\nCVE-2009-1955\nCVE-2009-1956\nCVE-2009-2412\nCVE-2009-2699\nCVE-2009-3094\nCVE-2009-3095\nCVE-2009-3555\nCVE-2009-3560\nCVE-2009-3720\nCVE-2010-0408\nCVE-2010-0425\nCVE-2010-0434\nCVE-2010-1452\nCVE-2010-1623\nCVE-2010-2068\nCVE-2011-1176\nCVE-2011-3192\nCVE-2011-3368\nCVE-2011-3607\nCVE-2011-4317\nCVE-2012-0021\nCVE-2012-0031\nCVE-2012-0053\nCVE-2012-2687\nCVE-2012-3499\nCVE-2012-3502\nCVE-2013-1896\nCVE-2013-2249\nCVE-2013-5704\nCVE-2013-6438\nCVE-2014-0098\nCVE-2014-0117\nCVE-2014-0118\nCVE-2014-0226\nCVE-2014-0231\nCVE-2014-3523\nCVE-2014-3581\nCVE-2014-3583\nCVE-2014-8109\nCVE-2015-0228\nCVE-2015-0253\nCVE-2015-4000\nCVE-2016-4979\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 15, 2024, 12:00:00 AM",
+     "dateUpdated": "Nov 15, 2026, 7:06:10 PM",
+     "description": "apache2-2.4.23-4.1 on GA media",
+     "id": "openSUSE-SU-2024:10268-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_10268-1.json\nhttps://www.suse.com/security/cve/CVE-2009-0023/\nhttps://www.suse.com/security/cve/CVE-2009-1191/\nhttps://www.suse.com/security/cve/CVE-2009-1195/\nhttps://www.suse.com/security/cve/CVE-2009-1890/\nhttps://www.suse.com/security/cve/CVE-2009-1891/\nhttps://www.suse.com/security/cve/CVE-2009-1955/\nhttps://www.suse.com/security/cve/CVE-2009-1956/\nhttps://www.suse.com/security/cve/CVE-2009-2412/\nhttps://www.suse.com/security/cve/CVE-2009-2699/\nhttps://www.suse.com/security/cve/CVE-2009-3094/\nhttps://www.suse.com/security/cve/CVE-2009-3095/\nhttps://www.suse.com/security/cve/CVE-2009-3555/\nhttps://www.suse.com/security/cve/CVE-2009-3560/\nhttps://www.suse.com/security/cve/CVE-2009-3720/\nhttps://www.suse.com/security/cve/CVE-2010-0408/\nhttps://www.suse.com/security/cve/CVE-2010-0425/\nhttps://www.suse.com/security/cve/CVE-2010-0434/\nhttps://www.suse.com/security/cve/CVE-2010-1452/\nhttps://www.suse.com/security/cve/CVE-2010-1623/\nhttps://www.suse.com/security/cve/CVE-2010-2068/\nhttps://www.suse.com/security/cve/CVE-2011-1176/\nhttps://www.suse.com/security/cve/CVE-2011-3192/\nhttps://www.suse.com/security/cve/CVE-2011-3368/\nhttps://www.suse.com/security/cve/CVE-2011-3607/\nhttps://www.suse.com/security/cve/CVE-2011-4317/\nhttps://www.suse.com/security/cve/CVE-2012-0021/\nhttps://www.suse.com/security/cve/CVE-2012-0031/\nhttps://www.suse.com/security/cve/CVE-2012-0053/\nhttps://www.suse.com/security/cve/CVE-2012-2687/\nhttps://www.suse.com/security/cve/CVE-2012-3499/\nhttps://www.suse.com/security/cve/CVE-2012-3502/\nhttps://www.suse.com/security/cve/CVE-2013-1896/\nhttps://www.suse.com/security/cve/CVE-2013-2249/\nhttps://www.suse.com/security/cve/CVE-2013-5704/\nhttps://www.suse.com/security/cve/CVE-2013-6438/\nhttps://www.suse.com/security/cve/CVE-2014-0098/\nhttps://www.suse.com/security/cve/CVE-2014-0117/\nhttps://www.suse.com/security/cve/CVE-2014-0118/\nhttps://www.suse.com/security/cve/CVE-2014-0226/\nhttps://www.suse.com/security/cve/CVE-2014-0231/\nhttps://www.suse.com/security/cve/CVE-2014-3523/\nhttps://www.suse.com/security/cve/CVE-2014-3581/\nhttps://www.suse.com/security/cve/CVE-2014-3583/\nhttps://www.suse.com/security/cve/CVE-2014-8109/\nhttps://www.suse.com/security/cve/CVE-2015-0228/\nhttps://www.suse.com/security/cve/CVE-2015-0253/\nhttps://www.suse.com/security/cve/CVE-2015-4000/\nhttps://www.suse.com/security/cve/CVE-2016-4979/\n",
+     "source": {
+      "id": 21,
+      "name": "csaf_opensuse"
+     },
+     "summary": "apache2-2.4.23-4.1 on GA media"
+    },
+    "id": "ef3c912e-9bcd-377f-8d2f-e6518812d7c6"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "9d338135-0c93-3397-ac1b-ae9383872323",
+       "product": {
+        "name": "Red Hat JBoss Web Server 1.0",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2011-3192\n",
+     "baseScore": 0.0,
+     "datePublished": "Sep 21, 2011, 8:00:00 PM",
+     "dateUpdated": "Nov 26, 2026, 3:16:55 PM",
+     "description": "Red Hat Security Advisory: JBoss Enterprise Web Server 1.0.2 security update",
+     "id": "RHSA-2011:1330",
+     "references": "https://access.redhat.com/errata/RHSA-2011:1330\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2011/rhsa-2011_1330.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for the Apache HTTP Server component for JBoss Enterprise Web\nServer 1.0.2 that fixes one security issue is now available from the Red\nHat Customer Portal.\n\nThe Red Hat Security Response Team has rated this update as having\nimportant security impact. A Common Vulnerability Scoring System (CVSS)\nbase score, which gives a detailed severity rating, is available from the\nCVE link in the References section."
+    },
+    "id": "f8ae1b2d-ce9c-3cfa-8101-f842e456104e"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "6e9e9788-295d-3af0-a478-b79da3860c88",
+    "product": {
+     "name": "n/a",
+     "vendor": {
+      "name": "n/a"
+     }
+    },
+    "product_version": "n/a"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "8a934fd9-8efb-313e-94e9-122037ae014d",
+    "vendor": {
+     "name": "n/a"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "5eec7738-3333-31a6-b693-38e3141a9fca",
+    "vulnerability": {
+     "assigner": "redhat",
+     "baseScore": null,
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Aug 29, 2011, 3:00:00 PM",
+     "dateUpdated": "Aug 6, 2024, 11:29:55 PM",
+     "description": "The byterange filter in the Apache HTTP Server 1.3.x, 2.0.x through 2.0.64, and 2.2.x through 2.2.19 allows remote attackers to cause a denial of service (memory and CPU consumption) via a Range header that expresses multiple overlapping ranges, as exploited in the wild in August 2011, a different vulnerability than CVE-2007-0086.",
+     "enisa_id": "EUVD-2011-3156\n",
+     "epss": 98.95,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2011-3192",
+     "references": "http://secunia.com/advisories/45606\nhttp://www.redhat.com/support/errata/RHSA-2011-1369.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1329.html\nhttp://marc.info/?l=bugtraq&m=131731002122529&w=2\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00011.html\nhttp://marc.info/?l=bugtraq&m=134987041210674&w=2\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00006.html\nhttp://www.gossamer-threads.com/lists/apache/dev/401638\nhttp://securitytracker.com/id?1025960\nhttp://mail-archives.apache.org/mod_mbox/httpd-dev/201108.mbox/%3cCAAPSnn2PO-d-C4nQt_TES2RRWiZr7urefhTKPWBC1b+K1Dqc7g%40mail.gmail.com%3e\nhttps://bugzilla.redhat.com/show_bug.cgi?id=732928\nhttp://www.oracle.com/technetwork/topics/security/alert-cve-2011-3192-485304.html\nhttp://marc.info/?l=bugtraq&m=133477473521382&w=2\nhttp://www.exploit-db.com/exploits/17696\nhttps://issues.apache.org/bugzilla/show_bug.cgi?id=51714\nhttp://marc.info/?l=bugtraq&m=131551295528105&w=2\nhttp://secunia.com/advisories/46000\nhttp://www.oracle.com/technetwork/topics/security/cpuoct2011-330135.html\nhttp://blogs.oracle.com/security/entry/security_alert_for_cve_2011\nhttp://marc.info/?l=bugtraq&m=134987041210674&w=2\nhttp://marc.info/?l=bugtraq&m=132033751509019&w=2\nhttp://www.cisco.com/en/US/products/products_security_advisory09186a0080b90d73.shtml\nhttp://www.ubuntu.com/usn/USN-1199-1\nhttp://www.mandriva.com/security/advisories?name=MDVSA-2011:130\nhttp://www.securityfocus.com/bid/49303\nhttp://osvdb.org/74721\nhttps://help.ecostruxureit.com/display/public/UADCE725/Security+fixes+in+StruxureWare+Data+Center+Expert+v7.6.0\nhttp://archives.neohapsis.com/archives/fulldisclosure/2011-08/0285.html\nhttp://lists.apple.com/archives/Security-announce/2011//Oct/msg00003.html\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14824\nhttp://mail-archives.apache.org/mod_mbox/httpd-announce/201108.mbox/%3c20110824161640.122D387DD%40minotaur.apache.org%3e\nhttp://www.redhat.com/support/errata/RHSA-2011-1330.html\nhttps://exchange.xforce.ibmcloud.com/vulnerabilities/69396\nhttp://secunia.com/advisories/46126\nhttp://www.redhat.com/support/errata/RHSA-2011-1245.html\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A18827\nhttp://www.oracle.com/technetwork/topics/security/cpujan2012-366304.html\nhttp://www.apache.org/dist/httpd/Announcement2.2.html\nhttp://marc.info/?l=bugtraq&m=131731002122529&w=2\nhttp://www.oracle.com/technetwork/topics/security/cpujul2012-392727.html\nhttp://secunia.com/advisories/46125\nhttp://marc.info/?l=bugtraq&m=133477473521382&w=2\nhttp://www.kb.cert.org/vuls/id/405811\nhttp://seclists.org/fulldisclosure/2011/Aug/175\nhttp://marc.info/?l=bugtraq&m=133951357207000&w=2\nhttp://support.apple.com/kb/HT5002\nhttp://lists.opensuse.org/opensuse-security-announce/2011-11/msg00008.html\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14762\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00010.html\nhttp://marc.info/?l=bugtraq&m=133951357207000&w=2\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00009.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1294.html\nhttp://www.mandriva.com/security/advisories?name=MDVSA-2013:150\nhttp://lists.opensuse.org/opensuse-security-announce/2011-11/msg00011.html\nhttp://marc.info/?l=bugtraq&m=132033751509019&w=2\nhttp://www.redhat.com/support/errata/RHSA-2011-1300.html\nhttp://marc.info/?l=bugtraq&m=131551295528105&w=2\nhttp://secunia.com/advisories/45937\nhttps://lists.apache.org/thread.html/54a42d4b01968df1117cea77fc53d6beb931c0e05936ad02af93e9ac%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/5df9bfb86a3b054bb985a45ff9250b0332c9ecc181eec232489e7f79%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/8d63cb8e9100f28a99429b4328e4e7cebce861d5772ac9863ba2ae6f%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/f7f95ac1cd9895db2714fa3ebaa0b94d0c6df360f742a40951384a53%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r57608dc51b79102f3952ae06f54d5277b649c86d6533dcd6a7d201f7%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r0276683d8e1e07153fc8642618830ac0ade85b9ae0dc7b07f63bb8fc%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r8828e649175df56f1f9e3919938ac7826128525426e2748f0ab62feb%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rfbaf647d52c1cb843e726a0933f156366a806cead84fbd430951591b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rf6449464fd8b7437704c55f88361b66f12d5b5f90bcce66af4be4ba9%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9ea3538f229874c80a10af473856a81fbf5f694cd7f471cc679ba70b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r688df6f16f141e966a0a47f817e559312b3da27886f59116a94b273d%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r2cb985de917e7da0848c440535f65a247754db8b2154a10089e4247b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9e8622254184645bc963a1d47c5d47f6d5a36d6f080d8d2c43b2b142%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/re2e23465bbdb17ffe109d21b4f192e6b58221cd7aa8797d530b4cd75%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r1d201e3da31a2c8aa870c8314623caef7debd74a13d0f25205e26f15%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rdca61ae990660bacb682295f2a09d34612b7bb5f457577fe17f4d064%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9f93cf6dde308d42a9c807784e8102600d0397f5f834890708bf6920%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r5f9c22f9c28adbd9f00556059edc7b03a5d5bb71d4bb80257c0d34e4%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rb9c9f42dafa25d2f669dac2a536a03f2575bc5ec1be6f480618aee10%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r75cbe9ea3e2114e4271bbeca7aff96117b50c1b6eb7c4772b0337c1f%40%3Ccvs.httpd.apache.org%3E\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "85ab1d73-c247-3610-b006-1551bf5d9640",
+       "product": {
+        "name": "n/a",
+        "vendor": {
+         "name": "n/a"
+        }
+       },
+       "product_version": "n/a"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "de2093b8-a3bf-3067-878e-88036335295a",
+       "vendor": {
+        "name": "n/a"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "9b799ca6-c6cf-30e8-b323-1f913d01e6bf",
+    "vulnerability": {
+     "aliases": "GHSA-r3pv-69hm-fcjw\nCVE-2011-3192\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:15:46 AM",
+     "datePublished": "May 13, 2022, 1:09:53 AM",
+     "dateUpdated": "Apr 11, 2025, 3:50:08 AM",
+     "description": "The byterange filter in the Apache HTTP Server 1.3.x, 2.0.x through 2.0.64, and 2.2.x through 2.2.19 allows remote attackers to cause a denial of service (memory and CPU consumption) via a Range header that expresses multiple overlapping ranges, as exploited in the wild in August 2011, a different vulnerability than CVE-2007-0086.",
+     "enisa_id": "EUVD-2011-3156\n",
+     "epss": 0.0,
+     "id": "GHSA-r3pv-69hm-fcjw",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2011-3192\nhttps://lists.apache.org/thread.html/r75cbe9ea3e2114e4271bbeca7aff96117b50c1b6eb7c4772b0337c1f%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r75cbe9ea3e2114e4271bbeca7aff96117b50c1b6eb7c4772b0337c1f@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r8828e649175df56f1f9e3919938ac7826128525426e2748f0ab62feb%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r8828e649175df56f1f9e3919938ac7826128525426e2748f0ab62feb@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9e8622254184645bc963a1d47c5d47f6d5a36d6f080d8d2c43b2b142%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9e8622254184645bc963a1d47c5d47f6d5a36d6f080d8d2c43b2b142@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9ea3538f229874c80a10af473856a81fbf5f694cd7f471cc679ba70b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9ea3538f229874c80a10af473856a81fbf5f694cd7f471cc679ba70b@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9f93cf6dde308d42a9c807784e8102600d0397f5f834890708bf6920%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9f93cf6dde308d42a9c807784e8102600d0397f5f834890708bf6920@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rb9c9f42dafa25d2f669dac2a536a03f2575bc5ec1be6f480618aee10%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rb9c9f42dafa25d2f669dac2a536a03f2575bc5ec1be6f480618aee10@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rdca61ae990660bacb682295f2a09d34612b7bb5f457577fe17f4d064%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rdca61ae990660bacb682295f2a09d34612b7bb5f457577fe17f4d064@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/re2e23465bbdb17ffe109d21b4f192e6b58221cd7aa8797d530b4cd75%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/re2e23465bbdb17ffe109d21b4f192e6b58221cd7aa8797d530b4cd75@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rf6449464fd8b7437704c55f88361b66f12d5b5f90bcce66af4be4ba9%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rf6449464fd8b7437704c55f88361b66f12d5b5f90bcce66af4be4ba9@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rfbaf647d52c1cb843e726a0933f156366a806cead84fbd430951591b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rfbaf647d52c1cb843e726a0933f156366a806cead84fbd430951591b@%3Ccvs.httpd.apache.org%3E\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14762\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14824\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A18827\nhttps://bugzilla.redhat.com/show_bug.cgi?id=732928\nhttps://exchange.xforce.ibmcloud.com/vulnerabilities/69396\nhttps://help.ecostruxureit.com/display/public/UADCE725/Security+fixes+in+StruxureWare+Data+Center+Expert+v7.6.0\nhttps://issues.apache.org/bugzilla/show_bug.cgi?id=51714\nhttps://lists.apache.org/thread.html/54a42d4b01968df1117cea77fc53d6beb931c0e05936ad02af93e9ac%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/54a42d4b01968df1117cea77fc53d6beb931c0e05936ad02af93e9ac@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/5df9bfb86a3b054bb985a45ff9250b0332c9ecc181eec232489e7f79%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/5df9bfb86a3b054bb985a45ff9250b0332c9ecc181eec232489e7f79@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/8d63cb8e9100f28a99429b4328e4e7cebce861d5772ac9863ba2ae6f%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/8d63cb8e9100f28a99429b4328e4e7cebce861d5772ac9863ba2ae6f@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/f7f95ac1cd9895db2714fa3ebaa0b94d0c6df360f742a40951384a53%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/f7f95ac1cd9895db2714fa3ebaa0b94d0c6df360f742a40951384a53@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r0276683d8e1e07153fc8642618830ac0ade85b9ae0dc7b07f63bb8fc%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r0276683d8e1e07153fc8642618830ac0ade85b9ae0dc7b07f63bb8fc@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r1d201e3da31a2c8aa870c8314623caef7debd74a13d0f25205e26f15%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r1d201e3da31a2c8aa870c8314623caef7debd74a13d0f25205e26f15@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r2cb985de917e7da0848c440535f65a247754db8b2154a10089e4247b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r2cb985de917e7da0848c440535f65a247754db8b2154a10089e4247b@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r57608dc51b79102f3952ae06f54d5277b649c86d6533dcd6a7d201f7%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r57608dc51b79102f3952ae06f54d5277b649c86d6533dcd6a7d201f7@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r5f9c22f9c28adbd9f00556059edc7b03a5d5bb71d4bb80257c0d34e4%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r5f9c22f9c28adbd9f00556059edc7b03a5d5bb71d4bb80257c0d34e4@%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r688df6f16f141e966a0a47f817e559312b3da27886f59116a94b273d%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r688df6f16f141e966a0a47f817e559312b3da27886f59116a94b273d@%3Ccvs.httpd.apache.org%3E\nhttp://archives.neohapsis.com/archives/fulldisclosure/2011-08/0285.html\nhttp://blogs.oracle.com/security/entry/security_alert_for_cve_2011\nhttp://lists.apple.com/archives/Security-announce/2011//Oct/msg00003.html\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00006.html\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00009.html\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00010.html\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00011.html\nhttp://lists.opensuse.org/opensuse-security-announce/2011-11/msg00008.html\nhttp://lists.opensuse.org/opensuse-security-announce/2011-11/msg00011.html\nhttp://mail-archives.apache.org/mod_mbox/httpd-announce/201108.mbox/%3c20110824161640.122D387DD%40minotaur.apache.org%3e\nhttp://mail-archives.apache.org/mod_mbox/httpd-announce/201108.mbox/%3c20110824161640.122D387DD@minotaur.apache.org%3e\nhttp://mail-archives.apache.org/mod_mbox/httpd-dev/201108.mbox/%3cCAAPSnn2PO-d-C4nQt_TES2RRWiZr7urefhTKPWBC1b+K1Dqc7g%40mail.gmail.com%3e\nhttp://mail-archives.apache.org/mod_mbox/httpd-dev/201108.mbox/%3cCAAPSnn2PO-d-C4nQt_TES2RRWiZr7urefhTKPWBC1b+K1Dqc7g@mail.gmail.com%3e\nhttp://marc.info/?l=bugtraq&m=131551295528105&w=2\nhttp://marc.info/?l=bugtraq&m=131731002122529&w=2\nhttp://marc.info/?l=bugtraq&m=132033751509019&w=2\nhttp://marc.info/?l=bugtraq&m=133477473521382&w=2\nhttp://marc.info/?l=bugtraq&m=133951357207000&w=2\nhttp://marc.info/?l=bugtraq&m=134987041210674&w=2\nhttp://osvdb.org/74721\nhttp://seclists.org/fulldisclosure/2011/Aug/175\nhttp://secunia.com/advisories/45606\nhttp://secunia.com/advisories/45937\nhttp://secunia.com/advisories/46000\nhttp://secunia.com/advisories/46125\nhttp://secunia.com/advisories/46126\nhttp://securitytracker.com/id?1025960\nhttp://support.apple.com/kb/HT5002\nhttp://www.apache.org/dist/httpd/Announcement2.2.html\nhttp://www.cisco.com/en/US/products/products_security_advisory09186a0080b90d73.shtml\nhttp://www.exploit-db.com/exploits/17696\nhttp://www.gossamer-threads.com/lists/apache/dev/401638\nhttp://www.kb.cert.org/vuls/id/405811\nhttp://www.mandriva.com/security/advisories?name=MDVSA-2011:130\nhttp://www.mandriva.com/security/advisories?name=MDVSA-2013:150\nhttp://www.oracle.com/technetwork/topics/security/alert-cve-2011-3192-485304.html\nhttp://www.oracle.com/technetwork/topics/security/cpujan2012-366304.html\nhttp://www.oracle.com/technetwork/topics/security/cpujul2012-392727.html\nhttp://www.oracle.com/technetwork/topics/security/cpuoct2011-330135.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1245.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1294.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1300.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1329.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1330.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1369.html\nhttp://www.securityfocus.com/bid/49303\nhttp://www.ubuntu.com/usn/USN-1199-1\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "3b237608-6673-3a24-bdb1-d33726f06910",
+  "epss": 98.95,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2011-3156",
+  "references": "http://secunia.com/advisories/45606\nhttp://www.redhat.com/support/errata/RHSA-2011-1369.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1329.html\nhttp://marc.info/?l=bugtraq&m=131731002122529&w=2\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00011.html\nhttp://marc.info/?l=bugtraq&m=134987041210674&w=2\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00006.html\nhttp://www.gossamer-threads.com/lists/apache/dev/401638\nhttp://securitytracker.com/id?1025960\nhttp://mail-archives.apache.org/mod_mbox/httpd-dev/201108.mbox/%3cCAAPSnn2PO-d-C4nQt_TES2RRWiZr7urefhTKPWBC1b+K1Dqc7g%40mail.gmail.com%3e\nhttps://bugzilla.redhat.com/show_bug.cgi?id=732928\nhttp://www.oracle.com/technetwork/topics/security/alert-cve-2011-3192-485304.html\nhttp://marc.info/?l=bugtraq&m=133477473521382&w=2\nhttp://www.exploit-db.com/exploits/17696\nhttps://issues.apache.org/bugzilla/show_bug.cgi?id=51714\nhttp://marc.info/?l=bugtraq&m=131551295528105&w=2\nhttp://secunia.com/advisories/46000\nhttp://www.oracle.com/technetwork/topics/security/cpuoct2011-330135.html\nhttp://blogs.oracle.com/security/entry/security_alert_for_cve_2011\nhttp://marc.info/?l=bugtraq&m=134987041210674&w=2\nhttp://marc.info/?l=bugtraq&m=132033751509019&w=2\nhttp://www.cisco.com/en/US/products/products_security_advisory09186a0080b90d73.shtml\nhttp://www.ubuntu.com/usn/USN-1199-1\nhttp://www.mandriva.com/security/advisories?name=MDVSA-2011:130\nhttp://www.securityfocus.com/bid/49303\nhttp://osvdb.org/74721\nhttps://help.ecostruxureit.com/display/public/UADCE725/Security+fixes+in+StruxureWare+Data+Center+Expert+v7.6.0\nhttp://archives.neohapsis.com/archives/fulldisclosure/2011-08/0285.html\nhttp://lists.apple.com/archives/Security-announce/2011//Oct/msg00003.html\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14824\nhttp://mail-archives.apache.org/mod_mbox/httpd-announce/201108.mbox/%3c20110824161640.122D387DD%40minotaur.apache.org%3e\nhttp://www.redhat.com/support/errata/RHSA-2011-1330.html\nhttps://exchange.xforce.ibmcloud.com/vulnerabilities/69396\nhttp://secunia.com/advisories/46126\nhttp://www.redhat.com/support/errata/RHSA-2011-1245.html\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A18827\nhttp://www.oracle.com/technetwork/topics/security/cpujan2012-366304.html\nhttp://www.apache.org/dist/httpd/Announcement2.2.html\nhttp://marc.info/?l=bugtraq&m=131731002122529&w=2\nhttp://www.oracle.com/technetwork/topics/security/cpujul2012-392727.html\nhttp://secunia.com/advisories/46125\nhttp://marc.info/?l=bugtraq&m=133477473521382&w=2\nhttp://www.kb.cert.org/vuls/id/405811\nhttp://seclists.org/fulldisclosure/2011/Aug/175\nhttp://marc.info/?l=bugtraq&m=133951357207000&w=2\nhttp://support.apple.com/kb/HT5002\nhttp://lists.opensuse.org/opensuse-security-announce/2011-11/msg00008.html\nhttps://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14762\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00010.html\nhttp://marc.info/?l=bugtraq&m=133951357207000&w=2\nhttp://lists.opensuse.org/opensuse-security-announce/2011-09/msg00009.html\nhttp://www.redhat.com/support/errata/RHSA-2011-1294.html\nhttp://www.mandriva.com/security/advisories?name=MDVSA-2013:150\nhttp://lists.opensuse.org/opensuse-security-announce/2011-11/msg00011.html\nhttp://marc.info/?l=bugtraq&m=132033751509019&w=2\nhttp://www.redhat.com/support/errata/RHSA-2011-1300.html\nhttp://marc.info/?l=bugtraq&m=131551295528105&w=2\nhttp://secunia.com/advisories/45937\nhttps://lists.apache.org/thread.html/54a42d4b01968df1117cea77fc53d6beb931c0e05936ad02af93e9ac%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/5df9bfb86a3b054bb985a45ff9250b0332c9ecc181eec232489e7f79%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/8d63cb8e9100f28a99429b4328e4e7cebce861d5772ac9863ba2ae6f%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/f7f95ac1cd9895db2714fa3ebaa0b94d0c6df360f742a40951384a53%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r57608dc51b79102f3952ae06f54d5277b649c86d6533dcd6a7d201f7%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r0276683d8e1e07153fc8642618830ac0ade85b9ae0dc7b07f63bb8fc%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r8828e649175df56f1f9e3919938ac7826128525426e2748f0ab62feb%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rfbaf647d52c1cb843e726a0933f156366a806cead84fbd430951591b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rf6449464fd8b7437704c55f88361b66f12d5b5f90bcce66af4be4ba9%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9ea3538f229874c80a10af473856a81fbf5f694cd7f471cc679ba70b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r688df6f16f141e966a0a47f817e559312b3da27886f59116a94b273d%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r2cb985de917e7da0848c440535f65a247754db8b2154a10089e4247b%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9e8622254184645bc963a1d47c5d47f6d5a36d6f080d8d2c43b2b142%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/re2e23465bbdb17ffe109d21b4f192e6b58221cd7aa8797d530b4cd75%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r1d201e3da31a2c8aa870c8314623caef7debd74a13d0f25205e26f15%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rdca61ae990660bacb682295f2a09d34612b7bb5f457577fe17f4d064%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r9f93cf6dde308d42a9c807784e8102600d0397f5f834890708bf6920%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r5f9c22f9c28adbd9f00556059edc7b03a5d5bb71d4bb80257c0d34e4%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/rb9c9f42dafa25d2f669dac2a536a03f2575bc5ec1be6f480618aee10%40%3Ccvs.httpd.apache.org%3E\nhttps://lists.apache.org/thread.html/r75cbe9ea3e2114e4271bbeca7aff96117b50c1b6eb7c4772b0337c1f%40%3Ccvs.httpd.apache.org%3E\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2011-3156",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "n/a",
+      "vendor": "n/a",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "n/a"
+       }
+      ]
+     }
+    ],
+    "source": "secalert@redhat.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E8032B39-37CC-4B9F-8D09-A0171E66BE47",
+        "versionEndExcluding": "2.0.65",
+        "versionStartIncluding": "2.0.35",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "43A849EE-9D31-4289-84AF-E6831294297F",
+        "versionEndExcluding": "2.2.20",
+        "versionStartIncluding": "2.2.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:opensuse:opensuse:11.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5646FDE9-CF21-46A9-B89D-F5BBDB4249AF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:opensuse:opensuse:11.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DE554781-1EB9-446E-911F-6C11970C47F4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:suse:linux_enterprise_server:10:sp2:*:*:-:*:*:*",
+        "matchCriteriaId": "105187A7-2AFE-46F9-B0A9-F09C7E10BFBD",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:suse:linux_enterprise_server:10:sp3:*:*:-:*:*:*",
+        "matchCriteriaId": "79A35457-EAA3-4BF9-A4DA-B2E414A75A02",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:suse:linux_enterprise_server:10:sp4:*:*:-:*:*:*",
+        "matchCriteriaId": "D1D7B467-58DD-45F1-9F1F-632620DF072A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:suse:linux_enterprise_server:11:sp1:*:*:*:-:*:*",
+        "matchCriteriaId": "A44C3422-0D42-473E-ABB4-279D7494EE2F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:suse:linux_enterprise_server:11:sp1:*:*:*:vmware:*:*",
+        "matchCriteriaId": "A6B7CDCA-6F39-4113-B5D3-3AA9D7F3D809",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:suse:linux_enterprise_software_development_kit:10:sp3:*:*:*:*:*:*",
+        "matchCriteriaId": "3DB8A616-865B-4E70-BA2E-BE5F0BA7A351",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:suse:linux_enterprise_software_development_kit:10:sp4:*:*:*:*:*:*",
+        "matchCriteriaId": "436EF2ED-FDBB-4B64-8EC4-33C3E4253F06",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:suse:linux_enterprise_software_development_kit:11:sp1:*:*:*:*:*:*",
+        "matchCriteriaId": "E8C91701-DF37-4F7B-AB9A-B1BFDB4991F8",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:canonical:ubuntu_linux:8.04:*:*:*:-:*:*:*",
+        "matchCriteriaId": "7EBFE35C-E243-43D1-883D-4398D71763CC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:canonical:ubuntu_linux:10.04:*:*:*:-:*:*:*",
+        "matchCriteriaId": "01EDA41C-6B2E-49AF-B503-EB3882265C11",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:canonical:ubuntu_linux:10.10:*:*:*:*:*:*:*",
+        "matchCriteriaId": "87614B58-24AB-49FB-9C84-E8DDBA16353B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:canonical:ubuntu_linux:11.04:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EF49D26F-142E-468B-87C1-BABEA445255C",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The byterange filter in the Apache HTTP Server 1.3.x, 2.0.x through 2.0.64, and 2.2.x through 2.2.19 allows remote attackers to cause a denial of service (memory and CPU consumption) via a Range header that expresses multiple overlapping ranges, as exploited in the wild in August 2011, a different vulnerability than CVE-2007-0086."
+   },
+   {
+    "lang": "es",
+    "value": "El filtro byterange en el Servidor Apache HTTP v1.3.x, v2.0.x hasta v2.0.64, y v2.2.x hasta v2.2.19 permite a tacantes remotos provocar una denegación de servicio (consumo de memoria y CPU) a través de una cabecera Range que expresa múltiple rangos de solapamiento, como se explotó en Agosto 2011, una vulnerabilidad diferente que CVE-2007-0086."
+   }
+  ],
+  "id": "CVE-2011-3192",
+  "lastModified": "2026-06-16T23:32:50.453",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "HIGH",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "COMPLETE",
+      "baseScore": 7.8,
+      "confidentialityImpact": "NONE",
+      "integrityImpact": "NONE",
+      "vectorString": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 6.9,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ]
+  },
+  "published": "2011-08-29T15:55:02.017",
+  "references": [
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://archives.neohapsis.com/archives/fulldisclosure/2011-08/0285.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://blogs.oracle.com/security/entry/security_alert_for_cve_2011"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://lists.apple.com/archives/Security-announce/2011//Oct/msg00003.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-09/msg00006.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-09/msg00009.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-09/msg00010.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-09/msg00011.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-11/msg00008.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-11/msg00011.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "http://mail-archives.apache.org/mod_mbox/httpd-announce/201108.mbox/%3c20110824161640.122D387DD%40minotaur.apache.org%3e"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "http://mail-archives.apache.org/mod_mbox/httpd-dev/201108.mbox/%3cCAAPSnn2PO-d-C4nQt_TES2RRWiZr7urefhTKPWBC1b+K1Dqc7g%40mail.gmail.com%3e"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=131551295528105&w=2"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=131731002122529&w=2"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=132033751509019&w=2"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=133477473521382&w=2"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=133951357207000&w=2"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=134987041210674&w=2"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://osvdb.org/74721"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Exploit",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://seclists.org/fulldisclosure/2011/Aug/175"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Not Applicable",
+     "Vendor Advisory"
+    ],
+    "url": "http://secunia.com/advisories/45606"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "http://secunia.com/advisories/45937"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "http://secunia.com/advisories/46000"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "http://secunia.com/advisories/46125"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "http://secunia.com/advisories/46126"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Broken Link",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://securitytracker.com/id?1025960"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://support.apple.com/kb/HT5002"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://www.apache.org/dist/httpd/Announcement2.2.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.cisco.com/en/US/products/products_security_advisory09186a0080b90d73.shtml"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://www.exploit-db.com/exploits/17696"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.gossamer-threads.com/lists/apache/dev/401638"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
+    "url": "http://www.kb.cert.org/vuls/id/405811"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2011:130"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2013:150"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.oracle.com/technetwork/topics/security/alert-cve-2011-3192-485304.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.oracle.com/technetwork/topics/security/cpujan2012-366304.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.oracle.com/technetwork/topics/security/cpujul2012-392727.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.oracle.com/technetwork/topics/security/cpuoct2011-330135.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1245.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1294.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1300.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1329.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1330.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1369.html"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://www.securityfocus.com/bid/49303"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.ubuntu.com/usn/USN-1199-1"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Exploit",
+     "Issue Tracking",
+     "Third Party Advisory"
+    ],
+    "url": "https://bugzilla.redhat.com/show_bug.cgi?id=732928"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/69396"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://help.ecostruxureit.com/display/public/UADCE725/Security+fixes+in+StruxureWare+Data+Center+Expert+v7.6.0"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Exploit",
+     "Issue Tracking",
+     "Vendor Advisory"
+    ],
+    "url": "https://issues.apache.org/bugzilla/show_bug.cgi?id=51714"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/54a42d4b01968df1117cea77fc53d6beb931c0e05936ad02af93e9ac%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/5df9bfb86a3b054bb985a45ff9250b0332c9ecc181eec232489e7f79%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/8d63cb8e9100f28a99429b4328e4e7cebce861d5772ac9863ba2ae6f%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/f7f95ac1cd9895db2714fa3ebaa0b94d0c6df360f742a40951384a53%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r0276683d8e1e07153fc8642618830ac0ade85b9ae0dc7b07f63bb8fc%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r1d201e3da31a2c8aa870c8314623caef7debd74a13d0f25205e26f15%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r2cb985de917e7da0848c440535f65a247754db8b2154a10089e4247b%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r57608dc51b79102f3952ae06f54d5277b649c86d6533dcd6a7d201f7%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r5f9c22f9c28adbd9f00556059edc7b03a5d5bb71d4bb80257c0d34e4%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r688df6f16f141e966a0a47f817e559312b3da27886f59116a94b273d%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r75cbe9ea3e2114e4271bbeca7aff96117b50c1b6eb7c4772b0337c1f%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r8828e649175df56f1f9e3919938ac7826128525426e2748f0ab62feb%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r9e8622254184645bc963a1d47c5d47f6d5a36d6f080d8d2c43b2b142%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r9ea3538f229874c80a10af473856a81fbf5f694cd7f471cc679ba70b%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/r9f93cf6dde308d42a9c807784e8102600d0397f5f834890708bf6920%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/rb9c9f42dafa25d2f669dac2a536a03f2575bc5ec1be6f480618aee10%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/rdca61ae990660bacb682295f2a09d34612b7bb5f457577fe17f4d064%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/re2e23465bbdb17ffe109d21b4f192e6b58221cd7aa8797d530b4cd75%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/rf6449464fd8b7437704c55f88361b66f12d5b5f90bcce66af4be4ba9%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "url": "https://lists.apache.org/thread.html/rfbaf647d52c1cb843e726a0933f156366a806cead84fbd430951591b%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14762"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14824"
+   },
+   {
+    "source": "secalert@redhat.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A18827"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://archives.neohapsis.com/archives/fulldisclosure/2011-08/0285.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://blogs.oracle.com/security/entry/security_alert_for_cve_2011"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://lists.apple.com/archives/Security-announce/2011//Oct/msg00003.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-09/msg00006.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-09/msg00009.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-09/msg00010.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-09/msg00011.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-11/msg00008.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://lists.opensuse.org/opensuse-security-announce/2011-11/msg00011.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "http://mail-archives.apache.org/mod_mbox/httpd-announce/201108.mbox/%3c20110824161640.122D387DD%40minotaur.apache.org%3e"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "http://mail-archives.apache.org/mod_mbox/httpd-dev/201108.mbox/%3cCAAPSnn2PO-d-C4nQt_TES2RRWiZr7urefhTKPWBC1b+K1Dqc7g%40mail.gmail.com%3e"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=131551295528105&w=2"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=131731002122529&w=2"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=132033751509019&w=2"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=133477473521382&w=2"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=133951357207000&w=2"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Issue Tracking",
+     "Mailing List"
+    ],
+    "url": "http://marc.info/?l=bugtraq&m=134987041210674&w=2"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://osvdb.org/74721"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://seclists.org/fulldisclosure/2011/Aug/175"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Not Applicable",
+     "Vendor Advisory"
+    ],
+    "url": "http://secunia.com/advisories/45606"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "http://secunia.com/advisories/45937"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "http://secunia.com/advisories/46000"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "http://secunia.com/advisories/46125"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Not Applicable"
+    ],
+    "url": "http://secunia.com/advisories/46126"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://securitytracker.com/id?1025960"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://support.apple.com/kb/HT5002"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://www.apache.org/dist/httpd/Announcement2.2.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.cisco.com/en/US/products/products_security_advisory09186a0080b90d73.shtml"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://www.exploit-db.com/exploits/17696"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.gossamer-threads.com/lists/apache/dev/401638"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
+    "url": "http://www.kb.cert.org/vuls/id/405811"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2011:130"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Broken Link"
+    ],
+    "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2013:150"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.oracle.com/technetwork/topics/security/alert-cve-2011-3192-485304.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.oracle.com/technetwork/topics/security/cpujan2012-366304.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.oracle.com/technetwork/topics/security/cpujul2012-392727.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.oracle.com/technetwork/topics/security/cpuoct2011-330135.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1245.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1294.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1300.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1329.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1330.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.redhat.com/support/errata/RHSA-2011-1369.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://www.securityfocus.com/bid/49303"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "http://www.ubuntu.com/usn/USN-1199-1"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Issue Tracking",
+     "Third Party Advisory"
+    ],
+    "url": "https://bugzilla.redhat.com/show_bug.cgi?id=732928"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/69396"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://help.ecostruxureit.com/display/public/UADCE725/Security+fixes+in+StruxureWare+Data+Center+Expert+v7.6.0"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Issue Tracking",
+     "Vendor Advisory"
+    ],
+    "url": "https://issues.apache.org/bugzilla/show_bug.cgi?id=51714"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/54a42d4b01968df1117cea77fc53d6beb931c0e05936ad02af93e9ac%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/5df9bfb86a3b054bb985a45ff9250b0332c9ecc181eec232489e7f79%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/8d63cb8e9100f28a99429b4328e4e7cebce861d5772ac9863ba2ae6f%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/f7f95ac1cd9895db2714fa3ebaa0b94d0c6df360f742a40951384a53%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r0276683d8e1e07153fc8642618830ac0ade85b9ae0dc7b07f63bb8fc%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r1d201e3da31a2c8aa870c8314623caef7debd74a13d0f25205e26f15%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r2cb985de917e7da0848c440535f65a247754db8b2154a10089e4247b%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r57608dc51b79102f3952ae06f54d5277b649c86d6533dcd6a7d201f7%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r5f9c22f9c28adbd9f00556059edc7b03a5d5bb71d4bb80257c0d34e4%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r688df6f16f141e966a0a47f817e559312b3da27886f59116a94b273d%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r75cbe9ea3e2114e4271bbeca7aff96117b50c1b6eb7c4772b0337c1f%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r8828e649175df56f1f9e3919938ac7826128525426e2748f0ab62feb%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r9e8622254184645bc963a1d47c5d47f6d5a36d6f080d8d2c43b2b142%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r9ea3538f229874c80a10af473856a81fbf5f694cd7f471cc679ba70b%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/r9f93cf6dde308d42a9c807784e8102600d0397f5f834890708bf6920%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/rb9c9f42dafa25d2f669dac2a536a03f2575bc5ec1be6f480618aee10%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/rdca61ae990660bacb682295f2a09d34612b7bb5f457577fe17f4d064%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/re2e23465bbdb17ffe109d21b4f192e6b58221cd7aa8797d530b4cd75%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/rf6449464fd8b7437704c55f88361b66f12d5b5f90bcce66af4be4ba9%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.apache.org/thread.html/rfbaf647d52c1cb843e726a0933f156366a806cead84fbd430951591b%40%3Ccvs.httpd.apache.org%3E"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14762"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14824"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A18827"
+   }
+  ],
+  "sourceIdentifier": "secalert@redhat.com",
+  "vulnStatus": "Modified",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-400"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

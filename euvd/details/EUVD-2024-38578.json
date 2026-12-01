@@ -1,0 +1,436 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-40711"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2024-40711",
+  "cwes": [
+   "CWE-502"
+  ],
+  "dateAdded": "2024-10-17",
+  "dueDate": "2024-11-07",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Known",
+  "notes": "https://www.veeam.com/kb4649 ; https://nvd.nist.gov/vuln/detail/CVE-2024-40711",
+  "product": "Backup & Replication",
+  "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+  "shortDescription": "Veeam Backup and Replication contains a deserialization vulnerability allowing an unauthenticated user to perform remote code execution.",
+  "vendorProject": "Veeam",
+  "vulnerabilityName": "Veeam Backup and Replication Deserialization Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2024-40711\nGHSA-c76v-gjqc-j462\n",
+  "assigner": "hackerone",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.0",
+  "datePublished": "Sep 7, 2024, 4:11:22 PM",
+  "dateUpdated": "Oct 21, 2025, 10:55:45 PM",
+  "description": "A deserialization of untrusted data vulnerability with a malicious payload can allow an unauthenticated remote code execution (RCE).",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "18257bb2-6d6d-3132-a46a-a63f3e37895f",
+       "product": {
+        "name": "Backup & Replication",
+        "vendor": {
+         "name": "Veeam"
+        }
+       }
+      },
+      {
+       "id": "3baf97fa-8c87-35ad-925d-1089e37771f5",
+       "product": {
+        "name": "Veeam Backup & Replication <12.2.0.334",
+        "vendor": {
+         "name": "Veeam"
+        }
+       }
+      },
+      {
+       "id": "3ca04bef-368b-35b4-9afe-96d09d2f6c9e",
+       "product": {
+        "name": "12.2.0.334",
+        "vendor": {
+         "name": "Veeam"
+        }
+       }
+      },
+      {
+       "id": "9a8c713d-70ff-3999-a098-c1972435411b",
+       "product": {
+        "name": "Veeam Backup & Replication 12.2.0.334",
+        "vendor": {
+         "name": "Veeam"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-39718\nCVE-2024-40710\nCVE-2024-40712\nCVE-2024-40713\nCVE-2024-40714\nCVE-2024-40711\n",
+     "baseScore": 0.0,
+     "datePublished": "Sep 4, 2024, 10:00:00 PM",
+     "dateUpdated": "Oct 17, 2024, 10:00:00 PM",
+     "description": "Veeam Backup & Replication: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2024-2058",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-2058.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-2058\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in Veeam Backup & Replication ausnutzen, um Dateien zu manipulieren, erweiterte Rechte zu erlangen, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen und vertrauliche Informationen preiszugeben."
+    },
+    "id": "6a1be9ee-8680-3aa1-8e6e-fd0e72f8e7b8"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "6f52e2d1-380c-395d-bbef-60584c44d0a4",
+       "product": {
+        "name": "backup_\\&_replication",
+        "vendor": {
+         "name": "Veeam"
+        }
+       }
+      },
+      {
+       "id": "9ee74972-5a89-3c3e-a18b-d855d6d4f7d2",
+       "product": {
+        "name": "agent",
+        "vendor": {
+         "name": "Veeam"
+        }
+       }
+      },
+      {
+       "id": "ad71e595-f200-3387-a76e-b3df4ea5fd8a",
+       "product": {
+        "name": "service_provider_console",
+        "vendor": {
+         "name": "Veeam"
+        }
+       }
+      },
+      {
+       "id": "fc6e6d95-0972-3605-accc-ef34c795b04d",
+       "product": {
+        "name": "One",
+        "vendor": {
+         "name": "Samsung Open Source"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-38650\nCVE-2024-38651\nCVE-2024-39714\nCVE-2024-39715\nCVE-2024-39718\nCVE-2024-40709\nCVE-2024-40710\nCVE-2024-40711\nCVE-2024-40712\nCVE-2024-40713\nCVE-2024-40714\nCVE-2024-40718\nCVE-2024-42019\nCVE-2024-42020\nCVE-2024-42021\nCVE-2024-42022\nCVE-2024-42024\n",
+     "baseScore": 0.0,
+     "datePublished": "Sep 6, 2024, 8:01:04 AM",
+     "dateUpdated": "Oct 11, 2024, 9:18:53 AM",
+     "description": "Kwetsbaarheden verholpen in diverse producten van Veeam.",
+     "id": "NCSC-2024-0359",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "dfaefe6a-f14d-3d62-91fb-3ce5820bef6a"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "365de085-dad9-3d1a-860a-891f9f99dda0",
+    "product": {
+     "name": "Backup and  Recovery",
+     "vendor": {
+      "name": "Veeam"
+     }
+    },
+    "product_version": "12.1.2 ≤12.1.2"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "a3ac8233-42b2-30e6-9082-c5c9fab2fb26",
+    "vendor": {
+     "name": "Veeam"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "0ac6ac4a-909b-3a59-aa9d-aafe7fe23db5",
+    "vulnerability": {
+     "aliases": "CVE-2024-40711\nGHSA-c76v-gjqc-j462\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:40:54 AM",
+     "datePublished": "Sep 7, 2024, 6:30:24 PM",
+     "dateUpdated": "Oct 22, 2025, 12:33:05 AM",
+     "description": "A deserialization of untrusted data vulnerability with a malicious payload can allow an unauthenticated remote code execution (RCE).",
+     "enisa_id": "EUVD-2024-38578\n",
+     "epss": 0.0,
+     "id": "GHSA-c76v-gjqc-j462",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2024-40711\nhttps://labs.watchtowr.com/veeam-backup-response-rce-with-auth-but-mostly-without-auth-cve-2024-40711-2\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-40711\nhttps://www.veeam.com/kb4649\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "30cb54e9-7b07-3fd2-9ceb-8798f40e9136",
+    "vulnerability": {
+     "assigner": "hackerone",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.0",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Sep 7, 2024, 4:11:22 PM",
+     "dateUpdated": "Oct 21, 2025, 10:55:45 PM",
+     "description": "A deserialization of untrusted data vulnerability with a malicious payload can allow an unauthenticated remote code execution (RCE).",
+     "enisa_id": "EUVD-2024-38578\n",
+     "epss": 60.6,
+     "exploitedSince": "Oct 17, 2024, 12:00:00 AM",
+     "id": "CVE-2024-40711",
+     "references": "https://www.veeam.com/kb4649\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "39eb0b49-4b5a-39fb-bc59-0a7b4460705e",
+       "product": {
+        "name": "Backup and  Recovery",
+        "vendor": {
+         "name": "Veeam"
+        }
+       },
+       "product_version": "12.1.2 ≤12.1.2"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "23dd3d50-eb99-3f04-93e6-e654930eac1f",
+       "vendor": {
+        "name": "Veeam"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "e326cf37-83dc-3639-ae0b-748e76766a9c",
+  "epss": 60.6,
+  "exploitedSince": "Oct 17, 2024, 12:00:00 AM",
+  "id": "EUVD-2024-38578",
+  "references": "https://www.veeam.com/kb4649\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2024-38578",
+ "kev_sources": [
+  {
+   "dateAdded": "Oct 17, 2024, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "Backup and  Recovery",
+      "vendor": "Veeam",
+      "versions": [
+       {
+        "lessThanOrEqual": "12.1.2",
+        "status": "affected",
+        "version": "12.1.2",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "support@hackerone.com"
+   },
+   {
+    "affectedData": [
+     {
+      "cpes": [
+       "cpe:2.3:a:veeam:backup_\\&_replication:*:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unaffected",
+      "product": "backup_\\&_replication",
+      "vendor": "veeam",
+      "versions": [
+       {
+        "lessThanOrEqual": "12.2.0.334",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+   }
+  ],
+  "cisaActionDue": "2024-11-07",
+  "cisaExploitAdd": "2024-10-17",
+  "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+  "cisaVulnerabilityName": "Veeam Backup and Replication Deserialization Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:veeam:veeam_backup_\\&_replication:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E3AD538F-6D77-4528-9BD8-C06E1CD65354",
+        "versionEndExcluding": "12.2.0.334",
+        "versionStartIncluding": "12.0.0.1420",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A deserialization of untrusted data vulnerability with a malicious payload can allow an unauthenticated remote code execution (RCE)."
+   },
+   {
+    "lang": "es",
+    "value": "Una vulnerabilidad de deserialización de datos no confiables con un payload malicioso puede permitir una ejecución remota de código no autenticada (RCE)."
+   }
+  ],
+  "id": "CVE-2024-40711",
+  "lastModified": "2026-06-17T07:46:23.383",
+  "metrics": {
+   "cvssMetricV30": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.0"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "support@hackerone.com",
+     "type": "Secondary"
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2024-40711",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2024-10-29T21:45:53.497382Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2024-09-07T17:15:13.260",
+  "references": [
+   {
+    "source": "support@hackerone.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.veeam.com/kb4649"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://labs.watchtowr.com/veeam-backup-response-rce-with-auth-but-mostly-without-auth-cve-2024-40711-2/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-40711"
+   }
+  ],
+  "sourceIdentifier": "support@hackerone.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-502"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-502"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

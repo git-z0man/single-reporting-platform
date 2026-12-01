@@ -1,0 +1,373 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-129243"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-129243",
+  "cwes": [
+   "CWE-863"
+  ],
+  "dateAdded": "2026-11-27",
+  "dueDate": "2026-11-30",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html ; https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+  "product": "GeoServer",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+  "vendorProject": "OSGeo",
+  "vulnerabilityName": "OSGeo GeoServer Incorrect Authorization Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-129243\n",
+  "assigner": "GitHub_M",
+  "baseScore": 8.8,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Nov 30, 2026, 5:39:27 PM",
+  "dateUpdated": "Nov 30, 2026, 5:51:46 PM",
+  "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "97e63e4c-34e9-3368-9439-57f5c88d5406",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "2.28.0, < 2.28.6"
+   },
+   {
+    "id": "cf07c266-2f42-333c-a3f6-ffc4979d6898",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "3.0.0, < 3.0.2"
+   },
+   {
+    "id": "f3f30169-1ba8-3dd9-8518-49133f5a4e83",
+    "product": {
+     "name": "geoserver",
+     "vendor": {
+      "name": "geoserver"
+     }
+    },
+    "product_version": "< 2.27.7"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "22c66207-45f5-3c2d-8a6f-97aa63130fe6",
+    "vendor": {
+     "name": "geoserver"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "15006026-b75d-30e3-9442-78228e031362",
+    "vulnerability": {
+     "assigner": "GitHub_M",
+     "baseScore": 8.8,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 1, 2026, 6:00:42 AM",
+     "datePublished": "Nov 30, 2026, 5:39:27 PM",
+     "dateUpdated": "Nov 30, 2026, 5:51:46 PM",
+     "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2.",
+     "enisa_id": "EUVD-2026-139619\n",
+     "epss": 0.0,
+     "exploitedSince": "Nov 27, 2026, 12:00:00 AM",
+     "id": "CVE-2026-129243",
+     "references": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj\nhttps://github.com/geoserver/geoserver/releases/tag/2.27.7\nhttps://github.com/geoserver/geoserver/releases/tag/2.28.6\nhttps://github.com/geoserver/geoserver/releases/tag/3.0.2\nhttps://osgeo-org.atlassian.net/jira/browse/GEOS-12195\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "7a41ecf0-49ed-3d32-9ce3-b55500612976",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "< 2.27.7"
+      },
+      {
+       "id": "7cd2a494-a6a8-3a9c-acf6-f652b8599829",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "3.0.0, < 3.0.2"
+      },
+      {
+       "id": "f9924c05-81ab-3375-bfe8-1eebd03edd6f",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       },
+       "product_version": "2.28.0, < 2.28.6"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "47bf828a-2c08-3a35-9792-608ed91896b4",
+       "vendor": {
+        "name": "geoserver"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "930c811d-00b2-3656-aa27-7adbcbe1dbe6",
+  "epss": 0.0,
+  "exploitedSince": "Nov 27, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-139619",
+  "references": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj\nhttps://github.com/geoserver/geoserver/releases/tag/2.27.7\nhttps://github.com/geoserver/geoserver/releases/tag/2.28.6\nhttps://github.com/geoserver/geoserver/releases/tag/3.0.2\nhttps://osgeo-org.atlassian.net/jira/browse/GEOS-12195\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-139619",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 27, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "geoserver",
+      "vendor": "geoserver",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "< 2.27.7"
+       },
+       {
+        "status": "affected",
+        "version": ">= 2.28.0, < 2.28.6"
+       },
+       {
+        "status": "affected",
+        "version": ">= 3.0.0, < 3.0.2"
+       }
+      ]
+     }
+    ],
+    "source": "security-advisories@github.com"
+   }
+  ],
+  "cisaActionDue": "2026-11-30",
+  "cisaExploitAdd": "2026-11-27",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "78E8AA76-1175-4AA7-8649-5CBA6CD16F1A",
+        "versionEndExcluding": "2.27.7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "41F2D853-F699-4473-BF10-A07EF010C525",
+        "versionEndExcluding": "2.28.6",
+        "versionStartIncluding": "2.28.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2AC572E0-0DF8-4316-A38C-2994A654B90E",
+        "versionEndExcluding": "3.0.2",
+        "versionStartIncluding": "3.0.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2."
+   }
+  ],
+  "id": "CVE-2026-129243",
+  "lastModified": "2026-11-30T20:54:53.117",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "LOW",
+      "baseScore": 8.6,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 4.7,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 8.8,
+      "baseSeverity": "HIGH",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "LOW",
+      "vulnConfidentialityImpact": "LOW",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "security-advisories@github.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-129243",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-11-30T17:50:59.702273Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-11-30T18:18:30.483",
+  "references": [
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://github.com/geoserver/geoserver/releases/tag/2.27.7"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://github.com/geoserver/geoserver/releases/tag/2.28.6"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://github.com/geoserver/geoserver/releases/tag/3.0.2"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Issue Tracking",
+     "Vendor Advisory"
+    ],
+    "url": "https://osgeo-org.atlassian.net/jira/browse/GEOS-12195"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-129243"
+   }
+  ],
+  "sourceIdentifier": "security-advisories@github.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-863"
+     }
+    ],
+    "source": "security-advisories@github.com",
+    "type": "Primary"
+   }
+  ]
+ }
+}

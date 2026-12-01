@@ -1,0 +1,353 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-1040"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2022-1040",
+  "cwes": [
+   "CWE-158"
+  ],
+  "dateAdded": "2022-03-31",
+  "dueDate": "2022-04-21",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://nvd.nist.gov/vuln/detail/CVE-2022-1040",
+  "product": "Firewall",
+  "requiredAction": "Apply updates per vendor instructions.",
+  "shortDescription": "An authentication bypass vulnerability in User Portal and Webadmin of Sophos Firewall allows for remote code execution.",
+  "vendorProject": "Sophos",
+  "vulnerabilityName": "Sophos Firewall Authentication Bypass Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2022-1040\nGHSA-9gcv-6rm7-vw3w\n",
+  "assigner": "Sophos",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Mar 25, 2022, 12:10:10 PM",
+  "dateUpdated": "Oct 21, 2025, 11:15:43 PM",
+  "description": "An authentication bypass vulnerability in the User Portal and Webadmin allows a remote attacker to execute code in Sophos Firewall version v18.5 MR3 and older.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "89e2bae2-87e7-3d1c-b111-229eba225a97",
+    "product": {
+     "name": "Sophos Firewall",
+     "vendor": {
+      "name": "Sophos"
+     }
+    },
+    "product_version": "unspecified ≤18.5 MR3"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "b69b2c7e-8328-3cfb-905b-115d2715fbc6",
+    "vendor": {
+     "name": "Sophos"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "c005bf7e-0ca9-3b77-800f-4f70c0972d03",
+    "vulnerability": {
+     "assigner": "Sophos",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Nov 30, 2026, 6:30:02 PM",
+     "datePublished": "Mar 25, 2022, 12:10:10 PM",
+     "dateUpdated": "Oct 21, 2025, 11:15:43 PM",
+     "description": "An authentication bypass vulnerability in the User Portal and Webadmin allows a remote attacker to execute code in Sophos Firewall version v18.5 MR3 and older.",
+     "enisa_id": "EUVD-2022-24387\n",
+     "epss": 93.78,
+     "exploitedSince": "Mar 31, 2022, 12:00:00 AM",
+     "id": "CVE-2022-1040",
+     "references": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20220325-sfos-rce\nhttp://packetstormsecurity.com/files/168046/Sophos-XG115w-Firewall-17.0.10-MR-10-Authentication-Bypass.html\nhttps://www.exploit-db.com/exploits/51006\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "eae55d6d-4dbc-3ba4-9d8c-04dc3e1bb297",
+       "product": {
+        "name": "Sophos Firewall",
+        "vendor": {
+         "name": "Sophos"
+        }
+       },
+       "product_version": "unspecified ≤18.5 MR3"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "7d2aab18-8532-34c6-97ea-b39748067e65",
+       "vendor": {
+        "name": "Sophos"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "e27e321e-4585-3b13-a23a-30d607ae8946",
+    "vulnerability": {
+     "aliases": "GHSA-9gcv-6rm7-vw3w\nCVE-2022-1040\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:08:57 AM",
+     "datePublished": "Mar 26, 2022, 12:00:32 AM",
+     "dateUpdated": "Oct 22, 2025, 12:32:30 AM",
+     "description": "An authentication bypass vulnerability in the User Portal and Webadmin allows a remote attacker to execute code in Sophos Firewall version v18.5 MR3 and older.",
+     "enisa_id": "EUVD-2022-24387\n",
+     "epss": 0.0,
+     "id": "GHSA-9gcv-6rm7-vw3w",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2022-1040\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-1040\nhttps://www.exploit-db.com/exploits/51006\nhttps://www.sophos.com/en-us/security-advisories/sophos-sa-20220325-sfos-rce\nhttp://packetstormsecurity.com/files/168046/Sophos-XG115w-Firewall-17.0.10-MR-10-Authentication-Bypass.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "f73df9f4-cafe-319d-adf9-f618c3de84e9",
+  "epss": 93.78,
+  "exploitedSince": "Mar 31, 2022, 12:00:00 AM",
+  "id": "EUVD-2022-24387",
+  "references": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20220325-sfos-rce\nhttp://packetstormsecurity.com/files/168046/Sophos-XG115w-Firewall-17.0.10-MR-10-Authentication-Bypass.html\nhttps://www.exploit-db.com/exploits/51006\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2022-24387",
+ "kev_sources": [
+  {
+   "dateAdded": "Mar 31, 2022, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "Sophos Firewall",
+      "vendor": "Sophos",
+      "versions": [
+       {
+        "lessThanOrEqual": "18.5 MR3",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "security-alert@sophos.com"
+   }
+  ],
+  "cisaActionDue": "2022-04-21",
+  "cisaExploitAdd": "2022-03-31",
+  "cisaRequiredAction": "Apply updates per vendor instructions.",
+  "cisaVulnerabilityName": "Sophos Firewall Authentication Bypass Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:sophos:sfos:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "607A3F0A-C405-4A38-8766-4C79C62E9671",
+        "versionEndIncluding": "18.5.3",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "An authentication bypass vulnerability in the User Portal and Webadmin allows a remote attacker to execute code in Sophos Firewall version v18.5 MR3 and older."
+   },
+   {
+    "lang": "es",
+    "value": "Una vulnerabilidad de omisión de autenticación en el Portal de Usuarios y Webadmin permite a un atacante remoto ejecutar código en Sophos Firewall versiones v18.5 MR3 y anteriores"
+   }
+  ],
+  "id": "CVE-2022-1040",
+  "lastModified": "2026-06-17T04:21:42.953",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "HIGH",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "PARTIAL",
+      "baseScore": 7.5,
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "PARTIAL",
+      "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 6.4,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "security-alert@sophos.com",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2022-1040",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-01-29T20:24:47.614244Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2022-03-25T12:15:07.750",
+  "references": [
+   {
+    "source": "security-alert@sophos.com",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/168046/Sophos-XG115w-Firewall-17.0.10-MR-10-Authentication-Bypass.html"
+   },
+   {
+    "source": "security-alert@sophos.com",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://www.exploit-db.com/exploits/51006"
+   },
+   {
+    "source": "security-alert@sophos.com",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20220325-sfos-rce"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "http://packetstormsecurity.com/files/168046/Sophos-XG115w-Firewall-17.0.10-MR-10-Authentication-Bypass.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://www.exploit-db.com/exploits/51006"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20220325-sfos-rce"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-1040"
+   }
+  ],
+  "sourceIdentifier": "security-alert@sophos.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "NVD-CWE-noinfo"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}
