@@ -1,0 +1,229 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2023-2296\nGHSA-v4r9-j9g9-mx2m\n",
+  "assigner": "WPScan",
+  "baseScore": null,
+  "datePublished": "May 30, 2023, 7:49:21 AM",
+  "dateUpdated": "Jan 10, 2025, 5:34:14 PM",
+  "description": "The Loginizer WordPress plugin before 1.7.9 does not escape a parameter before outputting it back in the page, leading to a Reflected Cross-Site Scripting which could be used against high privilege users such as admin",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "6447391f-4596-3906-aece-b91327f58cd9",
+    "product": {
+     "name": "Loginizer",
+     "vendor": {
+      "name": "softaculous"
+     }
+    },
+    "product_version": "1.7.8 <1.7.9"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "899c48fd-60ff-357f-a49c-3b507cffdf39",
+    "vendor": {
+     "name": "Unknown"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "2b8c9a68-c431-3af0-b5fa-68583a0d3977",
+    "vulnerability": {
+     "assigner": "WPScan",
+     "baseScore": null,
+     "dataProcessed": "Dec 1, 2026, 5:30:02 PM",
+     "datePublished": "May 30, 2023, 7:49:21 AM",
+     "dateUpdated": "Jan 10, 2025, 5:34:14 PM",
+     "description": "The Loginizer WordPress plugin before 1.7.9 does not escape a parameter before outputting it back in the page, leading to a Reflected Cross-Site Scripting which could be used against high privilege users such as admin",
+     "enisa_id": "EUVD-2023-33802\n",
+     "epss": 0.53,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2023-2296",
+     "references": "https://wpscan.com/vulnerability/8126ff73-c0e5-4c1b-ba10-2e51f690521e\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "cd22db5e-7173-320f-910b-ae0231ddc163",
+       "product": {
+        "name": "Loginizer",
+        "vendor": {
+         "name": "softaculous"
+        }
+       },
+       "product_version": "1.7.8 <1.7.9"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "4575707f-8203-3528-866a-438097805394",
+       "vendor": {
+        "name": "Unknown"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "c651d3c1-bb8b-37ff-a505-688008e72600",
+    "vulnerability": {
+     "aliases": "GHSA-v4r9-j9g9-mx2m\nCVE-2023-2296\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:34:49 AM",
+     "datePublished": "May 30, 2023, 9:30:19 AM",
+     "dateUpdated": "Apr 4, 2024, 4:23:18 AM",
+     "description": "The Loginizer WordPress plugin before 1.7.9 does not escape a parameter before outputting it back in the page, leading to a Reflected Cross-Site Scripting which could be used against high privilege users such as admin",
+     "enisa_id": "EUVD-2023-33802\n",
+     "epss": 0.0,
+     "id": "GHSA-v4r9-j9g9-mx2m",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2023-2296\nhttps://wpscan.com/vulnerability/8126ff73-c0e5-4c1b-ba10-2e51f690521e\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "a050386c-4235-3eaa-8b1a-563839b26e22",
+  "epss": 0.53,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2023-33802",
+  "references": "https://wpscan.com/vulnerability/8126ff73-c0e5-4c1b-ba10-2e51f690521e\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2023-33802",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "collectionURL": "https://wordpress.org/plugins",
+      "defaultStatus": "unaffected",
+      "product": "Loginizer",
+      "vendor": "Unknown",
+      "versions": [
+       {
+        "lessThan": "1.7.9",
+        "status": "affected",
+        "version": "1.7.8",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "contact@wpscan.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:loginizer:loginizer:*:*:*:*:*:wordpress:*:*",
+        "matchCriteriaId": "A221A5D9-7826-4564-959A-E796928B70B1",
+        "versionEndExcluding": "1.7.9",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The Loginizer WordPress plugin before 1.7.9 does not escape a parameter before outputting it back in the page, leading to a Reflected Cross-Site Scripting which could be used against high privilege users such as admin"
+   }
+  ],
+  "id": "CVE-2023-2296",
+  "lastModified": "2026-06-17T05:52:13.253",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.1,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 2.7,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2023-2296",
+      "options": [
+       {
+        "exploitation": "poc"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-01-10T17:33:48.666534Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2023-05-30T08:15:10.280",
+  "references": [
+   {
+    "source": "contact@wpscan.com",
+    "tags": [
+     "Exploit"
+    ],
+    "url": "https://wpscan.com/vulnerability/8126ff73-c0e5-4c1b-ba10-2e51f690521e"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit"
+    ],
+    "url": "https://wpscan.com/vulnerability/8126ff73-c0e5-4c1b-ba10-2e51f690521e"
+   }
+  ],
+  "sourceIdentifier": "contact@wpscan.com",
+  "vulnStatus": "Modified",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-79"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

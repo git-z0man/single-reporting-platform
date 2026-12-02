@@ -1,0 +1,258 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-58072\nGHSA-9rh3-3258-4p43\n",
+  "assigner": "hackerone",
+  "baseScore": 9.0,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Aug 4, 2026, 3:56:03 PM",
+  "dateUpdated": "Aug 5, 2026, 3:57:05 AM",
+  "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "d7262e00-39b4-3d31-adfd-676fe4927700",
+       "product": {
+        "name": "Service Provider Console",
+        "vendor": {
+         "name": "Veeam"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-58073\nCVE-2026-58072\nCVE-2026-58067\nCVE-2026-58071\n",
+     "baseScore": 0.0,
+     "datePublished": "Aug 5, 2026, 5:21:23 PM",
+     "dateUpdated": "Aug 5, 2026, 5:21:23 PM",
+     "description": "Kwetsbaarheden verholpen in Veeam Service Provider Console",
+     "id": "NCSC-2026-0276",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "2c4a58a8-bf70-3420-96c2-b1d998f6f35c"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "b2ae3614-2a45-38a7-a179-2d4c4c7f4472",
+    "product": {
+     "name": "Service Provider Console",
+     "vendor": {
+      "name": "Veeam"
+     }
+    },
+    "product_version": "0 <9.3"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "9596abfb-ccbb-35cd-b796-c5182d6fd16f",
+    "vendor": {
+     "name": "Veeam"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "32774945-e067-394c-93ad-720865aeb134",
+    "vulnerability": {
+     "aliases": "CVE-2026-58072\nGHSA-9rh3-3258-4p43\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:55:28 AM",
+     "datePublished": "Aug 4, 2026, 6:31:28 PM",
+     "dateUpdated": "Aug 4, 2026, 6:31:28 PM",
+     "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+     "enisa_id": "EUVD-2026-52761\n",
+     "epss": 0.0,
+     "id": "GHSA-9rh3-3258-4p43",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072\nhttps://www.veeam.com/kb4893\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "a6238012-1bf5-367a-a347-c3e9b4fffb8e",
+    "vulnerability": {
+     "assigner": "hackerone",
+     "baseScore": 9.0,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 1, 2026, 5:30:02 PM",
+     "datePublished": "Aug 4, 2026, 3:56:03 PM",
+     "dateUpdated": "Aug 5, 2026, 3:57:05 AM",
+     "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+     "enisa_id": "EUVD-2026-52761\n",
+     "epss": 0.53,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2026-58072",
+     "references": "https://www.veeam.com/kb4893\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "991becda-c320-3ede-a5cd-8e0383f27265",
+       "product": {
+        "name": "Service Provider Console",
+        "vendor": {
+         "name": "Veeam"
+        }
+       },
+       "product_version": "0 <9.3"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "88fb7023-31d7-3612-b7c9-9f2debbad101",
+       "vendor": {
+        "name": "Veeam"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "047fb4a8-ec13-3360-b18b-8d5ba2e86aef",
+  "epss": 0.53,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-52761",
+  "references": "https://www.veeam.com/kb4893\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-52761",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "Service Provider Console",
+      "vendor": "Veeam",
+      "versions": [
+       {
+        "lessThan": "9.3",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "support@hackerone.com"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
+   },
+   {
+    "lang": "es",
+    "value": "Una vulnerabilidad en Veeam Service Provider Console que permite la escritura arbitraria de archivos en el servidor de gestión, lo que puede llevar a la ejecución remota de código."
+   }
+  ],
+  "id": "CVE-2026-58072",
+  "lastModified": "2026-10-24T16:10:00.153",
+  "metrics": {
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "PRESENT",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.0,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "LOW",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "HIGH",
+      "subConfidentialityImpact": "HIGH",
+      "subIntegrityImpact": "HIGH",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "support@hackerone.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-58072",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-08-04T00:00:00+00:00",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-08-04T17:16:56.633",
+  "references": [
+   {
+    "source": "support@hackerone.com",
+    "url": "https://www.veeam.com/kb4893"
+   }
+  ],
+  "sourceIdentifier": "support@hackerone.com",
+  "vulnStatus": "Awaiting Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-22"
+     }
+    ],
+    "source": "support@hackerone.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
