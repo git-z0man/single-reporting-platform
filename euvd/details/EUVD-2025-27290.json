@@ -1,0 +1,364 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2025-54249\nGHSA-6jw2-rv23-6vmg\n",
+  "assigner": "adobe",
+  "baseScore": 6.5,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Sep 9, 2025, 4:36:26 PM",
+  "dateUpdated": "Sep 9, 2025, 5:09:21 PM",
+  "description": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "02249d84-6ac3-350f-b36b-b55e0c4c74da",
+       "product": {
+        "name": "Experience Manager (AEM)",
+        "vendor": {
+         "name": "Adobe"
+        }
+       }
+      },
+      {
+       "id": "6cc92267-9c5e-3c13-b4be-3a8ba8fac842",
+       "product": {
+        "name": "Adobe Experience Manager",
+        "vendor": {
+         "name": "Adobe"
+        }
+       }
+      },
+      {
+       "id": "9758ec96-a196-3c91-8f7e-8ab930707780",
+       "product": {
+        "name": "vers:unknown/*",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      },
+      {
+       "id": "c1e3d1ca-1849-3ca6-bab3-adf5591fcb26",
+       "product": {
+        "name": "Experience Manager (AEM) Cloud Service",
+        "vendor": {
+         "name": "Adobe"
+        }
+       }
+      },
+      {
+       "id": "ddc23107-7e0a-35c1-aa32-00fb4d020fb7",
+       "product": {
+        "name": "Experience Manager",
+        "vendor": {
+         "name": "Sitecore"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-54246\nCVE-2025-54252\nCVE-2025-54247\nCVE-2025-54248\nCVE-2025-54249\nCVE-2025-54250\nCVE-2025-54251\n",
+     "baseScore": 0.0,
+     "datePublished": "Sep 10, 2025, 10:46:54 AM",
+     "dateUpdated": "Sep 10, 2025, 10:46:54 AM",
+     "description": "Kwetsbaarheden verholpen in Adobe Experience Manager",
+     "id": "NCSC-2025-0283",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "ae49c413-1a7e-3de1-acf8-196bc918d68a"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "047c7d5b-3376-38c6-bd78-b7de75ae72eb",
+       "product": {
+        "name": "6.5.23 (GRANITE-61551 Hotfix)",
+        "vendor": {
+         "name": "Adobe"
+        }
+       }
+      },
+      {
+       "id": "18604a55-26ef-3edf-bba4-90968aa912b3",
+       "product": {
+        "name": "2025.9",
+        "vendor": {
+         "name": "Adobe"
+        }
+       }
+      },
+      {
+       "id": "2da72d9e-2412-333f-852a-c2094906fc43",
+       "product": {
+        "name": "6.5 LTS SP1 (GRANITE-61551 Hotfix)",
+        "vendor": {
+         "name": "Adobe"
+        }
+       }
+      },
+      {
+       "id": "3afe3605-8db9-35a3-8274-1d26215e6f4f",
+       "product": {
+        "name": "Experience Manager",
+        "vendor": {
+         "name": "Sitecore"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-54246\nCVE-2025-54247\nCVE-2025-54248\nCVE-2025-54249\nCVE-2025-54250\nCVE-2025-54251\nCVE-2025-54252\n",
+     "baseScore": 0.0,
+     "datePublished": "Sep 9, 2025, 10:00:00 PM",
+     "dateUpdated": "Sep 9, 2025, 10:00:00 PM",
+     "description": "Adobe Experience Manager: Mehrere Schwachstellen ermöglichen Umgehen von Sicherheitsvorkehrungen",
+     "id": "WID-SEC-W-2025-2011",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2025/wid-sec-w-2025-2011.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2011\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Adobe Experience Manager ausnutzen, um Sicherheitsvorkehrungen zu umgehen und so vertrauliche Informationen offenzulegen."
+    },
+    "id": "baf8e529-b918-3188-8e00-875056df2234"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "0c073302-4772-3772-a12a-f19488a5b411",
+    "product": {
+     "name": "Adobe Experience Manager",
+     "vendor": {
+      "name": "Adobe"
+     }
+    },
+    "product_version": "0 ≤6.5.23.0"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "bd8ec118-86ac-3a32-9ee7-cfdb1226f1cb",
+    "vendor": {
+     "name": "Adobe"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "5ff29719-c33e-3010-9f90-69c66fd0a0e7",
+    "vulnerability": {
+     "aliases": "CVE-2025-54249\nGHSA-6jw2-rv23-6vmg\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:47:06 AM",
+     "datePublished": "Sep 9, 2025, 6:31:21 PM",
+     "dateUpdated": "Sep 9, 2025, 6:31:21 PM",
+     "description": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access.",
+     "enisa_id": "EUVD-2025-27290\n",
+     "epss": 0.0,
+     "id": "GHSA-6jw2-rv23-6vmg",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249\nhttps://helpx.adobe.com/security/products/experience-manager/apsb25-90.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "75fe79c6-5035-38fc-a948-191331997b6d",
+    "vulnerability": {
+     "assigner": "adobe",
+     "baseScore": 6.5,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 1, 2026, 5:30:02 PM",
+     "datePublished": "Sep 9, 2025, 4:36:26 PM",
+     "dateUpdated": "Sep 9, 2025, 5:09:21 PM",
+     "description": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access.",
+     "enisa_id": "EUVD-2025-27290\n",
+     "epss": 3.63,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2025-54249",
+     "references": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "a666c464-b246-312b-8082-3acf68931ee5",
+       "product": {
+        "name": "Adobe Experience Manager",
+        "vendor": {
+         "name": "Adobe"
+        }
+       },
+       "product_version": "0 ≤6.5.23.0"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "2a44c06b-5586-3fb1-95cc-cd56f8997f66",
+       "vendor": {
+        "name": "Adobe"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "6ea27728-c8de-3614-afd8-d22165b71205",
+  "epss": 3.63,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2025-27290",
+  "references": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2025-27290",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "affected",
+      "product": "Adobe Experience Manager",
+      "vendor": "Adobe",
+      "versions": [
+       {
+        "lessThanOrEqual": "6.5.23.0",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "psirt@adobe.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:adobe:experience_manager:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "2FFEE087-8858-44D0-8D12-9196F0E33ADA",
+        "versionEndIncluding": "6.5.23.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:adobe:experience_manager:*:*:*:*:aem_cloud_service:*:*:*",
+        "matchCriteriaId": "2A9F7972-FCFA-43C8-A3CD-5895096B4767",
+        "versionEndIncluding": "2025.8.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:adobe:experience_manager:6.5:-:*:*:lts:*:*:*",
+        "matchCriteriaId": "852C2582-859F-40DB-96CF-E1274CEECC1F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:adobe:experience_manager:6.5:sp1:*:*:lts:*:*:*",
+        "matchCriteriaId": "00DDCBAD-1FEF-487F-97BB-481DC02F493A",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access."
+   },
+   {
+    "lang": "es",
+    "value": "Versiones 6.5.23.0 y anteriores de Adobe Experience Manager están afectadas por una vulnerabilidad de falsificación de petición del lado del servidor (SSRF) que podría resultar en una omisión de característica de seguridad. Un atacante con pocos privilegios podría aprovechar esta vulnerabilidad para manipular peticiones del lado del servidor y omitir controles de seguridad, permitiendo acceso de lectura no autorizado."
+   }
+  ],
+  "id": "CVE-2025-54249",
+  "lastModified": "2026-09-30T23:10:00.237",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.5,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "LOW",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 3.6,
+     "source": "psirt@adobe.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2025-54249",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-09-09T17:09:09.322837Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2025-09-09T17:15:58.663",
+  "references": [
+   {
+    "source": "psirt@adobe.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html"
+   }
+  ],
+  "sourceIdentifier": "psirt@adobe.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-918"
+     }
+    ],
+    "source": "psirt@adobe.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

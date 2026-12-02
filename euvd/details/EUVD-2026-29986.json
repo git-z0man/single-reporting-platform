@@ -1,0 +1,1292 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-41225\n",
+  "assigner": "f5",
+  "baseScore": 8.6,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "May 13, 2026, 2:12:37 PM",
+  "dateUpdated": "Nov 20, 2026, 7:33:31 PM",
+  "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "032e116a-ad1c-3676-bcde-cbd6275a92d1",
+       "product": {
+        "name": "AI Gateway",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "0dd3699b-5eea-381b-9bc5-7c228747baf7",
+       "product": {
+        "name": "BIG-IQ Centralized Management",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "0f1acf94-8744-3176-a949-cf619ce4477b",
+       "product": {
+        "name": "OS-A",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "101106c5-d8b3-3742-96fb-796407f3a730",
+       "product": {
+        "name": "BIG-IP Advanced WAF/ASM and BIG-IP DDoS Hybrid Defender",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "141d1f3b-d7ba-31fa-a2c8-c82c9347c8a3",
+       "product": {
+        "name": "BIG-IP Next for Kubernetes",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "1898f8f4-a4f7-3775-8419-7f02e53a2129",
+       "product": {
+        "name": "BIG-IP tenants on BX110 blades on VELOS",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "2fc87ae5-549a-35b1-8779-3e459457ab20",
+       "product": {
+        "name": "BIG-IP tenants on r5000 rSeries",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "3fe15530-06af-36e4-9569-acc118684814",
+       "product": {
+        "name": "BIG-IP DNS",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "4154ce97-0a5b-3719-aff3-21c852b20d0b",
+       "product": {
+        "name": "OS-C",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "439a3006-4b5c-3aeb-9276-f919bf655c8f",
+       "product": {
+        "name": "BIG-IP Next SPK",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "43c7e6c8-6e12-3c5a-9b5e-377117d2294e",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "492bb459-e03b-3c78-ad62-f0c6cfdc6cc2",
+       "product": {
+        "name": "BIG-IP PEM",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "56c8f441-31ac-34ac-ad13-fc6d545a140a",
+       "product": {
+        "name": "BIG-IP SSL Orchestrator",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "6077fcb9-7c33-3b7b-952e-13a571baf64b",
+       "product": {
+        "name": "BIG-IP tenants on all other  rSeries systems",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "98a3cb64-04ec-3fe2-9b3f-4a7326afa22c",
+       "product": {
+        "name": "Silverline (all services)",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "a71dc227-1ee9-36fd-a920-92b69ab524a6",
+       "product": {
+        "name": "BIG-IP tenants on r12000 rSeries",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "a823eace-fe15-367f-ab4a-542b282ee677",
+       "product": {
+        "name": "BIG-IP tenants on r10000 rSeries",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "bf955b86-3501-3e96-97f6-478133f3fd0f",
+       "product": {
+        "name": "Traffix SDC",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "c696e874-4516-31bc-a6a3-496404340e07",
+       "product": {
+        "name": "BIG-IP Advanced WAF/ASM",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "cd1b5a7c-fddd-372f-bb62-9c19152172ac",
+       "product": {
+        "name": "NGINX (all products)",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "cd4dc4eb-ff5e-3570-bf71-26dcf2e7a200",
+       "product": {
+        "name": "BIG-IQ",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "dda52fb5-b1a1-3a23-a5d9-c1285f3e78b3",
+       "product": {
+        "name": "BIG-IP APM",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "dfbfa110-6194-3c61-98e1-7c0419ee83b5",
+       "product": {
+        "name": "SSL Orchestrator",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "e2ebd97f-4dc6-3b97-b1e6-58b765cbccd5",
+       "product": {
+        "name": "BIG-IP Next CNF",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "ec4bb7cd-95c0-3a6e-838f-9d5e9bc79150",
+       "product": {
+        "name": "Distributed Cloud (all services)",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "fed700b7-e506-32a6-a7fe-1d245650ff8d",
+       "product": {
+        "name": "BIG-IP tenants on BX520 blades on VELOS",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-24464\nCVE-2026-28758\nCVE-2026-32643\nCVE-2026-32673\nCVE-2026-34176\nCVE-2026-35062\nCVE-2026-39455\nCVE-2026-39458\nCVE-2026-39459\nCVE-2026-40060\nCVE-2026-40061\nCVE-2026-40067\nCVE-2026-40423\nCVE-2026-40435\nCVE-2026-40462\nCVE-2026-40618\nCVE-2026-40629\nCVE-2026-40631\nCVE-2026-40698\nCVE-2026-40699\nCVE-2026-40703\nCVE-2026-41217\nCVE-2026-41218\nCVE-2026-41219\nCVE-2026-41225\nCVE-2026-41227\nCVE-2026-41953\nCVE-2026-41954\nCVE-2026-41956\nCVE-2026-41957\nCVE-2026-41959\nCVE-2026-42058\nCVE-2026-42063\nCVE-2026-42406\nCVE-2026-42408\nCVE-2026-42409\nCVE-2026-42780\nCVE-2026-42781\nCVE-2026-42919\nCVE-2026-42920\nCVE-2026-42924\nCVE-2026-42930\nCVE-2026-42937\n",
+     "baseScore": 0.0,
+     "datePublished": "May 15, 2026, 12:07:48 PM",
+     "dateUpdated": "May 15, 2026, 12:07:48 PM",
+     "description": "Kwetsbaarheden verholpen in F5 BIG-IP en BIG-IQ producten",
+     "id": "NCSC-2026-0162",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "0d1f880f-3de1-36e2-820e-c5dfbe704caa"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1bcc7ddc-ee99-379b-b5a7-cd074ac38d10",
+       "product": {
+        "name": "Next SPK",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "3839f00d-e912-3871-9798-2f11e44275fc",
+       "product": {
+        "name": "dns",
+        "vendor": {
+         "name": "kapetan"
+        }
+       }
+      },
+      {
+       "id": "39ba673d-1d4b-3740-9c0a-810771adc86f",
+       "product": {
+        "name": "F5 BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "446f294f-5f24-362a-8e2a-da9cc93e5420",
+       "product": {
+        "name": "Advanced WAF/ASM",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "7d31d16f-9fa8-3be0-80ad-a555d85c9696",
+       "product": {
+        "name": "Next for Kubernetes",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "c440799f-1a74-3efc-bdc6-e08dcfee564f",
+       "product": {
+        "name": "PEM",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "cdf06ad5-e214-3b19-ad78-e0927815a0ea",
+       "product": {
+        "name": "SSL Orchestrator",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "dd5b3905-6007-3d48-ab29-80531a796d1c",
+       "product": {
+        "name": "apm",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "e010e77a-f5f7-34f0-aec8-502e9957f48a",
+       "product": {
+        "name": "DDoS Hybrid Defender",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "eeda9745-f571-3d10-8dd9-907d3a7f9e11",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "fe92e8a2-c621-3380-b305-41ec1c1b5040",
+       "product": {
+        "name": "Next CNF",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-24464\nCVE-2026-28758\nCVE-2026-32643\nCVE-2026-32673\nCVE-2026-34176\nCVE-2026-35062\nCVE-2026-39455\nCVE-2026-39458\nCVE-2026-39459\nCVE-2026-40060\nCVE-2026-40061\nCVE-2026-40067\nCVE-2026-40423\nCVE-2026-40435\nCVE-2026-40462\nCVE-2026-40618\nCVE-2026-40629\nCVE-2026-40631\nCVE-2026-40698\nCVE-2026-40699\nCVE-2026-40703\nCVE-2026-41217\nCVE-2026-41218\nCVE-2026-41219\nCVE-2026-41225\nCVE-2026-41227\nCVE-2026-41953\nCVE-2026-41954\nCVE-2026-41956\nCVE-2026-41957\nCVE-2026-41959\nCVE-2026-42058\nCVE-2026-42063\nCVE-2026-42406\nCVE-2026-42408\nCVE-2026-42409\nCVE-2026-42780\nCVE-2026-42781\nCVE-2026-42919\nCVE-2026-42920\nCVE-2026-42924\nCVE-2026-42930\nCVE-2026-42937\n",
+     "baseScore": 0.0,
+     "datePublished": "May 14, 2026, 10:00:00 PM",
+     "dateUpdated": "May 14, 2026, 10:00:00 PM",
+     "description": "F5 BIG-IP Produkte: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-1532",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-1532.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1532\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in F5 BIG-IP ausnutzen, um beliebigen Programmcode auszuführen, erweiterte Berechtigungen zu erlangen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand zu verursachen."
+    },
+    "id": "7f99098b-27a0-3964-8285-0d575e60fc7c"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "3a10f1fb-5371-33a4-b82b-1efb56eab479",
+    "product": {
+     "name": "BIG-IP",
+     "vendor": {
+      "name": "F5"
+     }
+    },
+    "product_version": "17.1.0 <17.1.3.2"
+   },
+   {
+    "id": "834c9390-b305-3bdb-a885-54e3fbf55c30",
+    "product": {
+     "name": "BIG-IP",
+     "vendor": {
+      "name": "F5"
+     }
+    },
+    "product_version": "21.0.0 <21.0.0.2"
+   },
+   {
+    "id": "bf47e540-7af8-32fd-aeaf-ab839f7204ac",
+    "product": {
+     "name": "BIG-IP",
+     "vendor": {
+      "name": "F5"
+     }
+    },
+    "product_version": "16.1.0 <*"
+   },
+   {
+    "id": "e9a3150d-45d7-3372-a068-47bb8b8966bc",
+    "product": {
+     "name": "BIG-IP",
+     "vendor": {
+      "name": "F5"
+     }
+    },
+    "product_version": "17.5.0 <17.5.1.6"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "90464c38-efd2-3a5c-b943-7d2890c00800",
+    "vendor": {
+     "name": "F5"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "59cb720d-5a29-3af7-a2a4-d72732702ee0",
+    "vulnerability": {
+     "assigner": "f5",
+     "baseScore": 8.6,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 1, 2026, 5:30:02 PM",
+     "datePublished": "May 13, 2026, 2:12:37 PM",
+     "dateUpdated": "Nov 20, 2026, 7:33:31 PM",
+     "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "enisa_id": "EUVD-2026-29986\n",
+     "epss": 0.46,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2026-41225",
+     "references": "https://my.f5.com/manage/s/article/K000160916\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "4d46e6d1-a09e-3b4b-a175-10da9565a0cf",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       },
+       "product_version": "16.1.0 <*"
+      },
+      {
+       "id": "a843660d-1673-371b-9bcd-b739f0f19bb0",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       },
+       "product_version": "21.0.0 <21.0.0.2"
+      },
+      {
+       "id": "c3a9823a-9e02-3dd0-bca1-fbed4a1a91cd",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       },
+       "product_version": "17.1.0 <17.1.3.2"
+      },
+      {
+       "id": "cf476471-ed4b-3b3c-b328-44bb65512503",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       },
+       "product_version": "17.5.0 <17.5.1.6"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "4fe9f50a-a0b3-3ee9-9318-63258b0bcbb7",
+       "vendor": {
+        "name": "F5"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "f27c949e-ccad-3588-adfb-e19f9f9cd62a",
+    "vulnerability": {
+     "aliases": "GHSA-mpcv-vxv9-9h8x\nCVE-2026-41225\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:52:39 AM",
+     "datePublished": "May 13, 2026, 6:30:55 PM",
+     "dateUpdated": "May 13, 2026, 6:30:55 PM",
+     "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "enisa_id": "EUVD-2026-29986\n",
+     "epss": 0.0,
+     "id": "GHSA-mpcv-vxv9-9h8x",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225\nhttps://my.f5.com/manage/s/article/K000160916\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "f463f4bd-3310-3333-947e-367a00917f27",
+  "epss": 0.46,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-29986",
+  "references": "https://my.f5.com/manage/s/article/K000160916\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-29986",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unknown",
+      "modules": [
+       "All Modules"
+      ],
+      "product": "BIG-IP",
+      "vendor": "F5",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "unaffected",
+        "version": "21.1.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "21.0.0.2",
+        "status": "affected",
+        "version": "21.0.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "17.5.1.6",
+        "status": "affected",
+        "version": "17.5.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "17.1.3.2",
+        "status": "affected",
+        "version": "17.1.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "16.1.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "f5sirt@f5.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_access_policy_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "84ACD36F-E97D-4DDA-A8FD-D911095C1035",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_access_policy_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BD71EC53-8ABC-410F-B031-0B3288D2E8DF",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_advanced_firewall_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "1E446AEE-1CB7-411C-9549-0E12C2EBBF9C",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_advanced_firewall_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AFDDB2A2-3B00-4454-A5BA-F181972B8B70",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_advanced_web_application_firewall:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D186FF46-E0B0-4B54-9EA9-87AD379FA600",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_advanced_web_application_firewall:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4AFFB39F-3E07-4316-9DD6-C36407B09C20",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_analytics:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "06CB53ED-B0CF-45D0-BF6B-C07C2B5AD3DA",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_analytics:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A6E75F5E-8C80-4287-84BF-6676B1029AA6",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_acceleration_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2F330E98-E773-4D93-855D-1D82644B3F73",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_acceleration_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "26D5B297-AAD7-4DF5-9C24-E9550DF2793A",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_security_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "59042348-3748-48E0-B78B-D978C6B241B2",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_security_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5082DEBB-5C7F-41A2-B48F-0C72C3A6782B",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_visibility_and_reporting:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B010CF79-60CD-4B4C-BDCA-61FBD59397B9",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_visibility_and_reporting:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "39AA59D4-6DE8-4ABA-9EEB-840755CA76A2",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_automation_toolchain:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6C89D1A8-D453-4A12-97EA-6642F98FDA27",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_automation_toolchain:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "83FBED4E-1977-45EF-8D33-4A24D81BFE7C",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_carrier-grade_nat:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "54BB0364-2EFA-442B-9DB2-3A49677D965C",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_carrier-grade_nat:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F64237A9-9AF0-4D01-958F-753862C33ABF",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_container_ingress_services:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2727CEE5-75FD-4345-88C1-3ED60AAF7DE3",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_container_ingress_services:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "205B3D36-A3D8-4859-A3C4-2FA432B4A162",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_ddos_hybrid_defender:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EA180633-8625-4F8E-90E2-235BCD334256",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_ddos_hybrid_defender:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "66DDBE6D-423A-4F60-9D06-0E10CB93FB66",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_domain_name_system:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "35FF40AC-3A3E-4B4B-83F4-BB6048FEBB72",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_domain_name_system:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E0B21289-FB5C-47FA-B054-50341236260D",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_edge_gateway:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C83BE4EC-8775-4FF4-B362-9E6EBDD53A04",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_edge_gateway:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C7F7C488-8C01-4EE7-A244-259237F06668",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_fraud_protection_service:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "556AEFC8-8D4C-4E5A-9051-77424FAAC9D1",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_fraud_protection_service:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E649795C-1B70-411B-B744-E0728109474D",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_global_traffic_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "93597117-087D-4AAC-884F-8E1400D645FA",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_global_traffic_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "131D329E-0351-402B-BC67-698DC1C9A83E",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_link_controller:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2F95824A-E1F8-412E-B59D-8278AE3CB571",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_link_controller:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C8EF0B1D-AE26-4283-8D84-5CECB245652F",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_local_traffic_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4996DCE3-8F39-4917-96A0-2C44C900DEE0",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_local_traffic_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AA1487CA-A5F3-4689-9458-7309C2E17C9E",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_policy_enforcement_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "48DBF1EA-4DFD-402F-81BC-430B7D74C5FD",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_policy_enforcement_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7F234CDF-C413-4E70-9A97-6467ADB33EA9",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_ssl_orchestrator:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BA32DFFC-6412-4BA9-9382-5E307539AF4D",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_ssl_orchestrator:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BCBD1B79-3FC1-4288-BEF8-E5D60DA939A6",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_webaccelerator:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D25B01D7-F665-47EE-9185-40581A6C3DA0",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_webaccelerator:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "83AD64DE-7D0B-4380-89E0-A06817B21606",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_websafe:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4AE71FB5-6842-4822-9CA4-1427BC9187BF",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_websafe:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F1516CC2-94CA-4FB2-AC5A-6CFB0580980C",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_access_policy_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BD3A2286-B181-47DA-BCB3-A9D0E0B357AC",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_advanced_firewall_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "004CBB88-E617-4A0A-BE42-E1E6BB52D736",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_advanced_web_application_firewall:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "920FA89D-E154-4936-B88E-8B60D5B39B40",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_analytics:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "94ADD021-8229-4CDE-AE73-33FB1BD4A3C5",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_acceleration_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "216A1ED3-D0CD-4A08-B9E8-A5B54942E831",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_security_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CA7B9727-7694-4D1B-8B48-175196544050",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_visibility_and_reporting:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5481F477-166F-4321-80A0-539095C6B829",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_automation_toolchain:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5462B02C-4414-4B14-A671-D8993BD9511D",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_carrier-grade_nat:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4A6B33EA-BD41-45A1-801F-BF2439E4F501",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_container_ingress_services:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "972BEB00-AAC3-42F7-BB45-881E1A3D1131",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_ddos_hybrid_defender:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "226B7285-7977-4BBC-947E-E9541E1AAB89",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_domain_name_system:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8B49FF41-861D-488F-94DC-DAE222A9BE0D",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_edge_gateway:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4962EDD5-384F-4ABC-8696-8C4AACEE19BD",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_fraud_protection_service:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CE7A5976-AAA0-4FF1-ADAC-4547F24765FA",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_global_traffic_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5728B748-0795-4056-91E8-B3A0DB3A3081",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_link_controller:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C453B7CE-FBA6-46E7-975D-61D7A18773F9",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_local_traffic_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EC77DFC2-A3DC-46E6-9419-0ABA84CD275E",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_policy_enforcement_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "25701935-02F5-4BD8-95F0-6693C6606558",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_ssl_orchestrator:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AC71E265-C7B7-4A78-B73A-32B5FECE5D36",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_webaccelerator:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8B029869-31AB-4FE2-846E-FC6F7133ADF8",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_websafe:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2760AEE2-DCA4-4ED8-92DE-F409EED1A7D9",
+        "versionEndIncluding": "16.1.6",
+        "versionStartIncluding": "16.1.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_access_policy_manager:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F10F963B-348A-4819-9109-EF0F2304CCDB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_advanced_firewall_manager:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "003B47C5-A8E3-4ECD-B0E1-6FD3BCC6C00A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_advanced_web_application_firewall:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CCCB38CF-FCDA-4E62-8BEA-70DE61D617B4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_analytics:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B1489ACC-1DCF-4107-A7A5-12E675B522F3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_acceleration_manager:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B63EC396-5C6D-4F2B-AA4B-48C19A2DEF40",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_security_manager:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E8F401DC-AEE8-4DA1-8D54-51086557F0CC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_application_visibility_and_reporting:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EB3D5211-78EA-479C-A468-F3DD867DA377",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_automation_toolchain:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4BF32E2A-2837-4F02-98D4-EC8D4AD7629A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_carrier-grade_nat:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7918553F-3A00-4F1F-8007-40C440D30EDC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_container_ingress_services:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "63F0B2DD-6D9C-4A4E-AB9A-E417D0BA9725",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_ddos_hybrid_defender:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "961FD6A4-3969-4A7B-B154-71AB91102EDB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_domain_name_system:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "0EA3A0ED-753C-4909-8EDC-294AF6873791",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_edge_gateway:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B22E4040-EC36-44B7-AE6F-D8A5B982350F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_fraud_protection_service:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "90819202-D6CE-4742-957E-32653AD75AB2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_global_traffic_manager:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5E4DCF86-3120-4D11-8233-9E41BF6F1577",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_link_controller:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C3978168-BE6E-41DB-92A2-99843137BBFC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_local_traffic_manager:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2BBB888F-2AAF-4F90-82F7-12A79A5D9EC1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_policy_enforcement_manager:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EA18854A-929E-4D5E-B2EC-9AC31A5694C6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_ssl_orchestrator:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AB4EFA9A-FBB9-437C-9789-7C4EB489DD59",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_webaccelerator:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "900D8242-3139-443E-98A3-30A7D9A0CA42",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_websafe:21.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4DF82E2E-B438-4205-8A58-802A1F22EB3E",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+   },
+   {
+    "lang": "es",
+    "value": "Una vulnerabilidad existe en iControl REST donde un atacante autenticado y con altos privilegios, con al menos el rol de Manager, puede crear objetos de configuración que permiten ejecutar comandos arbitrarios.\n\nNota: Las versiones de software que han alcanzado el Fin de Soporte Técnico (EoTS) no son evaluadas."
+   }
+  ],
+  "id": "CVE-2026-41225",
+  "lastModified": "2026-10-26T17:10:03.270",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "HIGH",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.3,
+     "impactScore": 6.0,
+     "source": "f5sirt@f5.com",
+     "type": "Secondary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 8.6,
+      "baseSeverity": "HIGH",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "HIGH",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "f5sirt@f5.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-41225",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-05-13T00:00:00+00:00",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-05-13T16:16:44.777",
+  "references": [
+   {
+    "source": "f5sirt@f5.com",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://my.f5.com/manage/s/article/K000160916"
+   }
+  ],
+  "sourceIdentifier": "f5sirt@f5.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-648"
+     }
+    ],
+    "source": "f5sirt@f5.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

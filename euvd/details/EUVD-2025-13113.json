@@ -1,0 +1,376 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2025-46337\nGHSA-8x27-jwjr-8545\n",
+  "assigner": "GitHub_M",
+  "baseScore": 10.0,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+  "baseScoreVersion": "3.1",
+  "datePublished": "May 1, 2025, 5:20:10 PM",
+  "dateUpdated": "May 26, 2025, 6:03:45 PM",
+  "description": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "041db6a1-57cb-316f-925d-1e6bafd80d5a",
+       "product": {
+        "name": "5.0.1",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "32ba5dbe-2d09-3857-8529-87a7027d99de",
+       "product": {
+        "name": "4.1.19",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "4766a850-76d6-3279-b121-b3c1d425baf2",
+       "product": {
+        "name": "Moodle",
+        "vendor": {
+         "name": "Moodle"
+        }
+       }
+      },
+      {
+       "id": "535c8970-d6f8-3d9d-afb6-b25c88ae9e78",
+       "product": {
+        "name": "Ubuntu Linux",
+        "vendor": {
+         "name": "Canonical"
+        }
+       }
+      },
+      {
+       "id": "56213a6e-a354-3f12-bd05-72a3441e1d39",
+       "product": {
+        "name": "Open Source Moodle <4.5.5",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "5be2ced6-9719-3faf-ad4e-dd9e775233ed",
+       "product": {
+        "name": "Open Source Moodle 4.5.5",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "72887887-3fae-387d-be36-39b851071e40",
+       "product": {
+        "name": "Open Source Moodle 4.4.9",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "73e85010-dc04-3460-8e2a-081f8d87b065",
+       "product": {
+        "name": "Open Source Moodle <4.4.9",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "77b86787-c516-3abb-a1d2-f4e0ad128c3c",
+       "product": {
+        "name": "Open Source Moodle 4.1.19",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "93164ad0-473c-324a-a71c-805be7c72e9d",
+       "product": {
+        "name": "Fedora Linux",
+        "vendor": {
+         "name": "Fedora"
+        }
+       }
+      },
+      {
+       "id": "ab6e5f1c-153d-3334-beb6-f1397d3a3d9b",
+       "product": {
+        "name": "Open Source Moodle <4.1.19",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "b0df926b-7664-3acd-b2c3-328c88414533",
+       "product": {
+        "name": "Open Source Moodle 5.0.1",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "be2bb3cd-7018-3ed7-90cc-10a989177033",
+       "product": {
+        "name": "4.4.9",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "c4374839-4a91-3bb2-96f0-d0d987cfd3b8",
+       "product": {
+        "name": "Open Source Moodle <5.0.1",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "e2b1be65-d122-3aec-ac55-7ab2069b3f7b",
+       "product": {
+        "name": "4.5.5",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-46337\nCVE-2025-49512\nCVE-2025-49513\nCVE-2025-49514\nCVE-2025-49515\nCVE-2025-49516\nCVE-2025-49517\nCVE-2025-49518\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 17, 2025, 10:00:00 PM",
+     "dateUpdated": "Nov 4, 2026, 11:00:00 PM",
+     "description": "Moodle: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2025-1353",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2025/wid-sec-w-2025-1353.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1353\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Moodle ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen, Informationen offenzulegen, Sicherheitsmechanismen zu umgehen und um nicht näher spezifizierte Auswirkungen zu erzielen"
+    },
+    "id": "145e10df-7077-3cd1-a41e-ebe0f5a55b64"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "5bcefcf7-215c-3443-b3a0-c2965b5c18a0",
+    "product": {
+     "name": "ADOdb",
+     "vendor": {
+      "name": "ADOdb"
+     }
+    },
+    "product_version": "< 5.22.9"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "3b5121b4-c9e1-39ea-a81f-24ff67d0fd98",
+    "vendor": {
+     "name": "ADOdb"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "157f5ffd-f920-3295-836a-d13f2c40f0be",
+    "vulnerability": {
+     "aliases": "CVE-2025-46337\nGHSA-8x27-jwjr-8545\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:45:02 AM",
+     "datePublished": "May 1, 2025, 1:59:51 PM",
+     "dateUpdated": "May 26, 2025, 6:30:24 PM",
+     "description": "SQL injection in ADOdb PostgreSQL driver pg_insert_id() method",
+     "enisa_id": "EUVD-2025-13113\n",
+     "epss": 0.0,
+     "id": "GHSA-8x27-jwjr-8545",
+     "references": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545\nhttps://nvd.nist.gov/vuln/detail/CVE-2025-46337\nhttps://github.com/ADOdb/ADOdb/issues/1070\nhttps://github.com/ADOdb/ADOdb/commit/11107d6d6e5160b62e05dff8a3a2678cf0e3a426\nhttps://github.com/ADOdb/ADOdb\nhttps://lists.debian.org/debian-lts-announce/2025/05/msg00029.html\nhttps://xaliom.blogspot.com/2025/05/from-sast-to-cve-2025-46337.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "eb81d098-d73c-3b67-97a3-c0510e87ed73",
+    "vulnerability": {
+     "assigner": "GitHub_M",
+     "baseScore": 10.0,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 1, 2026, 5:30:02 PM",
+     "datePublished": "May 1, 2025, 5:20:10 PM",
+     "dateUpdated": "May 26, 2025, 6:03:45 PM",
+     "description": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.",
+     "enisa_id": "EUVD-2025-13113\n",
+     "epss": 0.99,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2025-46337",
+     "references": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545\nhttps://github.com/ADOdb/ADOdb/issues/1070\nhttps://github.com/ADOdb/ADOdb/commit/11107d6d6e5160b62e05dff8a3a2678cf0e3a426\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "b74a1656-fa81-3408-ac48-7c41afe48342",
+       "product": {
+        "name": "ADOdb",
+        "vendor": {
+         "name": "ADOdb"
+        }
+       },
+       "product_version": "< 5.22.9"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "91c2ba8e-d264-31b7-91bf-66ab03da4a7c",
+       "vendor": {
+        "name": "ADOdb"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "7eeccb96-3c67-3a89-a259-8bf48fb0a716",
+  "epss": 0.99,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2025-13113",
+  "references": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545\nhttps://github.com/ADOdb/ADOdb/issues/1070\nhttps://github.com/ADOdb/ADOdb/commit/11107d6d6e5160b62e05dff8a3a2678cf0e3a426\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2025-13113",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "ADOdb",
+      "vendor": "ADOdb",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "< 5.22.9"
+       }
+      ]
+     }
+    ],
+    "source": "security-advisories@github.com"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9."
+   },
+   {
+    "lang": "es",
+    "value": "ADOdb es una librería de clases de bases de datos PHP que proporciona abstracciones para realizar consultas y administrar bases de datos. Antes de la versión 5.22.9, el escape incorrecto de un parámetro de consulta podía permitir que un atacante ejecutara sentencias SQL arbitrarias cuando el código que usa ADOdb se conecta a una base de datos PostgreSQL e invoca pg_insert_id() con datos proporcionados por el usuario. Este problema se ha corregido en la versión 5.22.9."
+   }
+  ],
+  "id": "CVE-2025-46337",
+  "lastModified": "2026-06-17T09:26:15.620",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "LOW",
+      "baseScore": 10.0,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 6.0,
+     "source": "security-advisories@github.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2025-46337",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-05-02T17:57:27.460605Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2025-05-01T18:15:57.510",
+  "references": [
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/ADOdb/ADOdb/commit/11107d6d6e5160b62e05dff8a3a2678cf0e3a426"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/ADOdb/ADOdb/issues/1070"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://lists.debian.org/debian-lts-announce/2025/05/msg00029.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://xaliom.blogspot.com/2025/05/from-sast-to-cve-2025-46337.html"
+   }
+  ],
+  "sourceIdentifier": "security-advisories@github.com",
+  "vulnStatus": "Deferred",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-89"
+     }
+    ],
+    "source": "security-advisories@github.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

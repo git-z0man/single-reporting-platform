@@ -28,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Jul 13, 2026, 5:21:55 PM",
-  "dateUpdated": "Nov 30, 2026, 8:58:23 PM",
+  "dateUpdated": "Dec 1, 2026, 7:38:34 PM",
   "description": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
@@ -57,7 +57,7 @@
     "vulnerability": {
      "aliases": "GHSA-xxrm-3f86-v97j\nCVE-2026-61500\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 1, 2026, 6:01:08 AM",
+     "dataProcessed": "Dec 2, 2026, 6:01:25 AM",
      "datePublished": "Jul 13, 2026, 6:30:54 PM",
      "dateUpdated": "Nov 30, 2026, 9:31:41 PM",
      "description": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
@@ -76,9 +76,9 @@
      "baseScore": 9.3,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 1, 2026, 6:00:22 AM",
+     "dataProcessed": "Dec 2, 2026, 6:00:52 AM",
      "datePublished": "Jul 13, 2026, 5:21:55 PM",
-     "dateUpdated": "Nov 30, 2026, 8:58:23 PM",
+     "dateUpdated": "Dec 1, 2026, 7:38:34 PM",
      "description": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
      "enisa_id": "EUVD-2026-43505\n",
      "epss": 2.27,
@@ -150,6 +150,25 @@
   "cisaExploitAdd": "2026-11-30",
   "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
   "cisaVulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:rejetto:http_file_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "0614AD61-1B12-4040-8DDB-CBE63F927126",
+        "versionEndExcluding": "3.2.1",
+        "versionStartIncluding": "3.0.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
@@ -162,7 +181,7 @@
    }
   ],
   "id": "CVE-2026-61500",
-  "lastModified": "2026-11-30T21:17:31.697",
+  "lastModified": "2026-12-01T20:19:12.590",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -257,23 +276,36 @@
   "references": [
    {
     "source": "disclosure@vulncheck.com",
+    "tags": [
+     "Release Notes"
+    ],
     "url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
    },
    {
     "source": "disclosure@vulncheck.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
     "url": "https://www.vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-key"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory"
+    ],
     "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
    }
   ],
   "sourceIdentifier": "disclosure@vulncheck.com",
-  "vulnStatus": "Undergoing Analysis",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
