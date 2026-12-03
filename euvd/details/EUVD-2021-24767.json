@@ -1,0 +1,296 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2021-38314\nGHSA-h223-3fmj-vhg5\n",
+  "assigner": "Wordfence",
+  "baseScore": 5.3,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Sep 2, 2021, 4:53:54 PM",
+  "dateUpdated": "May 5, 2025, 2:49:49 PM",
+  "description": "The Gutenberg Template Library & Redux Framework plugin <= 4.2.11 for WordPress registered several AJAX actions available to unauthenticated users in the `includes` function in `redux-core/class-redux-core.php` that were unique to a given site but deterministic and predictable given that they were based on an md5 hash of the site URL with a known salt value of '-redux' and an md5 hash of the previous hash with a known salt value of '-support'. These AJAX actions could be used to retrieve a list of active plugins and their versions, the site's PHP version, and an unsalted md5 hash of site’s `AUTH_KEY` concatenated with the `SECURE_AUTH_KEY`.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "e1cfdf61-33a4-3106-bf7a-2f9ea5b19ca7",
+    "product": {
+     "name": "Gutenberg Template Library & Redux Framework",
+     "vendor": {
+      "name": "Redux.io"
+     }
+    },
+    "product_version": "4.2.11 ≤4.2.11"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "1eddbe07-0bfb-3498-a9f8-6996b363bdab",
+    "vendor": {
+     "name": "Redux.io"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "d237520b-0f3b-3ec0-80b9-1d5d3771f312",
+    "vulnerability": {
+     "aliases": "CVE-2021-38314\nGHSA-h223-3fmj-vhg5\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:31:22 AM",
+     "datePublished": "May 24, 2022, 10:28:40 PM",
+     "dateUpdated": "Jul 10, 2023, 9:30:52 PM",
+     "description": "The Gutenberg Template Library & Redux Framework plugin <= 4.2.11 for WordPress registered several AJAX actions available to unauthenticated users in the `includes` function in `redux-core/class-redux-core.php` that were unique to a given site but deterministic and predictable given that they were based on an md5 hash of the site URL with a known salt value of '-redux' and an md5 hash of the previous hash with a known salt value of '-support'. These AJAX actions could be used to retrieve a list of active plugins and their versions, the site's PHP version, and an unsalted md5 hash of site’s `AUTH_KEY` concatenated with the `SECURE_AUTH_KEY`.",
+     "enisa_id": "EUVD-2021-24767\n",
+     "epss": 0.0,
+     "id": "GHSA-h223-3fmj-vhg5",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2021-38314\nhttps://www.wordfence.com/blog/2021/09/over-1-million-sites-affected-by-redux-framework-vulnerabilities\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "f6deccf4-8cf2-359f-a91b-86f90b0e66d8",
+    "vulnerability": {
+     "assigner": "Wordfence",
+     "baseScore": 5.3,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 2, 2026, 3:30:02 PM",
+     "datePublished": "Sep 2, 2021, 4:53:54 PM",
+     "dateUpdated": "May 5, 2025, 2:49:49 PM",
+     "description": "The Gutenberg Template Library & Redux Framework plugin <= 4.2.11 for WordPress registered several AJAX actions available to unauthenticated users in the `includes` function in `redux-core/class-redux-core.php` that were unique to a given site but deterministic and predictable given that they were based on an md5 hash of the site URL with a known salt value of '-redux' and an md5 hash of the previous hash with a known salt value of '-support'. These AJAX actions could be used to retrieve a list of active plugins and their versions, the site's PHP version, and an unsalted md5 hash of site’s `AUTH_KEY` concatenated with the `SECURE_AUTH_KEY`.",
+     "enisa_id": "EUVD-2021-24767\n",
+     "epss": 28.27,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2021-38314",
+     "references": "https://www.wordfence.com/blog/2021/09/over-1-million-sites-affected-by-redux-framework-vulnerabilities/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "c3891b16-246a-35e9-815a-25c7503b0a3f",
+       "product": {
+        "name": "Gutenberg Template Library & Redux Framework",
+        "vendor": {
+         "name": "Redux.io"
+        }
+       },
+       "product_version": "4.2.11 ≤4.2.11"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "7bb08edb-083b-3e9a-9145-36bfa987653a",
+       "vendor": {
+        "name": "Redux.io"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "71992c4e-9439-3686-92d7-b211820c2ce8",
+  "epss": 28.27,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2021-24767",
+  "references": "https://www.wordfence.com/blog/2021/09/over-1-million-sites-affected-by-redux-framework-vulnerabilities/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2021-24767",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "Gutenberg Template Library & Redux Framework",
+      "vendor": "Redux.io",
+      "versions": [
+       {
+        "lessThanOrEqual": "4.2.11",
+        "status": "affected",
+        "version": "4.2.11",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "security@wordfence.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:redux:gutenberg_template_library_\\&_redux_framework:*:*:*:*:*:wordpress:*:*",
+        "matchCriteriaId": "8A4CBC31-7B53-462B-B51E-385476AF1E0E",
+        "versionEndIncluding": "4.2.11",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The Gutenberg Template Library & Redux Framework plugin <= 4.2.11 for WordPress registered several AJAX actions available to unauthenticated users in the `includes` function in `redux-core/class-redux-core.php` that were unique to a given site but deterministic and predictable given that they were based on an md5 hash of the site URL with a known salt value of '-redux' and an md5 hash of the previous hash with a known salt value of '-support'. These AJAX actions could be used to retrieve a list of active plugins and their versions, the site's PHP version, and an unsalted md5 hash of site’s `AUTH_KEY` concatenated with the `SECURE_AUTH_KEY`."
+   },
+   {
+    "lang": "es",
+    "value": "El plugin Gutenberg Template Library &amp; Redux Framework versiones anteriores a 4.2.11 incluyéndola para WordPress, registraba varias acciones AJAX disponibles para usuarios no autenticados en la función \"includes\" en el archivo \"redux-core/class-redux-core.php\" que eran únicas para un sitio determinado pero deterministas y predecibles dado que se basaban en un hash md5 de la URL del sitio con un valor de salt conocido de \"-redux\" y un hash md5 del hash anterior con un valor de salt conocido de \"-support\". Estas acciones AJAX podrían ser usadas para recuperar una lista de plugins activos y sus versiones, la versión PHP del sitio, y un hash md5 sin salt de la \"AUTH_KEY\" del sitio concatenada con la \"SECURE_AUTH_KEY\""
+   }
+  ],
+  "id": "CVE-2021-38314",
+  "lastModified": "2026-06-17T04:01:50.840",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "MEDIUM",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "NONE",
+      "baseScore": 5.0,
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "NONE",
+      "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 2.9,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 5.3,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 1.4,
+     "source": "security@wordfence.com",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 5.3,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 1.4,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2021-38314",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-05-05T14:49:45.607205Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2021-09-02T17:15:09.777",
+  "references": [
+   {
+    "source": "security@wordfence.com",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://www.wordfence.com/blog/2021/09/over-1-million-sites-affected-by-redux-framework-vulnerabilities/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://www.wordfence.com/blog/2021/09/over-1-million-sites-affected-by-redux-framework-vulnerabilities/"
+   }
+  ],
+  "sourceIdentifier": "security@wordfence.com",
+  "vulnStatus": "Modified",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-200"
+     },
+     {
+      "lang": "en",
+      "value": "CWE-760"
+     }
+    ],
+    "source": "security@wordfence.com",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-916"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

@@ -1,0 +1,703 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2024-25608\nGHSA-548x-j6x6-hcv4\n",
+  "assigner": "Liferay",
+  "baseScore": 6.1,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Feb 20, 2024, 9:26:10 AM",
+  "dateUpdated": "Aug 1, 2024, 11:44:09 PM",
+  "description": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "223eebf8-763c-3d27-b61d-18568359b3e9",
+       "product": {
+        "name": "Liferay DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "354cb33a-c084-3a6e-9d15-931b47cc99f3",
+       "product": {
+        "name": "Liferay Liferay Portal < 7.4.3.14",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "39c44dca-116e-38b5-b515-ea88394747f5",
+       "product": {
+        "name": "Liferay Liferay Portal < 7.4.3.102",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "53012357-3885-31f5-8aab-e6ab6b7a7d9b",
+       "product": {
+        "name": "Liferay Liferay Portal < 7.4.3.19",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "88b45abb-f1dc-3ecf-8da2-36fecf914fcc",
+       "product": {
+        "name": "Liferay Portal",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "9baccb97-aa05-3601-87e5-edd8b1abff1e",
+       "product": {
+        "name": "Liferay Liferay Portal < 7.4.3.8",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "ae50d77a-7eb0-3abd-9691-35d3d1c735ea",
+       "product": {
+        "name": "Liferay Liferay Portal < 7.4.2",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "d6f1387e-07d6-31b4-90d9-47c06bb9516d",
+       "product": {
+        "name": "Liferay Liferay Portal < 7.4.3.4",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "f9b0ba3a-35a3-3529-895c-0cbb969c17ef",
+       "product": {
+        "name": "Liferay Liferay Portal < 7.4.3.5",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-25608\nCVE-2023-5190\nCVE-2023-44308\nCVE-2024-25149\nCVE-2024-25150\nCVE-2024-25604\nCVE-2024-25605\nCVE-2024-25606\nCVE-2024-25607\n",
+     "baseScore": 0.0,
+     "datePublished": "Feb 19, 2024, 11:00:00 PM",
+     "dateUpdated": "Mar 18, 2024, 11:00:00 PM",
+     "description": "Liferay Portal und DXP: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2024-0428",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-0428.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0428\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter Angreifer kann mehrere Schwachstellen in Liferay Liferay DXP und Liferay Liferay Portal ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Dateien zu manipulieren, vertrauliche Informationen offenzulegen oder seine Privilegien zu erweitern."
+    },
+    "id": "f05efd56-fa72-3099-8e45-0a0f28f12355"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "00abcc20-0f42-3a7c-9e24-4dde375859af",
+    "product": {
+     "name": "Portal",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "7.2.0 ≤7.4.3.18"
+   },
+   {
+    "id": "2086a866-69ea-3857-8e72-81463ac0bb2d",
+    "product": {
+     "name": "DXP",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "7.4.13 ≤7.4.13.u18"
+   },
+   {
+    "id": "4844a081-1d92-3916-b1f3-337d303139b8",
+    "product": {
+     "name": "DXP",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "7.3.10 ≤7.3.10-dxp-3"
+   },
+   {
+    "id": "b915da1a-45d1-3acc-9ed9-172c8de07bb8",
+    "product": {
+     "name": "DXP",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "7.2.10 ≤7.2.10-dxp-18"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "21cbac23-119c-32d8-bf5d-9a1d60fcdebd",
+    "vendor": {
+     "name": "Liferay"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "8116e8c4-df97-3391-9862-68b825d634a4",
+    "vulnerability": {
+     "aliases": "GHSA-548x-j6x6-hcv4\nCVE-2024-25608\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:37:31 AM",
+     "datePublished": "Feb 20, 2024, 12:31:00 PM",
+     "dateUpdated": "Jul 29, 2025, 12:41:23 PM",
+     "description": "Liferay Portal and Liferay DXP's HtmlUtil.escapeRedirect Can Be Circumvented via Replacement Character",
+     "enisa_id": "EUVD-2024-22931\n",
+     "epss": 0.0,
+     "id": "GHSA-548x-j6x6-hcv4",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608\nhttps://github.com/liferay/liferay-portal/commit/36adf82ef7a09c7035d4f19a1982dcde1ae3f6ae\nhttps://github.com/liferay/liferay-portal/commit/aea651fa5110934b6a00d93391fac87985e27786\nhttps://github.com/liferay/liferay-portal\nhttps://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "ab54cdf8-9e56-340a-8ae9-3a2eac948232",
+    "vulnerability": {
+     "assigner": "Liferay",
+     "baseScore": 6.1,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "datePublished": "Feb 20, 2024, 9:26:10 AM",
+     "dateUpdated": "Aug 1, 2024, 11:44:09 PM",
+     "description": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect.",
+     "enisa_id": "EUVD-2024-22931\n",
+     "epss": 0.97,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2024-25608",
+     "references": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "2a93e709-bf1c-3905-96b1-1cfc8a820676",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "7.2.10 ≤7.2.10-dxp-18"
+      },
+      {
+       "id": "cfdf2032-bef1-3a63-bd05-19c80fb37887",
+       "product": {
+        "name": "Portal",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "7.2.0 ≤7.4.3.18"
+      },
+      {
+       "id": "d187fb70-d4aa-370c-9df0-1fee1a1cbf4b",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "7.3.10 ≤7.3.10-dxp-3"
+      },
+      {
+       "id": "f76c8331-64a1-35b9-8f98-4a6ed2ef5e4b",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "7.4.13 ≤7.4.13.u18"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "7b5f16e1-1299-3446-a047-a3c6f21e10a7",
+       "vendor": {
+        "name": "Liferay"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "13dd7f13-eb14-3380-82f3-869bfe90f195",
+  "epss": 0.97,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2024-22931",
+  "references": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2024-22931",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unknown",
+      "product": "Portal",
+      "vendor": "Liferay",
+      "versions": [
+       {
+        "lessThanOrEqual": "7.4.3.18",
+        "status": "affected",
+        "version": "7.2.0",
+        "versionType": "maven"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "DXP",
+      "vendor": "Liferay",
+      "versions": [
+       {
+        "lessThanOrEqual": "7.4.13.u18",
+        "status": "affected",
+        "version": "7.4.13",
+        "versionType": "maven"
+       },
+       {
+        "lessThanOrEqual": "7.3.10-dxp-3",
+        "status": "affected",
+        "version": "7.3.10",
+        "versionType": "maven"
+       },
+       {
+        "lessThanOrEqual": "7.2.10-dxp-18",
+        "status": "affected",
+        "version": "7.2.10",
+        "versionType": "maven"
+       }
+      ]
+     }
+    ],
+    "source": "security@liferay.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AF8EBC77-BA94-4AA8-BAF0-D1E3C9146459",
+        "versionEndExcluding": "7.2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:-:*:*:*:*:*:*",
+        "matchCriteriaId": "0DCF7F39-A198-4F7E-84B7-90C88C1BAA96",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_1:*:*:*:*:*:*",
+        "matchCriteriaId": "E7E68DF8-749B-4284-A7C9-929701A86B36",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_10:*:*:*:*:*:*",
+        "matchCriteriaId": "340DF1FE-5720-4516-BA51-F2197A654409",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_11:*:*:*:*:*:*",
+        "matchCriteriaId": "97E155DE-05C6-4559-94A8-0EFEB958D0C9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_12:*:*:*:*:*:*",
+        "matchCriteriaId": "0635FB5F-9C90-49C7-A9EF-00C0396FCCAE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_13:*:*:*:*:*:*",
+        "matchCriteriaId": "77523B76-FC26-41B1-A804-7372E13F4FB2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_14:*:*:*:*:*:*",
+        "matchCriteriaId": "B15397B8-5087-4239-AE78-D3C37D59DE83",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_15:*:*:*:*:*:*",
+        "matchCriteriaId": "311EE92A-0EEF-4556-A52F-E6C9522FA2DD",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_16:*:*:*:*:*:*",
+        "matchCriteriaId": "49501C9E-D12A-45E0-92F3-8FD5FDC6D3CF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_17:*:*:*:*:*:*",
+        "matchCriteriaId": "F2B55C77-9FAA-4E14-8CEF-9C4CAC804007",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_18:*:*:*:*:*:*",
+        "matchCriteriaId": "54E499E6-C747-476B-BFE2-C04D9F8744F3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_2:*:*:*:*:*:*",
+        "matchCriteriaId": "7CECAA19-8B7F-44C8-8059-6D4F2105E196",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_3:*:*:*:*:*:*",
+        "matchCriteriaId": "68CBCEEB-7C28-4769-813F-3F01E33D2E08",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_4:*:*:*:*:*:*",
+        "matchCriteriaId": "C0CB4927-A361-4DFA-BDB8-A454EA2894AB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_5:*:*:*:*:*:*",
+        "matchCriteriaId": "B2B771B7-D5CB-4778-A3A8-1005E4EE134C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_6:*:*:*:*:*:*",
+        "matchCriteriaId": "3B9DB383-3791-4A43-BA4D-7695B203E736",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_7:*:*:*:*:*:*",
+        "matchCriteriaId": "13F02D77-20E9-4F32-9752-511EB71E6704",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_8:*:*:*:*:*:*",
+        "matchCriteriaId": "6353CC8F-A6D4-4A0C-8D68-290CD8DEB4F8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_9:*:*:*:*:*:*",
+        "matchCriteriaId": "759DDB90-6A89-4E4F-BD04-F70EFA5343B0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_1:*:*:*:*:*:*",
+        "matchCriteriaId": "43F61E2F-4643-4D5D-84DB-7B7B6E93C67B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_2:*:*:*:*:*:*",
+        "matchCriteriaId": "8B057D81-7589-4007-9A0D-2D302B82F9CF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_3:*:*:*:*:*:*",
+        "matchCriteriaId": "6F0F2558-6990-43D7-9FE2-8E99D81B8269",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_4:*:*:*:*:*:*",
+        "matchCriteriaId": "11072673-C3AB-42EA-A26F-890DEE903D42",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_5:*:*:*:*:*:*",
+        "matchCriteriaId": "134560B0-9746-4EC3-8DE3-26E53E2CAC6D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_6:*:*:*:*:*:*",
+        "matchCriteriaId": "71E41E59-D71F-48F0-812B-39D59F81997B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.3:-:*:*:*:*:*:*",
+        "matchCriteriaId": "6F6A98ED-E694-4F39-95D0-C152BD1EC115",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.3:fix_pack_1:*:*:*:*:*:*",
+        "matchCriteriaId": "2CD6861A-D546-462F-8B22-FA76A4AF8A9C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.3:fix_pack_2:*:*:*:*:*:*",
+        "matchCriteriaId": "324BB977-5AAC-4367-98FC-605FF4997B3F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.3:service_pack_1:*:*:*:*:*:*",
+        "matchCriteriaId": "2BBA40AC-4619-434B-90CF-4D29A1CA6D86",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.3:service_pack_3:*:*:*:*:*:*",
+        "matchCriteriaId": "728DF154-F19F-454C-87CA-1E755107F2A6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:-:*:*:*:*:*:*",
+        "matchCriteriaId": "96E84DBC-C740-4E23-8D1D-83C8AE49813E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update1:*:*:*:*:*:*",
+        "matchCriteriaId": "8B1B2384-764F-43CC-8206-36DCBE9DDCBF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update10:*:*:*:*:*:*",
+        "matchCriteriaId": "C7B02106-D5EA-4A59-A959-CCE2AC8F55BC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update11:*:*:*:*:*:*",
+        "matchCriteriaId": "80204464-5DC5-4A52-B844-C833A96E6BD4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update12:*:*:*:*:*:*",
+        "matchCriteriaId": "6F8A5D02-0B45-4DA9-ACD8-42C1BFF62827",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update13:*:*:*:*:*:*",
+        "matchCriteriaId": "38DA7C99-AC2C-4B9A-B611-4697159E1D79",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update14:*:*:*:*:*:*",
+        "matchCriteriaId": "F264AD07-D105-4F00-8920-6D8146E4FA63",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update15:*:*:*:*:*:*",
+        "matchCriteriaId": "C929CF16-4725-492A-872B-0928FE388FC9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update16:*:*:*:*:*:*",
+        "matchCriteriaId": "1B8750A1-E481-48D4-84F4-97D1ABE15B46",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update17:*:*:*:*:*:*",
+        "matchCriteriaId": "454F8410-D9AC-481E-841C-60F0DF2CC25E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update18:*:*:*:*:*:*",
+        "matchCriteriaId": "D1A442EE-460F-4823-B9EF-4421050F0847",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update2:*:*:*:*:*:*",
+        "matchCriteriaId": "10B863B8-201D-494C-8175-168820996174",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update3:*:*:*:*:*:*",
+        "matchCriteriaId": "CBF766CE-CBB8-472A-BAF0-BD39A7BCB4DE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update4:*:*:*:*:*:*",
+        "matchCriteriaId": "182FAA46-D9FB-4170-B305-BAD0DF6E5DE9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update5:*:*:*:*:*:*",
+        "matchCriteriaId": "DF1BB9E6-D690-4C12-AEF0-4BD712869CBA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update6:*:*:*:*:*:*",
+        "matchCriteriaId": "653A0452-070F-4312-B94A-F5BCB01B9BDC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update7:*:*:*:*:*:*",
+        "matchCriteriaId": "15B67345-D0AF-4BFD-A62D-870F75306A4F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update8:*:*:*:*:*:*",
+        "matchCriteriaId": "DE1F4262-A054-48CC-BF1D-AA77A94FFFE4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:update9:*:*:*:*:*:*",
+        "matchCriteriaId": "D176CECA-2821-49EA-86EC-1184C133C0A3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:liferay_portal:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EA3FDC34-0257-4B20-85E8-2195965EDD8E",
+        "versionEndExcluding": "7.4.3.19",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect."
+   },
+   {
+    "lang": "es",
+    "value": "HtmlUtil.escapeRedirect en Liferay Portal 7.2.0 a 7.4.3.18 y versiones anteriores no compatibles, y Liferay DXP 7.4 antes de la actualización 19, 7.3 antes de la actualización 4, 7.2 antes del fixpack 19 y versiones anteriores no compatibles se pueden eludir utilizando el 'REPLACEMENT CHARACTER' (U+FFFD), que permite a atacantes remotos redirigir a los usuarios a URL externas arbitrarias a través del (1) parámetro 'redirect` (2) parámetro `FORWARD_URL`, (3) parámetro `noSuchEntryRedirect` y (4) otros parámetros que dependen de HtmlUtil.escapeRedirect."
+   }
+  ],
+  "id": "CVE-2024-25608",
+  "lastModified": "2026-06-17T07:16:15.677",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.1,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 2.7,
+     "source": "security@liferay.com",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.1,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 2.7,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2024-25608",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2024-02-20T17:50:15.005965Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2024-02-20T10:15:08.530",
+  "references": [
+   {
+    "source": "security@liferay.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608"
+   }
+  ],
+  "sourceIdentifier": "security@liferay.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-601"
+     }
+    ],
+    "source": "security@liferay.com",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-601"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

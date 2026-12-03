@@ -1,0 +1,558 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2025-4388\nGHSA-p2f8-vq4r-gqg3\n",
+  "assigner": "Liferay",
+  "baseScore": 6.9,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "May 6, 2025, 6:01:18 PM",
+  "dateUpdated": "May 6, 2025, 7:38:35 PM",
+  "description": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "3022c1cb-fb4b-3c43-8860-a58d291ce823",
+       "product": {
+        "name": "Liferay Liferay Portal 5.0.50",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "4fd025df-4109-3656-9527-0d8c134eed55",
+       "product": {
+        "name": "7.4.3.132",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "7aa87436-22d0-3772-8bcd-c62909f42c5a",
+       "product": {
+        "name": "2024.Q1.13",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "7e089433-c236-3de1-9bd9-e3bedecfaac7",
+       "product": {
+        "name": "Liferay Liferay Portal <5.0.50",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "9b405c43-9b4a-3c4f-af1c-aa1696fb1d4f",
+       "product": {
+        "name": "Liferay Liferay Portal 7.4.3.132",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "a26ad946-53f9-380c-8f5f-0950460b3783",
+       "product": {
+        "name": "Liferay DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "d6791b14-4f73-3953-b803-278559e89ded",
+       "product": {
+        "name": "2024.Q4.6",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "d6adc9de-fbbe-30d6-83a5-1a4d36e17c4f",
+       "product": {
+        "name": "Liferay Liferay Portal <7.4.3.132",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "e4e9d9fd-a60f-3a90-a13e-8f90ede61179",
+       "product": {
+        "name": "5.0.50",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "ea43645d-384a-3feb-956b-72328dfd879d",
+       "product": {
+        "name": "Portal",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "f42f918a-86a4-3d6c-94ba-16cc4552cf64",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "fa71c7b0-c853-3dc1-87ea-fcc6265f3351",
+       "product": {
+        "name": "Liferay Portal",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4388\n",
+     "baseScore": 0.0,
+     "datePublished": "May 6, 2025, 10:00:00 PM",
+     "dateUpdated": "May 6, 2025, 10:00:00 PM",
+     "description": "Liferay Liferay DXP: Schwachstelle ermöglicht Cross-Site Scripting",
+     "id": "WID-SEC-W-2025-0950",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2025/wid-sec-w-2025-0950.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0950\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Liferay Liferay DXP und Liferay Liferay Portal ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen."
+    },
+    "id": "620d84d9-a333-3543-89a2-ce9d259ffa9f"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "5af4f34f-f150-36fd-b6e9-a84f214837ad",
+    "product": {
+     "name": "DXP",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "2024.Q1.1 ≤2024.Q1.12"
+   },
+   {
+    "id": "a2018fa9-e59f-3633-a282-9b9ff148f9f3",
+    "product": {
+     "name": "DXP",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "2024.Q3.1 ≤2024.Q3.13"
+   },
+   {
+    "id": "b04cd8e7-8b41-3fe6-b762-ba9603ccda4c",
+    "product": {
+     "name": "DXP",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "2024.Q2.0 ≤2024.Q2.13"
+   },
+   {
+    "id": "b1513f86-209a-32c5-b1d0-9246abbcd8f7",
+    "product": {
+     "name": "Portal",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "7.4.0 ≤7.4.3.131"
+   },
+   {
+    "id": "e01c9a00-6e14-3c42-a1f3-1e190a60d30e",
+    "product": {
+     "name": "DXP",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "2024.Q4.0 ≤2024.Q4.5"
+   },
+   {
+    "id": "fea4a810-c5e3-380c-8b4e-acd928ba2290",
+    "product": {
+     "name": "DXP",
+     "vendor": {
+      "name": "Liferay"
+     }
+    },
+    "product_version": "7.4.13 ≤7.4.13-u92"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "16637f2d-a483-3d85-adc4-9ab00aaacc75",
+    "vendor": {
+     "name": "Liferay"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "06d4f005-0f59-378b-bffb-f585e1a0e16a",
+    "vulnerability": {
+     "assigner": "Liferay",
+     "baseScore": 6.9,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "datePublished": "May 6, 2025, 6:01:18 PM",
+     "dateUpdated": "May 6, 2025, 7:38:35 PM",
+     "description": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web.",
+     "enisa_id": "EUVD-2025-13628\n",
+     "epss": 3.9,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2025-4388",
+     "references": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "20df367d-185f-3ca2-a1f7-081381b2028b",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "7.4.13 ≤7.4.13-u92"
+      },
+      {
+       "id": "529a2fdd-cfe3-3198-9ad7-eff8aacb90ea",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "2024.Q2.0 ≤2024.Q2.13"
+      },
+      {
+       "id": "6a8c3a9e-6679-36e6-87e6-2988054f864d",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "2024.Q1.1 ≤2024.Q1.12"
+      },
+      {
+       "id": "9408c8e6-b640-3333-82ac-480f45a3aadf",
+       "product": {
+        "name": "Portal",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "7.4.0 ≤7.4.3.131"
+      },
+      {
+       "id": "9b5f8df6-6269-395b-b681-1102c296bab5",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "2024.Q3.1 ≤2024.Q3.13"
+      },
+      {
+       "id": "dc7f1a1b-d465-33e6-996f-d51309b714da",
+       "product": {
+        "name": "DXP",
+        "vendor": {
+         "name": "Liferay"
+        }
+       },
+       "product_version": "2024.Q4.0 ≤2024.Q4.5"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "a5632920-82b5-3592-85ac-dcc865db311c",
+       "vendor": {
+        "name": "Liferay"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "4258f182-7a96-3dcd-aea2-8a4df2654a9a",
+    "vulnerability": {
+     "aliases": "CVE-2025-4388\nGHSA-p2f8-vq4r-gqg3\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:45:02 AM",
+     "datePublished": "May 6, 2025, 6:30:39 PM",
+     "dateUpdated": "May 6, 2025, 8:00:44 PM",
+     "description": "Liferay Portal Reflected XSS in marketplace-app-manager-web",
+     "enisa_id": "EUVD-2025-13628\n",
+     "epss": 0.0,
+     "id": "GHSA-p2f8-vq4r-gqg3",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388\nhttps://github.com/liferay/liferay-portal/commit/0c3ab8936429a1bc48d915fdd801580de592fd9e\nhttps://github.com/liferay/liferay-portal\nhttps://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "7c5accde-db16-3b44-954b-21ef97ac9f2e",
+  "epss": 3.9,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2025-13628",
+  "references": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2025-13628",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "Portal",
+      "vendor": "Liferay",
+      "versions": [
+       {
+        "lessThanOrEqual": "7.4.3.131",
+        "status": "affected",
+        "version": "7.4.0",
+        "versionType": "maven"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "DXP",
+      "vendor": "Liferay",
+      "versions": [
+       {
+        "lessThanOrEqual": "7.4.13-u92",
+        "status": "affected",
+        "version": "7.4.13",
+        "versionType": "maven"
+       },
+       {
+        "lessThanOrEqual": "2024.Q1.12",
+        "status": "affected",
+        "version": "2024.Q1.1",
+        "versionType": "maven"
+       },
+       {
+        "lessThanOrEqual": "2024.Q2.13",
+        "status": "affected",
+        "version": "2024.Q2.0",
+        "versionType": "maven"
+       },
+       {
+        "lessThanOrEqual": "2024.Q3.13",
+        "status": "affected",
+        "version": "2024.Q3.1",
+        "versionType": "maven"
+       },
+       {
+        "lessThanOrEqual": "2024.Q4.5",
+        "status": "affected",
+        "version": "2024.Q4.0",
+        "versionType": "maven"
+       }
+      ]
+     }
+    ],
+    "source": "security@liferay.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "590D94D5-7486-4D96-97F0-C40F58304CF2",
+        "versionEndExcluding": "2024.Q1.13",
+        "versionStartIncluding": "2024.Q1.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7F79DE36-35E8-4CCD-8686-1510A790153A",
+        "versionEndExcluding": "2024.q4.6",
+        "versionStartIncluding": "2024.q2.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:digital_experience_platform:7.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8E19E344-92B4-4B46-BD89-25EC7191972C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:liferay:liferay_portal:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3A3A553B-3544-4943-8898-1DA9AA55E7A3",
+        "versionEndExcluding": "7.4.3.132",
+        "versionStartIncluding": "7.4.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web."
+   },
+   {
+    "lang": "es",
+    "value": "Una vulnerabilidad de cross-site scripting (XSS) reflejado en Liferay Portal 7.4.0 a 7.4.3.131 y Liferay DXP 2024.Q4.0 a 2024.Q4.5, 2024.Q3.1 a 2024.Q3.13, 2024.Q2.0 a 2024.Q2.13, 2024.Q1.1 a 2024.Q1.12, 7.4 GA hasta la actualización 92 permite que un atacante remoto no autenticado inyecte JavaScript en modules/apps/marketplace/marketplace-app-manager-web."
+   }
+  ],
+  "id": "CVE-2025-4388",
+  "lastModified": "2026-06-17T09:33:10.173",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.1,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 2.7,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 6.9,
+      "baseSeverity": "MEDIUM",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "LOW",
+      "subIntegrityImpact": "LOW",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "NONE",
+      "vulnConfidentialityImpact": "LOW",
+      "vulnIntegrityImpact": "LOW",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "security@liferay.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2025-4388",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-05-06T19:38:13.421957Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2025-05-06T18:15:39.000",
+  "references": [
+   {
+    "source": "security@liferay.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388"
+   }
+  ],
+  "sourceIdentifier": "security@liferay.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-79"
+     }
+    ],
+    "source": "security@liferay.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-86934\nGHSA-wwj7-3493-4j3w\n",
+  "assigner": "apple",
+  "baseScore": 9.1,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Sep 23, 2026, 5:20:20 PM",
+  "dateUpdated": "Sep 24, 2026, 2:40:04 PM",
+  "description": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "2dbab06f-9961-31bb-ad56-f068f998aa0e",
+    "product": {
+     "name": "FileMaker Server",
+     "vendor": {
+      "name": "Claris"
+     }
+    },
+    "product_version": "0 <26.0.3"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "541217e8-45c4-3f26-a5a2-4b76d887bdb8",
+    "vendor": {
+     "name": "Claris"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "884749c9-664e-3003-97d0-6477f83ea504",
+    "vulnerability": {
+     "assigner": "apple",
+     "baseScore": 9.1,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 2, 2026, 3:30:02 PM",
+     "datePublished": "Sep 23, 2026, 5:20:20 PM",
+     "dateUpdated": "Sep 24, 2026, 2:40:04 PM",
+     "description": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.",
+     "enisa_id": "EUVD-2026-85431\n",
+     "epss": 0.32,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2026-86934",
+     "references": "https://support.claris.com/s/answerview?anum=000049217&language=en_US\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "56ae73c2-55b2-3b77-b9cc-9de81011d931",
+       "product": {
+        "name": "FileMaker Server",
+        "vendor": {
+         "name": "Claris"
+        }
+       },
+       "product_version": "0 <26.0.3"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "6973905a-6cdb-3c26-9877-bd681de3d1c5",
+       "vendor": {
+        "name": "Claris"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "add71952-84d1-32d4-a9ec-54e1325c3156",
+    "vulnerability": {
+     "aliases": "GHSA-wwj7-3493-4j3w\nCVE-2026-86934\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:58:55 AM",
+     "datePublished": "Sep 23, 2026, 6:31:58 PM",
+     "dateUpdated": "Sep 24, 2026, 3:31:23 PM",
+     "description": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.",
+     "enisa_id": "EUVD-2026-85431\n",
+     "epss": 0.0,
+     "id": "GHSA-wwj7-3493-4j3w",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934\nhttps://support.claris.com/s/answerview?anum=000049217&language=en_US\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "9861d006-526f-34f1-ae66-3fbafa9f48c6",
+  "epss": 0.32,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-85431",
+  "references": "https://support.claris.com/s/answerview?anum=000049217&language=en_US\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-85431",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "FileMaker Server",
+      "vendor": "Claris",
+      "versions": [
+       {
+        "lessThan": "26.0.3",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "product-security@apple.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:claris:filemaker_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E5C76BCB-BC4B-4592-8963-B51A7A5C211B",
+        "versionEndExcluding": "26.0.3",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3."
+   }
+  ],
+  "id": "CVE-2026-86934",
+  "lastModified": "2026-10-05T18:17:38.370",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.2,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-86934",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-09-24T14:39:23.364539Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-09-23T18:17:09.847",
+  "references": [
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://support.claris.com/s/answerview?anum=000049217&language=en_US"
+   }
+  ],
+  "sourceIdentifier": "product-security@apple.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-639"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

@@ -1,0 +1,4874 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2023-45648\nGHSA-r6j3-px5g-cq3x\n",
+  "assigner": "apache",
+  "baseScore": 5.3,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Oct 10, 2023, 6:38:34 PM",
+  "dateUpdated": "Oct 29, 2025, 12:00:47 PM",
+  "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "008b83a1-2cab-3c84-935c-a8267ad533ff",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP1-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "00cea890-e53a-34be-a091-1d8e6345e788",
+       "product": {
+        "name": "tomcat-admin-webapps-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1b6b9ec4-5021-3350-906c-d3dd15869c28",
+       "product": {
+        "name": "tomcat-javadoc-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2625bc90-5aee-34af-8f0c-53d1cb351cbc",
+       "product": {
+        "name": "tomcat-admin-webapps-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "26a07337-da58-381c-8a83-0e99446415dc",
+       "product": {
+        "name": "tomcat-embed-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2cccb6bf-f80e-3559-af51-b456c2809890",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP1",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "39138da0-5c16-3f12-b48f-861a4028f110",
+       "product": {
+        "name": "tomcat-el-3_0-api-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5d79b04c-0d91-3a61-9ce1-c0271a9ce807",
+       "product": {
+        "name": "tomcat-docs-webapp-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "62623e98-c89f-34f4-bfce-a5f8073fd942",
+       "product": {
+        "name": "tomcat-jsvc-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "64c18a3c-8440-3e73-8b0f-1c9c2e663b9a",
+       "product": {
+        "name": "tomcat-docs-webapp-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7c3ff60c-c30c-313e-82cb-2e275d98a227",
+       "product": {
+        "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP1",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7c4cbad0-9cd8-3981-b5b6-19f074049288",
+       "product": {
+        "name": "tomcat-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7e019a7b-8656-3ed9-84d1-938bc470dd64",
+       "product": {
+        "name": "tomcat-el-3_0-api-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "804b4112-2479-39f9-aebe-37fc21d7e65e",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP1",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "81eee4fc-1798-3272-abf1-de285dc2f320",
+       "product": {
+        "name": "tomcat-lib-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "856d6903-595b-3f44-8ec3-83bcaaed2173",
+       "product": {
+        "name": "tomcat-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "91b9f94f-4fa8-3d20-8e69-0e8a36aefa61",
+       "product": {
+        "name": "tomcat-webapps-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "98be2ffc-a16f-3cd1-9983-4c760e968eae",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "aa54260b-3873-30ca-8889-113c4e9b562c",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP1-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "af6717f9-a216-37ab-a27d-70357e9bb659",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b7eca2f0-43c7-3c28-b11e-56ae8f7ea581",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c2ac6888-3140-3be6-a31a-105f84bd0094",
+       "product": {
+        "name": "tomcat-jsvc-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ca1570b7-3321-38b0-bbe5-d10f628798df",
+       "product": {
+        "name": "tomcat-webapps-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "da9508ac-50a7-320f-8b53-06a7f2d1644b",
+       "product": {
+        "name": "tomcat-javadoc-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e84f0680-1f8b-3365-b56b-1ff11a310d6b",
+       "product": {
+        "name": "tomcat-embed-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "eac19eb9-5167-34e8-adb3-a3a4ad4cfa46",
+       "product": {
+        "name": "tomcat-lib-0:9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f684af27-1977-3c6e-bbd1-0285bfd4761f",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-9.0.36-150100.4.98.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-41080\nCVE-2023-42795\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 13, 2023, 12:11:51 PM",
+     "dateUpdated": "Nov 15, 2026, 3:37:18 PM",
+     "description": "Security update for tomcat",
+     "id": "SUSE-SU-2023:4423-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2023/suse-su-2023_4423-1.json\nhttps://www.suse.com/support/update/announcement/2023/suse-su-20234423-1/\nhttps://lists.suse.com/pipermail/sle-security-updates/2023-November/017018.html\nhttps://bugzilla.suse.com/1214666\nhttps://bugzilla.suse.com/1216118\nhttps://bugzilla.suse.com/1216119\nhttps://www.suse.com/security/cve/CVE-2023-41080/\nhttps://www.suse.com/security/cve/CVE-2023-42795/\nhttps://www.suse.com/security/cve/CVE-2023-45648/\n",
+     "source": {
+      "id": 22,
+      "name": "csaf_suse"
+     },
+     "summary": "Security update for tomcat"
+    },
+    "id": "066f3cbe-27e0-3e4d-8626-fd4fd86f0ee5"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1ed3479f-50b4-3bc5-b975-6f7463a01770",
+       "product": {
+        "name": "Dell Data Protection Advisor < 19.10",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "efd2d861-7e1d-32d4-b463-093ff2069da6",
+       "product": {
+        "name": "Data Protection Advisor",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-45648\nCVE-2023-42795\nCVE-2023-41080\nCVE-2023-34055\nCVE-2023-28708\nCVE-2023-28154\nCVE-2023-22081\nCVE-2023-22067\nCVE-2023-22025\nCVE-2023-20883\nCVE-2023-20873\nCVE-2023-20863\nCVE-2023-20861\nCVE-2022-46175\nCVE-2022-41854\nCVE-2022-38752\nCVE-2022-38751\nCVE-2022-38750\nCVE-2022-38749\nCVE-2022-37603\nCVE-2022-37601\nCVE-2022-37599\nCVE-2022-31129\nCVE-2022-27772\nCVE-2022-25881\nCVE-2022-25858\nCVE-2022-22971\nCVE-2022-22970\nCVE-2022-22968\nCVE-2022-22965\nCVE-2022-22950\nCVE-2021-43980\nCVE-2021-33037\nCVE-2021-30640\nCVE-2020-5421\nCVE-2020-1938\nCVE-2020-1935\nCVE-2020-13943\nCVE-2020-13935\nCVE-2020-13934\nCVE-2020-11996\nCVE-2019-2684\nCVE-2019-17563\nCVE-2019-12418\nCVE-2019-10072\nCVE-2019-0232\nCVE-2019-0221\nCVE-2019-0199\nCVE-2018-8037\nCVE-2018-8034\nCVE-2018-8014\nCVE-2018-15756\nCVE-2018-1336\nCVE-2018-1305\nCVE-2018-1304\nCVE-2018-1275\nCVE-2018-1272\nCVE-2018-1271\nCVE-2018-1270\nCVE-2018-1257\nCVE-2018-1199\nCVE-2018-1196\nCVE-2018-11784\nCVE-2018-11040\nCVE-2018-11039\nCVE-2017-8046\nCVE-2017-7675\nCVE-2017-7674\nCVE-2017-5664\nCVE-2017-5651\nCVE-2017-5650\nCVE-2017-5648\nCVE-2017-5647\nCVE-2017-18640\nCVE-2017-12617\nCVE-2016-9878\nCVE-2016-8745\nCVE-2016-8735\nCVE-2016-6817\nCVE-2016-6816\n",
+     "baseScore": 0.0,
+     "datePublished": "Feb 29, 2024, 11:00:00 PM",
+     "dateUpdated": "Feb 29, 2024, 11:00:00 PM",
+     "description": "Dell Data Protection Advisor: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2024-0528",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-0528.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0528\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in Dell Data Protection Advisor ausnutzen, um beliebigen Code auszuführen, einen Denial-of-Service-Zustand herbeizuführen, Dateien zu manipulieren, vertrauliche Informationen offenzulegen, seine Berechtigungen zu erweitern oder einen nicht spezifizierten Angriff durchzuführen."
+    },
+    "id": "11967be7-e4dc-3915-8e62-1836ddb39b8c"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "2d630c2b-3643-3f39-a6a5-290ce4616a0e",
+       "product": {
+        "name": "HP-UX",
+        "vendor": {
+         "name": "Hewlett Packard Enterprise (HPE)"
+        }
+       }
+      },
+      {
+       "id": "45b72d27-5bca-3da0-a7df-9c80e4f0f75c",
+       "product": {
+        "name": "HPE HP-UX Apache Tomcat 9 Servlet Engine <D.9.0.87.01",
+        "vendor": {
+         "name": "HPE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2017-12616\nCVE-2017-12617\nCVE-2021-30639\nCVE-2021-30640\nCVE-2021-33037\nCVE-2021-41079\nCVE-2021-42340\nCVE-2021-43980\nCVE-2022-23181\nCVE-2022-29885\nCVE-2022-34305\nCVE-2022-42252\nCVE-2022-45143\nCVE-2023-24998\nCVE-2023-28708\nCVE-2023-28709\nCVE-2023-34981\nCVE-2023-41080\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-46589\nCVE-2024-23672\nCVE-2024-24549\n",
+     "baseScore": 0.0,
+     "datePublished": "May 27, 2024, 10:00:00 PM",
+     "dateUpdated": "May 27, 2024, 10:00:00 PM",
+     "description": "HPE HP-UX: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2024-1238",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-1238.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1238\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein anonymer oder lokaler Angreifer kann mehrere Schwachstellen in HPE HP-UX Tomcat Servlet Engine ausnutzen, um Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand zu verursachen, vertrauliche Informationen offenzulegen oder Dateien zu manipulieren."
+    },
+    "id": "1ca649d6-41fd-37a1-a4f0-91f2b58a01d0"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "134e9536-1e2c-3171-a7ee-71a80c065b52",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "161488b5-a380-3b2e-91ad-c78a75756017",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP4-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "257a0423-2fd6-33be-ad20-6aa23cee59a2",
+       "product": {
+        "name": "tomcat-jsvc-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2c2da66c-ec9c-3dbc-a4de-61d6494d33b3",
+       "product": {
+        "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP3",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "3ef27e7a-58a0-340c-9cd6-489e3bf4092e",
+       "product": {
+        "name": "SUSE Manager Server 4.3",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "40a4551f-87b7-3c5c-8a60-188fa84f8624",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP4-ESPOS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "43614249-83b3-327e-86cd-ba100746385d",
+       "product": {
+        "name": "tomcat-javadoc-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6b5d010b-0c55-30c2-84ad-c9045155062c",
+       "product": {
+        "name": "tomcat-docs-webapp-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6d8b2c75-2ba5-3d99-816b-edbe730ecf30",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP2-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "81e39f04-c80e-3f61-acc3-47c299a74a91",
+       "product": {
+        "name": "tomcat-lib-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8c36629b-b8f2-3227-94b5-f01c08a41f18",
+       "product": {
+        "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP2",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8fdd399d-934f-3021-9494-64df586898e8",
+       "product": {
+        "name": "tomcat-el-3_0-api-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "92d0246b-98dd-38f2-a797-683200d64190",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP2-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b2fdc5e5-4e00-3641-a85d-3db938c7aa1c",
+       "product": {
+        "name": "tomcat-embed-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c135d565-19bb-3808-bd0c-9b6a96d0bf6e",
+       "product": {
+        "name": "tomcat-webapps-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cc1bbf86-6ee5-370e-8527-cee2bfe40100",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cd83d2a9-4d61-3ef9-bc0b-a4ca451402a1",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP3-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d9f3e09b-6b54-33ff-b484-e634e6e0a919",
+       "product": {
+        "name": "tomcat-admin-webapps-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "dc751e1a-816d-3677-a36d-c5eb71303287",
+       "product": {
+        "name": "SUSE Enterprise Storage 7.1",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "dc901611-fe0e-375b-93f5-7051dbfbac95",
+       "product": {
+        "name": "SUSE Linux Enterprise Module for Web and Scripting 15 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ea063a40-7852-3666-a34a-2434bc726828",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP3-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f628a499-0457-3385-9b2e-aa56809cb717",
+       "product": {
+        "name": "openSUSE Leap 15.5 ",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f6f3bcde-695c-3749-8382-27072516524e",
+       "product": {
+        "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP4",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fd7a9d65-9e1f-368c-b3d6-d16534f3ffb7",
+       "product": {
+        "name": "tomcat-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fec84355-8577-3aa2-8b83-830d4cfea6d6",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP4-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-42794\nCVE-2023-42795\nCVE-2023-45648\nCVE-2023-46589\nCVE-2024-22029\n",
+     "baseScore": 0.0,
+     "datePublished": "Feb 14, 2024, 2:02:00 PM",
+     "dateUpdated": "Feb 14, 2024, 2:02:00 PM",
+     "description": "Security update for tomcat",
+     "id": "SUSE-SU-2024:0472-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2024_0472-1.json\nhttps://www.suse.com/support/update/announcement/2024/suse-su-20240472-1/\nhttps://lists.suse.com/pipermail/sle-security-updates/2024-February/017913.html\nhttps://bugzilla.suse.com/1216118\nhttps://bugzilla.suse.com/1216119\nhttps://bugzilla.suse.com/1216120\nhttps://bugzilla.suse.com/1217402\nhttps://bugzilla.suse.com/1217649\nhttps://bugzilla.suse.com/1217768\nhttps://bugzilla.suse.com/1219208\nhttps://www.suse.com/security/cve/CVE-2023-42794/\nhttps://www.suse.com/security/cve/CVE-2023-42795/\nhttps://www.suse.com/security/cve/CVE-2023-45648/\nhttps://www.suse.com/security/cve/CVE-2023-46589/\nhttps://www.suse.com/security/cve/CVE-2024-22029/\n",
+     "source": {
+      "id": 22,
+      "name": "csaf_suse"
+     },
+     "summary": "Security update for tomcat"
+    },
+    "id": "242f374b-bcbf-3e54-8771-eb2806b8751d"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0131f19a-4145-3540-8ac7-6c01fbe4c3fb",
+       "product": {
+        "name": "SUSE Linux Enterprise Server for SAP Applications 12 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "305f3802-e96d-30ab-ab99-94eadc7fa788",
+       "product": {
+        "name": "tomcat-el-3_0-api-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "38653001-f7d1-37ec-a1fb-44e8c6a1c487",
+       "product": {
+        "name": "tomcat-embed-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "39ca0d46-eef5-31c9-bac1-722b2d11b062",
+       "product": {
+        "name": "tomcat-el-3_0-api-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "3bc86148-394b-39a9-bbee-70f9ceef18b4",
+       "product": {
+        "name": "tomcat-jsvc-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4f5d4569-66f0-34fa-b15c-99c46116fc64",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5448c1e9-b71d-32c1-9958-aae28250acec",
+       "product": {
+        "name": "tomcat-docs-webapp-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5bfcec67-c4fd-3908-a69d-725b72243983",
+       "product": {
+        "name": "tomcat-lib-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6b739cd7-078d-3cea-9c1a-d894ace8f1cd",
+       "product": {
+        "name": "tomcat-webapps-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7195d5e5-6a7a-3f75-9282-1d7637163ca7",
+       "product": {
+        "name": "tomcat-docs-webapp-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "a5355725-8371-3dd6-8e06-17b55da41c55",
+       "product": {
+        "name": "tomcat-lib-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ade5fa8c-49d5-3390-abd2-b972fa4f03c9",
+       "product": {
+        "name": "tomcat-jsvc-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "afe83175-c372-30c0-b8f2-aa0eb75773ee",
+       "product": {
+        "name": "tomcat-webapps-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c1bff9da-0b7e-3dd7-952c-caba751b8ef1",
+       "product": {
+        "name": "tomcat-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c1dbd89a-287a-314c-aa1f-e88234c91b81",
+       "product": {
+        "name": "tomcat-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c8ee59ef-31cd-3e6a-bd1a-6437d8afa2fb",
+       "product": {
+        "name": "tomcat-embed-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cb024c2a-0378-3988-b442-7dac6b7d5069",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 12 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cf809504-689c-393d-9db9-5a88a39046be",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "de77a737-cddb-32c7-b71a-b8a03aadbded",
+       "product": {
+        "name": "tomcat-admin-webapps-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e288aea0-7da1-3a21-b495-dbabc32f35a0",
+       "product": {
+        "name": "tomcat-admin-webapps-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "eb3af287-ca06-3f4f-98ba-05be4ad617ca",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ebfccf77-2741-37de-8baf-8e74f07eba05",
+       "product": {
+        "name": "tomcat-javadoc-9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fb44cd21-fa51-3135-a9e6-ca2fc6c1164a",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fb6dab99-5335-3360-a98c-482bbd8e4972",
+       "product": {
+        "name": "tomcat-javadoc-0:9.0.36-3.111.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fe07e7a9-28cf-342f-9048-e4bdc9a1aeea",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 12 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-42795\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 2, 2023, 8:12:24 AM",
+     "dateUpdated": "Nov 15, 2026, 3:36:22 PM",
+     "description": "Security update for tomcat",
+     "id": "SUSE-SU-2023:4337-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2023/suse-su-2023_4337-1.json\nhttps://www.suse.com/support/update/announcement/2023/suse-su-20234337-1/\nhttps://lists.suse.com/pipermail/sle-security-updates/2023-November/016986.html\nhttps://bugzilla.suse.com/1216118\nhttps://bugzilla.suse.com/1216119\nhttps://www.suse.com/security/cve/CVE-2023-42795/\nhttps://www.suse.com/security/cve/CVE-2023-45648/\n",
+     "source": {
+      "id": 22,
+      "name": "csaf_suse"
+     },
+     "summary": "Security update for tomcat"
+    },
+    "id": "31f08e58-60d3-3764-9d6f-60a8cca83364"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "2b9c6656-b886-31e0-a52d-802ffe3a05e5",
+       "product": {
+        "name": "tomcat-admin-webapps-1:9.0.62-27.el8_9.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "507fe467-efb7-3ccc-8cd4-26960ca0beef",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream (v. 8)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "754ca194-8722-3b92-8c25-f213c5a796b1",
+       "product": {
+        "name": "tomcat-lib-1:9.0.62-27.el8_9.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9939a711-290f-3579-9906-39c3b6b85123",
+       "product": {
+        "name": "tomcat-1:9.0.62-27.el8_9.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "afc0109f-4721-383e-bef5-75c869544076",
+       "product": {
+        "name": "tomcat-servlet-4.0-api-1:9.0.62-27.el8_9.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "cbbd7e55-8293-3a2a-8ce5-4a0af829ab26",
+       "product": {
+        "name": "tomcat-webapps-1:9.0.62-27.el8_9.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d0e5a850-3d69-3f8c-a3f7-09fb95f37b62",
+       "product": {
+        "name": "tomcat-jsp-2.3-api-1:9.0.62-27.el8_9.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d6d7c7d7-dacb-338f-a2d3-71205098b7b7",
+       "product": {
+        "name": "tomcat-1:9.0.62-27.el8_9.2.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ea70dc1e-1d5d-3458-83b8-862e7678ec63",
+       "product": {
+        "name": "tomcat-el-3.0-api-1:9.0.62-27.el8_9.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fab86e62-3c99-35c8-9ac3-eead550d8e29",
+       "product": {
+        "name": "tomcat-docs-webapp-1:9.0.62-27.el8_9.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-41080\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Jan 10, 2024, 11:32:48 AM",
+     "dateUpdated": "Nov 26, 2026, 8:08:44 PM",
+     "description": "Red Hat Security Advisory: tomcat security update",
+     "id": "RHSA-2024:0125",
+     "references": "https://access.redhat.com/errata/RHSA-2024:0125\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2024/rhsa-2024_0125.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for tomcat is now available for Red Hat Enterprise Linux 8.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "3b174937-0f77-3a04-8e70-d4926d814e55"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "b033489a-6dec-3c9e-b924-0c22b39d4050",
+       "product": {
+        "name": "SINEC NMS",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-4611\nCVE-2023-5868\nCVE-2023-5869\nCVE-2023-5870\nCVE-2023-6378\nCVE-2023-6481\nCVE-2023-31122\nCVE-2023-34050\nCVE-2023-39615\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-43622\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-45802\nCVE-2023-46120\nCVE-2023-46280\nCVE-2023-46589\nCVE-2023-52425\nCVE-2023-52426\nCVE-2024-0985\nCVE-2024-25062\nCVE-2024-28182\nCVE-2024-28757\nCVE-2024-36398\nCVE-2024-41938\nCVE-2024-41939\nCVE-2024-41940\nCVE-2024-41941\n",
+     "baseScore": 0.0,
+     "datePublished": "Aug 13, 2024, 12:00:00 AM",
+     "dateUpdated": "Aug 13, 2024, 12:00:00 AM",
+     "description": "Siemens SINEC NMS",
+     "id": "ICSA-24-228-06",
+     "references": "https://cert-portal.siemens.com/productcert/csaf/ssa-784301.json\nhttps://cert-portal.siemens.com/productcert/html/ssa-784301.html\nhttps://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-228-06.json\nhttps://www.cisa.gov/news-events/ics-advisories/icsa-24-228-06\n",
+     "source": {
+      "id": 6,
+      "name": "csaf_cisa"
+     },
+     "summary": "SINEC NMS before V3.0 is affected by multiple vulnerabilities.\n\nSiemens has released a new version for SINEC NMS and recommends to update to the latest version."
+    },
+    "id": "4331e811-4aca-3a2c-9916-1a20b99eb675"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "803360b1-8761-3dfe-83bc-20e82e553086",
+       "product": {
+        "name": "SINEC NMS",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-4611\nCVE-2023-5868\nCVE-2023-5869\nCVE-2023-5870\nCVE-2023-6378\nCVE-2023-6481\nCVE-2023-31122\nCVE-2023-34050\nCVE-2023-39615\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-43622\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-45802\nCVE-2023-46120\nCVE-2023-46280\nCVE-2023-46589\nCVE-2023-52425\nCVE-2023-52426\nCVE-2024-0985\nCVE-2024-25062\nCVE-2024-28182\nCVE-2024-28757\nCVE-2024-36398\nCVE-2024-41938\nCVE-2024-41939\nCVE-2024-41940\nCVE-2024-41941\n",
+     "baseScore": 0.0,
+     "datePublished": "Aug 13, 2024, 12:00:00 AM",
+     "dateUpdated": "Aug 13, 2024, 12:00:00 AM",
+     "description": "SSA-784301: Multiple Vulnerabilities in SINEC NMS Before V3.0",
+     "id": "SSA-784301",
+     "references": "https://cert-portal.siemens.com/productcert/html/ssa-784301.html\nhttps://cert-portal.siemens.com/productcert/csaf/ssa-784301.json\n",
+     "source": {
+      "id": 7,
+      "name": "csaf_siemens"
+     },
+     "summary": "SINEC NMS before V3.0 is affected by multiple vulnerabilities.\n\nSiemens has released a new version for SINEC NMS and recommends to update to the latest version."
+    },
+    "id": "4d7b17d4-2308-3ca6-a091-bf77d5c30f4a"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "04702db7-2994-3317-a436-bed087d5c3b3",
+       "product": {
+        "name": "devspaces/devspaces-operator-bundle@sha256:2a2f31bacc803a8260da6cd3a61ad71cbb00cf2e521854def145b3d0bec0b055_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2034150f-e291-38c9-9536-369076fd81ca",
+       "product": {
+        "name": "devspaces/idea-rhel8@sha256:5ac4fdd00b0d1436115f2fda0a777b9f4ae99866cbf8fa99dddaad21888eeb18_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "285e2e5f-cd19-3b73-9552-1f426d7633f8",
+       "product": {
+        "name": "devspaces/imagepuller-rhel8@sha256:760021d9a555390d69e76f6dab0ce0c2694001aef3a8b44384bd8e9bf96171e1_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3342e84a-4989-32e9-b8ec-f320c33432e3",
+       "product": {
+        "name": "devspaces/pluginregistry-rhel8@sha256:06a15178e2f20d56fac5e13cad9fcc1ae7316789e34115a2504c4a07580f19f5_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3569d01d-e906-3f9b-81df-d1aa754449fb",
+       "product": {
+        "name": "devspaces/devfileregistry-rhel8@sha256:762b66d0ee13db9d168a022e31180145dd4ec20eb5cdbfcb48510e44173f8553_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3a1a1580-3a4a-3bff-9213-48569bfd9bd6",
+       "product": {
+        "name": "devspaces/pluginregistry-rhel8@sha256:e23dc02966b044bf52d27d98e4ed4873dbfb2a5ce92c6d82e98a6c45fa298b39_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "460b512e-067c-35cd-bcdd-832af8fcba29",
+       "product": {
+        "name": "devspaces/udi-rhel8@sha256:b4112466adc8ec304859d4ed70fbe7c51d77abce884c19f742356b4d64f3c3ee_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "47da44b6-72d6-3f65-9171-73520baa199f",
+       "product": {
+        "name": "devspaces/imagepuller-rhel8@sha256:a02ae8ff331b3be77e6f48a5faa0e1c13b1203242edca7e4a2e1cfb83df3e6da_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "549aafe7-b2d6-3bdc-9eca-2c3ed86ccd15",
+       "product": {
+        "name": "devspaces/udi-rhel8@sha256:fa9863eac8f11e6dd6685cd7b5ab28bb6ca3f708c874724ed894b49d4a267179_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "633abe9e-bde5-389a-9a60-21d99aeeb673",
+       "product": {
+        "name": "devspaces/code-rhel8@sha256:be39b6b16ef2a5e88d4650b0f2cb1e8e4c3cacbdb67a59b443255e857460b885_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6405c47f-c689-3734-bbce-4aeed6ebd602",
+       "product": {
+        "name": "devspaces/devspaces-operator-bundle@sha256:aaf36bb82765cd95324c84442cd9deb54c27469d6726ca248f1aeef7b3f06fab_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7a8a2e78-d45e-387f-bb2a-f278a7e83462",
+       "product": {
+        "name": "devspaces/dashboard-rhel8@sha256:aa078d91d3c80ab437ccb49b8470947abc9b66bf98b77e7e0ecf5271a6e075ab_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7c60a20c-2487-310e-a45b-5c8504f7fc05",
+       "product": {
+        "name": "devspaces/udi-rhel8@sha256:d407cd42cfe5c6100d67552bcb39923bb665a17e7c5004d387a59bfef9a1bb83_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "829f81ff-1d92-3cd9-af89-c48f8acb0f41",
+       "product": {
+        "name": "devspaces/traefik-rhel8@sha256:9fada42916b4e04c8c8ff7bb3cd8ce0976862d15de7c7225ee41366f790338a1_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8884b258-2f19-332c-9866-392637853fcf",
+       "product": {
+        "name": "devspaces/code-rhel8@sha256:dd6aafc88aeab0ee3c7ee706540d4022a6d860c68b4cbec1bdf3990092b2bcbf_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "88b20754-9bf0-38c0-8ed5-1bf3bbd220be",
+       "product": {
+        "name": "devspaces/configbump-rhel8@sha256:7ad719f34df4ff6ca4afc67610c616f1ab5961be60a7e80d7e35af3374dc2a2e_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8bcb7368-ede4-3131-9ce6-367d60fb43e2",
+       "product": {
+        "name": "devspaces/dashboard-rhel8@sha256:f227e2cef7b8cd6b937db379b4dc5463fa73e511400ad64f010081be577d809c_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "97cd6145-36b0-3eb8-842c-03e6a70b8454",
+       "product": {
+        "name": "devspaces/server-rhel8@sha256:b6912aa0c1717be5d0e69c31e94e834abe1307d5e8132345af89a923d5b687ce_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9d4f7bde-a84b-3d61-bd1a-4d2f9e30bd65",
+       "product": {
+        "name": "devspaces/traefik-rhel8@sha256:c9e21c99f25869dcf79aa5844499492f21b98905fcb1f1832470acc445c28c87_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9dfcccce-21b9-38ce-847c-c81539187f9c",
+       "product": {
+        "name": "devspaces/devspaces-rhel8-operator@sha256:9781322614ad47a9d75dc7c87581dd3789f78992ec9eb91833e86061e7ea1f91_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a4ee760a-0af3-35cf-abc5-283017f28800",
+       "product": {
+        "name": "devspaces/configbump-rhel8@sha256:1e109e2572b3db1610ae07c1580837fc03813927ab8230f06a452ea51e4ea1fd_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a5bdce4f-8cc1-3014-b5fe-a22e061a236f",
+       "product": {
+        "name": "devspaces/pluginregistry-rhel8@sha256:4141f892f6cd45a9e85f6a4ed7e63e061749ee0ae283b02447be603cafedacad_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a7b7b66f-e44c-3889-beb4-5be823404e16",
+       "product": {
+        "name": "devspaces/code-rhel8@sha256:14df338acf7e3bbdcbb79bd66b063900a655d5dc920862e0fe67262e457bfae8_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ab61a73d-4806-3d93-9f89-66bcb7f32dfc",
+       "product": {
+        "name": "devspaces/machineexec-rhel8@sha256:7d367fef16f3968243fc47927515a0ee1313ac5169c5a7769b701d47409bec88_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "afa19170-fc82-3964-97dc-3c697d73714e",
+       "product": {
+        "name": "devspaces/devspaces-rhel8-operator@sha256:75b1429db0482dfe108a7fbbed1abefb24f4cd7b35e4bb0d57f32c1973ec883b_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b3538215-9f0e-3933-8951-3999e06932e8",
+       "product": {
+        "name": "devspaces/devfileregistry-rhel8@sha256:ef41ab671a633299a1db5d5f3bc72c59f4d8b6e126c8635be5e650c8547b4eae_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b90ab1af-a4e1-3dab-931c-1d116fa35946",
+       "product": {
+        "name": "devspaces/devspaces-operator-bundle@sha256:7d92439b4f42e8a320d6bf6fe923370082a92c8a183bdecbef8038b07a00c283_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b99fb32c-929e-3677-aac3-96191b7fd349",
+       "product": {
+        "name": "devspaces/devspaces-rhel8-operator@sha256:948252e9ecb6a058a7ba116f7e018134f0a9548e5dacffc10d4248050268d5b3_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bd178cd1-3bc2-3b74-876b-e74b1530a330",
+       "product": {
+        "name": "Red Hat OpenShift Dev Spaces 3",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "cbb7efd8-8ec5-3477-aa43-a8e44829b970",
+       "product": {
+        "name": "devspaces/machineexec-rhel8@sha256:f6852cf501751523954574a97e68c543b16c58b77fc6061954fc95e94977d2bf_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d6f1e615-eb09-3c07-8730-78fbb6f1ba37",
+       "product": {
+        "name": "devspaces/server-rhel8@sha256:3be3bc2226f6719f8227709ea13626bee7135d1dc0d64aa4d8ee4ef6e8bb60df_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "dc9c3b6c-bbec-3a78-8254-5359175a0728",
+       "product": {
+        "name": "devspaces/traefik-rhel8@sha256:a5d8bb3e4fbdda212ae48e298f47daf9b02cd78ccf6ce85087b62e96ee80cb6d_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e29f7456-5807-307a-8915-329ee5f20a0f",
+       "product": {
+        "name": "devspaces/configbump-rhel8@sha256:f0cf2be9026fed74449daf382907d5014cc72998be0edb32a3aeb150754030ea_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e4b384c1-7347-3d3d-be30-f899ee3a2245",
+       "product": {
+        "name": "devspaces/imagepuller-rhel8@sha256:8101bdc3676ad5a1f832a46179a0225349af8cdab2a1a285ab173192082d93ae_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ea8e6c9b-e999-34d4-9cfb-477df0609206",
+       "product": {
+        "name": "devspaces/server-rhel8@sha256:d0ae2f24410876f45670107480e10d98b59e08cac3561095f86dfdda1d759b78_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ec866810-16a4-36a4-9fb2-63bc919a6ec5",
+       "product": {
+        "name": "devspaces/dashboard-rhel8@sha256:0c402a60f316d48868cfb3d5459ed56222fd56a10562a4db6c09155f9e2be2ea_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "efd642f5-d055-3bfa-bb11-f4b05d388131",
+       "product": {
+        "name": "devspaces/devfileregistry-rhel8@sha256:8d07c15f234a996673c6910ecd93adc9289b7e0d85de664713b958b4150b3852_ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f4ee9b7a-f573-3075-a93c-6fd670e1733e",
+       "product": {
+        "name": "devspaces/machineexec-rhel8@sha256:9f9d815327b731738f690d65c89b86c3128457c2d4447141a0e4f42bd52096fd_s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2022-3064\nCVE-2022-21698\nCVE-2022-28948\nCVE-2022-46175\nCVE-2023-6378\nCVE-2023-39325\nCVE-2023-41080\nCVE-2023-44487\nCVE-2023-45288\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Jul 18, 2024, 5:11:22 PM",
+     "dateUpdated": "Nov 29, 2026, 12:33:12 AM",
+     "description": "Red Hat Security Advisory: Red Hat OpenShift Dev Spaces 3.15.0 release",
+     "id": "RHSA-2024:4631",
+     "references": "https://access.redhat.com/errata/RHSA-2024:4631\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2024/rhsa-2024_4631.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "Red Hat OpenShift Dev Spaces 3.15 has been released.\n\nAll containers have been updated to include feature enhancements, bug fixes and CVE fixes.\n\nFollowing the Red Hat Product Security standards this update is rated as having a security impact of Important. The Common Vulnerability Scoring System (CVSS) base score is available for every fixed CVE in the references section."
+    },
+    "id": "64cca4b0-c523-35d5-b1eb-8c2b8be38ed8"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "090de81d-a2ee-31df-939e-c8894a8da665",
+       "product": {
+        "name": "Enterprise Manager for Oracle Database",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "0c4af855-fd20-3295-8607-029172332877",
+       "product": {
+        "name": "Oracle NoSQL Database",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "1fa02214-03a9-3c00-abed-c236bc514093",
+       "product": {
+        "name": "Oracle Essbase",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "383b1735-d9b4-3f7c-a009-ec0cad581788",
+       "product": {
+        "name": "Oracle Database Server",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "4f69cdcf-2adb-3637-a52a-cfafd49fdb1e",
+       "product": {
+        "name": "vers:semver/18.1.0.0",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "500a560d-eaae-3984-abf7-6fc2afa69ff1",
+       "product": {
+        "name": "Goldengate Stream Analytics",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "62145e68-2066-3707-986c-470d82dbc3a2",
+       "product": {
+        "name": "Graph Server And Client",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "6eb840e2-14a6-3fcd-a818-b22041d03e83",
+       "product": {
+        "name": "GoldenGate",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "74d3619b-b040-3f89-b176-6187e17b8ee3",
+       "product": {
+        "name": "vers:semver/12.1.0.1",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "7d183d1b-e8ab-34d5-87a5-6b3c3d05ed7e",
+       "product": {
+        "name": "vers:semver/12.1.0.3",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "8911eecb-4674-3f6d-84c2-e35634c487ba",
+       "product": {
+        "name": "vers:semver/18.1.0.2",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "8f066a07-a3f6-3fc8-aadf-e2ef50d3ca25",
+       "product": {
+        "name": "Autonomous Health Framework",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "9cbac999-62e9-378a-855f-5473ae4d0559",
+       "product": {
+        "name": "Database Server",
+        "vendor": {
+         "name": "Aerospike"
+        }
+       }
+      },
+      {
+       "id": "a07fd816-4a9a-349f-b1ef-6e5bf93e85a8",
+       "product": {
+        "name": "Oracle GoldenGate Big Data and Application Adapters",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "aff0f047-b859-314e-b89a-b8d995093784",
+       "product": {
+        "name": "Oracle GoldenGate",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "b56c650f-1f56-30ad-a9e5-2b9ee11feda4",
+       "product": {
+        "name": "Oracle TimesTen In-Memory Database",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "b71205a7-2f6e-390e-ae2b-17974bde1f58",
+       "product": {
+        "name": "Oracle Secure Backup",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "b7b1d491-d9b4-3c78-8b9c-018523220d53",
+       "product": {
+        "name": "Oracle Big Data Spatial and Graph",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "c292865d-f341-36fd-b207-71d341f9c778",
+       "product": {
+        "name": "Big Data Spatial and Graph",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "cef676ab-9074-3e9c-8be5-e99ed451cd01",
+       "product": {
+        "name": "vers:semver/18.1.0.1",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "d3ffbadd-fa6b-37bb-91cf-d4a72327b4c9",
+       "product": {
+        "name": "Oracle GoldenGate Stream Analytics",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "e50f17d9-a894-3121-9b15-9e5f020f9a8d",
+       "product": {
+        "name": "vers:semver/12.1.0.2",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "eaf62949-30aa-3ef0-881a-264e36cf0eff",
+       "product": {
+        "name": "Oracle Enterprise Manager for Oracle Database",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2020-1935\nCVE-2020-1938\nCVE-2020-9484\nCVE-2020-11996\nCVE-2020-13935\nCVE-2020-13943\nCVE-2020-36843\nCVE-2021-24122\nCVE-2021-25122\nCVE-2021-25329\nCVE-2021-30640\nCVE-2021-33037\nCVE-2021-41079\nCVE-2021-41184\nCVE-2021-42575\nCVE-2021-43980\nCVE-2022-3786\nCVE-2022-25762\nCVE-2022-42252\nCVE-2023-28708\nCVE-2023-34053\nCVE-2023-41080\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-46589\nCVE-2024-6763\nCVE-2024-8176\nCVE-2024-8184\nCVE-2024-9143\nCVE-2024-11053\nCVE-2024-11233\nCVE-2024-11234\nCVE-2024-11236\nCVE-2024-13176\nCVE-2024-23672\nCVE-2024-24549\nCVE-2024-36114\nCVE-2024-37891\nCVE-2024-38819\nCVE-2024-38820\nCVE-2024-38999\nCVE-2024-39338\nCVE-2024-47554\nCVE-2024-47561\nCVE-2024-53382\nCVE-2024-57699\nCVE-2025-21578\nCVE-2025-24813\nCVE-2025-24970\nCVE-2025-25193\nCVE-2025-26791\nCVE-2025-30694\nCVE-2025-30701\nCVE-2025-30702\nCVE-2025-30733\nCVE-2025-30736\n",
+     "baseScore": 0.0,
+     "datePublished": "Apr 16, 2025, 8:37:39 AM",
+     "dateUpdated": "Apr 16, 2025, 8:37:39 AM",
+     "description": "Kwetsbaarheden verholpen in Oracle Database Producten",
+     "id": "NCSC-2025-0123",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "6e886e5c-fd7b-34a3-90e8-1c800995ac68"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "121b8d9d-f629-30c9-a4e9-1feb88d065da",
+       "product": {
+        "name": "jws5-tomcat-jsp-2.3-api-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1242d536-3cc7-338e-a5ea-3c8332a618c6",
+       "product": {
+        "name": "jws5-tomcat-servlet-4.0-api-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "22302291-6ee5-3c94-b648-030c6b6525bd",
+       "product": {
+        "name": "Red Hat JBoss Web Server 5.7 for RHEL 7 Server",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2c9107ec-4429-3ee2-971b-b8bc68ed190e",
+       "product": {
+        "name": "jws5-tomcat-servlet-4.0-api-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2f8b6b8b-07b4-3dd7-89f4-4688fd6a36b2",
+       "product": {
+        "name": "jws5-tomcat-javadoc-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "32a441f6-9522-3dd9-9545-05bc98adc0c6",
+       "product": {
+        "name": "jws5-tomcat-admin-webapps-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "33153487-75bd-317a-a7c6-6d6812713068",
+       "product": {
+        "name": "jws5-tomcat-selinux-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3349fd6d-0905-3e7d-b4fe-fc47f690a812",
+       "product": {
+        "name": "jws5-tomcat-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3998f684-3a31-3065-879c-7f15b5fa4810",
+       "product": {
+        "name": "jws5-tomcat-lib-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4097e096-dccf-3a33-a73d-f488397ce643",
+       "product": {
+        "name": "jws5-tomcat-docs-webapp-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "43436583-55f5-3a07-b88e-133c8805f67e",
+       "product": {
+        "name": "jws5-tomcat-selinux-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4513433c-26c3-32a4-8f12-6f5a88eca573",
+       "product": {
+        "name": "jws5-tomcat-el-3.0-api-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "46a55438-2259-3120-a30c-3c1f77b3f1f9",
+       "product": {
+        "name": "jws5-tomcat-docs-webapp-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "47edf6b0-614a-33d5-8eb2-d02ec0d928b3",
+       "product": {
+        "name": "Red Hat JBoss Web Server 5.7 for RHEL 8",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4d16f911-197b-3d88-9bdd-1cbd8036cb06",
+       "product": {
+        "name": "jws5-tomcat-jsp-2.3-api-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "564dea91-b58b-303d-bf71-bf42a905b81b",
+       "product": {
+        "name": "jws5-tomcat-docs-webapp-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "60ba3997-5e97-339f-b8ab-5e872524c019",
+       "product": {
+        "name": "jws5-tomcat-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "632af0c4-a36e-3f10-b0ca-30c54e36f787",
+       "product": {
+        "name": "jws5-tomcat-webapps-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "67809959-c7cc-3bb8-8957-73b4d01c676f",
+       "product": {
+        "name": "jws5-tomcat-java-jdk8-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "705dacea-a290-36e8-b6d4-77415592185a",
+       "product": {
+        "name": "jws5-tomcat-admin-webapps-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "72accfdd-857f-3593-a554-27c79a96f15c",
+       "product": {
+        "name": "jws5-tomcat-javadoc-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7504d9a7-6e64-3da7-b1fa-77744accabec",
+       "product": {
+        "name": "jws5-tomcat-0:9.0.62-18.redhat_00016.1.el7jws.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7de7013b-d92f-3aa0-90a5-5cf5e83dbf93",
+       "product": {
+        "name": "jws5-tomcat-el-3.0-api-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7e3ac9f1-f4c7-31fc-8952-52b5db0ca5d3",
+       "product": {
+        "name": "Red Hat JBoss Web Server 5.7 for RHEL 9",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "85c6feb9-9f14-30ad-bc65-da30fa85bb45",
+       "product": {
+        "name": "jws5-tomcat-java-jdk11-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8b874014-b8b3-3265-826b-8f698c8a74b5",
+       "product": {
+        "name": "jws5-tomcat-servlet-4.0-api-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8e4ef987-8296-38e6-82fd-7f4acb15dbfd",
+       "product": {
+        "name": "jws5-tomcat-0:9.0.62-18.redhat_00016.1.el9jws.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a216f43c-7a54-30c3-b99f-26f5eff49932",
+       "product": {
+        "name": "jws5-tomcat-jsp-2.3-api-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "aec1ef2a-8229-3ae4-a9c4-2794262b7224",
+       "product": {
+        "name": "jws5-tomcat-javadoc-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "be867201-9828-33f3-a999-8c4d7b425e06",
+       "product": {
+        "name": "jws5-tomcat-selinux-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c16be404-5a7a-36f3-8350-3212e8f5802f",
+       "product": {
+        "name": "jws5-tomcat-webapps-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c9b985ee-8e03-3658-985c-ca05bd9d5f81",
+       "product": {
+        "name": "jws5-tomcat-0:9.0.62-18.redhat_00016.1.el8jws.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d5934d2b-918d-3374-a391-3201f46a67d8",
+       "product": {
+        "name": "jws5-tomcat-admin-webapps-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d82e7364-b1da-3212-9072-c265527ae3bd",
+       "product": {
+        "name": "jws5-tomcat-webapps-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d83be97f-f1f8-3f2a-a2c3-e28d38db0449",
+       "product": {
+        "name": "jws5-tomcat-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ebbebd68-7877-39d6-8db4-db832f65f4e9",
+       "product": {
+        "name": "jws5-tomcat-lib-0:9.0.62-18.redhat_00016.1.el8jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fc77b81b-edf6-3c41-8929-8fb1942fc7c0",
+       "product": {
+        "name": "jws5-tomcat-el-3.0-api-0:9.0.62-18.redhat_00016.1.el9jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "fe2b74a9-1dc5-3210-9c47-e7e8c0ae5f78",
+       "product": {
+        "name": "jws5-tomcat-lib-0:9.0.62-18.redhat_00016.1.el7jws.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-42795\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Oct 31, 2023, 1:09:55 PM",
+     "dateUpdated": "Nov 25, 2026, 5:57:09 PM",
+     "description": "Red Hat Security Advisory: Red Hat JBoss Web Server 5.7.6 release and security update",
+     "id": "RHSA-2023:6206",
+     "references": "https://access.redhat.com/errata/RHSA-2023:6206\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2023/rhsa-2023_6206.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update is now available for Red Hat JBoss Web Server 5.7.6 on Red Hat Enterprise Linux versions 7, 8, and 9.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "7d92b037-1020-3dfe-b1b7-f572eeac06ec"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0c11f0c3-248f-30d6-a699-b107733c3170",
+       "product": {
+        "name": "Oracle Communications 15.0.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "135a56c9-ca8d-3084-90c8-71451b981ac9",
+       "product": {
+        "name": "Oracle Communications 23.2.1",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "182664f4-7ba8-37a0-90c7-3fa1c6d8c3b0",
+       "product": {
+        "name": "Oracle Communications 23.2.0.0.2",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "252af836-17bf-315c-8579-fe34f512c4a5",
+       "product": {
+        "name": "Oracle Communications 23.2.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "280018b8-4e4b-34be-a509-8cfdbae26fa1",
+       "product": {
+        "name": "Oracle Communications 23.4.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "36cbc7f4-3ec6-3590-bc4a-b9b80f7d5a52",
+       "product": {
+        "name": "Oracle Communications 8.6.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "37464886-86f2-3d61-97af-28066b5905ee",
+       "product": {
+        "name": "Oracle Communications <= 9.0.2.0.1",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "38f43632-5126-326b-a777-605ba2a0b268",
+       "product": {
+        "name": "Oracle Communications 23.3.1",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "50f0d7f6-32e7-3571-89b5-491470ea4c35",
+       "product": {
+        "name": "Oracle Communications 23.3.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "6cb338cc-aab8-33e8-9043-c64a9693e063",
+       "product": {
+        "name": "Oracle Communications 23.3.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "726fccb7-6fc7-3d0d-b984-2fdcd0a8f854",
+       "product": {
+        "name": "Oracle Communications 23.1.3",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "9bdb80b0-793a-32fe-a689-5eca17055b7b",
+       "product": {
+        "name": "Oracle Communications 12.6.1.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "a4e66256-91a4-344b-b233-b19674f264e0",
+       "product": {
+        "name": "Oracle Communications 5.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "b25f0dfd-65d9-3001-ac67-28bd4dfab934",
+       "product": {
+        "name": "Oracle Communications 23.1.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "b79ac0af-5e17-396b-9cda-6122d4be4741",
+       "product": {
+        "name": "Oracle Communications 23.1.4",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "d3f83340-43f2-36f0-86d1-c0374b84a8e5",
+       "product": {
+        "name": "Oracle Communications 9.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "e9f2b444-31a8-32f5-a281-7738c272a83e",
+       "product": {
+        "name": "Oracle Communications 5.1",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "eb2f7289-b5c0-384a-b57a-6b05edb1dbd4",
+       "product": {
+        "name": "communications",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-5072\nCVE-2023-50164\nCVE-2023-4911\nCVE-2023-46604\nCVE-2023-46589\nCVE-2023-45648\nCVE-2023-45145\nCVE-2023-44981\nCVE-2023-44487\nCVE-2023-44483\nCVE-2023-43496\nCVE-2023-41053\nCVE-2023-40167\nCVE-2023-38325\nCVE-2023-37536\nCVE-2023-36478\nCVE-2023-34055\nCVE-2023-34053\nCVE-2023-34034\nCVE-2023-33201\nCVE-2023-31582\nCVE-2023-31486\nCVE-2023-30861\nCVE-2023-2976\nCVE-2023-2283\nCVE-2023-22102\nCVE-2023-1108\nCVE-2022-48174\nCVE-2022-46751\nCVE-2021-46848\n",
+     "baseScore": 0.0,
+     "datePublished": "Jan 16, 2024, 11:00:00 PM",
+     "dateUpdated": "Jan 16, 2024, 11:00:00 PM",
+     "description": "Oracle Communications: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2024-0106",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-0106.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0106\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Oracle Communications ausnutzen, um die Vertraulichkeit, Integrität und Verfügbarkeit zu gefährden."
+    },
+    "id": "84b05e7b-9a67-3267-b578-34129950ddb6"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "01960092-d500-3cad-bdf9-7999fbdd2878",
+       "product": {
+        "name": "Integration Bus",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "0685f969-a032-31f1-9557-71a005593f00",
+       "product": {
+        "name": "Hitachi Ops Center",
+        "vendor": {
+         "name": "Hitachi"
+        }
+       }
+      },
+      {
+       "id": "09583536-1013-38bb-b19f-9fcf52bf4548",
+       "product": {
+        "name": "Amazon Linux 2",
+        "vendor": {
+         "name": "Amazon"
+        }
+       }
+      },
+      {
+       "id": "168ba3cd-f4d0-3dcc-b738-ccc78b22b347",
+       "product": {
+        "name": "IBM SAN Volume Controller",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "1c1a5436-53e8-32bf-9e39-1b405db971f0",
+       "product": {
+        "name": "V10",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "1cc8e9dc-d079-3a97-92c2-767ff33ba692",
+       "product": {
+        "name": "7.19.8",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "21457b07-c9b8-3aec-8192-b502dd50ad41",
+       "product": {
+        "name": "17.1.0-17.1.2",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "2704cb26-7891-3c29-96c9-228abda18a46",
+       "product": {
+        "name": "Security Guardium",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "29f9b442-8cc5-3e28-b91e-e0db34c88232",
+       "product": {
+        "name": "Dell NetWorker",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "2a33997a-f91b-356e-872e-2ee1017d85b1",
+       "product": {
+        "name": "5.34.00.16",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "2f2c0c7d-6e9e-3376-ae1b-76e9961b3761",
+       "product": {
+        "name": "Data Protection Advisor",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "2f931005-ed19-3f4c-bba7-3814abd39cdc",
+       "product": {
+        "name": "V5000",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "3bdaa475-d431-3c17-b514-9e7f54a913af",
+       "product": {
+        "name": "11.5",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "40100500-7041-3fc3-9875-e22d3f90ce6f",
+       "product": {
+        "name": "JBoss Web Server",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "479d8052-c327-3b0c-8747-6c1941e29aac",
+       "product": {
+        "name": "2.3.1",
+        "vendor": {
+         "name": "Broadcom"
+        }
+       }
+      },
+      {
+       "id": "4a87bcff-8cfb-3b5a-bf03-c7f4f91017cc",
+       "product": {
+        "name": "Secure Connect Gateway",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "4af724e1-eb9d-30fe-8f5b-52d34bf01b2b",
+       "product": {
+        "name": "IBM Storwize",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "4b40d3cc-d77a-320f-b9cb-2fcc25df8ee3",
+       "product": {
+        "name": "Debian Linux",
+        "vendor": {
+         "name": "Debian"
+        }
+       }
+      },
+      {
+       "id": "4f3469fa-908a-3991-89f8-24cde5d5e2a2",
+       "product": {
+        "name": "7.20.1",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "53cacbec-ae1b-3eb3-a894-fb8ab5db405f",
+       "product": {
+        "name": "Rational Build Forge",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "55b9250c-9b85-3cf1-8dca-82039feb3700",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "5612d1bf-b08c-3140-999b-5d6a3c195f96",
+       "product": {
+        "name": "9.0.81",
+        "vendor": {
+         "name": "Apache"
+        }
+       }
+      },
+      {
+       "id": "5ce7a1a8-84b7-3f35-bdf9-87f5218ee1c8",
+       "product": {
+        "name": "QRadar SIEM",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "610dfc01-d80c-3753-b76f-e281801ffee3",
+       "product": {
+        "name": "SUSE Linux",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "66ec3851-570f-3833-ba18-0d469faf948b",
+       "product": {
+        "name": "Brocade SANnav",
+        "vendor": {
+         "name": "Brocade"
+        }
+       }
+      },
+      {
+       "id": "6e95b958-06c2-3ab2-bcef-747b19b8a313",
+       "product": {
+        "name": "FreeFlow Print Server",
+        "vendor": {
+         "name": "XEROX"
+        }
+       }
+      },
+      {
+       "id": "701b9ef0-bb14-3aa0-ac52-4d1596bd3982",
+       "product": {
+        "name": "Red Hat Enterprise Linux",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7335a2f6-c773-3bd5-9b02-87a56c8632d7",
+       "product": {
+        "name": "7.5",
+        "vendor": {
+         "name": "OpenBSD"
+        }
+       }
+      },
+      {
+       "id": "7adb20ff-c34b-36bf-a001-4e51d32316da",
+       "product": {
+        "name": "Oracle Linux",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "7b585822-ffd0-3296-8461-f38b76cd0ab7",
+       "product": {
+        "name": "Vaadin",
+        "vendor": {
+         "name": "Vaadin"
+        }
+       }
+      },
+      {
+       "id": "848899ea-15c3-30c7-9c30-0fa937d2c340",
+       "product": {
+        "name": "Xerox FreeFlow Print Server v2 / Windows 10",
+        "vendor": {
+         "name": "XEROX"
+        }
+       }
+      },
+      {
+       "id": "87554228-d057-3830-b739-2d2109d15590",
+       "product": {
+        "name": "7.21.0-alpha1",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "8808f320-4cc5-3d21-981c-ac224b9f94fe",
+       "product": {
+        "name": "vProxy19.10",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "90589f2c-6386-3862-8242-d22a9a43211b",
+       "product": {
+        "name": "16.1.0-16.1.5",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "90c3d67e-c69b-36ec-bd7f-41b3ae6d242b",
+       "product": {
+        "name": "7.18.12",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "90c8446d-06a3-3073-bd9c-c6659e6e2828",
+       "product": {
+        "name": "24.2.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "916627a2-6760-3ad1-b5f1-ba74c43e1a07",
+       "product": {
+        "name": "5.7.7",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "917dfc75-65ca-340a-ba45-6c0076457041",
+       "product": {
+        "name": "JBoss Core Services",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9596ac3c-f142-35a0-aa80-92637131d752",
+       "product": {
+        "name": "2.3.0a",
+        "vendor": {
+         "name": "Broadcom"
+        }
+       }
+      },
+      {
+       "id": "978fe59d-9f61-3d65-9e4a-788d036ef921",
+       "product": {
+        "name": "19.12",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "a1c509f7-f3b5-3008-a5b6-49e6cc2e4476",
+       "product": {
+        "name": "IBM Operational Decision Manager",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "a4baa0a3-b552-3f26-8bd1-c6662d0cfd6f",
+       "product": {
+        "name": "8.5.94",
+        "vendor": {
+         "name": "Apache"
+        }
+       }
+      },
+      {
+       "id": "a578a65b-8e8f-3755-a55b-8ae46645bb87",
+       "product": {
+        "name": "RPA Bridge 1.1.10",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "a8eb4439-9fbe-321c-aac0-eb0588561d5d",
+       "product": {
+        "name": "v2 / Windows 10",
+        "vendor": {
+         "name": "XEROX"
+        }
+       }
+      },
+      {
+       "id": "b07c2dbb-9a6b-32d0-a571-92907321884a",
+       "product": {
+        "name": "Red Hat JBoss Core Services",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b3be0a5c-b45d-3d1e-8fb7-157fcef29ed9",
+       "product": {
+        "name": "IBM FlashSystem",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "b86d7449-c414-39df-848f-8a6727341403",
+       "product": {
+        "name": "vProxy19.9.0.4",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "cc504a69-0a41-329f-81fe-0e17ff9290c2",
+       "product": {
+        "name": "8.0.0.24",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "cc5c7972-e5ac-3dfd-9500-fd0298bed102",
+       "product": {
+        "name": "Camunda",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "db845ffc-a84a-3692-9cea-a9f23db6780e",
+       "product": {
+        "name": "Tomcat",
+        "vendor": {
+         "name": "Apache"
+        }
+       }
+      },
+      {
+       "id": "e1684318-a0bd-3d37-bb6b-d90dc2036cc5",
+       "product": {
+        "name": "1",
+        "vendor": {
+         "name": "Mitsubishi Electric"
+        }
+       }
+      },
+      {
+       "id": "f05b10a8-9f87-39a5-b548-fa11d669922f",
+       "product": {
+        "name": "Ubuntu Linux",
+        "vendor": {
+         "name": "Canonical"
+        }
+       }
+      },
+      {
+       "id": "f5d24bc0-006e-38bd-84ea-e434e5a1d06b",
+       "product": {
+        "name": "10.1-10.1.0.2",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "f5f96059-7404-3489-b25b-2cf91f2480ef",
+       "product": {
+        "name": "Networker",
+        "vendor": {
+         "name": "Dell"
+        }
+       }
+      },
+      {
+       "id": "f84aef95-6aaf-36dc-a9a7-f053371f458b",
+       "product": {
+        "name": "15.1.0-15.1.10",
+        "vendor": {
+         "name": "F5"
+        }
+       }
+      },
+      {
+       "id": "f8ca1ad5-4723-3d0e-92d6-074cb3a932c2",
+       "product": {
+        "name": "Storwize",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "f91f2baa-06be-35ff-9761-7d7d97b37023",
+       "product": {
+        "name": "Power Hardware Management Console",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-42794\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Oct 10, 2023, 10:00:00 PM",
+     "dateUpdated": "Jun 17, 2026, 10:00:00 PM",
+     "description": "Apache Tomcat: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2023-2628",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2023/wid-sec-w-2023-2628.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2628\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Apache Tomcat ausnutzen, um einen Denial-of-Service-Zustand zu erzeugen, Sicherheitsmaßnahmen zu umgehen oder vertrauliche Informationen offenzulegen."
+    },
+    "id": "a0d52fb5-33c0-31eb-8d3a-c7802d4995db"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "029c28cf-85c1-3398-be97-b393ba91a479",
+       "product": {
+        "name": "tomcat-el-3_0-api-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "02b9f410-001b-3a27-ad14-bf7357552b1d",
+       "product": {
+        "name": "tomcat-el-3_0-api-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "03c5aa1e-70bb-35f8-ba25-27f75d736b6f",
+       "product": {
+        "name": "tomcat-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "09e879ae-cf2f-3949-ac5b-298f5582e413",
+       "product": {
+        "name": "tomcat-webapps-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "10a5177e-3fea-3f6a-9281-e73fc477468e",
+       "product": {
+        "name": "tomcat-embed-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1313b2dc-0e5b-3634-9723-1410d21c872d",
+       "product": {
+        "name": "tomcat-admin-webapps-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "17c4c9c6-ab45-351f-a468-1603ed23944b",
+       "product": {
+        "name": "tomcat-jsvc-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1850d2ef-5005-35a2-bc97-8e41286d7fe6",
+       "product": {
+        "name": "tomcat-embed-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1b7152ab-2fb6-3177-b708-bf48192f22b0",
+       "product": {
+        "name": "tomcat-lib-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1c515926-5ea2-3390-808f-281cf4133759",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1f273639-4241-32e7-af20-14c59e0aef46",
+       "product": {
+        "name": "tomcat-javadoc-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "200ced89-de82-37a5-8773-602c8ef86e70",
+       "product": {
+        "name": "tomcat-jsvc-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "211a6a20-c3d0-3328-8db8-e26cf89330ce",
+       "product": {
+        "name": "tomcat-javadoc-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2a0d466f-822c-3254-872d-7417b2052c77",
+       "product": {
+        "name": "tomcat-jsvc-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "309825d2-039e-32e8-98e5-2f53a81a9a76",
+       "product": {
+        "name": "tomcat-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "331c9b59-44d5-305b-9811-0ae73f4e65cc",
+       "product": {
+        "name": "tomcat-jsvc-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "350da598-7bf0-38ae-9a35-1e75caa4c4ce",
+       "product": {
+        "name": "tomcat-embed-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "36fcb886-a924-38d8-8f9b-1c81046f1ce7",
+       "product": {
+        "name": "tomcat-lib-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "3779796b-1128-3417-9526-27e0c2648731",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "38d03088-0b94-33b0-a6bf-169e5c4e8d32",
+       "product": {
+        "name": "tomcat-docs-webapp-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "395fe396-1f80-39d0-89fc-f1b537164b6b",
+       "product": {
+        "name": "tomcat-webapps-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "39d0461b-b5f8-35cb-9f36-f4af6463dbf1",
+       "product": {
+        "name": "tomcat-el-3_0-api-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "3ba98598-2746-37f0-91d2-ebba5f08b2f2",
+       "product": {
+        "name": "tomcat-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "425f73c6-72fa-3340-b4e5-2c11f0713314",
+       "product": {
+        "name": "tomcat-lib-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "42cd5934-e291-3bec-8d01-85432596e8f6",
+       "product": {
+        "name": "tomcat-webapps-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "48607522-ad53-3130-b131-f77202e2219e",
+       "product": {
+        "name": "tomcat-lib-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4a8a7462-6114-393c-8ec9-de3a8bd8e0d7",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4fc33ece-0282-3724-add9-ff20b4cf41a9",
+       "product": {
+        "name": "tomcat-docs-webapp-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "53dd9c08-2bc7-3914-9afb-df0e1300689c",
+       "product": {
+        "name": "tomcat-webapps-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "54bc1cdc-4666-3421-8c92-da84dbc0533a",
+       "product": {
+        "name": "tomcat-lib-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5acecfb8-4e15-3566-84b1-9c24983e775b",
+       "product": {
+        "name": "tomcat-jsvc-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5bdf88a8-2962-3159-8dd9-bd2883713cd9",
+       "product": {
+        "name": "tomcat-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5ce62e85-a55d-3781-ad10-448f8fd1fc9e",
+       "product": {
+        "name": "tomcat-docs-webapp-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5d8890a7-c22d-3be0-82d2-91b232c86c56",
+       "product": {
+        "name": "tomcat-webapps-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "61e851ed-10ad-3bd5-bdfe-3d9c21084b0c",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "67843ad4-013d-3d57-93a3-b6e98e239af4",
+       "product": {
+        "name": "tomcat-jsvc-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6b0542b4-487a-3748-8994-aafd03db94c1",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6d5453ff-b5f9-3016-bf39-42ed704080db",
+       "product": {
+        "name": "tomcat-javadoc-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7490b07d-e317-37ab-901d-3a496235e4c8",
+       "product": {
+        "name": "tomcat-webapps-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "79e39741-703b-3620-8fcf-17a1b0c0a4b5",
+       "product": {
+        "name": "tomcat-lib-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7cebacde-1a9f-3f61-b752-ab9141d2b49e",
+       "product": {
+        "name": "tomcat-el-3_0-api-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7dc78dcc-81c4-3cd2-8d76-77814503a723",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "829d6fbb-baee-300a-8442-4482ee8e085d",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "83a1ec68-ddbf-383f-a84c-c1ebde019815",
+       "product": {
+        "name": "tomcat-admin-webapps-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "859c01be-2ff0-33fd-9ae1-944c950deef0",
+       "product": {
+        "name": "tomcat-el-3_0-api-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8623592f-1cab-3497-ad4e-bdabce4b9977",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "95a23444-2982-3825-b19d-a30b79622310",
+       "product": {
+        "name": "tomcat-admin-webapps-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "96bf0cca-d0d2-3bf1-ad27-6c2a82c677e4",
+       "product": {
+        "name": "tomcat-lib-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9c218525-e822-3feb-9df3-5bf5b1b8d27f",
+       "product": {
+        "name": "tomcat-embed-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "a38bbb2f-01db-3f30-bac6-6090a3653830",
+       "product": {
+        "name": "tomcat-docs-webapp-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "a5517b2c-c402-37d9-9d97-44d4a9220a48",
+       "product": {
+        "name": "tomcat-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "af50bb89-5819-3cc2-98dd-7fb5aeab91cf",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b1233da8-5825-340b-9b52-8b722574cf94",
+       "product": {
+        "name": "tomcat-el-3_0-api-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ba77a5ed-d3b6-30cf-8082-1da60cd554ca",
+       "product": {
+        "name": "tomcat-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bc771173-c30b-3f8a-902c-4932ff022931",
+       "product": {
+        "name": "tomcat-admin-webapps-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bd1b6a74-5191-3055-9b44-fa62e0dda48c",
+       "product": {
+        "name": "tomcat-lib-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "be4d4370-e902-3c12-b669-e4cddcc720ea",
+       "product": {
+        "name": "tomcat-embed-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bf70c328-1c3e-33b4-ae40-2931da61a70f",
+       "product": {
+        "name": "tomcat-javadoc-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bfdd8f67-3095-3316-9723-74b11152da06",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c17df773-a543-3383-89ff-dd3f674af285",
+       "product": {
+        "name": "tomcat-el-3_0-api-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c23ddb73-3c61-3663-9529-54ab2557e831",
+       "product": {
+        "name": "openSUSE Tumbleweed",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c48e7d27-5f4a-370a-8996-5eedc6239ce0",
+       "product": {
+        "name": "tomcat-admin-webapps-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c5c192c7-cdb2-38e4-b402-b5b1b533c065",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c86ffad2-cc48-388f-b844-177b03fb4bde",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cdb08b91-c32d-3d78-98e7-390fc3921455",
+       "product": {
+        "name": "tomcat-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d0c24059-3c9b-3f62-9895-e1957887d8e3",
+       "product": {
+        "name": "tomcat-embed-0:9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d12d07b3-f018-36eb-9b48-3cd2f9bf3d17",
+       "product": {
+        "name": "tomcat-webapps-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d3939071-fb95-3879-9d9c-b629b8d49302",
+       "product": {
+        "name": "tomcat-el-3_0-api-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d443f7e9-cbe9-3a5d-a791-efe05bb7e117",
+       "product": {
+        "name": "tomcat-jsvc-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d53852e9-622e-33dc-a17d-054c81d23f46",
+       "product": {
+        "name": "tomcat-admin-webapps-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d8a56fdb-7853-3689-9c2b-34e9378bd983",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d921ed31-0333-36f2-b997-1482388bff5a",
+       "product": {
+        "name": "tomcat-embed-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "dccbee69-d89d-3799-b9fa-0c16757e9551",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e1735643-e447-3047-8394-4c57f5a907a4",
+       "product": {
+        "name": "tomcat-javadoc-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e3f9f6b0-d417-31a4-ad30-fa346a2332f8",
+       "product": {
+        "name": "tomcat-embed-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e516b817-4051-3047-b836-a61dcf413dbb",
+       "product": {
+        "name": "tomcat-javadoc-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e90d250e-0bf1-303d-a9cb-4e0d09796f4e",
+       "product": {
+        "name": "tomcat-webapps-9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ea524562-ba75-3354-94db-b6c2566d8063",
+       "product": {
+        "name": "tomcat-docs-webapp-9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ed8eed7b-acbc-3f61-ad7b-180aed6042f8",
+       "product": {
+        "name": "tomcat-docs-webapp-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f042005a-1aa6-351a-a1c7-51a66facaab7",
+       "product": {
+        "name": "tomcat-jsvc-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f5ce2cdd-3ce2-3387-be8e-c5193ceb9209",
+       "product": {
+        "name": "tomcat-docs-webapp-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f71d0131-86a8-343d-8c70-b96286827516",
+       "product": {
+        "name": "tomcat-javadoc-0:9.0.82-2.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f7703de3-7d1f-3d38-8747-621f34c578ce",
+       "product": {
+        "name": "tomcat-docs-webapp-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f815da32-249d-3b24-bb7f-cdcd9143380e",
+       "product": {
+        "name": "tomcat-9.0.82-2.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fa0e41bc-83db-34b9-9008-557825185d48",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fa4f720d-9dcf-340b-ad86-d47d06946ce3",
+       "product": {
+        "name": "tomcat-admin-webapps-0:9.0.82-2.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ff5d9fea-489a-326c-8105-19e15b1a5499",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ff78d9f7-3495-3039-807e-ce191a2dc720",
+       "product": {
+        "name": "tomcat-javadoc-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fff222bd-0de9-3589-aeda-3b5d1ef91f59",
+       "product": {
+        "name": "tomcat-admin-webapps-0:9.0.82-2.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-42794\nCVE-2023-42795\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 15, 2024, 12:00:00 AM",
+     "dateUpdated": "Nov 15, 2026, 8:13:56 PM",
+     "description": "tomcat-9.0.82-2.1 on GA media",
+     "id": "openSUSE-SU-2024:13382-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_13382-1.json\nhttps://www.suse.com/security/cve/CVE-2023-42794/\nhttps://www.suse.com/security/cve/CVE-2023-42795/\nhttps://www.suse.com/security/cve/CVE-2023-45648/\n",
+     "source": {
+      "id": 21,
+      "name": "csaf_opensuse"
+     },
+     "summary": "tomcat-9.0.82-2.1 on GA media"
+    },
+    "id": "a16f3760-cf18-3668-abd5-9ae884299495"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [],
+     "aliases": "CVE-2023-4611\nCVE-2023-5180\nCVE-2023-5868\nCVE-2023-5869\nCVE-2023-5870\nCVE-2023-6378\nCVE-2023-6481\nCVE-2023-26495\nCVE-2023-31122\nCVE-2023-34050\nCVE-2023-39615\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-43622\nCVE-2023-44321\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-45802\nCVE-2023-46120\nCVE-2023-46280\nCVE-2023-46589\nCVE-2023-52425\nCVE-2023-52426\nCVE-2024-0056\nCVE-2024-0985\nCVE-2024-25062\nCVE-2024-28182\nCVE-2024-28757\nCVE-2024-30045\nCVE-2024-32635\nCVE-2024-32636\nCVE-2024-32637\nCVE-2024-36398\nCVE-2024-39922\nCVE-2024-41681\nCVE-2024-41682\nCVE-2024-41683\nCVE-2024-41903\nCVE-2024-41904\nCVE-2024-41905\nCVE-2024-41906\nCVE-2024-41907\nCVE-2024-41908\nCVE-2024-41938\nCVE-2024-41939\nCVE-2024-41940\nCVE-2024-41941\nCVE-2024-41976\nCVE-2024-41977\nCVE-2024-41978\n",
+     "baseScore": 0.0,
+     "datePublished": "Aug 13, 2024, 9:21:28 AM",
+     "dateUpdated": "Aug 13, 2024, 9:21:28 AM",
+     "description": "Kwetsbaarheden verholpen in Siemens producten",
+     "id": "NCSC-2024-0332",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "a21f6206-8238-3357-9b35-fd079832516d"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0f3542c2-818a-33f3-ac9c-011794decc58",
+       "product": {
+        "name": "tomcat-docs-webapp-1:9.0.62-37.el9_3.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1e701ccb-f82c-3f79-a369-f8999eae1d8c",
+       "product": {
+        "name": "tomcat-admin-webapps-1:9.0.62-37.el9_3.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "22716a23-3982-3b02-98a3-41ebc4ef4481",
+       "product": {
+        "name": "tomcat-webapps-1:9.0.62-37.el9_3.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "29408083-41dc-36b1-ae89-2bc60c1f4f8b",
+       "product": {
+        "name": "tomcat-jsp-2.3-api-1:9.0.62-37.el9_3.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2c92d7e6-b507-3b0b-8500-73551f77c0a3",
+       "product": {
+        "name": "tomcat-1:9.0.62-37.el9_3.1.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8130c821-97cc-32c1-88d5-d2de2a03999a",
+       "product": {
+        "name": "tomcat-lib-1:9.0.62-37.el9_3.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "87b019a9-78d1-31b8-8ad6-d31ff7d3928f",
+       "product": {
+        "name": "tomcat-servlet-4.0-api-1:9.0.62-37.el9_3.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b4c39a85-1d32-3334-b6e3-68a9ce5b342c",
+       "product": {
+        "name": "tomcat-1:9.0.62-37.el9_3.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b84b02e2-a881-36a9-b39e-00f7f7192774",
+       "product": {
+        "name": "tomcat-el-3.0-api-1:9.0.62-37.el9_3.1.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d3baecbb-7f6c-35b1-9abf-9f9a8cfcff59",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream (v. 9)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-41080\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Jan 25, 2024, 10:59:50 AM",
+     "dateUpdated": "Nov 26, 2026, 8:08:51 PM",
+     "description": "Red Hat Security Advisory: tomcat security update",
+     "id": "RHSA-2024:0474",
+     "references": "https://access.redhat.com/errata/RHSA-2024:0474\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2024/rhsa-2024_0474.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for tomcat is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "a306fb22-cef8-3c6e-9f28-3ddf778249d1"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1be1732b-400a-3897-9084-f9989b13b39c",
+       "product": {
+        "name": "Oracle Communications Applications 6.0.1.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "5a514658-31c1-3b64-97a9-3b1eff2dd5f0",
+       "product": {
+        "name": "Oracle Communications Applications 8.1.0.24.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "70263416-9348-3d26-935c-a01adcc978ff",
+       "product": {
+        "name": "Oracle Communications Applications 3.0.3.2",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "8d5100c3-bb50-3205-aea7-a0db97f62ad7",
+       "product": {
+        "name": "Communications Applications",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "964c8414-f828-3114-abe5-475918b0510b",
+       "product": {
+        "name": "Oracle Communications Applications <= 12.0.6.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "998c4eed-4c7f-3eb0-beb2-e38f6be37e8c",
+       "product": {
+        "name": "Oracle Communications Applications 7.4.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "af454e18-c310-3bee-8add-e80fbddeee97",
+       "product": {
+        "name": "Oracle Communications Applications 7.5.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "bbbec2ba-bf21-3fa9-92af-0d689ca5a2b2",
+       "product": {
+        "name": "Oracle Communications Applications <= 6.0.3",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "bf1e2bcc-b53e-3ecc-a44b-9b1891818542",
+       "product": {
+        "name": "Oracle Communications Applications 15.0.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "c2745b32-2d04-3bc8-a57b-ceb6c46c38ba",
+       "product": {
+        "name": "Oracle Communications Applications 6.3.1.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "c287689b-59eb-34f8-9aca-a69521565a95",
+       "product": {
+        "name": "Oracle Communications Applications <= 5.5.19",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "d3471f0e-477b-3d55-966e-92b9c1a80108",
+       "product": {
+        "name": "Oracle Communications Applications 7.4.0.7.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "d51fec4f-a16a-35cf-a764-d5b031125ffa",
+       "product": {
+        "name": "Oracle Communications Applications 7.4.2",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "d5c29cc5-6f74-3baa-9253-2286220296d6",
+       "product": {
+        "name": "Oracle Communications Applications 10.0.1.7.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "da883af6-0847-34c0-b10a-a88918431008",
+       "product": {
+        "name": "Oracle Communications Applications <= 12.0.0.7",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "dbbba801-b66e-359e-8c9b-c58f6df96bdc",
+       "product": {
+        "name": "Oracle Communications Applications 7.4",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "df3a1eb6-8a43-3a9c-8b24-47e1c9cf2590",
+       "product": {
+        "name": "Oracle Communications Applications 3.0.3.3",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "e01e78b7-84ab-3c73-90ce-3e17696a9d2e",
+       "product": {
+        "name": "Oracle Communications Applications 7.4.2.8.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "eaef3bf2-3422-3543-adf6-6781f0319269",
+       "product": {
+        "name": "Oracle Communications Applications 7.4.1.5.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "eb3758cb-b07a-319b-ae9b-fe1aee38f3ef",
+       "product": {
+        "name": "Oracle Communications Applications 7.4.1",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "f5c109af-4fb7-3b36-ae65-159227793e78",
+       "product": {
+        "name": "Oracle Communications Applications <= 12.0.0.8",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "f68011f6-5be7-37e6-b2d2-485af6575bff",
+       "product": {
+        "name": "Oracle Communications Applications <= 12.0.0.8.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-5072\nCVE-2023-45648\nCVE-2023-44981\nCVE-2023-44487\nCVE-2023-44483\nCVE-2023-42794\nCVE-2023-42503\nCVE-2023-37536\nCVE-2023-34981\nCVE-2023-34034\nCVE-2023-33201\nCVE-2023-31122\nCVE-2023-2976\nCVE-2023-28823\nCVE-2023-25194\nCVE-2023-20883\nCVE-2022-45868\nCVE-2022-42920\nCVE-2022-36944\nCVE-2022-31160\nCVE-2022-31147\nCVE-2022-1471\nCVE-2021-4104\nCVE-2021-37533\n",
+     "baseScore": 0.0,
+     "datePublished": "Jan 16, 2024, 11:00:00 PM",
+     "dateUpdated": "Jan 16, 2024, 11:00:00 PM",
+     "description": "Oracle Communications Applications: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2024-0107",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-0107.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0107\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Oracle Communications Applications ausnutzen, um die Vertraulichkeit, Integrität und Verfügbarkeit zu gefährden."
+    },
+    "id": "bb78e51c-8ef1-3385-9ac0-0f52697d9da7"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "034d6c83-d1d4-3730-aad8-171beb81726f",
+       "product": {
+        "name": "tomcat-1:9.0.87-1.el8_8.2.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1727ffa6-ac70-3c3c-9079-5a0d5beaf45c",
+       "product": {
+        "name": "tomcat-jsp-2.3-api-1:9.0.87-1.el8_8.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "258549d6-f67c-3448-b1a8-d097a224fa50",
+       "product": {
+        "name": "tomcat-1:9.0.87-1.el8_8.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "481eaa90-f7cf-3c00-acda-a790b953e0cf",
+       "product": {
+        "name": "tomcat-el-3.0-api-1:9.0.87-1.el8_8.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "76cc12a0-f8fe-3886-867f-649718d50d86",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream EUS (v.8.8)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9ebd82fd-f61f-3816-b02b-4fb6e438f457",
+       "product": {
+        "name": "tomcat-webapps-1:9.0.87-1.el8_8.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bbe3537c-5b86-3cab-9a1d-3e37018c21f9",
+       "product": {
+        "name": "tomcat-admin-webapps-1:9.0.87-1.el8_8.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c9bde9c4-d05b-35a5-8df3-1a7950a8e026",
+       "product": {
+        "name": "tomcat-lib-1:9.0.87-1.el8_8.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "dfd8a754-21fd-3f66-ae15-e509e5ba04e0",
+       "product": {
+        "name": "tomcat-servlet-4.0-api-1:9.0.87-1.el8_8.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f46472fa-71e6-3572-93d0-e44c76282ad8",
+       "product": {
+        "name": "tomcat-docs-webapp-1:9.0.87-1.el8_8.2.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2022-45143\nCVE-2023-24998\nCVE-2023-28708\nCVE-2023-41080\nCVE-2023-42795\nCVE-2023-45648\nCVE-2024-23672\nCVE-2024-24549\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 11, 2024, 5:34:47 PM",
+     "dateUpdated": "Nov 26, 2026, 8:09:22 PM",
+     "description": "Red Hat Security Advisory: tomcat security and bug fix update",
+     "id": "RHSA-2024:3814",
+     "references": "https://access.redhat.com/errata/RHSA-2024:3814\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2024/rhsa-2024_3814.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for tomcat is now available for Red Hat Enterprise Linux 8.8 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "d4f818a0-d9b9-3b08-99ed-f26000db955a"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1b240f6a-bdfd-3dbb-ac68-8ba9bcde3463",
+       "product": {
+        "name": "Red Hat JBoss Web Server 5",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-42795\nCVE-2023-45648\n",
+     "baseScore": 0.0,
+     "datePublished": "Oct 31, 2023, 1:05:06 PM",
+     "dateUpdated": "Nov 25, 2026, 5:57:09 PM",
+     "description": "Red Hat Security Advisory: Red Hat JBoss Web Server 5.7.6 release and security update",
+     "id": "RHSA-2023:6207",
+     "references": "https://access.redhat.com/errata/RHSA-2023:6207\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2023/rhsa-2023_6207.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "Red Hat JBoss Web Server 5.7.6 zip release is now available for Red Hat Enterprise Linux 7, Red Hat Enterprise Linux 8, Red Hat Enterprise Linux 9, and Windows Server.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "dedd8a59-b5c5-31ac-9cf0-0b78b2488b60"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "d5f239b5-0814-316a-9231-ebda50ffce80",
+       "product": {
+        "name": "Trellix ePolicy Orchestrator < 5.10.0 SP1 UP2",
+        "vendor": {
+         "name": "Trellix"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-5445\nCVE-2023-5444\nCVE-2023-45648\nCVE-2023-42795\nCVE-2023-42794\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 16, 2023, 11:00:00 PM",
+     "dateUpdated": "Nov 16, 2023, 11:00:00 PM",
+     "description": "Trellix ePolicy Orchestrator: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2023-2963",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2023/wid-sec-w-2023-2963.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2963\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter Angreifer kann mehrere Schwachstellen in Trellix ePolicy Orchestrator ausnutzen, um sich administrative Rechte zu verschaffen, um einen Redirect-Angriff auszuführen und um nicht näher spezifizierte Auswirkungen zu erzielen."
+    },
+    "id": "e02ca13b-947e-3be0-ae95-068c0da389b3"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0995f6b6-3bf0-39b2-9545-8234d1f1b519",
+       "product": {
+        "name": "tomcat-servlet-6.0-api-1:10.1.36-1.el10_0.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "16520b8a-4ce8-3ef3-a4b9-dbeaa83b91d0",
+       "product": {
+        "name": "tomcat-1:10.1.36-1.el10_0.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "267fe718-ff1d-391f-8a70-83314d2cbbe9",
+       "product": {
+        "name": "tomcat-el-5.0-api-1:10.1.36-1.el10_0.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "585ecb7e-b757-36df-89d8-b3da5cc71c75",
+       "product": {
+        "name": "tomcat-jsp-3.1-api-1:10.1.36-1.el10_0.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8749b9df-d45c-35ce-bebc-6d21d65e738f",
+       "product": {
+        "name": "tomcat-1:10.1.36-1.el10_0.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b7321206-d11c-3568-ad85-888a146456a9",
+       "product": {
+        "name": "tomcat-webapps-1:10.1.36-1.el10_0.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "bc778bf8-0032-3c9c-80be-89f249012407",
+       "product": {
+        "name": "tomcat-docs-webapp-1:10.1.36-1.el10_0.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c10fa6a0-1bf5-336f-a547-4a2f79776842",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream (v. 10)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "dc160269-1b71-30f9-aab9-602690284b9b",
+       "product": {
+        "name": "tomcat-lib-1:10.1.36-1.el10_0.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f68bd171-e34e-3599-b13d-726330fd32ac",
+       "product": {
+        "name": "tomcat-admin-webapps-1:10.1.36-1.el10_0.noarch",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-41080\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-46589\nCVE-2024-23672\nCVE-2024-24549\nCVE-2024-52316\nCVE-2024-54677\nCVE-2024-56337\nCVE-2025-24813\n",
+     "baseScore": 0.0,
+     "datePublished": "May 13, 2025, 4:02:30 PM",
+     "dateUpdated": "Nov 28, 2026, 2:31:54 AM",
+     "description": "Red Hat Security Advisory: tomcat security update",
+     "id": "RHSA-2025:7497",
+     "references": "https://access.redhat.com/errata/RHSA-2025:7497\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_7497.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for tomcat is now available for Red Hat Enterprise Linux 10.\n\nRed Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "e793b04f-669e-399e-aec5-8a51312a28dc"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "a96e24d4-3b64-35f5-82d1-b9f72f30f632",
+       "product": {
+        "name": "Red Hat Fuse 7.12.1",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-3223\nCVE-2023-3635\nCVE-2023-34034\nCVE-2023-36478\nCVE-2023-36479\nCVE-2023-39410\nCVE-2023-40167\nCVE-2023-41900\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-46604\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 15, 2023, 5:07:49 PM",
+     "dateUpdated": "Nov 28, 2026, 2:29:25 AM",
+     "description": "Red Hat Security Advisory: Red Hat Fuse 7.12.1 release and security update",
+     "id": "RHSA-2023:7247",
+     "references": "https://access.redhat.com/errata/RHSA-2023:7247\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2023/rhsa-2023_7247.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "A minor version update (from 7.12 to 7.12.1) is now available for Red Hat Fuse. The purpose of this text-only errata is to inform you about the security issues fixed in this release.\n\nRed Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "f6eb343c-61c2-3d01-881d-2191e5c440db"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "6401a37c-3236-3e2c-937c-12e8c3855039",
+    "product": {
+     "name": "Apache Tomcat",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "8.5.0 ≤8.5.93"
+   },
+   {
+    "id": "7d0c10ce-7dbf-3829-a838-a5f25e3a7467",
+    "product": {
+     "name": "Apache Tomcat",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "9.0.0-M1 ≤9.0.81"
+   },
+   {
+    "id": "e64c82d6-f30b-36c2-abda-62e808e4f4bb",
+    "product": {
+     "name": "Apache Tomcat",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "10.1.0-M1 ≤10.1.13"
+   },
+   {
+    "id": "e7d23653-7b66-35be-9a29-e9ab52397144",
+    "product": {
+     "name": "Apache Tomcat",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "11.0.0-M1 ≤11.0.0-M11"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "85802a9c-f51c-3da1-94fe-708cdf915c24",
+    "vendor": {
+     "name": "Apache Software Foundation"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "4c9c943a-4002-37eb-88c8-b5873d806294",
+    "vulnerability": {
+     "aliases": "CVE-2023-45648\nGHSA-r6j3-px5g-cq3x\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:36:09 AM",
+     "datePublished": "Oct 10, 2023, 9:31:12 PM",
+     "dateUpdated": "Jun 12, 2026, 7:57:51 PM",
+     "description": "Apache Tomcat Improper Input Validation vulnerability",
+     "enisa_id": "EUVD-2023-2799\n",
+     "epss": 0.0,
+     "id": "GHSA-r6j3-px5g-cq3x",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648\nhttps://github.com/apache/tomcat/commit/59583245639d8c42ae0009f4a4a70464d3ea70a0\nhttps://github.com/apache/tomcat/commit/8ecff306507be8e4fd3adee1ae5de1ea6661a8f4\nhttps://github.com/apache/tomcat/commit/c83fe47725f7ae9ae213568d9039171124fb7ec6\nhttps://github.com/apache/tomcat/commit/eb5c094e5560764cda436362254997511a3ca1f6\nhttps://github.com/apache/tomcat\nhttps://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp\nhttps://lists.debian.org/debian-lts-announce/2023/10/msg00020.html\nhttps://security.netapp.com/advisory/ntap-20231103-0007\nhttps://www.debian.org/security/2023/dsa-5521\nhttps://www.debian.org/security/2023/dsa-5522\nhttp://www.openwall.com/lists/oss-security/2023/10/10/10\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "71a103b9-cec2-3e9a-97ad-89abd8716251",
+    "vulnerability": {
+     "assigner": "apache",
+     "baseScore": 5.3,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "datePublished": "Oct 10, 2023, 6:38:34 PM",
+     "dateUpdated": "Oct 29, 2025, 12:00:47 PM",
+     "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
+     "enisa_id": "EUVD-2023-2799\n",
+     "epss": 5.88,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2023-45648",
+     "references": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "99cc67e1-d0a2-3432-aa41-2cffde2bddb0",
+       "product": {
+        "name": "Apache Tomcat",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "8.5.0 ≤8.5.93"
+      },
+      {
+       "id": "b031818e-0c55-32be-82b7-968bfca7223a",
+       "product": {
+        "name": "Apache Tomcat",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "9.0.0-M1 ≤9.0.81"
+      },
+      {
+       "id": "fcef8a0e-cd74-3d02-b936-70332a8ddb66",
+       "product": {
+        "name": "Apache Tomcat",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "11.0.0-M1 ≤11.0.0-M11"
+      },
+      {
+       "id": "ffaeb0fd-0802-319f-b805-c97116c22b87",
+       "product": {
+        "name": "Apache Tomcat",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "10.1.0-M1 ≤10.1.13"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "73e32f33-1f76-33bb-b3de-ca6516374d1f",
+       "vendor": {
+        "name": "Apache Software Foundation"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "ae0a2214-80d7-31f7-8ec2-c624a299b726",
+  "epss": 5.88,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2023-2799",
+  "references": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2023-2799",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "Apache Tomcat",
+      "vendor": "Apache Software Foundation",
+      "versions": [
+       {
+        "lessThanOrEqual": "11.0.0-M11",
+        "status": "affected",
+        "version": "11.0.0-M1",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "10.1.13",
+        "status": "affected",
+        "version": "10.1.0-M1",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "9.0.81",
+        "status": "affected",
+        "version": "9.0.0-M1",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "8.5.93",
+        "status": "affected",
+        "version": "8.5.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "8.5.0",
+        "status": "unknown",
+        "version": "3",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "10.0.27",
+        "status": "unknown",
+        "version": "10.0.0-M1",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "security@apache.org"
+   },
+   {
+    "affectedData": [
+     {
+      "cpes": [
+       "cpe:2.3:a:apache:tomcat:-:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unknown",
+      "product": "tomcat",
+      "vendor": "apache",
+      "versions": [
+       {
+        "lessThanOrEqual": "11.0.0-m11",
+        "status": "affected",
+        "version": "11.0.0-m1",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "10.1.13",
+        "status": "affected",
+        "version": "10.1.0-m1",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "9.0.81",
+        "status": "affected",
+        "version": "9.0.0-m1",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "8.5.93",
+        "status": "affected",
+        "version": "8.5.0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FE1F7111-22BD-489A-B2C9-E67E0D601824",
+        "versionEndExcluding": "8.5.94",
+        "versionStartIncluding": "8.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "37FCE624-DD65-4AC5-A602-BB66E0E54CFC",
+        "versionEndExcluding": "9.0.81",
+        "versionStartIncluding": "9.0.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "0995DE67-7E3B-4CFE-AB96-E2243F994755",
+        "versionEndExcluding": "10.1.14",
+        "versionStartIncluding": "10.1.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone1:*:*:*:*:*:*",
+        "matchCriteriaId": "9D0689FE-4BC0-4F53-8C79-34B21F9B86C2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone10:*:*:*:*:*:*",
+        "matchCriteriaId": "89B129B2-FB6F-4EF9-BF12-E589A87996CF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone11:*:*:*:*:*:*",
+        "matchCriteriaId": "8B6787B6-54A8-475E-BA1C-AB99334B2535",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone12:*:*:*:*:*:*",
+        "matchCriteriaId": "EABB6FBC-7486-44D5-A6AD-FFF1D3F677E1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone13:*:*:*:*:*:*",
+        "matchCriteriaId": "E10C03BC-EE6B-45B2-83AE-9E8DFB58D7DB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone14:*:*:*:*:*:*",
+        "matchCriteriaId": "8A6DA0BE-908C-4DA8-A191-A0113235E99A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone15:*:*:*:*:*:*",
+        "matchCriteriaId": "39029C72-28B4-46A4-BFF5-EC822CFB2A4C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone16:*:*:*:*:*:*",
+        "matchCriteriaId": "1A2E05A3-014F-4C4D-81E5-88E725FBD6AD",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone17:*:*:*:*:*:*",
+        "matchCriteriaId": "166C533C-0833-41D5-99B6-17A4FAB3CAF0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone18:*:*:*:*:*:*",
+        "matchCriteriaId": "D3768C60-21FA-4B92-B98C-C3A2602D1BC4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone19:*:*:*:*:*:*",
+        "matchCriteriaId": "DDD510FA-A2E4-4BAF-A0DE-F4E5777E9325",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone2:*:*:*:*:*:*",
+        "matchCriteriaId": "9F542E12-6BA8-4504-A494-DA83E7E19BD5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone20:*:*:*:*:*:*",
+        "matchCriteriaId": "C2409CC7-6A85-4A66-A457-0D62B9895DC1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone21:*:*:*:*:*:*",
+        "matchCriteriaId": "B392A7E5-4455-4B1C-8FAC-AE6DDC70689E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone22:*:*:*:*:*:*",
+        "matchCriteriaId": "EF411DDA-2601-449A-9046-D250419A0E1A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone23:*:*:*:*:*:*",
+        "matchCriteriaId": "D7D8F2F4-AFE2-47EA-A3FD-79B54324DE02",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone24:*:*:*:*:*:*",
+        "matchCriteriaId": "1B4FBF97-DE16-4E5E-BE19-471E01818D40",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone25:*:*:*:*:*:*",
+        "matchCriteriaId": "3B266B1E-24B5-47EE-A421-E0E3CC0C7471",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone26:*:*:*:*:*:*",
+        "matchCriteriaId": "29614C3A-6FB3-41C7-B56E-9CC3F45B04F0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone27:*:*:*:*:*:*",
+        "matchCriteriaId": "C6AB156C-8FF6-4727-AF75-590D0DCB3F9D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone3:*:*:*:*:*:*",
+        "matchCriteriaId": "C0C5F004-F7D8-45DB-B173-351C50B0EC16",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone4:*:*:*:*:*:*",
+        "matchCriteriaId": "D1902D2E-1896-4D3D-9E1C-3A675255072C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone5:*:*:*:*:*:*",
+        "matchCriteriaId": "49AAF4DF-F61D-47A8-8788-A21E317A145D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone6:*:*:*:*:*:*",
+        "matchCriteriaId": "454211D0-60A2-4661-AECA-4C0121413FEB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone7:*:*:*:*:*:*",
+        "matchCriteriaId": "0686F977-889F-4960-8E0B-7784B73A7F2D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone8:*:*:*:*:*:*",
+        "matchCriteriaId": "558703AE-DB5E-4DFF-B497-C36694DD7B24",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:9.0.0:milestone9:*:*:*:*:*:*",
+        "matchCriteriaId": "ED6273F2-1165-47A4-8DD7-9E9B2472941B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone1:*:*:*:*:*:*",
+        "matchCriteriaId": "6D402B5D-5901-43EB-8E6A-ECBD512CE367",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone10:*:*:*:*:*:*",
+        "matchCriteriaId": "33C71AE1-B38E-4783-BAC2-3CDA7B4D9EBA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone11:*:*:*:*:*:*",
+        "matchCriteriaId": "F6BD4180-D3E8-42AB-96B1-3869ECF47F6C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone12:*:*:*:*:*:*",
+        "matchCriteriaId": "64668CCF-DBC9-442D-9E0F-FD40E1D0DDB7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone13:*:*:*:*:*:*",
+        "matchCriteriaId": "FC64BB57-4912-481E-AE8D-C8FCD36142BB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone14:*:*:*:*:*:*",
+        "matchCriteriaId": "49B43BFD-6B6C-4E6D-A9D8-308709DDFB44",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone15:*:*:*:*:*:*",
+        "matchCriteriaId": "919C16BD-79A7-4597-8D23-2CBDED2EF615",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone16:*:*:*:*:*:*",
+        "matchCriteriaId": "81B27C03-D626-42EC-AE4E-1E66624908E3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone17:*:*:*:*:*:*",
+        "matchCriteriaId": "BD81405D-81A5-4683-A355-B39C912DAD2D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone18:*:*:*:*:*:*",
+        "matchCriteriaId": "2DCE3576-86BC-4BB8-A5FB-1274744DFD7F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone19:*:*:*:*:*:*",
+        "matchCriteriaId": "5571F54A-2EAC-41B6-BDA9-7D33CFE97F70",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone2:*:*:*:*:*:*",
+        "matchCriteriaId": "9846609D-51FC-4CDD-97B3-8C6E07108F14",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone20:*:*:*:*:*:*",
+        "matchCriteriaId": "ED30E850-C475-4133-BDE3-74CB3768D787",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone3:*:*:*:*:*:*",
+        "matchCriteriaId": "2E321FB4-0B0C-497A-BB75-909D888C93CB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone4:*:*:*:*:*:*",
+        "matchCriteriaId": "3B0CAE57-AF7A-40E6-9519-F5C9F422C1BE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone5:*:*:*:*:*:*",
+        "matchCriteriaId": "7CB9D150-EED6-4AE9-BCBE-48932E50035E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone6:*:*:*:*:*:*",
+        "matchCriteriaId": "D334103F-F64E-4869-BCC8-670A5AFCC76C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone7:*:*:*:*:*:*",
+        "matchCriteriaId": "941FCF7B-FFB6-4967-95C7-BB3D32C73DAF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone8:*:*:*:*:*:*",
+        "matchCriteriaId": "CE1A9030-B397-4BA6-8E13-DA1503872DDB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:10.1.0:milestone9:*:*:*:*:*:*",
+        "matchCriteriaId": "6284B74A-1051-40A7-9D74-380FEEEC3F88",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone1:*:*:*:*:*:*",
+        "matchCriteriaId": "D1AA7FF6-E8E7-4BF6-983E-0A99B0183008",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone10:*:*:*:*:*:*",
+        "matchCriteriaId": "57088BDD-A136-45EF-A8A1-2EBF79CEC2CE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone11:*:*:*:*:*:*",
+        "matchCriteriaId": "B32D1D7A-A04F-444E-8F45-BB9A9E4B0199",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone2:*:*:*:*:*:*",
+        "matchCriteriaId": "2AAD52CE-94F5-4F98-A027-9A7E68818CB6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone3:*:*:*:*:*:*",
+        "matchCriteriaId": "F1F981F5-035A-4EDD-8A9F-481EE8BC7FF7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone4:*:*:*:*:*:*",
+        "matchCriteriaId": "03A171AF-2EC8-4422-912C-547CDB58CAAA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone5:*:*:*:*:*:*",
+        "matchCriteriaId": "538E68C4-0BA4-495F-AEF8-4EF6EE7963CF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone6:*:*:*:*:*:*",
+        "matchCriteriaId": "49350A6E-5E1D-45B2-A874-3B8601B3ADCC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone7:*:*:*:*:*:*",
+        "matchCriteriaId": "5F50942F-DF54-46C0-8371-9A476DD3EEA3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone8:*:*:*:*:*:*",
+        "matchCriteriaId": "D12C2C95-B79F-4AA4-8CE3-99A3EE7991AB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:apache:tomcat:11.0.0:milestone9:*:*:*:*:*:*",
+        "matchCriteriaId": "98792138-DD56-42DF-9612-3BDC65EEC117",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:debian:debian_linux:10.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "07B237A9-69A3-4A9C-9DA0-4E06BD37AE73",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:debian:debian_linux:11.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FA6FEEC2-9F11-4643-8827-749718254FED",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:debian:debian_linux:12.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "46D69DCC-AE4D-4EA5-861C-D60951444C6C",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue."
+   },
+   {
+    "lang": "es",
+    "value": "Vulnerabilidad de validación de entrada incorrecta en Apache Tomcat.Tomcat desde 11.0.0-M1 hasta 11.0.0-M11, desde 10.1.0-M1 hasta 10.1.13, desde 9.0.0-M1 hasta 9.0.81 y desde 8.5.0 hasta 8.5 .93 no analizaron correctamente los encabezados de las colas HTTP. Un encabezado de avance no válido y especialmente manipulado podría hacer que Tomcat trate una sola solicitud como solicitudes múltiples, lo que genera la posibilidad de contrabando de solicitudes cuando está detrás de un proxy inverso. Se recomienda a los usuarios actualizar a la versión 11.0.0-M12 en adelante, 10.1.14 en adelante, 9.0.81 en adelante o 8.5.94 en adelante, que solucionan el problema."
+   }
+  ],
+  "id": "CVE-2023-45648",
+  "lastModified": "2026-06-17T06:28:59.767",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 5.3,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "NONE",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 1.4,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 5.3,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "NONE",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 1.4,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2023-45648",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-06-16T16:59:12.136875Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2023-10-10T19:15:09.690",
+  "references": [
+   {
+    "source": "security@apache.org",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2023/10/10/10"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "https://lists.debian.org/debian-lts-announce/2023/10/msg00020.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://security.netapp.com/advisory/ntap-20231103-0007/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://www.debian.org/security/2023/dsa-5521"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://www.debian.org/security/2023/dsa-5522"
+   }
+  ],
+  "sourceIdentifier": "security@apache.org",
+  "vulnStatus": "Modified",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-20"
+     }
+    ],
+    "source": "security@apache.org",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "NVD-CWE-Other"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2513 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2025-4123\nGHSA-q53q-gxq9-mgrj\n",
+  "assigner": "GRAFANA",
+  "baseScore": 7.6,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+  "baseScoreVersion": "3.1",
+  "datePublished": "May 22, 2025, 7:44:09 AM",
+  "dateUpdated": "Apr 29, 2026, 7:56:35 PM",
+  "description": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF.\n\nThe default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "5daa1059-1c4f-3b1f-b668-2ebf66b1f5f8",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream E4S (v.9.0)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "79e6cb9e-1d30-38cd-8ad0-0397b5eda797",
+       "product": {
+        "name": "grafana-0:7.5.11-10.el9_0.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7a1d3670-2466-3fe1-b831-e245a1efd3a1",
+       "product": {
+        "name": "grafana-0:7.5.11-10.el9_0.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "867e5065-70f6-3e2a-a3e2-da174b7978f8",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.11-10.el9_0.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "94cfc21b-64f3-3d33-81c2-e7828d33c328",
+       "product": {
+        "name": "grafana-0:7.5.11-10.el9_0.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a20946cf-fa8a-3556-a00a-9264c51ec18f",
+       "product": {
+        "name": "grafana-0:7.5.11-10.el9_0.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d017931a-6167-3652-9f87-74a9f01f844e",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.11-10.el9_0.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d3332922-49f9-3025-8ad6-f09289bfb9e1",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.11-10.el9_0.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "eecfb021-80c2-3d50-b575-95d1311c54f7",
+       "product": {
+        "name": "grafana-0:7.5.11-10.el9_0.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f82863bf-d76e-39b5-9fef-7dec7ad11603",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.11-10.el9_0.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 9, 2025, 1:59:24 PM",
+     "dateUpdated": "Nov 3, 2026, 5:12:10 PM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:8681",
+     "references": "https://access.redhat.com/errata/RHSA-2025:8681\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_8681.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 9.0 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "00b618bd-4033-3db0-94cc-d0cdb780368e"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0d3b2d12-103c-37a4-a885-b11627bdb06a",
+       "product": {
+        "name": "grafana-debuginfo-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "135424cf-1a77-3837-a2c8-06cc32088a4c",
+       "product": {
+        "name": "grafana-influxdb-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "24712a10-1a84-3007-ab85-f25a9739d529",
+       "product": {
+        "name": "grafana-azure-monitor-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3681dec5-d43e-3b66-851e-b61fa9bcb352",
+       "product": {
+        "name": "grafana-stackdriver-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5f47ea7b-a611-3836-8ee5-743d3b5b425c",
+       "product": {
+        "name": "grafana-cloudwatch-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "613be532-bd40-3c9a-8de2-85b474933e96",
+       "product": {
+        "name": "grafana-elasticsearch-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "675e8fb2-ed47-3231-ad30-040079b7cac6",
+       "product": {
+        "name": "grafana-0:6.3.6-7.el8_2.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "680470b7-d445-3c51-a163-4f185b2438e5",
+       "product": {
+        "name": "grafana-mysql-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "89cf050d-fedc-37e5-9413-453d7231f38f",
+       "product": {
+        "name": "grafana-loki-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8aa13207-f758-3f0d-a943-c255f0df39d3",
+       "product": {
+        "name": "grafana-graphite-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8afa2742-94d4-3218-94bb-18714131f2b8",
+       "product": {
+        "name": "grafana-mssql-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "981badef-a0a9-3333-9e7b-1fdc2ddbaec2",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream AUS (v. 8.2)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c4e50454-67ca-31bd-bc89-2e73472c6ba9",
+       "product": {
+        "name": "grafana-opentsdb-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d8e9af2b-c71f-3b9d-9121-08264978457e",
+       "product": {
+        "name": "grafana-postgres-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e78f1ca6-8cb3-351d-8745-41aeefd41592",
+       "product": {
+        "name": "grafana-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f8861f88-4d1e-36e0-b7d9-035e8339e1e5",
+       "product": {
+        "name": "grafana-prometheus-0:6.3.6-7.el8_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 9, 2025, 1:29:24 PM",
+     "dateUpdated": "Nov 3, 2026, 5:12:11 PM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:8684",
+     "references": "https://access.redhat.com/errata/RHSA-2025:8684\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_8684.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 8.2 Advanced Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "017a9e9d-b33e-3067-a190-e963fc9db9c8"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "27ac390e-cad1-30ca-a547-e31d2cff78c2",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream AUS (v.8.4)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "41b7dfab-3f15-3be4-921c-d59faac6d84f",
+       "product": {
+        "name": "grafana-debuginfo-0:7.3.6-9.el8_4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6f0e68ac-9102-3283-929c-16674872bab4",
+       "product": {
+        "name": "grafana-0:7.3.6-9.el8_4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "de6aec8f-97fa-3406-b391-39102af74ffd",
+       "product": {
+        "name": "grafana-0:7.3.6-9.el8_4.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 9, 2025, 1:59:19 PM",
+     "dateUpdated": "Nov 3, 2026, 5:12:11 PM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:8683",
+     "references": "https://access.redhat.com/errata/RHSA-2025:8683\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_8683.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "0dbdd3b7-f1ca-338e-b148-f0044ca0b282"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1a4b7da4-b329-3622-abe2-e7f767329079",
+       "product": {
+        "name": "SUSE Manager Server 4.3",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "254cceee-efc4-35c2-87ba-932b3fba2e0f",
+       "product": {
+        "name": "release-notes-susemanager-4.3.15.2-150400.3.133.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "601d8d13-c14d-3305-a36f-dbd6b5b22dca",
+       "product": {
+        "name": "release-notes-susemanager-0:4.3.15.2-150400.3.133.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-45288\nCVE-2024-11741\nCVE-2024-45337\nCVE-2024-45339\nCVE-2024-47535\nCVE-2024-51744\nCVE-2024-9264\nCVE-2024-9476\nCVE-2025-22870\nCVE-2025-22872\nCVE-2025-2703\nCVE-2025-27144\nCVE-2025-3454\nCVE-2025-3580\nCVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 18, 2025, 2:07:51 AM",
+     "dateUpdated": "Nov 15, 2026, 4:39:53 PM",
+     "description": "Security update 4.3.15 for Multi-Linux Manager Server",
+     "id": "SUSE-SU-2025:01985-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2025/suse-su-2025_01985-1.json\nhttps://www.suse.com/support/update/announcement/2025/suse-su-202501985-1/\nhttps://lists.suse.com/pipermail/sle-updates/2025-June/040353.html\nhttps://www.suse.com/security/cve/CVE-2023-45288/\nhttps://www.suse.com/security/cve/CVE-2024-11741/\nhttps://www.suse.com/security/cve/CVE-2024-45337/\nhttps://www.suse.com/security/cve/CVE-2024-45339/\nhttps://www.suse.com/security/cve/CVE-2024-47535/\nhttps://www.suse.com/security/cve/CVE-2024-51744/\nhttps://www.suse.com/security/cve/CVE-2024-9264/\nhttps://www.suse.com/security/cve/CVE-2024-9476/\nhttps://www.suse.com/security/cve/CVE-2025-22870/\nhttps://www.suse.com/security/cve/CVE-2025-22872/\nhttps://www.suse.com/security/cve/CVE-2025-2703/\nhttps://www.suse.com/security/cve/CVE-2025-27144/\nhttps://www.suse.com/security/cve/CVE-2025-3454/\nhttps://www.suse.com/security/cve/CVE-2025-3580/\nhttps://www.suse.com/security/cve/CVE-2025-4123/\n",
+     "source": {
+      "id": 22,
+      "name": "csaf_suse"
+     },
+     "summary": "Security update 4.3.15 for Multi-Linux Manager Server"
+    },
+    "id": "1456e975-44d8-35bd-82f6-4994a0e19b74"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1a508c0d-ac28-3b1c-9c70-eab534de6a3e",
+       "product": {
+        "name": "govulncheck-vulndb-0.0.20250527T204717-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2ccd581c-7404-36dd-86e7-c1aff6c9d38f",
+       "product": {
+        "name": "govulncheck-vulndb-0.0.20250527T204717-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "45c1d8b9-3c7b-3276-915e-208d7feae078",
+       "product": {
+        "name": "govulncheck-vulndb-0.0.20250527T204717-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "533b8936-dbb3-3bd9-b0b3-1f3f4fda8d69",
+       "product": {
+        "name": "openSUSE Tumbleweed",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "57899b80-fe18-3456-8d7f-5d1b612b82a0",
+       "product": {
+        "name": "govulncheck-vulndb-0:0.0.20250527T204717-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "a3af3b53-f293-39bd-803a-1a31eb06e835",
+       "product": {
+        "name": "govulncheck-vulndb-0:0.0.20250527T204717-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d7f3f38a-405e-3675-80d5-5296cbcd01f0",
+       "product": {
+        "name": "govulncheck-vulndb-0.0.20250527T204717-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "dd818d4b-cbc0-395a-9ca4-4b7c9889e0a1",
+       "product": {
+        "name": "govulncheck-vulndb-0:0.0.20250527T204717-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fd469613-dc08-3f19-a1af-d360be3315ba",
+       "product": {
+        "name": "govulncheck-vulndb-0:0.0.20250527T204717-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\nCVE-2025-48075\nCVE-2025-48371\nCVE-2025-48374\n",
+     "baseScore": 0.0,
+     "datePublished": "May 30, 2025, 12:00:00 AM",
+     "dateUpdated": "Nov 15, 2026, 8:54:23 PM",
+     "description": "govulncheck-vulndb-0.0.20250527T204717-1.1 on GA media",
+     "id": "openSUSE-SU-2025:15179-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2025/opensuse-su-2025_15179-1.json\nhttps://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/NUT27N46T3RCYUKKZDD2PQ3C7X7OURLR/\nhttps://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/NUT27N46T3RCYUKKZDD2PQ3C7X7OURLR/\nhttps://www.suse.com/security/cve/CVE-2025-4123/\nhttps://www.suse.com/security/cve/CVE-2025-48075/\nhttps://www.suse.com/security/cve/CVE-2025-48371/\nhttps://www.suse.com/security/cve/CVE-2025-48374/\n",
+     "source": {
+      "id": 21,
+      "name": "csaf_opensuse"
+     },
+     "summary": "govulncheck-vulndb-0.0.20250527T204717-1.1 on GA media"
+    },
+    "id": "317b6e88-41e0-35cb-8aa7-67a28e1ba252"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0dbe5d6a-0a08-39ce-8690-05e0de0f55c8",
+       "product": {
+        "name": "grafana-selinux-0:10.2.6-17.el10_0.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2237ccdd-3c0f-3837-88a8-4d7af88b30e5",
+       "product": {
+        "name": "grafana-selinux-0:10.2.6-17.el10_0.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "42892459-f111-38d2-aecb-9c7952e1afb0",
+       "product": {
+        "name": "grafana-debuginfo-0:10.2.6-17.el10_0.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4da03ee8-c50f-3b8c-8793-512ef30c622b",
+       "product": {
+        "name": "grafana-debuginfo-0:10.2.6-17.el10_0.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4ffef8d6-5224-375e-bb28-aa9b08294525",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream (v. 10)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5dc05b3e-60ab-3c8f-89ef-69b73651b4f8",
+       "product": {
+        "name": "grafana-0:10.2.6-17.el10_0.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "71ff2e39-c5a0-3c36-8b11-8c64ac8e0ff5",
+       "product": {
+        "name": "grafana-0:10.2.6-17.el10_0.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "78a683f6-d68f-3be5-8c85-7b51ff5ecb66",
+       "product": {
+        "name": "grafana-selinux-0:10.2.6-17.el10_0.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7fe6f928-65b6-38e6-816e-301a42810176",
+       "product": {
+        "name": "grafana-debugsource-0:10.2.6-17.el10_0.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "99eea858-1808-38d5-a179-b2cc58f496a6",
+       "product": {
+        "name": "grafana-debugsource-0:10.2.6-17.el10_0.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9ca149ab-a579-368c-817a-2ef4769b9b24",
+       "product": {
+        "name": "grafana-0:10.2.6-17.el10_0.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9cd5ef3f-d55a-32b5-9892-bef436206941",
+       "product": {
+        "name": "grafana-debugsource-0:10.2.6-17.el10_0.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9de91859-456b-3c7a-8586-c97be209bb34",
+       "product": {
+        "name": "grafana-0:10.2.6-17.el10_0.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a642aa64-7dc7-3764-807e-2e63cc303742",
+       "product": {
+        "name": "grafana-debuginfo-0:10.2.6-17.el10_0.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a6a04547-c98b-339d-8ecf-1777134a07e4",
+       "product": {
+        "name": "grafana-selinux-0:10.2.6-17.el10_0.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "afab3b14-0bbd-3b54-adca-2d38b88060d4",
+       "product": {
+        "name": "grafana-debugsource-0:10.2.6-17.el10_0.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ce2ede81-cafd-3596-96d0-01ddd56a9c95",
+       "product": {
+        "name": "grafana-debuginfo-0:10.2.6-17.el10_0.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "de45d4fe-acc8-371b-bc5f-c967ae86e7e5",
+       "product": {
+        "name": "grafana-0:10.2.6-17.el10_0.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "May 19, 2025, 6:20:19 AM",
+     "dateUpdated": "Nov 3, 2026, 5:12:08 PM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:7892",
+     "references": "https://access.redhat.com/errata/RHSA-2025:7892\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_7892.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 10.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "40dc6e08-7e6a-3c00-a96b-5a8365425f4b"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0804f99f-16a9-32e5-8bbe-27b9938a7273",
+       "product": {
+        "name": "grafana-0:7.5.11-6.el8_6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "0df7cf84-264f-316b-9473-55a2443bba81",
+       "product": {
+        "name": "grafana-0:7.5.11-6.el8_6.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "19e32dcd-756c-3f4a-abc8-4fddcfc2addf",
+       "product": {
+        "name": "grafana-0:7.5.11-6.el8_6.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1fb6d799-407e-3968-a9bd-8b7159d4cec4",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "21f5c088-59cf-3239-9586-904021a48314",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.11-6.el8_6.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "281cfb4e-a554-3a17-a1ae-e734adfdab38",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream E4S (v.8.6)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3d699f56-07fa-327e-882f-e9d8e3e7684d",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.11-6.el8_6.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "57a9f593-e6e5-3d98-abbf-06d033ff8637",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.11-6.el8_6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "92624130-40e6-3d76-845f-e6c0bcad0e05",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.11-6.el8_6.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a3dcd095-2749-3a8c-a526-c2c821e0e118",
+       "product": {
+        "name": "grafana-0:7.5.11-6.el8_6.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a5002ffc-f493-390d-8b31-18b73cda90bf",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream TUS (v.8.6)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e662aa14-4bf5-3d20-be90-ef884194de60",
+       "product": {
+        "name": "grafana-0:7.5.11-6.el8_6.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 9, 2025, 2:03:19 PM",
+     "dateUpdated": "Nov 3, 2026, 5:12:10 PM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:8679",
+     "references": "https://access.redhat.com/errata/RHSA-2025:8679\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_8679.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support, Red Hat Enterprise Linux 8.6 Update Services for SAP Solutions, and Red Hat Enterprise Linux 8.6 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "43274c19-f2b7-3d20-bfa4-b21ad4527803"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0cc68867-291e-36bb-805a-56e2f9d9000f",
+       "product": {
+        "name": "12.0.0 security-01",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "110c67a7-c456-31a8-9652-c94dc723211d",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       }
+      },
+      {
+       "id": "31094c14-a91a-3834-9abc-645b18e83e0e",
+       "product": {
+        "name": "SUSE openSUSE",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "52761be7-37cf-383c-a169-477b94761eb2",
+       "product": {
+        "name": "11.6.1 security-01",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "5c52c719-4a5b-396a-bacc-64ac04a4db5c",
+       "product": {
+        "name": "Red Hat Enterprise Linux",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6befbc2b-d7a2-367a-b98a-e027dbdb25ef",
+       "product": {
+        "name": "Oracle Linux",
+        "vendor": {
+         "name": "Oracle Corporation"
+        }
+       }
+      },
+      {
+       "id": "70998136-c317-3f53-9951-5ca826113884",
+       "product": {
+        "name": "Instana Plugin 4.1.4",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "757d5c1f-2c6b-31c8-ab76-f6424c6fa091",
+       "product": {
+        "name": "11.5.4 security-01",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "77eaeccd-138f-3be2-8234-5c245981f5d4",
+       "product": {
+        "name": "11.4.4 security-01",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "783d3aa1-2a4d-3ef2-877f-1769a7c0dbbe",
+       "product": {
+        "name": "11.3.6 security-01",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "828c91ec-2d70-33eb-92e9-9a602df878de",
+       "product": {
+        "name": "11.2.9 security-01",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "97ceb34f-3358-3f1b-8b98-f6e4481af26f",
+       "product": {
+        "name": "Enterprise Linux",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a1bcbb00-b6a5-37ff-a1b2-ec68a334c673",
+       "product": {
+        "name": "SUSE Linux",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c5666b69-be41-3c8e-ab01-2740363d2048",
+       "product": {
+        "name": "10.4.18 security-01",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "May 18, 2025, 10:00:00 PM",
+     "dateUpdated": "May 3, 2026, 10:00:00 PM",
+     "description": "Grafana: Schwachstelle ermöglicht Cross-Site Scripting",
+     "id": "WID-SEC-W-2025-1096",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2025/wid-sec-w-2025-1096.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1096\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Grafana ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen."
+    },
+    "id": "53c0261f-7662-3c73-a1cf-35f0d7273a17"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "2abe9953-d1eb-392b-bca0-e9c767427f40",
+       "product": {
+        "name": "azl4 grafana 0:10.2.6-25.azl4",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "5aed1616-9b66-301f-9751-dc8201ad7978",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       }
+      },
+      {
+       "id": "8cc0f04e-90bf-3553-8dd3-5ea2c433fae1",
+       "product": {
+        "name": "4.0",
+        "vendor": {
+         "name": "Invensys"
+        }
+       }
+      },
+      {
+       "id": "db604c55-e332-3613-a48e-d1ef4d066ae1",
+       "product": {
+        "name": "Azure Linux",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 16, 2026, 10:30:22 PM",
+     "dateUpdated": "Nov 16, 2026, 10:30:22 PM",
+     "description": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF.\n\nThe default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive.",
+     "id": "msrc_CVE-2025-4123",
+     "references": "https://msrc.microsoft.com/csaf/vex/2025/msrc_cve-2025-4123.json\n",
+     "source": {
+      "id": 20,
+      "name": "csaf_microsoft"
+     }
+    },
+    "id": "5ae84c9d-a08c-3256-af11-34d698115d75"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "21d78990-7633-3494-91f7-c8a95ffe347f",
+       "product": {
+        "name": "grafana-debugsource-0:9.0.9-8.el9_2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "26f90633-39cf-34af-9ea6-195871edfae2",
+       "product": {
+        "name": "grafana-debuginfo-0:9.0.9-8.el9_2.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "33585d63-8a0f-3e1e-b402-c0a149f28e80",
+       "product": {
+        "name": "grafana-0:9.0.9-8.el9_2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5c1fff04-9a01-3b54-8ca7-12bac5abc5e8",
+       "product": {
+        "name": "grafana-debuginfo-0:9.0.9-8.el9_2.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6e5b2431-7f9d-3521-9e02-394a7caf69ec",
+       "product": {
+        "name": "grafana-0:9.0.9-8.el9_2.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7ba30f49-e5ec-3891-9dd6-162db533c9f9",
+       "product": {
+        "name": "grafana-0:9.0.9-8.el9_2.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "83e37b14-7605-3ec4-bc99-9b8e6e841127",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream E4S (v.9.2)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8f0588b5-dfa4-39b4-b467-aca869160f05",
+       "product": {
+        "name": "grafana-debugsource-0:9.0.9-8.el9_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9a3a1ec7-c412-336b-bfce-4285c29931fe",
+       "product": {
+        "name": "grafana-debuginfo-0:9.0.9-8.el9_2.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9a7c8dde-b51f-3c8f-95de-0385fbcbd157",
+       "product": {
+        "name": "grafana-0:9.0.9-8.el9_2.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "aa9d7a71-7931-3a70-8258-f3fc63b32481",
+       "product": {
+        "name": "grafana-debugsource-0:9.0.9-8.el9_2.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b08a0e44-92d0-32a7-95a4-b2f83da72bcf",
+       "product": {
+        "name": "grafana-debuginfo-0:9.0.9-8.el9_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ed49588c-5715-3264-bbc9-cfe60008fc8a",
+       "product": {
+        "name": "grafana-debugsource-0:9.0.9-8.el9_2.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f4d5d4c9-098f-37a8-918c-5dac174695c9",
+       "product": {
+        "name": "grafana-0:9.0.9-8.el9_2.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\nCVE-2025-22871\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 9, 2025, 2:11:50 PM",
+     "dateUpdated": "Nov 28, 2026, 2:32:21 AM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:8680",
+     "references": "https://access.redhat.com/errata/RHSA-2025:8680\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_8680.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "66b01ede-d22e-358e-b6d7-0f653dc72cd6"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0dddfc4a-9960-3a23-b2e1-b4b76fa9465a",
+       "product": {
+        "name": "grafana-selinux-0:9.2.10-23.el8_10.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2ad53c0b-62ae-3fa9-860d-7c7e324662e5",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream (v. 8)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "47790253-ca40-3574-b085-f8b4935a40c0",
+       "product": {
+        "name": "grafana-selinux-0:9.2.10-23.el8_10.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4a39f2e6-dea6-3231-9308-d9445bf9b208",
+       "product": {
+        "name": "SUSE Liberty Linux 8",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4c10ba97-ca6d-3c99-95b3-e43a433254d5",
+       "product": {
+        "name": "grafana-debuginfo-0:9.2.10-23.el8_10.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "527ec382-4962-342a-9594-9b2097e583c3",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el8_10.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "548f37ec-c4a5-351d-8e0c-ae3a301c76b6",
+       "product": {
+        "name": "grafana-selinux-0:9.2.10-23.el8_10.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6880cc99-7d19-3079-a6ef-50f0cf719ce9",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el8_10.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "6e985f60-8ac7-3b0e-97aa-b58053b3b42d",
+       "product": {
+        "name": "grafana-debugsource-0:9.2.10-23.el8_10.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7519229f-5523-3852-82cf-037d07ea911f",
+       "product": {
+        "name": "grafana-debuginfo-0:9.2.10-23.el8_10.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7fc55f6a-c3fa-30f8-9900-30b70985c6f7",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el8_10.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "81c39d55-ddda-3a00-987b-a65da8971283",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el8_10.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a0dcfeae-49e8-3273-9b4d-8fffb3063b62",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el8_10.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a0e499df-c767-37e3-9eaf-b81dfcae7598",
+       "product": {
+        "name": "grafana-debugsource-0:9.2.10-23.el8_10.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d98c3f50-f5c5-3c54-9f92-381a6a8acb93",
+       "product": {
+        "name": "grafana-selinux-0:9.2.10-23.el8_10.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "da5a4dda-3385-353a-88b3-bb239851737d",
+       "product": {
+        "name": "grafana-debuginfo-0:9.2.10-23.el8_10.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "dc7bb5d1-f95e-391d-8750-c187ecf30a0d",
+       "product": {
+        "name": "grafana-debuginfo-0:9.2.10-23.el8_10.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "dce2397c-f2f1-3ba8-b369-73a7f6fbf6ff",
+       "product": {
+        "name": "grafana-debugsource-0:9.2.10-23.el8_10.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "de2a6160-87c0-3847-a14a-267f93b544f5",
+       "product": {
+        "name": "grafana-debugsource-0:9.2.10-23.el8_10.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "May 19, 2025, 6:21:49 AM",
+     "dateUpdated": "Nov 3, 2026, 5:12:10 PM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:7894",
+     "references": "https://access.redhat.com/errata/RHSA-2025:7894\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_7894.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 8.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "70b1f0db-1598-385a-ab38-51709047d49b"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "3de1a17a-1814-390c-a6af-c8bee52fc8e9",
+       "product": {
+        "name": "grafana-11.6.11-bp160.1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4a7fac8b-e52b-3f94-992a-d0bfdc8c3745",
+       "product": {
+        "name": "grafana-0:11.6.11-bp160.1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "72b056c6-5228-3813-9f65-243db872c846",
+       "product": {
+        "name": "grafana-11.6.11-bp160.1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "72fa1d1f-2b97-367f-a48a-b2c5bc3a08f9",
+       "product": {
+        "name": "grafana-11.6.11-bp160.1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "a0317457-99c9-3522-bb84-c0abdbf38666",
+       "product": {
+        "name": "grafana-0:11.6.11-bp160.1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b8411ee1-996c-3fc7-ad57-b2e4acc9fb87",
+       "product": {
+        "name": "grafana-11.6.11-bp160.1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ee16ddbd-a016-3412-9bca-8a7a2d9e5067",
+       "product": {
+        "name": "grafana-0:11.6.11-bp160.1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f9db11f0-93be-3cf3-b076-092b56b813a3",
+       "product": {
+        "name": "grafana-0:11.6.11-bp160.1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fb6bba1c-8168-34b8-8503-dea2e8f85d73",
+       "product": {
+        "name": "openSUSE Leap 16.0",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2023-45288\nCVE-2024-11741\nCVE-2024-28180\nCVE-2024-45339\nCVE-2024-51744\nCVE-2024-9264\nCVE-2024-9476\nCVE-2025-11065\nCVE-2025-21613\nCVE-2025-22870\nCVE-2025-22872\nCVE-2025-2703\nCVE-2025-27144\nCVE-2025-29923\nCVE-2025-3415\nCVE-2025-3454\nCVE-2025-3580\nCVE-2025-4123\nCVE-2025-47911\nCVE-2025-58190\nCVE-2025-6023\nCVE-2025-6197\nCVE-2025-64751\nCVE-2025-68156\nCVE-2026-21720\nCVE-2026-21721\nCVE-2026-21722\n",
+     "baseScore": 0.0,
+     "datePublished": "Apr 29, 2026, 4:12:10 PM",
+     "dateUpdated": "Nov 28, 2026, 9:27:11 AM",
+     "description": "Security update for grafana",
+     "id": "openSUSE-SU-2026:20654-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_20654-1.json\nhttps://bugzilla.suse.com/1231844\nhttps://bugzilla.suse.com/1232975\nhttps://bugzilla.suse.com/1233343\nhttps://bugzilla.suse.com/1235206\nhttps://bugzilla.suse.com/1235574\nhttps://bugzilla.suse.com/1236510\nhttps://bugzilla.suse.com/1236559\nhttps://bugzilla.suse.com/1236734\nhttps://bugzilla.suse.com/1237671\nhttps://bugzilla.suse.com/1238703\nhttps://bugzilla.suse.com/1241683\nhttps://bugzilla.suse.com/1241687\nhttps://bugzilla.suse.com/1241809\nhttps://bugzilla.suse.com/1243672\nhttps://bugzilla.suse.com/1243714\nhttps://bugzilla.suse.com/1245302\nhttps://bugzilla.suse.com/1246735\nhttps://bugzilla.suse.com/1246736\nhttps://bugzilla.suse.com/1250616\nhttps://bugzilla.suse.com/1251454\nhttps://bugzilla.suse.com/1251657\nhttps://bugzilla.suse.com/1254113\nhttps://bugzilla.suse.com/1255340\nhttps://bugzilla.suse.com/1257337\nhttps://bugzilla.suse.com/1257349\nhttps://bugzilla.suse.com/1258136\nhttps://www.suse.com/security/cve/CVE-2023-45288/\nhttps://www.suse.com/security/cve/CVE-2024-11741/\nhttps://www.suse.com/security/cve/CVE-2024-28180/\nhttps://www.suse.com/security/cve/CVE-2024-45339/\nhttps://www.suse.com/security/cve/CVE-2024-51744/\nhttps://www.suse.com/security/cve/CVE-2024-9264/\nhttps://www.suse.com/security/cve/CVE-2024-9476/\nhttps://www.suse.com/security/cve/CVE-2025-11065/\nhttps://www.suse.com/security/cve/CVE-2025-21613/\nhttps://www.suse.com/security/cve/CVE-2025-22870/\nhttps://www.suse.com/security/cve/CVE-2025-22872/\nhttps://www.suse.com/security/cve/CVE-2025-2703/\nhttps://www.suse.com/security/cve/CVE-2025-27144/\nhttps://www.suse.com/security/cve/CVE-2025-29923/\nhttps://www.suse.com/security/cve/CVE-2025-3415/\nhttps://www.suse.com/security/cve/CVE-2025-3454/\nhttps://www.suse.com/security/cve/CVE-2025-3580/\nhttps://www.suse.com/security/cve/CVE-2025-4123/\nhttps://www.suse.com/security/cve/CVE-2025-47911/\nhttps://www.suse.com/security/cve/CVE-2025-58190/\nhttps://www.suse.com/security/cve/CVE-2025-6023/\nhttps://www.suse.com/security/cve/CVE-2025-6197/\nhttps://www.suse.com/security/cve/CVE-2025-64751/\nhttps://www.suse.com/security/cve/CVE-2025-68156/\nhttps://www.suse.com/security/cve/CVE-2026-21720/\nhttps://www.suse.com/security/cve/CVE-2026-21721/\nhttps://www.suse.com/security/cve/CVE-2026-21722/\n",
+     "source": {
+      "id": 21,
+      "name": "csaf_opensuse"
+     },
+     "summary": "Security update for grafana"
+    },
+    "id": "be7c85de-70be-3d52-ad05-800c6c7e2ffe"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "075fadb0-2265-31af-9010-df6eaab19ca2",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el9_4.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "09c8c221-5d44-32d9-900e-7e4670d7ecab",
+       "product": {
+        "name": "grafana-debuginfo-0:9.2.10-23.el9_4.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "1f14cb11-855d-34a6-ba3e-f40069307a7f",
+       "product": {
+        "name": "grafana-selinux-0:9.2.10-23.el9_4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "29dd0b7e-cbba-33b0-8b6e-0c05186b3d13",
+       "product": {
+        "name": "grafana-debuginfo-0:9.2.10-23.el9_4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2c4bec4c-f065-3707-ae56-576242be591f",
+       "product": {
+        "name": "grafana-debugsource-0:9.2.10-23.el9_4.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "3aa12678-3384-3274-814a-a211af395f18",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el9_4.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5475c189-2b93-397c-bb8e-f6ea6832a45a",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el9_4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5972400f-00ba-3d7c-8afa-36cb6da557e4",
+       "product": {
+        "name": "grafana-debuginfo-0:9.2.10-23.el9_4.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "717d55bf-4b57-3961-84b0-44cd45ad1734",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el9_4.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "a7b9a2c9-7678-3646-8493-bd037c862179",
+       "product": {
+        "name": "grafana-debugsource-0:9.2.10-23.el9_4.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ac42be9a-c9e2-3299-8d4c-db7bcc7f59ff",
+       "product": {
+        "name": "grafana-selinux-0:9.2.10-23.el9_4.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b94b915a-d35a-3d1a-adcd-a62dbc367c70",
+       "product": {
+        "name": "grafana-debugsource-0:9.2.10-23.el9_4.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "c30ab9cc-a73e-3d96-8b84-4a5b5d317f4f",
+       "product": {
+        "name": "grafana-selinux-0:9.2.10-23.el9_4.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d70db28f-3633-3681-ace8-a0091d6674fd",
+       "product": {
+        "name": "grafana-selinux-0:9.2.10-23.el9_4.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d98b36d5-7361-34ad-9d68-3d1ac35b5792",
+       "product": {
+        "name": "grafana-debuginfo-0:9.2.10-23.el9_4.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e69a8d9f-8a1a-3e72-8f9d-8106c2314839",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream EUS (v.9.4)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "eb7a42fe-993a-3bdd-8189-b9a2eae4202a",
+       "product": {
+        "name": "grafana-0:9.2.10-23.el9_4.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ee307b3f-2ad9-3025-97ad-696959a603b3",
+       "product": {
+        "name": "grafana-debugsource-0:9.2.10-23.el9_4.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\nCVE-2025-22871\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 9, 2025, 10:18:20 AM",
+     "dateUpdated": "Nov 28, 2026, 2:32:20 AM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:8665",
+     "references": "https://access.redhat.com/errata/RHSA-2025:8665\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_8665.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 9.4 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "c77c1315-0042-3679-93cf-679ff6b7e430"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0dcfdad7-1e60-362a-aa09-317af9b32514",
+       "product": {
+        "name": "grafana-selinux-0:10.2.6-13.el9_6.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "253880fa-c04c-30d6-b6ba-af45de89b042",
+       "product": {
+        "name": "grafana-selinux-0:10.2.6-13.el9_6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2e45a39e-5cfd-36ca-9ab6-0695e81fb065",
+       "product": {
+        "name": "grafana-0:10.2.6-13.el9_6.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "2f8d6ff4-39c7-3774-b7de-6f24ed090024",
+       "product": {
+        "name": "grafana-debugsource-0:10.2.6-13.el9_6.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4cf164c9-9654-3bae-b9f9-db9031f9ea35",
+       "product": {
+        "name": "grafana-debugsource-0:10.2.6-13.el9_6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5695190d-0a5d-3b07-90d0-7f7064b1e879",
+       "product": {
+        "name": "grafana-selinux-0:10.2.6-13.el9_6.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7265eda7-da4d-301e-aaee-cc529cc01c92",
+       "product": {
+        "name": "SUSE Liberty Linux 9.6 EMS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "739ae1c9-bf16-3993-a4b6-b76a8b0267ad",
+       "product": {
+        "name": "grafana-debuginfo-0:10.2.6-13.el9_6.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "76580b40-875a-37e1-871b-320cc3870229",
+       "product": {
+        "name": "grafana-0:10.2.6-13.el9_6.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "80b1ceb1-79f5-36bf-a484-296349b0ee97",
+       "product": {
+        "name": "grafana-0:10.2.6-13.el9_6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8102aaad-5741-34c4-90fc-6758cd414603",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream (v. 9)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "86e9d49b-230f-37fd-9eb2-f2a2b9236661",
+       "product": {
+        "name": "grafana-debuginfo-0:10.2.6-13.el9_6.aarch64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "8bee193a-04a2-3db1-9b8d-c7bb1f23a6e6",
+       "product": {
+        "name": "grafana-0:10.2.6-13.el9_6.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "92783453-5c24-3ab4-94e7-c85aa1e29aac",
+       "product": {
+        "name": "grafana-0:10.2.6-13.el9_6.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9607a5e1-2ffe-3603-8d0e-39646456d066",
+       "product": {
+        "name": "grafana-selinux-0:10.2.6-13.el9_6.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ae3356ba-5531-329a-91ed-b8675b16edaa",
+       "product": {
+        "name": "grafana-debuginfo-0:10.2.6-13.el9_6.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "b297c935-ecce-3ffd-9f8e-e893f45b4bce",
+       "product": {
+        "name": "grafana-debugsource-0:10.2.6-13.el9_6.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "d38a3a8e-886b-35a2-834f-0ae7dd3c8cb5",
+       "product": {
+        "name": "grafana-debugsource-0:10.2.6-13.el9_6.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e867648a-c0db-39f7-b26e-b337c5946d54",
+       "product": {
+        "name": "grafana-debuginfo-0:10.2.6-13.el9_6.s390x",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ea955bb7-ad1b-3d5f-8aff-c28fea7dff18",
+       "product": {
+        "name": "SUSE Liberty Linux 9",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "May 19, 2025, 6:24:19 AM",
+     "dateUpdated": "Nov 3, 2026, 5:12:09 PM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:7893",
+     "references": "https://access.redhat.com/errata/RHSA-2025:7893\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_7893.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "cdc31d80-9d66-3fd9-9ef8-258b2b4e807f"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "2763b7b3-169d-3d1b-93dd-3ed7f94b5c12",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.15-7.el8_8.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "4564a09e-d77c-34f2-91c8-25b531110c27",
+       "product": {
+        "name": "grafana-0:7.5.15-7.el8_8.src",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "796c8b3d-ad75-3be8-9f42-f1c92ff2e35e",
+       "product": {
+        "name": "grafana-0:7.5.15-7.el8_8.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "9e7ca392-957e-3f87-9878-bc4185f4bf3a",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream E4S (v.8.8)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "e9d52b7a-240f-3f27-92e0-f44be356c07b",
+       "product": {
+        "name": "Red Hat Enterprise Linux AppStream TUS (v.8.8)",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "eb13ce0e-2349-3c00-8c6b-61048d9d919e",
+       "product": {
+        "name": "grafana-debuginfo-0:7.5.15-7.el8_8.x86_64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "f2d349d0-7e91-363d-861d-31bf8f19faf4",
+       "product": {
+        "name": "grafana-0:7.5.15-7.el8_8.ppc64le",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-4123\nCVE-2025-22871\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 9, 2025, 1:44:39 PM",
+     "dateUpdated": "Nov 28, 2026, 2:32:22 AM",
+     "description": "Red Hat Security Advisory: grafana security update",
+     "id": "RHSA-2025:8685",
+     "references": "https://access.redhat.com/errata/RHSA-2025:8685\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_8685.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "An update for grafana is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
+    },
+    "id": "d0dfe7e6-38e3-3e71-9a02-134dfc49dbba"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "65c30ff0-af70-3906-8aeb-2dcf11f72767",
+       "product": {
+        "name": "grafana-11.6.1+security01-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "823366ec-a05e-3a7a-85ad-7f61f6be78c5",
+       "product": {
+        "name": "grafana-11.6.1+security01-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8475618c-e0ed-3ea4-872f-4a3a0dede599",
+       "product": {
+        "name": "grafana-11.6.1+security01-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b16f0933-3e93-30f9-aab0-1ff5dbb15202",
+       "product": {
+        "name": "openSUSE Tumbleweed",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c47dd285-a337-3009-a409-f24b875d6c6f",
+       "product": {
+        "name": "grafana-11.6.1+security01-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-22872\nCVE-2025-3580\nCVE-2025-4123\n",
+     "baseScore": 0.0,
+     "datePublished": "May 27, 2025, 12:00:00 AM",
+     "dateUpdated": "May 27, 2025, 12:00:00 AM",
+     "description": "grafana-11.6.1+security01-1.1 on GA media",
+     "id": "openSUSE-SU-2025:15171-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/opensuse-su-2025_15171-1.json\nhttps://www.suse.com/security/cve/CVE-2025-22872/\nhttps://www.suse.com/security/cve/CVE-2025-3580/\nhttps://www.suse.com/security/cve/CVE-2025-4123/\n",
+     "source": {
+      "id": 21,
+      "name": "csaf_opensuse"
+     },
+     "summary": "grafana-11.6.1+security01-1.1 on GA media"
+    },
+    "id": "db2d8a32-1448-3a3f-8e00-abd4b7809208"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "522c2d98-fd6a-39a0-b85d-4068a7e3eca6",
+       "product": {
+        "name": "Incoming Goods Suite Firmware",
+        "vendor": {
+         "name": "SICK AG"
+        }
+       }
+      },
+      {
+       "id": "5ed09497-2a7a-34d9-bd6d-8e2a6f2d4dc9",
+       "product": {
+        "name": "SICK Incoming Goods Suite Firmware all versions",
+        "vendor": {
+         "name": "SICK AG"
+        }
+       }
+      },
+      {
+       "id": "7ef84d7f-9cb3-37b6-a6d8-78cc42d1c36d",
+       "product": {
+        "name": "SICK Incoming Goods Suite Firmware 1.2.1",
+        "vendor": {
+         "name": "SICK AG"
+        }
+       }
+      },
+      {
+       "id": "ad07882b-cb54-3327-940e-85f77713e99b",
+       "product": {
+        "name": "1.2.1",
+        "vendor": {
+         "name": "SICK AG"
+        }
+       }
+      },
+      {
+       "id": "c48604c5-b295-32bc-ae2b-b9cc144644d4",
+       "product": {
+        "name": "SICK Incoming Goods Suite Firmware <1.2.1",
+        "vendor": {
+         "name": "SICK AG"
+        }
+       }
+      },
+      {
+       "id": "d6d261b8-f7e1-3621-bb69-f7b3e985b011",
+       "product": {
+        "name": "Incoming Goods Suite",
+        "vendor": {
+         "name": "SICK AG"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-6023\nCVE-2025-3260\nCVE-2025-2703\nCVE-2025-4123\nCVE-2025-3415\nCVE-2025-3580\nCVE-2025-3454\nCVE-2025-6197\nCVE-2025-1088\nCVE-2026-22644\nCVE-2026-22645\nCVE-2026-22646\n",
+     "baseScore": 0.0,
+     "datePublished": "Jan 15, 2026, 2:00:00 PM",
+     "dateUpdated": "Jan 22, 2026, 7:00:00 PM",
+     "description": "Vulnerabilities affecting SICK Incoming Goods Suite",
+     "id": "SCA-2026-0002",
+     "references": "https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0002.json\n",
+     "source": {
+      "id": 11,
+      "name": "csaf_sick"
+     },
+     "summary": "SICK has identified multiple vulnerabilities in the SICK Incoming Goods Suite product. Vulnerabilities related to Grafana apply exclusively to the administrative user interface for log management and do not affect the Incoming Goods Suite user interface. The vulnerabilities could potentially affect the confidentiality, integrity an availability of the product. Therefore it is strongly recommended to apply general security practices when operating the product."
+    },
+    "id": "e1bb6eb1-f0af-3660-858c-215f4787b78e"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "00c89a1a-a727-3b60-ab07-e54ef83bcb4f",
+    "product": {
+     "name": "Grafana",
+     "vendor": {
+      "name": "Grafana"
+     }
+    },
+    "product_version": "10.4.18+security-01 <10.4.19"
+   },
+   {
+    "id": "10d02db8-c81f-30fe-b9f5-77cb18128cd3",
+    "product": {
+     "name": "Grafana",
+     "vendor": {
+      "name": "Grafana"
+     }
+    },
+    "product_version": "11.3.6+security-01 <11.3.7"
+   },
+   {
+    "id": "33281f3f-30da-3edf-84fc-4cc05a83eb02",
+    "product": {
+     "name": "Grafana",
+     "vendor": {
+      "name": "Grafana"
+     }
+    },
+    "product_version": "11.6.1+security-01 <11.6.2"
+   },
+   {
+    "id": "5112dfc9-b232-3849-9212-1873c9eaaa47",
+    "product": {
+     "name": "Grafana",
+     "vendor": {
+      "name": "Grafana"
+     }
+    },
+    "product_version": "11.5.4+security-01 <11.5.5"
+   },
+   {
+    "id": "61ac70d6-1998-3c67-815c-570d00a29c5d",
+    "product": {
+     "name": "Grafana",
+     "vendor": {
+      "name": "Grafana"
+     }
+    },
+    "product_version": "12.0.0+security-01 <12.0.1"
+   },
+   {
+    "id": "a71bb720-5f25-312b-8b81-68eef3a5f6ef",
+    "product": {
+     "name": "Grafana",
+     "vendor": {
+      "name": "Grafana"
+     }
+    },
+    "product_version": "11.2.9+security-01 <11.2.10"
+   },
+   {
+    "id": "cc107710-c9cf-37ce-9056-4c10b2f2951f",
+    "product": {
+     "name": "Grafana",
+     "vendor": {
+      "name": "Grafana"
+     }
+    },
+    "product_version": "11.4.4+security-01 <11.4.5"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "80fdcf13-7f1a-3965-a609-26b802c993be",
+    "vendor": {
+     "name": "Grafana"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "155da234-d730-3c3b-8197-3ae0c4874d11",
+    "vulnerability": {
+     "aliases": "CVE-2025-4123\nGHSA-q53q-gxq9-mgrj\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:45:02 AM",
+     "datePublished": "May 22, 2025, 9:33:21 AM",
+     "dateUpdated": "May 6, 2026, 6:37:38 PM",
+     "description": "Grafana Cross-Site-Scripting (XSS) via custom loaded frontend plugin",
+     "enisa_id": "EUVD-2025-16107\n",
+     "epss": 0.0,
+     "id": "GHSA-q53q-gxq9-mgrj",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123\nhttps://github.com/grafana/grafana/commit/c7a690348df761d41b659224cbc50a46a0c0e4cc\nhttps://github.com/grafana/grafana\nhttps://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580\nhttps://grafana.com/security/security-advisories/cve-2025-4123\nhttps://pkg.go.dev/vuln/GO-2025-3702\nhttps://www.exploit-db.com/exploits/52491\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "8e3fe939-9ee2-3e81-9cc1-72fc4484a691",
+    "vulnerability": {
+     "assigner": "GRAFANA",
+     "baseScore": 7.6,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "datePublished": "May 22, 2025, 7:44:09 AM",
+     "dateUpdated": "Apr 29, 2026, 7:56:35 PM",
+     "description": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF.\n\nThe default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive.",
+     "enisa_id": "EUVD-2025-16107\n",
+     "epss": 97.4,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2025-4123",
+     "references": "https://grafana.com/security/security-advisories/cve-2025-4123/\nhttps://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "01303016-7523-3731-a8e9-acbede32450b",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       },
+       "product_version": "11.2.9+security-01 <11.2.10"
+      },
+      {
+       "id": "61e415e4-389b-3125-aca6-f53307578a4d",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       },
+       "product_version": "12.0.0+security-01 <12.0.1"
+      },
+      {
+       "id": "74622acb-f74b-3091-b1dd-8fd13dca72e3",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       },
+       "product_version": "11.6.1+security-01 <11.6.2"
+      },
+      {
+       "id": "9b42339b-0b6d-360e-a7a6-f815da8f0ad8",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       },
+       "product_version": "11.4.4+security-01 <11.4.5"
+      },
+      {
+       "id": "d0fdcc5b-03ad-3239-b302-e3cd2c5e9ae5",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       },
+       "product_version": "11.3.6+security-01 <11.3.7"
+      },
+      {
+       "id": "da84039f-c9ae-357f-ad00-3bed1ca89b82",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       },
+       "product_version": "11.5.4+security-01 <11.5.5"
+      },
+      {
+       "id": "dfe05558-22d8-3543-ba6e-0e07f7f5892b",
+       "product": {
+        "name": "Grafana",
+        "vendor": {
+         "name": "Grafana"
+        }
+       },
+       "product_version": "10.4.18+security-01 <10.4.19"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "4fb86bb7-f668-3801-828d-8609129e069b",
+       "vendor": {
+        "name": "Grafana"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "7dd49bbc-4a8d-3375-af18-9774d86e9707",
+  "epss": 97.4,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2025-16107",
+  "references": "https://grafana.com/security/security-advisories/cve-2025-4123/\nhttps://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/\n"
+ },
+ "honeypot": [
+  {
+   "cveId": "CVE-2025-4123",
+   "firstSeenAt": "Jul 31, 2026, 3:00:00 AM",
+   "isNew": false,
+   "source": "shadowserver",
+   "trend": "STEADY"
+  }
+ ],
+ "id": "EUVD-2025-16107",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "Grafana",
+      "vendor": "Grafana",
+      "versions": [
+       {
+        "lessThan": "10.4.19",
+        "status": "affected",
+        "version": "10.4.18+security-01",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.2.10",
+        "status": "affected",
+        "version": "11.2.9+security-01",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.3.7",
+        "status": "affected",
+        "version": "11.3.6+security-01",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.4.5",
+        "status": "affected",
+        "version": "11.4.4+security-01",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.5.5",
+        "status": "affected",
+        "version": "11.5.4+security-01",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.6.2",
+        "status": "affected",
+        "version": "11.6.1+security-01",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "12.0.1",
+        "status": "affected",
+        "version": "12.0.0+security-01",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "security@grafana.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "81C4CD70-F712-4A8A-A41D-CD83D1C24465",
+        "versionEndExcluding": "10.4.18",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D157E01C-1DDE-4CFE-9ECA-89AE622DF7A6",
+        "versionEndExcluding": "11.2.9",
+        "versionStartIncluding": "11.2.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "77E2A94D-C3E3-4AF6-A3E2-86419E4B7E5A",
+        "versionEndExcluding": "11.3.6",
+        "versionStartIncluding": "11.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6F1F344A-005D-4A91-8B11-A140DFC578F0",
+        "versionEndExcluding": "11.4.4",
+        "versionStartIncluding": "11.4.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E3303047-18D8-4928-9C23-019E7E8C92D1",
+        "versionEndExcluding": "11.5.4",
+        "versionStartIncluding": "11.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FF96D985-3B47-49CE-87E2-42C29F43C707",
+        "versionEndExcluding": "11.6.1",
+        "versionStartIncluding": "11.6.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:10.4.18:-:*:*:*:*:*:*",
+        "matchCriteriaId": "63B7ACE0-A9F5-4245-AF4F-6FF4769435ED",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:11.2.9:-:*:*:*:*:*:*",
+        "matchCriteriaId": "225613E1-2CD9-4013-9AF0-B4EB407F7AE2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:11.3.6:-:*:*:*:*:*:*",
+        "matchCriteriaId": "2773869F-F9EC-4F87-9917-E953F63DE961",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:11.4.4:-:*:*:*:*:*:*",
+        "matchCriteriaId": "323E75F6-2BDF-4216-8A9E-3487E7935264",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:11.5.4:-:*:*:*:*:*:*",
+        "matchCriteriaId": "79DCA3FD-99BE-4DF4-8793-65E482B3A0C4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:11.6.1:-:*:*:*:*:*:*",
+        "matchCriteriaId": "B0CC0005-E386-43E3-B40F-2AF5DBB86362",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:grafana:grafana:12.0.0:-:*:*:*:*:*:*",
+        "matchCriteriaId": "FFEC9EA6-20F0-4F73-AC96-D7B7365A53E8",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF.\n\nThe default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive."
+   },
+   {
+    "lang": "es",
+    "value": "Existe una vulnerabilidad de cross-site scripting (XSS) en Grafana causada por la combinación de un recorrido de ruta de cliente y una redirección abierta. Esto permite a los atacantes redirigir a los usuarios a un sitio web que aloja un complemento frontend que ejecuta JavaScript arbitrario. Esta vulnerabilidad no requiere permisos de editor y, si se habilita el acceso anónimo, el XSS funcionará. Si el complemento Grafana Image Renderer está instalado, es posible explotar la redirección abierta para obtener una lectura completa de SSRF. La política de seguridad de contenido (CSP) predeterminada en Grafana bloqueará el XSS mediante la directiva `connect-src`."
+   }
+  ],
+  "id": "CVE-2025-4123",
+  "lastModified": "2026-06-17T09:32:33.100",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "LOW",
+      "baseScore": 7.6,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 4.7,
+     "source": "security@grafana.com",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.1,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 2.7,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2025-4123",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-05-22T13:21:28.047643Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2025-05-22T08:15:52.720",
+  "references": [
+   {
+    "source": "security@grafana.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/"
+   },
+   {
+    "source": "security@grafana.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://grafana.com/security/security-advisories/cve-2025-4123/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "url": "https://www.exploit-db.com/exploits/52491"
+   }
+  ],
+  "sourceIdentifier": "security@grafana.com",
+  "vulnStatus": "Modified",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-79"
+     },
+     {
+      "lang": "en",
+      "value": "CWE-601"
+     }
+    ],
+    "source": "security@grafana.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
