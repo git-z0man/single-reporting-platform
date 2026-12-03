@@ -1,0 +1,599 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2025-29927\nGHSA-f82v-jwr5-mffw\n",
+  "assigner": "GitHub_M",
+  "baseScore": 9.1,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Mar 21, 2025, 2:34:49 PM",
+  "dateUpdated": "Apr 8, 2025, 3:17:05 PM",
+  "description": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "03b2d564-c5a2-332f-838f-089ffd6acc6f",
+       "product": {
+        "name": "13.5.9",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "111f11b5-08fa-3d6d-bb9a-4fa17a3e9cca",
+       "product": {
+        "name": "Vercel Next.js <12.3.5",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "1bf5782c-e394-3bc9-9a2c-f9094c69e198",
+       "product": {
+        "name": "Vercel Next.js <14.2.25",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "29919c7a-a34e-3881-be14-2998bba92281",
+       "product": {
+        "name": "Vercel Next.js 14.2.25",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "3550614d-1de7-3631-b56f-d08ceb99d132",
+       "product": {
+        "name": "14.2.25",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "4ddda720-c8ad-3163-aad3-0b3f10d02081",
+       "product": {
+        "name": "Vercel Next.js 12.3.5",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "4dfb79cf-fcbf-3f37-a252-195b8e6ac5bf",
+       "product": {
+        "name": "Vercel Next.js 13.5.9",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "a7154bee-9213-30ff-b36b-8f55e5b4edda",
+       "product": {
+        "name": "Vercel Next.js 15.2.3",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "b8b023f9-3c0e-3dce-bdf2-7e16ccf3bc37",
+       "product": {
+        "name": "15.2.3",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "d01f4ba1-4e0b-3a00-bf7d-d25a31d22790",
+       "product": {
+        "name": "Vercel Next.js <15.2.3",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "d56b2576-c9a0-3121-a500-16678b30d2bb",
+       "product": {
+        "name": "12.3.5",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "d93c6fbc-9300-3a09-adfb-485dab01b847",
+       "product": {
+        "name": "Vercel Next.js <13.5.9",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "daae95ad-36ed-388c-917c-c6d5df56cd60",
+       "product": {
+        "name": "next.js",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-29927\n",
+     "baseScore": 0.0,
+     "datePublished": "Mar 24, 2025, 11:00:00 PM",
+     "dateUpdated": "Dec 23, 2025, 11:00:00 PM",
+     "description": "Vercel Next.js: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+     "id": "WID-SEC-W-2025-0627",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2025/wid-sec-w-2025-0627.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0627\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Vercel Next.js ausnutzen, um Sicherheitsvorkehrungen zu umgehen."
+    },
+    "id": "8dcb5900-7f8f-31ce-89b4-832aa13f0402"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0205a4e0-0e41-30fb-9a42-4d7459aee965",
+       "product": {
+        "name": "vers:unknown/>14.0.0|<14.2.25",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "36f808cb-6aff-3da3-889f-74207844e1b0",
+       "product": {
+        "name": "vers:unknown/>=11.1.4|<=13.5.6",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "500c69b5-7759-3abc-b3a4-b1a9fb3db1ba",
+       "product": {
+        "name": "vers:unknown/>15.0.0|<15.2.3",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      },
+      {
+       "id": "b242e5a1-8647-31ae-afa8-54a4e9b0195f",
+       "product": {
+        "name": "vers:unknown/unknown",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d3608239-53cc-3ee1-851e-9bda9c776760",
+       "product": {
+        "name": "next.js",
+        "vendor": {
+         "name": "vercel"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-29927\n",
+     "baseScore": 0.0,
+     "datePublished": "Mar 25, 2025, 8:38:53 AM",
+     "dateUpdated": "Mar 25, 2025, 8:38:53 AM",
+     "description": "Kwetsbaarheid verholpen in Next.js",
+     "id": "NCSC-2025-0096",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "a22c70d3-3862-3518-8670-a942925e7f56"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "12022b13-63a8-3da3-b1c6-e7406e9e15e1",
+    "product": {
+     "name": "next.js",
+     "vendor": {
+      "name": "vercel"
+     }
+    },
+    "product_version": "11.1.4, < 12.3.5"
+   },
+   {
+    "id": "b427c6fe-7aac-3d61-a44a-0525a91dba64",
+    "product": {
+     "name": "next.js",
+     "vendor": {
+      "name": "vercel"
+     }
+    },
+    "product_version": "13.0.0, < 13.5.9"
+   },
+   {
+    "id": "db2d8410-d4d6-33d4-b97f-6fdd58840176",
+    "product": {
+     "name": "next.js",
+     "vendor": {
+      "name": "vercel"
+     }
+    },
+    "product_version": "14.0.0, < 14.2.25"
+   },
+   {
+    "id": "f4084edc-10e6-3318-b0a6-f1bedc96fdc6",
+    "product": {
+     "name": "next.js",
+     "vendor": {
+      "name": "vercel"
+     }
+    },
+    "product_version": "15.0.0, < 15.2.3"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "382a9ec7-3b11-3d60-883a-064f282cc7ef",
+    "vendor": {
+     "name": "vercel"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "e1604e85-7280-30f0-840c-1b20df548987",
+    "vulnerability": {
+     "aliases": "GHSA-f82v-jwr5-mffw\nCVE-2025-29927\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Nov 29, 2026, 2:44:18 AM",
+     "datePublished": "Mar 21, 2025, 3:20:12 PM",
+     "dateUpdated": "Mar 2, 2026, 4:59:03 PM",
+     "description": "Authorization Bypass in Next.js Middleware",
+     "enisa_id": "EUVD-2025-7243\n",
+     "epss": 0.0,
+     "id": "GHSA-f82v-jwr5-mffw",
+     "references": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw\nhttps://nvd.nist.gov/vuln/detail/CVE-2025-29927\nhttps://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2\nhttps://github.com/vercel/next.js/commit/5fd3ae8f8542677c6294f32d18022731eab6fe48\nhttps://github.com/vercel/next.js\nhttps://github.com/vercel/next.js/releases/tag/v12.3.5\nhttps://github.com/vercel/next.js/releases/tag/v13.5.9\nhttps://security.netapp.com/advisory/ntap-20250328-0002\nhttps://vercel.com/changelog/vercel-firewall-proactively-protects-against-vulnerability-with-middleware\nhttp://www.openwall.com/lists/oss-security/2025/03/23/3\nhttp://www.openwall.com/lists/oss-security/2025/03/23/4\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "f455d73d-02a3-3b05-a500-01aab5e382cb",
+    "vulnerability": {
+     "assigner": "GitHub_M",
+     "baseScore": 9.1,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "datePublished": "Mar 21, 2025, 2:34:49 PM",
+     "dateUpdated": "Apr 8, 2025, 3:17:05 PM",
+     "description": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
+     "enisa_id": "EUVD-2025-7243\n",
+     "epss": 99.23,
+     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "id": "CVE-2025-29927",
+     "references": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw\nhttps://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2\nhttps://github.com/vercel/next.js/commit/5fd3ae8f8542677c6294f32d18022731eab6fe48\nhttps://github.com/vercel/next.js/releases/tag/v12.3.5\nhttps://github.com/vercel/next.js/releases/tag/v13.5.9\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "275914cd-fea5-325d-96a0-1b6d45b6a00a",
+       "product": {
+        "name": "next.js",
+        "vendor": {
+         "name": "vercel"
+        }
+       },
+       "product_version": "11.1.4, < 12.3.5"
+      },
+      {
+       "id": "f258855f-53d2-3c21-b066-0f0af2d7c601",
+       "product": {
+        "name": "next.js",
+        "vendor": {
+         "name": "vercel"
+        }
+       },
+       "product_version": "13.0.0, < 13.5.9"
+      },
+      {
+       "id": "f6ce9f29-46c1-3acd-9147-526c6ea34fff",
+       "product": {
+        "name": "next.js",
+        "vendor": {
+         "name": "vercel"
+        }
+       },
+       "product_version": "15.0.0, < 15.2.3"
+      },
+      {
+       "id": "fda52d6b-f47a-3b00-94b9-4c6633023b88",
+       "product": {
+        "name": "next.js",
+        "vendor": {
+         "name": "vercel"
+        }
+       },
+       "product_version": "14.0.0, < 14.2.25"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "d8510257-48e6-3d29-85c9-67c4c603ab13",
+       "vendor": {
+        "name": "vercel"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "9a53ff7e-4c9b-36bd-abea-8c42d9c4a772",
+  "epss": 99.23,
+  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2025-7243",
+  "references": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw\nhttps://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2\nhttps://github.com/vercel/next.js/commit/5fd3ae8f8542677c6294f32d18022731eab6fe48\nhttps://github.com/vercel/next.js/releases/tag/v12.3.5\nhttps://github.com/vercel/next.js/releases/tag/v13.5.9\n"
+ },
+ "honeypot": [
+  {
+   "avg30d": 10.0,
+   "avg7d": 0.0,
+   "avg90d": 12.0,
+   "cisaKevFlag": false,
+   "connections1d": 12,
+   "cveId": "CVE-2025-29927",
+   "firstSeenAt": "Aug 10, 2026, 3:00:00 AM",
+   "isNew": false,
+   "lastSeenAt": "Dec 2, 2026, 7:19:07 AM",
+   "product": "Next.js",
+   "source": "shadowserver",
+   "trend": "STEADY",
+   "uniqueIps1d": 2,
+   "vendor": "Next.js",
+   "vulnClass": "web-app-framework",
+   "vulnSeverity": "Critical"
+  }
+ ],
+ "id": "EUVD-2025-7243",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "next.js",
+      "vendor": "vercel",
+      "versions": [
+       {
+        "status": "affected",
+        "version": ">= 11.1.4, < 12.3.5"
+       },
+       {
+        "status": "affected",
+        "version": ">= 14.0.0, < 14.2.25"
+       },
+       {
+        "status": "affected",
+        "version": ">= 15.0.0, < 15.2.3"
+       },
+       {
+        "status": "affected",
+        "version": ">= 13.0.0, < 13.5.9"
+       }
+      ]
+     }
+    ],
+    "source": "security-advisories@github.com"
+   }
+  ],
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:vercel:next.js:*:*:*:*:*:node.js:*:*",
+        "matchCriteriaId": "6D275D05-70E5-49CA-BCFE-74B31DB3D8EF",
+        "versionEndExcluding": "12.3.5",
+        "versionStartIncluding": "11.1.4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vercel:next.js:*:*:*:*:*:node.js:*:*",
+        "matchCriteriaId": "49731FD6-617A-42DE-9F95-A7F42809C32F",
+        "versionEndExcluding": "13.5.9",
+        "versionStartIncluding": "13.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vercel:next.js:*:*:*:*:*:node.js:*:*",
+        "matchCriteriaId": "5F836D0E-1580-40C6-93E5-6DB939E7BA86",
+        "versionEndExcluding": "14.2.25",
+        "versionStartIncluding": "14.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vercel:next.js:*:*:*:*:*:node.js:*:*",
+        "matchCriteriaId": "E214D84F-7B55-4089-B1C4-9BF8B7AC7375",
+        "versionEndExcluding": "15.2.3",
+        "versionStartIncluding": "15.0.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3."
+   },
+   {
+    "lang": "es",
+    "value": "Next.js es un framework de React para crear aplicaciones web full-stack. En versiones anteriores a la 14.2.25 y la 15.2.3, era posible omitir las comprobaciones de autorización dentro de una aplicación Next.js si esta se realizaba en middleware. Si no es posible aplicar una versión segura, se recomienda evitar que las solicitudes de usuarios externos que contengan el encabezado \"x-middleware-subrequest\" lleguen a la aplicación Next.js. Esta vulnerabilidad se corrigió en las versiones 14.2.25 y 15.2.3."
+   }
+  ],
+  "id": "CVE-2025-29927",
+  "lastModified": "2026-06-17T09:05:53.640",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.2,
+     "source": "security-advisories@github.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2025-29927",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2025-04-08T15:16:38.515188Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2025-03-21T15:15:42.660",
+  "references": [
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Patch"
+    ],
+    "url": "https://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Patch"
+    ],
+    "url": "https://github.com/vercel/next.js/commit/5fd3ae8f8542677c6294f32d18022731eab6fe48"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://github.com/vercel/next.js/releases/tag/v12.3.5"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://github.com/vercel/next.js/releases/tag/v13.5.9"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List",
+     "Third Party Advisory"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2025/03/23/3"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "http://www.openwall.com/lists/oss-security/2025/03/23/4"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://security.netapp.com/advisory/ntap-20250328-0002/"
+   }
+  ],
+  "sourceIdentifier": "security-advisories@github.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-285"
+     }
+    ],
+    "source": "security-advisories@github.com",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-863"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}
