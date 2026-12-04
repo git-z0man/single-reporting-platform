@@ -9,9 +9,9 @@ expected_go_live: 2026-09-11
 retrieved: 2026-09-06
 purpose: Reachability baseline for the SRP production environment. The routine re-checks all 29 hosts, records the first successful HTTP response per host, detects new hosts appearing in the zone, and verifies the assumed country-to-CSIRT mapping once the platform answers.
 note: Only an HTTP status code relayed from upstream counts as live. TCP and TLS are recorded but are forged by an intercepting egress proxy in the monitoring environment — see "Why a TLS handshake is not evidence" below.
-last_check: 2026-12-03
-last_architecture_check: 2026-12-02
-last_change: 2026-11-24
+last_check: 2026-12-04
+last_architecture_check: 2026-12-04
+last_change: 2026-12-04
 ---
 
 # CRA SRP — Production domain reachability baseline
@@ -31,8 +31,8 @@ is the baseline that the reachability routine updates when that changes.
 | Edge | 45-address WEDOS pool `185.8.236.33`–`185.8.236.77` (WEDOS Global, CZ) |
 | State | **LIVE** again since the 2026-10-10 08:39 UTC run (launch confirmed 2026-09-11) |
 | Expected go-live | **reached** — 11 September 2026, 11:24:01 UTC |
-| Last check | 2026-12-03 |
-| Last change | 2026-11-24 21:45 UTC control run after the retry fix: `be` PROVISIONED -> LIVE, 29/29; earlier: 2026-11-24 06:08–06:14 UTC five `check.sh` runs each lost 1–4 random hosts to a connection reset (12 hosts in all, only `bg` twice in a row); every host answered on direct retry (flapping, not an outage); earlier: 2026-11-19 07:09 UTC `hu` and `ie` failed one run with a connection reset and answered again at 07:10 UTC (transient, not an outage); earlier: 2026-11-12 `portal` now answers HTTP 401 with a WEDOS proof-of-work challenge page instead of the SRP origin (still counted LIVE by `check.sh`); earlier: 2026-10-18 CSIRT list: Spain contact links changed; earlier: 2026-10-10 08:39 UTC — **all 29 hosts PROVISIONED -> LIVE** (recovery); earlier: 2026-10-10 06:02 UTC all 29 LIVE -> PROVISIONED (timeouts); 2026-09-11 **go-live**: all 29 hosts LIVE, portal/auth/country instances all answering with real SRP application content; see Delta history |
+| Last check | 2026-12-04 |
+| Last change | 2026-12-04 CSIRT list: Spain's links now point at INCIBE-CERT's CRA reporting page (coordinator unchanged); earlier: 2026-11-24 21:45 UTC control run after the retry fix: `be` PROVISIONED -> LIVE, 29/29; earlier: 2026-11-24 06:08–06:14 UTC five `check.sh` runs each lost 1–4 random hosts to a connection reset (12 hosts in all, only `bg` twice in a row); every host answered on direct retry (flapping, not an outage); earlier: 2026-11-19 07:09 UTC `hu` and `ie` failed one run with a connection reset and answered again at 07:10 UTC (transient, not an outage); earlier: 2026-11-12 `portal` now answers HTTP 401 with a WEDOS proof-of-work challenge page instead of the SRP origin (still counted LIVE by `check.sh`); earlier: 2026-10-18 CSIRT list: Spain contact links changed; earlier: 2026-10-10 08:39 UTC — **all 29 hosts PROVISIONED -> LIVE** (recovery); earlier: 2026-10-10 06:02 UTC all 29 LIVE -> PROVISIONED (timeouts); 2026-09-11 **go-live**: all 29 hosts LIVE, portal/auth/country instances all answering with real SRP application content; see Delta history |
 
 Live per-host detail: [`srp-domains/status.md`](srp-domains/status.md).
 
@@ -275,6 +275,13 @@ signals — no login attempts, no form input, no authentication**:
    `srp-domains/evidence/<host>.txt` so every mapping stays checkable.
 
 ## Delta history
+
+### 2026-12-04 06:10 UTC (vs. 2026-12-03) — CSIRT list: Spain now links INCIBE-CERT's CRA reporting page
+
+ENISA's list (stamp still "Last updated: 10 September 2026") replaces Spain's two CVE-assignment links with INCIBE-CERT's page for reporting vulnerabilities and incidents under the CRA. Coordinator unchanged: INCIBE-CERT.
+
+**Changed** — `es`: removed `https://www.incibe.es/en/incibe-cert/early-warning/vulnerabilities/cve-assignment-publication` and `.../alerta-temprana/vulnerabilidades/asignacion-publicacion-cve`; added `https://www.incibe.es/en/incibe-cert/about-us/reporting-vulnerabilities-incidents-CRA` and `https://www.incibe.es/incibe-cert/sobre-incibe-cert/notificaciones-vulnerabilidades-incidentes-CRA`. Manifest `csirt_url` / `csirt_verified_on` and the `es` evidence file updated; country table unchanged. `tools/check_csirt_list.py` against the ENISA pages baseline reports the same single delta.
+**Unchanged** — 29/29 LIVE (`portal` 401 behind the WEDOS challenge, `auth` 302, 27 countries 307, `server: srp`); the other 26 CSIRT entries match. Architecture check (due on the event): all 27 countries reach realm `srp` at `auth` with `client_id=srp-ar-fe-<cc>` matching their ISO code and land on its `eu-login` broker (the `kc_idp_hint` in effect); `auth` OpenID configuration 200. ReplicaSet hash not visible (as since 2026-11-12). Edge pool and launch scope not re-derived.
 
 ### 2026-11-24 21:45 UTC (vs. 2026-11-24 06:14 UTC) — retrying check, 29/29 live
 
