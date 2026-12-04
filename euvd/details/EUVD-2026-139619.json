@@ -28,9 +28,101 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Nov 30, 2026, 5:39:27 PM",
-  "dateUpdated": "Nov 30, 2026, 5:51:46 PM",
+  "dateUpdated": "Dec 3, 2026, 8:02:15 PM",
   "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "14201964-7905-3d66-bdf9-cda953a9fbc2",
+       "product": {
+        "name": "3.0.2",
+        "vendor": {
+         "name": "ECOVACS"
+        }
+       }
+      },
+      {
+       "id": "27abc1bf-e66b-33b0-8155-162f605c4472",
+       "product": {
+        "name": "2.27.7",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "562117da-17c6-3034-b9db-42ebd9a1a0eb",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       }
+      },
+      {
+       "id": "5983d25b-5ace-39b7-a347-98c08bec1c0c",
+       "product": {
+        "name": "2.28.6",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-35233\nCVE-2025-53607\nCVE-2026-120701\nCVE-2026-120702\nCVE-2026-120703\nCVE-2026-120704\nCVE-2026-120705\nCVE-2026-120706\nCVE-2026-120707\nCVE-2026-120708\nCVE-2026-120709\nCVE-2026-129240\nCVE-2026-129242\nCVE-2026-129243\nCVE-2026-129244\nCVE-2026-129245\nCVE-2026-129293\nCVE-2026-129294\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 23, 2026, 11:00:00 PM",
+     "dateUpdated": "Nov 30, 2026, 11:00:00 PM",
+     "description": "GeoServer: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-4767",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4767.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4767\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in GeoServer ausnutzen, um seine Privilegien zu erhöhen, um Informationen offenzulegen, um einen Cross-Site Scripting Angriff durchzuführen, um Sicherheitsvorkehrungen zu umgehen und um beliebigen Programmcode auszuführen."
+    },
+    "id": "33926620-e5b8-3af6-acc4-04bed739b38e"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "28a764f8-7233-33bd-bfd8-44ff6ac61a69",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       }
+      },
+      {
+       "id": "b656f942-3e4b-3cc3-af3a-0136e7d35975",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-120701\nCVE-2026-120702\nCVE-2026-120703\nCVE-2026-120704\nCVE-2026-120705\nCVE-2026-120706\nCVE-2026-120707\nCVE-2026-120708\nCVE-2026-120709\nCVE-2026-129240\nCVE-2026-129242\nCVE-2026-129243\nCVE-2026-129244\nCVE-2026-129245\nCVE-2026-129293\nCVE-2026-129294\nCVE-2026-120710\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 27, 2026, 9:05:18 AM",
+     "dateUpdated": "Nov 27, 2026, 10:01:48 AM",
+     "description": "Kwetsbaarheden verholpen in GeoServer",
+     "id": "NCSC-2026-0526",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "8417e424-622c-33c2-8626-27afa526d70d"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "97e63e4c-34e9-3368-9439-57f5c88d5406",
@@ -79,12 +171,12 @@
      "baseScore": 8.8,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 1, 2026, 6:00:42 AM",
+     "dataProcessed": "Dec 4, 2026, 7:03:25 AM",
      "datePublished": "Nov 30, 2026, 5:39:27 PM",
-     "dateUpdated": "Nov 30, 2026, 5:51:46 PM",
+     "dateUpdated": "Dec 3, 2026, 8:02:15 PM",
      "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2.",
      "enisa_id": "EUVD-2026-139619\n",
-     "epss": 0.0,
+     "epss": 71.2,
      "exploitedSince": "Nov 27, 2026, 12:00:00 AM",
      "id": "CVE-2026-129243",
      "references": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj\nhttps://github.com/geoserver/geoserver/releases/tag/2.27.7\nhttps://github.com/geoserver/geoserver/releases/tag/2.28.6\nhttps://github.com/geoserver/geoserver/releases/tag/3.0.2\nhttps://osgeo-org.atlassian.net/jira/browse/GEOS-12195\n",
@@ -133,7 +225,7 @@
    }
   ],
   "enisaUuid": "930c811d-00b2-3656-aa27-7adbcbe1dbe6",
-  "epss": 0.0,
+  "epss": 71.2,
   "exploitedSince": "Nov 27, 2026, 12:00:00 AM",
   "id": "EUVD-2026-139619",
   "references": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj\nhttps://github.com/geoserver/geoserver/releases/tag/2.27.7\nhttps://github.com/geoserver/geoserver/releases/tag/2.28.6\nhttps://github.com/geoserver/geoserver/releases/tag/3.0.2\nhttps://osgeo-org.atlassian.net/jira/browse/GEOS-12195\n"

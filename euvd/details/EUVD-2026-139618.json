@@ -30,9 +30,101 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Nov 30, 2026, 5:39:13 PM",
-  "dateUpdated": "Nov 30, 2026, 5:49:49 PM",
+  "dateUpdated": "Dec 3, 2026, 8:01:59 PM",
   "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "28a764f8-7233-33bd-bfd8-44ff6ac61a69",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       }
+      },
+      {
+       "id": "b656f942-3e4b-3cc3-af3a-0136e7d35975",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-120701\nCVE-2026-120702\nCVE-2026-120703\nCVE-2026-120704\nCVE-2026-120705\nCVE-2026-120706\nCVE-2026-120707\nCVE-2026-120708\nCVE-2026-120709\nCVE-2026-129240\nCVE-2026-129242\nCVE-2026-129243\nCVE-2026-129244\nCVE-2026-129245\nCVE-2026-129293\nCVE-2026-129294\nCVE-2026-120710\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 27, 2026, 9:05:18 AM",
+     "dateUpdated": "Nov 27, 2026, 10:01:48 AM",
+     "description": "Kwetsbaarheden verholpen in GeoServer",
+     "id": "NCSC-2026-0526",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "3c2cbc4b-c8ca-3a02-a399-b4756eaa4ac1"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "14201964-7905-3d66-bdf9-cda953a9fbc2",
+       "product": {
+        "name": "3.0.2",
+        "vendor": {
+         "name": "ECOVACS"
+        }
+       }
+      },
+      {
+       "id": "27abc1bf-e66b-33b0-8155-162f605c4472",
+       "product": {
+        "name": "2.27.7",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "562117da-17c6-3034-b9db-42ebd9a1a0eb",
+       "product": {
+        "name": "geoserver",
+        "vendor": {
+         "name": "geoserver"
+        }
+       }
+      },
+      {
+       "id": "5983d25b-5ace-39b7-a347-98c08bec1c0c",
+       "product": {
+        "name": "2.28.6",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-35233\nCVE-2025-53607\nCVE-2026-120701\nCVE-2026-120702\nCVE-2026-120703\nCVE-2026-120704\nCVE-2026-120705\nCVE-2026-120706\nCVE-2026-120707\nCVE-2026-120708\nCVE-2026-120709\nCVE-2026-129240\nCVE-2026-129242\nCVE-2026-129243\nCVE-2026-129244\nCVE-2026-129245\nCVE-2026-129293\nCVE-2026-129294\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 23, 2026, 11:00:00 PM",
+     "dateUpdated": "Nov 30, 2026, 11:00:00 PM",
+     "description": "GeoServer: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-4767",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4767.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4767\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in GeoServer ausnutzen, um seine Privilegien zu erhöhen, um Informationen offenzulegen, um einen Cross-Site Scripting Angriff durchzuführen, um Sicherheitsvorkehrungen zu umgehen und um beliebigen Programmcode auszuführen."
+    },
+    "id": "77ef1e4f-d0c8-3452-9373-f43561b881b4"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "11e9b079-4e27-3249-bab3-cdc18c02e086",
@@ -111,12 +203,12 @@
      "baseScore": 8.6,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 1, 2026, 6:00:42 AM",
+     "dataProcessed": "Dec 4, 2026, 7:03:25 AM",
      "datePublished": "Nov 30, 2026, 5:39:13 PM",
-     "dateUpdated": "Nov 30, 2026, 5:49:49 PM",
+     "dateUpdated": "Dec 3, 2026, 8:01:59 PM",
      "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2.",
      "enisa_id": "EUVD-2026-139618\n",
-     "epss": 0.0,
+     "epss": 22.74,
      "exploitedSince": "Nov 27, 2026, 12:00:00 AM",
      "id": "CVE-2026-120705",
      "references": "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47\nhttps://github.com/geoserver/geoserver/pull/9928\nhttps://github.com/geoserver/geoserver/releases/tag/2.27.7\nhttps://github.com/geoserver/geoserver/releases/tag/2.28.6\nhttps://github.com/geoserver/geoserver/releases/tag/3.0.2\nhttps://osgeo-org.atlassian.net/jira/browse/GEOS-12199\nhttps://osgeo-org.atlassian.net/jira/browse/GEOT-7938\n",
@@ -195,7 +287,7 @@
    }
   ],
   "enisaUuid": "8720aabe-3a1e-32b1-8f10-ed6fda55faf7",
-  "epss": 0.0,
+  "epss": 22.74,
   "exploitedSince": "Nov 27, 2026, 12:00:00 AM",
   "id": "EUVD-2026-139618",
   "references": "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47\nhttps://github.com/geoserver/geoserver/pull/9928\nhttps://github.com/geoserver/geoserver/releases/tag/2.27.7\nhttps://github.com/geoserver/geoserver/releases/tag/2.28.6\nhttps://github.com/geoserver/geoserver/releases/tag/3.0.2\nhttps://osgeo-org.atlassian.net/jira/browse/GEOS-12199\nhttps://osgeo-org.atlassian.net/jira/browse/GEOT-7938\n"
