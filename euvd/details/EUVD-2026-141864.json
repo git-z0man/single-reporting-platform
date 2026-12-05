@@ -1,0 +1,443 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-80325",
+  "cwes": [
+   "CWE-732"
+  ],
+  "dateAdded": "2026-12-04",
+  "dueDate": "2026-12-07",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+  "product": "PingIDM",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+  "vendorProject": "Ping Identity",
+  "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-80325\nGHSA-f9ff-x25v-cjv6\n",
+  "assigner": "Ping Identity",
+  "baseScore": 9.3,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 2, 2026, 8:46:50 PM",
+  "dateUpdated": "Dec 4, 2026, 8:58:23 PM",
+  "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "1c7b9c3d-f558-31b2-ba2c-0d77f4b7c295",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.4.0 ≤7.4.3"
+   },
+   {
+    "id": "28044d4d-3888-3a69-a14f-29d940e6f4bf",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "8.0.0 ≤8.0.2"
+   },
+   {
+    "id": "298b607d-04ad-3519-a4c3-a84d8223240d",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.3.0 ≤7.3.3"
+   },
+   {
+    "id": "62dbe753-e928-3455-827a-46648c3344bf",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "8.1.0 ≤8.1.1"
+   },
+   {
+    "id": "8a93d82c-623c-3021-b944-b1ccf379b2a2",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.5.0 ≤7.5.3"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "fee2989f-ed59-3942-be5c-a92369a37e78",
+    "vendor": {
+     "name": "Ping Identity"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "445d0fab-bacf-399b-b2b6-50f9862f9d25",
+    "vulnerability": {
+     "aliases": "GHSA-f9ff-x25v-cjv6\nCVE-2026-80325\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 4, 2026, 11:04:06 PM",
+     "datePublished": "Dec 2, 2026, 9:32:25 PM",
+     "dateUpdated": "Dec 2, 2026, 9:32:25 PM",
+     "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+     "enisa_id": "EUVD-2026-141864\n",
+     "epss": 0.0,
+     "id": "GHSA-f9ff-x25v-cjv6",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325\nhttps://product-downloads.pingidentity.com/browse/idm/featured\nhttps://support.pingidentity.com/s/article/PingIDM-SECADV202607\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "d5511ebd-df31-3087-8f65-f3322d20d29c",
+    "vulnerability": {
+     "assigner": "Ping Identity",
+     "baseScore": 9.3,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 5, 2026, 7:02:47 AM",
+     "datePublished": "Dec 2, 2026, 8:46:50 PM",
+     "dateUpdated": "Dec 4, 2026, 8:58:23 PM",
+     "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+     "enisa_id": "EUVD-2026-141864\n",
+     "epss": 0.7,
+     "exploitedSince": "Dec 4, 2026, 12:00:00 AM",
+     "id": "CVE-2026-80325",
+     "references": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607\nhttps://product-downloads.pingidentity.com/browse/idm/featured\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "0e8887f0-84f4-3edb-a30f-f79dbe668560",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "8.1.0 ≤8.1.1"
+      },
+      {
+       "id": "356f6816-6855-3ee5-8caa-26155dd5a290",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.4.0 ≤7.4.3"
+      },
+      {
+       "id": "87cdfb53-f737-31cf-8a35-b54e08e1568b",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "8.0.0 ≤8.0.2"
+      },
+      {
+       "id": "b734f272-ee8c-33be-aa42-82e94ae02fef",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.3.0 ≤7.3.3"
+      },
+      {
+       "id": "eb88a0be-e2b1-308a-938a-cfe0c6371679",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.5.0 ≤7.5.3"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "9a7a3b85-a6dd-3e81-94d7-703b950c8eb9",
+       "vendor": {
+        "name": "Ping Identity"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "a44635cc-69ca-3c14-a3cb-e0d9a524d6ec",
+  "epss": 0.7,
+  "exploitedSince": "Dec 4, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-141864",
+  "references": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607\nhttps://product-downloads.pingidentity.com/browse/idm/featured\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-141864",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 4, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "modules": [
+       "Policy"
+      ],
+      "product": "PingIDM",
+      "vendor": "Ping Identity",
+      "versions": [
+       {
+        "lessThanOrEqual": "8.1.1",
+        "status": "affected",
+        "version": "8.1.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "8.0.2",
+        "status": "affected",
+        "version": "8.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.5.3",
+        "status": "affected",
+        "version": "7.5.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.4.3",
+        "status": "affected",
+        "version": "7.4.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.3.3",
+        "status": "affected",
+        "version": "7.3.0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "responsible-disclosure@pingidentity.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-07",
+  "cisaExploitAdd": "2026-12-04",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9F037024-25A5-4E45-A4EC-4FB7892F01A6",
+        "versionEndIncluding": "7.3.3",
+        "versionStartIncluding": "7.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B54C7FE4-F6C2-4C56-BEF3-A47E9D6FF1A0",
+        "versionEndIncluding": "7.4.3",
+        "versionStartIncluding": "7.4.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D885E894-B281-4E66-AB89-D47D1A8999E3",
+        "versionEndIncluding": "7.5.3",
+        "versionStartIncluding": "7.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E1463A7C-201D-40D9-94B0-2296EF31FB59",
+        "versionEndIncluding": "8.0.2",
+        "versionStartIncluding": "8.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A195113F-48F2-4355-AB6D-116FF9FB908D",
+        "versionEndIncluding": "8.1.1",
+        "versionStartIncluding": "8.1",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update."
+   }
+  ],
+  "id": "CVE-2026-80325",
+  "lastModified": "2026-12-04T20:25:14.417",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.9,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "LOW",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.1,
+     "impactScore": 6.0,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.3,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "LOW",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "HIGH",
+      "subIntegrityImpact": "HIGH",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "responsible-disclosure@pingidentity.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-80325",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-04T19:42:10.141526Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-02T21:18:17.430",
+  "references": [
+   {
+    "source": "responsible-disclosure@pingidentity.com",
+    "tags": [
+     "Product"
+    ],
+    "url": "https://product-downloads.pingidentity.com/browse/idm/featured"
+   },
+   {
+    "source": "responsible-disclosure@pingidentity.com",
+    "tags": [
+     "Permissions Required"
+    ],
+    "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325"
+   }
+  ],
+  "sourceIdentifier": "responsible-disclosure@pingidentity.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-732"
+     }
+    ],
+    "source": "responsible-disclosure@pingidentity.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
