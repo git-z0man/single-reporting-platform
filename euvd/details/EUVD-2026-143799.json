@@ -1,0 +1,252 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-139934",
+  "cwes": [
+   "CWE-863"
+  ],
+  "dateAdded": "2026-12-04",
+  "dueDate": "2026-12-07",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "Additional vendor guidance must be followed to ensure full remediation, including rotating affected credentials and secrets and investigating unexpected activity on systems and services they grant access to. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934 ; https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478 ; https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+  "product": "Azure API Management (APIM)",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+  "vendorProject": "Microsoft",
+  "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-139934\nGHSA-qmg2-29m3-vhvm\n",
+  "assigner": "microsoft",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 3, 2026, 11:20:54 PM",
+  "dateUpdated": "Dec 4, 2026, 8:58:23 PM",
+  "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "4b8e2f69-09f8-3de6-a08d-1a2440c1aa56",
+    "product": {
+     "name": "Azure API Management (APIM)",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "-"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "05355efb-9636-3a85-90c4-f09c8e8a428c",
+    "vendor": {
+     "name": "Microsoft"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "534af63e-e18d-30b0-af41-b1f69818225b",
+    "vulnerability": {
+     "aliases": "GHSA-qmg2-29m3-vhvm\nCVE-2026-139934\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 5, 2026, 6:00:41 AM",
+     "datePublished": "Dec 4, 2026, 12:31:32 AM",
+     "dateUpdated": "Dec 4, 2026, 12:31:32 AM",
+     "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+     "enisa_id": "EUVD-2026-143799\n",
+     "epss": 0.0,
+     "id": "GHSA-qmg2-29m3-vhvm",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "a2965ad3-7137-3026-8069-e21194fc08ba",
+    "vulnerability": {
+     "assigner": "microsoft",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 5, 2026, 7:03:12 AM",
+     "datePublished": "Dec 3, 2026, 11:20:54 PM",
+     "dateUpdated": "Dec 4, 2026, 8:58:23 PM",
+     "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+     "enisa_id": "EUVD-2026-143799\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 4, 2026, 12:00:00 AM",
+     "id": "CVE-2026-139934",
+     "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "d4906c12-0005-39cf-96f2-970ba4970374",
+       "product": {
+        "name": "Azure API Management (APIM)",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "-"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "f26a1b54-4729-37f9-9e0e-ea9228d77e57",
+       "vendor": {
+        "name": "Microsoft"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "c8a7df06-b30a-3fac-b985-cb3a7478422a",
+  "epss": 0.0,
+  "exploitedSince": "Dec 4, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-143799",
+  "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-143799",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 4, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "Azure API Management (APIM)",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "-"
+       }
+      ]
+     }
+    ],
+    "source": "secure@microsoft.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-07",
+  "cisaExploitAdd": "2026-12-04",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:microsoft:azure_api_management:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9D393838-2241-4E50-B1CA-496B99A39171",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network."
+   }
+  ],
+  "id": "CVE-2026-139934",
+  "lastModified": "2026-12-04T20:26:02.720",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "secure@microsoft.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-139934",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-04T19:42:04.549580Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-04T00:19:11.340",
+  "references": [
+   {
+    "source": "secure@microsoft.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
+   }
+  ],
+  "sourceIdentifier": "secure@microsoft.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-863"
+     }
+    ],
+    "source": "secure@microsoft.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

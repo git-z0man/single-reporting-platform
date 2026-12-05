@@ -1,0 +1,542 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-80326",
+  "cwes": [
+   "CWE-281"
+  ],
+  "dateAdded": "2026-12-04",
+  "dueDate": "2026-12-07",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+  "product": "PingIDM",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+  "vendorProject": "Ping Identity",
+  "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-80326\nGHSA-8pj6-qj35-67qr\n",
+  "assigner": "Ping Identity",
+  "baseScore": 9.3,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 2, 2026, 8:48:10 PM",
+  "dateUpdated": "Dec 4, 2026, 8:58:24 PM",
+  "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "033d8b09-99a2-30e2-bc73-c0c1b50f1f72",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.0.0 ≤7.0.4"
+   },
+   {
+    "id": "156865fc-acd7-322a-b587-291d2833920c",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "8.1.0 ≤8.1.1"
+   },
+   {
+    "id": "3cbeb54e-f016-35b5-9205-c2b06d1bb43c",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.1.0 ≤7.1.6"
+   },
+   {
+    "id": "42c5d055-3cdd-3797-a39e-81b417f4285d",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "8.0.0 ≤8.0.2"
+   },
+   {
+    "id": "5c791105-0292-39a5-8af2-1c23c7ecc50e",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.5.0 ≤7.5.3"
+   },
+   {
+    "id": "69826906-7bd8-36cf-9f53-eeca4dae497c",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.4.0 ≤7.4.3"
+   },
+   {
+    "id": "9cbf1547-74fc-33ed-9eac-f965506ed7d9",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.2.0 ≤7.2.2"
+   },
+   {
+    "id": "dedb388b-6d42-307d-b605-490b7ccd499e",
+    "product": {
+     "name": "PingIDM",
+     "vendor": {
+      "name": "Ping Identity"
+     }
+    },
+    "product_version": "7.3.0 ≤7.3.3"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "21ba1feb-37ad-3130-b08a-475fc66cd5d1",
+    "vendor": {
+     "name": "Ping Identity"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "763bef50-e3a7-3ae0-a645-da1ed59a9580",
+    "vulnerability": {
+     "aliases": "CVE-2026-80326\nGHSA-8pj6-qj35-67qr\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 4, 2026, 11:04:06 PM",
+     "datePublished": "Dec 2, 2026, 9:32:25 PM",
+     "dateUpdated": "Dec 2, 2026, 9:32:25 PM",
+     "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+     "enisa_id": "EUVD-2026-141867\n",
+     "epss": 0.0,
+     "id": "GHSA-8pj6-qj35-67qr",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326\nhttps://product-downloads.pingidentity.com/browse/idm/featured\nhttps://support.pingidentity.com/s/article/PingIDM-SECADV202607\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "b1250a6c-cfde-32b7-b22d-91c3bd307bda",
+    "vulnerability": {
+     "assigner": "Ping Identity",
+     "baseScore": 9.3,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 5, 2026, 7:03:12 AM",
+     "datePublished": "Dec 2, 2026, 8:48:10 PM",
+     "dateUpdated": "Dec 4, 2026, 8:58:24 PM",
+     "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+     "enisa_id": "EUVD-2026-141867\n",
+     "epss": 0.61,
+     "exploitedSince": "Dec 4, 2026, 12:00:00 AM",
+     "id": "CVE-2026-80326",
+     "references": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607\nhttps://product-downloads.pingidentity.com/browse/idm/featured\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "16c3a093-9f95-3b69-be9b-130eeca577a1",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.2.0 ≤7.2.2"
+      },
+      {
+       "id": "4282d6ba-7b2f-328d-8878-84572a83f376",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.1.0 ≤7.1.6"
+      },
+      {
+       "id": "7256c4dc-6fb8-36ab-98c4-edb763c04d34",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "8.1.0 ≤8.1.1"
+      },
+      {
+       "id": "87755370-15c0-3633-8227-bfb699d5d88a",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.5.0 ≤7.5.3"
+      },
+      {
+       "id": "9674bac0-226d-3a4a-ba58-495469f74953",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.0.0 ≤7.0.4"
+      },
+      {
+       "id": "afd313d2-601d-37ca-b703-64248c51c545",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.3.0 ≤7.3.3"
+      },
+      {
+       "id": "e85a5004-453b-3a73-bb03-616889511938",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "7.4.0 ≤7.4.3"
+      },
+      {
+       "id": "f728050b-380d-3fcf-9d3f-4761cdff921e",
+       "product": {
+        "name": "PingIDM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       },
+       "product_version": "8.0.0 ≤8.0.2"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "e534c550-ae07-3070-82da-1886417bc384",
+       "vendor": {
+        "name": "Ping Identity"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "a0070975-dfaf-3d19-88e4-ee35b4be98c4",
+  "epss": 0.61,
+  "exploitedSince": "Dec 4, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-141867",
+  "references": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607\nhttps://product-downloads.pingidentity.com/browse/idm/featured\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-141867",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 4, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "modules": [
+       "Managed Objects"
+      ],
+      "product": "PingIDM",
+      "vendor": "Ping Identity",
+      "versions": [
+       {
+        "lessThanOrEqual": "8.1.1",
+        "status": "affected",
+        "version": "8.1.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "8.0.2",
+        "status": "affected",
+        "version": "8.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.5.3",
+        "status": "affected",
+        "version": "7.5.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.4.3",
+        "status": "affected",
+        "version": "7.4.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.3.3",
+        "status": "affected",
+        "version": "7.3.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.2.2",
+        "status": "affected",
+        "version": "7.2.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.1.6",
+        "status": "affected",
+        "version": "7.1.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.0.4",
+        "status": "affected",
+        "version": "7.0.0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "responsible-disclosure@pingidentity.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-07",
+  "cisaExploitAdd": "2026-12-04",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7412F4C6-B3F8-4288-BEA5-0B6CA636C125",
+        "versionEndIncluding": "7.0.4",
+        "versionStartIncluding": "7.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "74D7A1C2-DFB1-4B3C-B6F2-AC975A324F18",
+        "versionEndIncluding": "7.1.6",
+        "versionStartIncluding": "7.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E11BA851-C2B9-4247-A444-A13884B172E3",
+        "versionEndIncluding": "7.2.2",
+        "versionStartIncluding": "7.2.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9F037024-25A5-4E45-A4EC-4FB7892F01A6",
+        "versionEndIncluding": "7.3.3",
+        "versionStartIncluding": "7.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B54C7FE4-F6C2-4C56-BEF3-A47E9D6FF1A0",
+        "versionEndIncluding": "7.4.3",
+        "versionStartIncluding": "7.4.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D885E894-B281-4E66-AB89-D47D1A8999E3",
+        "versionEndIncluding": "7.5.3",
+        "versionStartIncluding": "7.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E1463A7C-201D-40D9-94B0-2296EF31FB59",
+        "versionEndIncluding": "8.0.2",
+        "versionStartIncluding": "8.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingidm:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A195113F-48F2-4355-AB6D-116FF9FB908D",
+        "versionEndIncluding": "8.1.1",
+        "versionStartIncluding": "8.1",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
+   }
+  ],
+  "id": "CVE-2026-80326",
+  "lastModified": "2026-12-04T20:25:30.027",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 8.8,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "LOW",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.3,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "LOW",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "HIGH",
+      "subIntegrityImpact": "HIGH",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "responsible-disclosure@pingidentity.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-80326",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-04T19:42:15.736167Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-02T21:18:17.590",
+  "references": [
+   {
+    "source": "responsible-disclosure@pingidentity.com",
+    "tags": [
+     "Product"
+    ],
+    "url": "https://product-downloads.pingidentity.com/browse/idm/featured"
+   },
+   {
+    "source": "responsible-disclosure@pingidentity.com",
+    "tags": [
+     "Permissions Required"
+    ],
+    "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326"
+   }
+  ],
+  "sourceIdentifier": "responsible-disclosure@pingidentity.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-281"
+     }
+    ],
+    "source": "responsible-disclosure@pingidentity.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
