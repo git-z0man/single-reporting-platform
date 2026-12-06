@@ -28,9 +28,65 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
   "baseScoreVersion": "3.1",
   "datePublished": "Dec 3, 2026, 11:20:54 PM",
-  "dateUpdated": "Dec 4, 2026, 8:58:23 PM",
+  "dateUpdated": "Dec 5, 2026, 4:55:25 AM",
   "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "03f85ffb-fae0-301d-9ec2-a26bc6188948",
+       "product": {
+        "name": "Azure",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "323d1952-f05f-39a3-a106-030d6ee5989e",
+       "product": {
+        "name": "Portal",
+        "vendor": {
+         "name": "Liferay"
+        }
+       }
+      },
+      {
+       "id": "7218cd51-1861-3906-a328-b05bf1bbc6a3",
+       "product": {
+        "name": "API Management (APIM)",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "909e1b7f-e982-353d-81c7-666b092f1625",
+       "product": {
+        "name": "Center for SAP Solutions",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-133300\nCVE-2026-139934\nCVE-2026-69515\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 3, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 3, 2026, 11:00:00 PM",
+     "description": "Microsoft Azure: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-4997",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4997.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4997\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in Microsoft Azure ausnutzen, um beliebigen Programmcode auszuführen, vertrauliche Informationen offenzulegen, Berechtigungen zu erweitern und unbefugte administrative Aktionen durchzuführen."
+    },
+    "id": "81d1b050-08a9-37c9-80f3-1a3f69643a8c"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "4b8e2f69-09f8-3de6-a08d-1a2440c1aa56",
@@ -57,14 +113,14 @@
     "vulnerability": {
      "aliases": "GHSA-qmg2-29m3-vhvm\nCVE-2026-139934\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 5, 2026, 6:00:41 AM",
+     "dataProcessed": "Dec 6, 2026, 6:00:46 AM",
      "datePublished": "Dec 4, 2026, 12:31:32 AM",
-     "dateUpdated": "Dec 4, 2026, 12:31:32 AM",
+     "dateUpdated": "Dec 4, 2026, 9:31:17 PM",
      "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
      "enisa_id": "EUVD-2026-143799\n",
      "epss": 0.0,
      "id": "GHSA-qmg2-29m3-vhvm",
-     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934\n",
      "vulnerabilityProduct": [],
      "vulnerabilityVendor": []
     }
@@ -76,12 +132,12 @@
      "baseScore": 9.8,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 5, 2026, 7:03:12 AM",
+     "dataProcessed": "Dec 6, 2026, 6:00:13 AM",
      "datePublished": "Dec 3, 2026, 11:20:54 PM",
-     "dateUpdated": "Dec 4, 2026, 8:58:23 PM",
+     "dateUpdated": "Dec 5, 2026, 4:55:25 AM",
      "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
      "enisa_id": "EUVD-2026-143799\n",
-     "epss": 0.0,
+     "epss": 2.77,
      "exploitedSince": "Dec 4, 2026, 12:00:00 AM",
      "id": "CVE-2026-139934",
      "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n",
@@ -110,7 +166,7 @@
    }
   ],
   "enisaUuid": "c8a7df06-b30a-3fac-b985-cb3a7478422a",
-  "epss": 0.0,
+  "epss": 2.77,
   "exploitedSince": "Dec 4, 2026, 12:00:00 AM",
   "id": "EUVD-2026-143799",
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n"
@@ -170,7 +226,7 @@
    }
   ],
   "id": "CVE-2026-139934",
-  "lastModified": "2026-12-04T20:26:02.720",
+  "lastModified": "2026-12-05T05:19:30.687",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -211,7 +267,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-04T19:42:04.549580Z",
+      "timestamp": "2026-12-03T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
