@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "source": "https://www.enisa.europa.eu/topics/product-security/single-reporting-platform-srp/cra-srp-glossary2",
- "fetched": "2026-11-24",
- "version": "1.6",
- "last_update": "21 October 2026",
+ "fetched": "2026-12-06",
+ "version": "1.7",
+ "last_update": "27 November 2026",
  "fields": [
   {
    "nr": "1",
@@ -165,10 +165,10 @@
    "nr": "13",
    "name": "Mitigating measure expected shortly",
    "applies": "Both",
-   "means": "Indicates whether an effective risk-mitigation measure, such as a security update or user guidance, is expected to become available.",
-   "how": "For example, select \"Yes\" when an effective security update, workaround, or user guidance is expected shortly and the expectation is supported by a remediation plan. Otherwise select \"No\".",
+   "means": "Indicates whether an effective risk-mitigation measure, such as a security update or user guidance, is expected to become available or already is.",
+   "how": "For example, select \"Yes\" when an effective security update, workaround, or user guidance is expected shortly and the expectation is supported by a remediation plan. Select \"Already exists\" in the appropriate case. Otherwise select \"No\".",
    "example": "Yes",
-   "format": "Select one: \"Yes\" or \"No\"",
+   "format": "Select one: \"Yes\", \"No\", \"Already exists\"",
    "ew": "Optional",
    "h72": "n/a",
    "fr": "n/a"
@@ -319,7 +319,7 @@
   },
   {
    "nr": "v26",
-   "name": "Date and time when you become aware of the Actively Exploited Vulnerability",
+   "name": "Date and time when you become aware of the Actively Exploited Vulnerability (timezone derived from settings)",
    "applies": "AEV",
    "means": "Date and time when the manufacturer or another relevant party first detected the vulnerability.",
    "how": "For example, enter the date and time when the vulnerability was first detected. If the exact time is unknown, enter the best supported estimate and identify it as estimated in the vulnerability description.",
@@ -331,7 +331,7 @@
   },
   {
    "nr": "v26a",
-   "name": "Date and time when the Actively Exploited Vulnerability occurred (UTC time)",
+   "name": "Date and time when the Actively Exploited Vulnerability occurred (timezone derived from settings)",
    "applies": "AEV",
    "means": "Known or estimated date and time when the actively exploited vulnerability occured.",
    "how": "For example, enter the date and time since when the vulnerability exists. If the exact time is unknown, enter the best supported estimate and identify it as estimated in the vulnerability description.",
@@ -463,7 +463,7 @@
   },
   {
    "nr": "i37",
-   "name": "Date and time when you become aware of the incident (UTC time)",
+   "name": "Date and time when you become aware of the incident (timezone derived from settings)",
    "applies": "SI",
    "means": "Date and time when the manufacturer or another relevant entity becomes aware of the incident.",
    "how": "For example, enter the date and time you became aware of the incident. If the exact time is unknown, enter the best supported estimate and identify it as estimated in the incident description.",
@@ -475,7 +475,7 @@
   },
   {
    "nr": "i38",
-   "name": "Date and time when the incident occurred (UTC time)",
+   "name": "Date and time when the incident occurred (timezone derived from settings)",
    "applies": "SI",
    "means": "Known or estimated date and time when the incident began or took place.",
    "how": "For example, enter the date and time when the incident began or occurred. If the exact time is unknown, enter the best supported estimate and identify it as estimated in the incident description.",
