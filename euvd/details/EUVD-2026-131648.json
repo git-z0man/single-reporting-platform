@@ -1,0 +1,430 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-23871",
+  "cwes": [
+   "CWE-20"
+  ],
+  "dateAdded": "2026-12-09",
+  "dueDate": "2026-12-23",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.whatsapp.com/security/advisories/2026 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+  "product": "WhatsApp",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+  "vendorProject": "Meta Platforms",
+  "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-23871\nGHSA-86jh-mmcr-5q78\n",
+  "assigner": "Meta",
+  "baseScore": 3.5,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Nov 20, 2026, 4:03:41 PM",
+  "dateUpdated": "Dec 9, 2026, 9:32:29 PM",
+  "description": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "37d0ba8a-d70e-3bc1-a050-dbe9b663f1ad",
+       "product": {
+        "name": "for iOS 2.26.24.72",
+        "vendor": {
+         "name": "Meta"
+        }
+       }
+      },
+      {
+       "id": "4843b833-e524-38ce-ab82-a5327cf8cce7",
+       "product": {
+        "name": "for Android 2.26.23.74",
+        "vendor": {
+         "name": "Meta"
+        }
+       }
+      },
+      {
+       "id": "594b4ae1-60ec-3fe6-9fdc-6de11ee8c06f",
+       "product": {
+        "name": "whatsapp",
+        "vendor": {
+         "name": "OpenClaw"
+        }
+       }
+      },
+      {
+       "id": "a04775b3-e629-3bc9-a219-d52af323342a",
+       "product": {
+        "name": "Business for iOS 2.26.23.72",
+        "vendor": {
+         "name": "Meta"
+        }
+       }
+      },
+      {
+       "id": "b596ce51-2b4e-3249-a04b-3eecaed6665f",
+       "product": {
+        "name": "Business for Android 2.26.23.70",
+        "vendor": {
+         "name": "Meta"
+        }
+       }
+      },
+      {
+       "id": "bc9e81f2-0c94-30fd-9c76-30f65357fcf6",
+       "product": {
+        "name": "for Android 2.26.17.4",
+        "vendor": {
+         "name": "Meta"
+        }
+       }
+      },
+      {
+       "id": "c7e91ff5-df4c-3cd1-91ea-41841e7fbc3f",
+       "product": {
+        "name": "Business for Android 2.26.17.4",
+        "vendor": {
+         "name": "Meta"
+        }
+       }
+      },
+      {
+       "id": "d8655b09-7823-3a5f-a609-e7580a8c6c5c",
+       "product": {
+        "name": "for Android 2.26.35.74",
+        "vendor": {
+         "name": "Meta"
+        }
+       }
+      },
+      {
+       "id": "fb4dc395-6488-3c68-816f-1b9cd921e2eb",
+       "product": {
+        "name": "for Mac Desktop 2.26.23.72",
+        "vendor": {
+         "name": "Meta"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-102769\nCVE-2026-23871\nCVE-2026-44908\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 22, 2026, 11:00:00 PM",
+     "dateUpdated": "Nov 22, 2026, 11:00:00 PM",
+     "description": "Meta WhatsApp: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-4724",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4724.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4724\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Meta WhatsApp ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Dateien zu manipulieren oder Informationen offenzulegen."
+    },
+    "id": "557f7c60-9346-35ba-b1af-5c646f5ec6fe"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "46a45918-fce3-3c4b-b669-859090d19eef",
+    "product": {
+     "name": "WhatsApp Business for Android",
+     "vendor": {
+      "name": "Facebook"
+     }
+    },
+    "product_version": "2.20.198.3 <2.26.17.4"
+   },
+   {
+    "id": "f4e36c1c-71ad-339c-a5a3-74f9435327a6",
+    "product": {
+     "name": "WhatsApp for Android",
+     "vendor": {
+      "name": "Facebook"
+     }
+    },
+    "product_version": "2.20.198.3 <2.26.17.4"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "d7a4fb15-8746-3e8b-a1b9-8064a45ffb3f",
+    "vendor": {
+     "name": "Facebook"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "ae9c12f2-fcfd-3ef0-b05e-72d96a9ee0d8",
+    "vulnerability": {
+     "assigner": "Meta",
+     "baseScore": 3.5,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 10, 2026, 7:02:04 AM",
+     "datePublished": "Nov 20, 2026, 4:03:41 PM",
+     "dateUpdated": "Dec 9, 2026, 9:32:29 PM",
+     "description": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
+     "enisa_id": "EUVD-2026-131648\n",
+     "epss": 0.48,
+     "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+     "id": "CVE-2026-23871",
+     "references": "https://www.facebook.com/security/advisories/cve-2026-23871\nhttps://www.whatsapp.com/security/advisories/2026\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "1b681535-80db-3f46-9db8-cf789cc3ceac",
+       "product": {
+        "name": "WhatsApp for Android",
+        "vendor": {
+         "name": "Facebook"
+        }
+       },
+       "product_version": "2.20.198.3 <2.26.17.4"
+      },
+      {
+       "id": "6f2fa2ba-984c-331a-966f-24f466cd930e",
+       "product": {
+        "name": "WhatsApp Business for Android",
+        "vendor": {
+         "name": "Facebook"
+        }
+       },
+       "product_version": "2.20.198.3 <2.26.17.4"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "a7a3e954-ec84-30d2-88bb-bb028a59c118",
+       "vendor": {
+        "name": "Facebook"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "fded763d-d793-3c20-a0b4-35a3f2808da5",
+    "vulnerability": {
+     "aliases": "CVE-2026-23871\nGHSA-86jh-mmcr-5q78\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 10, 2026, 6:02:42 AM",
+     "datePublished": "Nov 20, 2026, 6:31:34 PM",
+     "dateUpdated": "Dec 10, 2026, 12:31:08 AM",
+     "description": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
+     "enisa_id": "EUVD-2026-131648\n",
+     "epss": 0.0,
+     "id": "GHSA-86jh-mmcr-5q78",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871\nhttps://www.facebook.com/security/advisories/cve-2026-23871\nhttps://www.whatsapp.com/security/advisories/2026\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "037b5898-adba-357e-aee4-df30ede6d085",
+  "epss": 0.48,
+  "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-131648",
+  "references": "https://www.facebook.com/security/advisories/cve-2026-23871\nhttps://www.whatsapp.com/security/advisories/2026\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-131648",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 9, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "WhatsApp Business for Android",
+      "vendor": "Facebook",
+      "versions": [
+       {
+        "lessThan": "2.26.17.4",
+        "status": "affected",
+        "version": "2.20.198.3",
+        "versionType": "semver"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "WhatsApp for Android",
+      "vendor": "Facebook",
+      "versions": [
+       {
+        "lessThan": "2.26.17.4",
+        "status": "affected",
+        "version": "2.20.198.3",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "cve-assign@fb.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-23",
+  "cisaExploitAdd": "2026-12-09",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:whatsapp:whatsapp:*:*:*:*:*:android:*:*",
+        "matchCriteriaId": "3D6843CE-7F7E-4512-BB74-12A5B2F7634C",
+        "versionEndIncluding": "2.26.17.4",
+        "versionStartIncluding": "2.20.198.3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:whatsapp:whatsapp_business:*:*:*:*:*:android:*:*",
+        "matchCriteriaId": "6F4B7DEE-94D3-47E5-976B-9332564E08DD",
+        "versionEndIncluding": "2.26.17.4",
+        "versionStartIncluding": "2.20.198.3",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages."
+   }
+  ],
+  "id": "CVE-2026-23871",
+  "lastModified": "2026-12-09T21:41:48.113",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 3.5,
+      "baseSeverity": "LOW",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "LOW",
+      "scope": "UNCHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.1,
+     "impactScore": 1.4,
+     "source": "cve-assign@fb.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-23871",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-09T21:26:44.870722Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-11-20T17:18:25.933",
+  "references": [
+   {
+    "source": "cve-assign@fb.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+   },
+   {
+    "source": "cve-assign@fb.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.whatsapp.com/security/advisories/2026"
+   },
+   {
+    "source": "nvd@nist.gov",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+   },
+   {
+    "source": "nvd@nist.gov",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+   },
+   {
+    "source": "nvd@nist.gov",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.whatsapp.com/security/advisories/2026"
+   },
+   {
+    "source": "nvd@nist.gov",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.whatsapp.com/security/advisories/2026"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871"
+   }
+  ],
+  "sourceIdentifier": "cve-assign@fb.com",
+  "vulnStatus": "Modified",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-918"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

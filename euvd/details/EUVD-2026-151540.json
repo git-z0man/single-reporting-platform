@@ -1,0 +1,385 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-145717",
+  "cwes": [
+   "CWE-95"
+  ],
+  "dateAdded": "2026-12-09",
+  "dueDate": "2026-12-12",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://my.f5.com/manage/s/article/K000163963 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+  "product": "BIG-IP APM",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+  "vendorProject": "F5",
+  "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-145717\nGHSA-wr63-7jq2-93pr\n",
+  "assigner": "f5",
+  "baseScore": 9.3,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 9, 2026, 3:39:21 PM",
+  "dateUpdated": "Dec 9, 2026, 8:58:24 PM",
+  "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "752eb865-8d39-33bd-88ca-a17e09c14e8c",
+    "product": {
+     "name": "BIG-IP",
+     "vendor": {
+      "name": "F5"
+     }
+    },
+    "product_version": "21.1.0 <21.1.0.4.0.48.3-EHF"
+   },
+   {
+    "id": "81950ea5-f6b7-32ce-8cdc-13ca3c6afb7a",
+    "product": {
+     "name": "BIG-IP",
+     "vendor": {
+      "name": "F5"
+     }
+    },
+    "product_version": "17.1.0 <*"
+   },
+   {
+    "id": "d4202a79-463b-3d59-b23d-d5096e72c23b",
+    "product": {
+     "name": "BIG-IP",
+     "vendor": {
+      "name": "F5"
+     }
+    },
+    "product_version": "17.5.0 <*"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "daf061fc-e9d4-3ca1-a8c5-2fa70e3ea34d",
+    "vendor": {
+     "name": "F5"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "3fe6598a-1dbc-3c98-8244-47234acca500",
+    "vulnerability": {
+     "assigner": "f5",
+     "baseScore": 9.3,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 10, 2026, 7:03:21 AM",
+     "datePublished": "Dec 9, 2026, 3:39:21 PM",
+     "dateUpdated": "Dec 9, 2026, 8:58:24 PM",
+     "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "enisa_id": "EUVD-2026-151540\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+     "id": "CVE-2026-145717",
+     "references": "https://my.f5.com/manage/s/article/K000163963\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "109f2e44-93d5-3f83-83ec-a19b47c77d4a",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       },
+       "product_version": "21.1.0 <21.1.0.4.0.48.3-EHF"
+      },
+      {
+       "id": "3b4c88b4-2c8b-320d-b0d1-23e4d130b826",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       },
+       "product_version": "17.1.0 <*"
+      },
+      {
+       "id": "ec964826-e135-3cbb-84ef-60f1ab4ab14f",
+       "product": {
+        "name": "BIG-IP",
+        "vendor": {
+         "name": "F5"
+        }
+       },
+       "product_version": "17.5.0 <*"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "f1d3c480-edd7-3624-aec7-b765c3bf8e46",
+       "vendor": {
+        "name": "F5"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "df9e1615-268d-3bb3-8f0a-1b588350775f",
+    "vulnerability": {
+     "aliases": "CVE-2026-145717\nGHSA-wr63-7jq2-93pr\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 10, 2026, 6:02:42 AM",
+     "datePublished": "Dec 9, 2026, 9:33:15 PM",
+     "dateUpdated": "Dec 10, 2026, 12:31:50 AM",
+     "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "enisa_id": "EUVD-2026-151540\n",
+     "epss": 0.0,
+     "id": "GHSA-wr63-7jq2-93pr",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717\nhttps://my.f5.com/manage/s/article/K000163963\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "ad09f5ac-0cc1-3bf9-b1fb-c446991f4c2f",
+  "epss": 0.0,
+  "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-151540",
+  "references": "https://my.f5.com/manage/s/article/K000163963\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-151540",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 9, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unknown",
+      "modules": [
+       "APM"
+      ],
+      "product": "BIG-IP",
+      "vendor": "F5",
+      "versions": [
+       {
+        "lessThan": "21.1.0.4.0.48.3-EHF",
+        "status": "affected",
+        "version": "21.1.0",
+        "versionType": "custom"
+       },
+       {
+        "changes": [
+         {
+          "at": "17.5.1.11.0.177.12-EHF",
+          "status": "unaffected"
+         },
+         {
+          "at": "17.5.1.10.0.104.35-EHF",
+          "status": "unaffected"
+         }
+        ],
+        "lessThan": "*",
+        "status": "affected",
+        "version": "17.5.0",
+        "versionType": "custom"
+       },
+       {
+        "changes": [
+         {
+          "at": "17.1.3.7.0.57.4-EHF",
+          "status": "unaffected"
+         },
+         {
+          "at": "17.1.3.6.0.17.20-EHF",
+          "status": "unaffected"
+         }
+        ],
+        "lessThan": "*",
+        "status": "affected",
+        "version": "17.1.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "f5sirt@f5.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-12",
+  "cisaExploitAdd": "2026-12-09",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_access_policy_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "84ACD36F-E97D-4DDA-A8FD-D911095C1035",
+        "versionEndIncluding": "17.1.3",
+        "versionStartIncluding": "17.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_access_policy_manager:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BD71EC53-8ABC-410F-B031-0B3288D2E8DF",
+        "versionEndIncluding": "17.5.1",
+        "versionStartIncluding": "17.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:f5:big-ip_access_policy_manager:21.1.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8D26D424-54C1-4B2C-BBB8-C79E925BED7F",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+   }
+  ],
+  "id": "CVE-2026-145717",
+  "lastModified": "2026-12-09T21:41:35.057",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "f5sirt@f5.com",
+     "type": "Secondary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.3,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "f5sirt@f5.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-145717",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-09T17:51:32.232497Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-09T15:56:16.117",
+  "references": [
+   {
+    "source": "f5sirt@f5.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://my.f5.com/manage/s/article/K000163963"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
+   }
+  ],
+  "sourceIdentifier": "f5sirt@f5.com",
+  "vulnStatus": "Modified",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-95"
+     }
+    ],
+    "source": "f5sirt@f5.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
