@@ -13,7 +13,7 @@
   "dateAdded": "2026-12-09",
   "dueDate": "2026-12-12",
   "forensicTriage": "Yes",
-  "knownRansomwareCampaignUse": "Unknown",
+  "knownRansomwareCampaignUse": "Known",
   "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
   "product": ".NET Framework",
   "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
@@ -25,12 +25,103 @@
   "aliases": "CVE-2026-142748\nGHSA-w9qr-77fg-vpph\n",
   "assigner": "microsoft",
   "baseScore": 9.8,
-  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
   "baseScoreVersion": "3.1",
   "datePublished": "Dec 8, 2026, 5:59:34 PM",
-  "dateUpdated": "Dec 9, 2026, 8:58:24 PM",
+  "dateUpdated": "Dec 10, 2026, 9:34:25 PM",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "37ce5950-3d1d-3cd8-989e-cb97d3483576",
+       "product": {
+        "name": "Microsoft .NET Framework 4.8.1 on Windows 11 version 26H1",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "39b6e496-514f-3dfc-8fb1-e97497fbc106",
+       "product": {
+        "name": "Microsoft .NET Framework 4.8 on Windows 10 Version 1607",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "5348d806-5c73-3182-acd7-994c9d1a2cb1",
+       "product": {
+        "name": "Visual Studio Code",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "5dc04a52-7c44-347b-bae4-cb1c9e640839",
+       "product": {
+        "name": "Microsoft Teams SDK on @microsoft/teams (NPM)",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "61bdcf87-cf88-3c69-8e68-eb4dedcda57c",
+       "product": {
+        "name": "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows Server 2025",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "7ba069f0-c1bc-3351-bb48-11d718150d0e",
+       "product": {
+        "name": "Microsoft .NET Framework 3.5 on Windows 11 version 26H1",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "a6e03669-3d69-36e1-abb7-0c6a9d63bcae",
+       "product": {
+        "name": "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows Server 2022",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "afd2ce64-72f2-3334-ad6d-fc4ed7c81495",
+       "product": {
+        "name": "Azure DevOps on Azure DevOps Server",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-122732\nCVE-2026-122789\nCVE-2026-130223\nCVE-2026-136576\nCVE-2026-139920\nCVE-2026-139925\nCVE-2026-139931\nCVE-2026-142748\nCVE-2026-144359\nCVE-2026-144362\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 8, 2026, 7:28:26 PM",
+     "dateUpdated": "Dec 8, 2026, 7:28:26 PM",
+     "description": "Kwetsbaarheden verholpen in Microsoft Developer Tools",
+     "id": "NCSC-2026-0544",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "6d3a984b-4882-34f5-b02f-3fa6158057ed"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "032790d6-6632-3c77-a9d6-c15beade5c19",
@@ -117,14 +208,14 @@
     "vulnerability": {
      "aliases": "GHSA-w9qr-77fg-vpph\nCVE-2026-142748\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 10, 2026, 6:02:42 AM",
+     "dataProcessed": "Dec 11, 2026, 6:01:52 AM",
      "datePublished": "Dec 8, 2026, 6:38:14 PM",
-     "dateUpdated": "Dec 9, 2026, 9:32:15 PM",
+     "dateUpdated": "Dec 10, 2026, 9:32:43 PM",
      "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
      "enisa_id": "EUVD-2026-149816\n",
      "epss": 0.0,
      "id": "GHSA-w9qr-77fg-vpph",
-     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748\nhttps://nemesiis.org\nhttps://www.aikido.dev/blog/nemesiis\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748\nhttps://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet\nhttps://www.slcyber.io/research/nemesiis\n",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748\nhttps://cert-portal.siemens.com/productcert/html/ssa-774070.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748\nhttps://nemesiis.org\nhttps://www.aikido.dev/blog/nemesiis\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748\nhttps://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet\nhttps://www.slcyber.io/research/nemesiis\n",
      "vulnerabilityProduct": [],
      "vulnerabilityVendor": []
     }
@@ -134,14 +225,14 @@
     "vulnerability": {
      "assigner": "microsoft",
      "baseScore": 9.8,
-     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 10, 2026, 7:03:14 AM",
+     "dataProcessed": "Dec 11, 2026, 7:03:25 AM",
      "datePublished": "Dec 8, 2026, 5:59:34 PM",
-     "dateUpdated": "Dec 9, 2026, 8:58:24 PM",
+     "dateUpdated": "Dec 10, 2026, 9:34:25 PM",
      "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
      "enisa_id": "EUVD-2026-149816\n",
-     "epss": 0.0,
+     "epss": 9.18,
      "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
      "id": "CVE-2026-142748",
      "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748\n",
@@ -230,7 +321,7 @@
    }
   ],
   "enisaUuid": "6dd470ad-db5d-3427-b105-2eed8487fabc",
-  "epss": 0.0,
+  "epss": 9.18,
   "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
   "id": "EUVD-2026-149816",
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748\n"
@@ -241,6 +332,10 @@
   {
    "dateAdded": "Dec 9, 2026, 12:00:00 AM",
    "source": "CISA"
+  },
+  {
+   "dateAdded": "Dec 9, 2026, 12:00:00 AM",
+   "source": "EUKEV"
   }
  ],
  "nvd": {
@@ -367,6 +462,76 @@
      }
     ],
     "source": "secure@microsoft.com"
+   },
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unknown",
+      "product": "Desigo CC family V10",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Desigo CC family V8",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Desigo CC family V9",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "SiPass",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Siveillance Video",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e"
    }
   ],
   "cisaActionDue": "2026-12-12",
@@ -672,7 +837,7 @@
    }
   ],
   "id": "CVE-2026-142748",
-  "lastModified": "2026-12-09T20:39:21.980",
+  "lastModified": "2026-12-10T21:17:30.870",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -713,7 +878,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-09T17:51:28.564680Z",
+      "timestamp": "2026-12-07T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -759,6 +924,10 @@
     "url": "https://www.slcyber.io/research/nemesiis"
    },
    {
+    "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e",
+    "url": "https://cert-portal.siemens.com/productcert/html/ssa-774070.html"
+   },
+   {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
     "tags": [
      "US Government Resource"
@@ -767,7 +936,7 @@
    }
   ],
   "sourceIdentifier": "secure@microsoft.com",
-  "vulnStatus": "Analyzed",
+  "vulnStatus": "Undergoing Analysis",
   "weaknesses": [
    {
     "description": [

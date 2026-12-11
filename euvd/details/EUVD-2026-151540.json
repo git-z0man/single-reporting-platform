@@ -28,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 9, 2026, 3:39:21 PM",
-  "dateUpdated": "Dec 9, 2026, 8:58:24 PM",
+  "dateUpdated": "Dec 10, 2026, 4:57:01 AM",
   "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
@@ -79,13 +79,13 @@
      "baseScore": 9.3,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 10, 2026, 7:03:21 AM",
+     "dataProcessed": "Dec 11, 2026, 7:03:03 AM",
      "datePublished": "Dec 9, 2026, 3:39:21 PM",
-     "dateUpdated": "Dec 9, 2026, 8:58:24 PM",
+     "dateUpdated": "Dec 10, 2026, 4:57:01 AM",
      "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
      "enisa_id": "EUVD-2026-151540\n",
      "epss": 0.0,
-     "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+     "exploitedSince": "Dec 5, 2024, 12:00:00 AM",
      "id": "CVE-2026-145717",
      "references": "https://my.f5.com/manage/s/article/K000163963\n",
      "status": "PUBLISHED",
@@ -136,7 +136,7 @@
     "vulnerability": {
      "aliases": "CVE-2026-145717\nGHSA-wr63-7jq2-93pr\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 10, 2026, 6:02:42 AM",
+     "dataProcessed": "Dec 11, 2026, 6:01:52 AM",
      "datePublished": "Dec 9, 2026, 9:33:15 PM",
      "dateUpdated": "Dec 10, 2026, 12:31:50 AM",
      "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
@@ -151,7 +151,7 @@
   ],
   "enisaUuid": "ad09f5ac-0cc1-3bf9-b1fb-c446991f4c2f",
   "epss": 0.0,
-  "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+  "exploitedSince": "Dec 5, 2024, 12:00:00 AM",
   "id": "EUVD-2026-151540",
   "references": "https://my.f5.com/manage/s/article/K000163963\n"
  },
@@ -161,6 +161,10 @@
   {
    "dateAdded": "Dec 9, 2026, 12:00:00 AM",
    "source": "CISA"
+  },
+  {
+   "dateAdded": "Dec 5, 2024, 12:00:00 AM",
+   "source": "EUKEV"
   }
  ],
  "nvd": {
@@ -262,7 +266,7 @@
    }
   ],
   "id": "CVE-2026-145717",
-  "lastModified": "2026-12-09T21:41:35.057",
+  "lastModified": "2026-12-10T12:33:47.393",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -347,7 +351,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-09T17:51:32.232497Z",
+      "timestamp": "2026-12-09T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -364,11 +368,14 @@
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
    }
   ],
   "sourceIdentifier": "f5sirt@f5.com",
-  "vulnStatus": "Modified",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
