@@ -1,0 +1,359 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-136858",
+  "cwes": [
+   "CWE-639"
+  ],
+  "dateAdded": "2026-12-10",
+  "dueDate": "2026-12-13",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+  "product": "TeamCity",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+  "vendorProject": "JetBrains",
+  "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-136858\nGHSA-2jpf-2fm5-p992\n",
+  "assigner": "JetBrains",
+  "baseScore": 9.1,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 2, 2026, 9:18:46 PM",
+  "dateUpdated": "Dec 10, 2026, 4:10:12 PM",
+  "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "f1677f81-5be0-3e3a-94e6-4df416212030",
+       "product": {
+        "name": "TeamCity",
+        "vendor": {
+         "name": "JetBrains"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-136858\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 7, 2026, 9:16:08 AM",
+     "dateUpdated": "Dec 7, 2026, 9:16:08 AM",
+     "description": "Kwetsbaarheid verholpen in JetBrains TeamCity",
+     "id": "NCSC-2026-0534",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "7973edee-6a55-32b0-8d87-b68554e4352c"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "094fb6e6-604f-3a40-84a3-91846c981e0a",
+       "product": {
+        "name": "TeamCity",
+        "vendor": {
+         "name": "JetBrains"
+        }
+       }
+      },
+      {
+       "id": "2fbf7555-20a6-36da-9a76-79c173aa079e",
+       "product": {
+        "name": "2026.3",
+        "vendor": {
+         "name": "SICK AG"
+        }
+       }
+      },
+      {
+       "id": "4e7101e8-4df9-39d4-8ce4-ffb30c20e0a7",
+       "product": {
+        "name": "2026.1.7",
+        "vendor": {
+         "name": "JetBrains"
+        }
+       }
+      },
+      {
+       "id": "b645f99e-6383-370f-8ade-9188fa90ef51",
+       "product": {
+        "name": "2021.2",
+        "vendor": {
+         "name": "JetBrains"
+        }
+       }
+      },
+      {
+       "id": "def4e345-58e8-33c0-a52e-6ef9c636b230",
+       "product": {
+        "name": "2026.2.3",
+        "vendor": {
+         "name": "SolarWinds "
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-136858\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 2, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 3, 2026, 11:00:00 PM",
+     "description": "JetBrains TeamCity: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+     "id": "WID-SEC-W-2026-4964",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4964.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4964\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in JetBrains TeamCity ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Dateien zu manipulieren, Informationen offenzulegen, oder möglicherweise beliebigen Programmcode auszuführen."
+    },
+    "id": "c99bac6c-baea-37ca-a0ed-1c7dc12ad443"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "d3d170ef-91c4-33b6-9179-3f21caf000d4",
+    "product": {
+     "name": "TeamCity",
+     "vendor": {
+      "name": "JetBrains"
+     }
+    },
+    "product_version": "0 <2026.3, 2026.2.3, 2026.1.7"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "1a8f9eff-280d-33cd-8543-34654c8a961f",
+    "vendor": {
+     "name": "JetBrains"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "3a5b8e10-c7c3-3455-9d50-163b181dfda8",
+    "vulnerability": {
+     "assigner": "JetBrains",
+     "baseScore": 9.1,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 11, 2026, 7:03:20 AM",
+     "datePublished": "Dec 2, 2026, 9:18:46 PM",
+     "dateUpdated": "Dec 10, 2026, 4:10:12 PM",
+     "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+     "enisa_id": "EUVD-2026-141890\n",
+     "epss": 1.66,
+     "exploitedSince": "Dec 10, 2026, 12:00:00 AM",
+     "id": "CVE-2026-136858",
+     "references": "https://www.jetbrains.com/privacy-security/issues-fixed/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "906c36d3-310e-39fc-9386-de85a3a93419",
+       "product": {
+        "name": "TeamCity",
+        "vendor": {
+         "name": "JetBrains"
+        }
+       },
+       "product_version": "0 <2026.3, 2026.2.3, 2026.1.7"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "2d174758-dae8-3af8-b421-fadb8140c13c",
+       "vendor": {
+        "name": "JetBrains"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "ed4c95f2-f5c7-3922-b9e8-244a1d8056d5",
+    "vulnerability": {
+     "aliases": "CVE-2026-136858\nGHSA-2jpf-2fm5-p992\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 11, 2026, 6:01:52 AM",
+     "datePublished": "Dec 3, 2026, 12:32:08 AM",
+     "dateUpdated": "Dec 10, 2026, 9:31:12 PM",
+     "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+     "enisa_id": "EUVD-2026-141890\n",
+     "epss": 0.0,
+     "id": "GHSA-2jpf-2fm5-p992",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858\nhttps://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858\nhttps://www.jetbrains.com/privacy-security/issues-fixed\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "02bc4311-afea-3cf8-ad9e-78dc38832011",
+  "epss": 1.66,
+  "exploitedSince": "Dec 10, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-141890",
+  "references": "https://www.jetbrains.com/privacy-security/issues-fixed/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-141890",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 10, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "TeamCity",
+      "vendor": "JetBrains",
+      "versions": [
+       {
+        "lessThan": "2026.3, 2026.2.3, 2026.1.7",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "cve@jetbrains.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-13",
+  "cisaExploitAdd": "2026-12-10",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:jetbrains:teamcity:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D7A20625-5CDB-4415-872A-B6BCCC6ED066",
+        "versionEndExcluding": "2026.1.7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:jetbrains:teamcity:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "66AC9D33-71C9-4205-9939-5B6A1DAF9D4B",
+        "versionEndExcluding": "2026.2.3",
+        "versionStartIncluding": "2026.2",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents"
+   }
+  ],
+  "id": "CVE-2026-136858",
+  "lastModified": "2026-12-10T19:20:45.010",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.2,
+     "source": "cve@jetbrains.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-136858",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-10T16:05:37.244506Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-02T22:18:30.427",
+  "references": [
+   {
+    "source": "cve@jetbrains.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
+   }
+  ],
+  "sourceIdentifier": "cve@jetbrains.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-639"
+     }
+    ],
+    "source": "cve@jetbrains.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

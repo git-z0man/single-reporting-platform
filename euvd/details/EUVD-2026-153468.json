@@ -1,0 +1,734 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-105519",
+  "cwes": [
+   "CWE-41"
+  ],
+  "dateAdded": "2026-12-10",
+  "dueDate": "2026-12-13",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519 ; https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519 ;  BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+  "product": "Windows",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+  "vendorProject": "Microsoft",
+  "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-105519\nGHSA-h493-m329-h2qp\n",
+  "assigner": "microsoft",
+  "baseScore": 8.1,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 10, 2026, 7:17:29 PM",
+  "dateUpdated": "Dec 10, 2026, 9:27:18 PM",
+  "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "38a4cde8-347a-35b3-987b-00f326264b34",
+    "product": {
+     "name": "Windows Server 2025 (Server Core installation)",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26100.0 <10.0.26100.34034"
+   },
+   {
+    "id": "3d40ed02-e45b-3923-b696-e14090ef8396",
+    "product": {
+     "name": "Windows Server 2016",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.14393.0 <10.0.14393.9784"
+   },
+   {
+    "id": "6eb126cf-9d87-339f-9cd2-6ff268bd95a3",
+    "product": {
+     "name": "Windows Server 2019 (Server Core installation)",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.17763.0 <10.0.17763.9625"
+   },
+   {
+    "id": "763ce7e0-df7f-30d1-8367-326cd6fc964f",
+    "product": {
+     "name": "Windows 11 Version 24H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26100.0 <10.0.26100.10251"
+   },
+   {
+    "id": "7bd1d38f-59a2-3a2a-850f-c59e202034d2",
+    "product": {
+     "name": "Windows Server 2025",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26100.0 <10.0.26100.34034"
+   },
+   {
+    "id": "92ea9c2b-84f9-36bd-a7c0-4ad8c383ef15",
+    "product": {
+     "name": "Windows 11 Version 26H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26300.0 <10.0.26300.10251"
+   },
+   {
+    "id": "93e0e3e9-3ccb-314c-865f-31d6bee99426",
+    "product": {
+     "name": "Windows 10 Version 1809",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.17763.0 <10.0.17763.9625"
+   },
+   {
+    "id": "a5327861-eb91-3f71-a82b-2c478883df91",
+    "product": {
+     "name": "Windows Server 2019",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.17763.0 <10.0.17763.9625"
+   },
+   {
+    "id": "a778bb52-7190-3faf-ab37-fc34ecb924d0",
+    "product": {
+     "name": "Windows 10 Version 22H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.19045.0 <10.0.19045.7943"
+   },
+   {
+    "id": "b960dc83-60fc-3a21-bdf0-b3458d4acf2e",
+    "product": {
+     "name": "Windows 11 Version 25H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26200.0 <10.0.26200.10251"
+   },
+   {
+    "id": "d1bd7249-63bc-32da-a382-10f544b6ad1f",
+    "product": {
+     "name": "Windows Server 2022",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.20348.0 <10.0.20348.6019"
+   },
+   {
+    "id": "d45d2a14-5798-379a-bfe1-383d8fac7138",
+    "product": {
+     "name": "Windows 11 version 26H1",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.28000.0 <10.0.28000.3782"
+   },
+   {
+    "id": "d9995bd0-3c9d-3d5f-84d7-eb3eedbdc27b",
+    "product": {
+     "name": "Windows 10 Version 21H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.19044.0 <10.0.19044.7943"
+   },
+   {
+    "id": "ebe16d2b-3db5-3ae9-a58b-29e0be539b71",
+    "product": {
+     "name": "Windows 10 Version 1607",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.14393.0 <10.0.14393.9784"
+   },
+   {
+    "id": "ff3b2ad9-6a5b-37bf-9b17-85ac19ae1cd3",
+    "product": {
+     "name": "Windows Server 2016 (Server Core installation)",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.14393.0 <10.0.14393.9784"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "0e8b70d6-aa94-3143-bc08-3af446d1e3fa",
+    "vendor": {
+     "name": "Microsoft"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "c7582b85-7a3f-3293-ae1d-e491aadb258f",
+    "vulnerability": {
+     "aliases": "GHSA-h493-m329-h2qp\nCVE-2026-105519\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 11, 2026, 6:01:52 AM",
+     "datePublished": "Dec 10, 2026, 9:34:34 PM",
+     "dateUpdated": "Dec 10, 2026, 9:34:35 PM",
+     "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+     "enisa_id": "EUVD-2026-153468\n",
+     "epss": 0.0,
+     "id": "GHSA-h493-m329-h2qp",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "dc8b4137-5d5d-3c09-b04b-6e6ed95b5757",
+    "vulnerability": {
+     "assigner": "microsoft",
+     "baseScore": 8.1,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 11, 2026, 7:03:14 AM",
+     "datePublished": "Dec 10, 2026, 7:17:29 PM",
+     "dateUpdated": "Dec 10, 2026, 9:27:18 PM",
+     "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+     "enisa_id": "EUVD-2026-153468\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 10, 2026, 12:00:00 AM",
+     "id": "CVE-2026-105519",
+     "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "66151a1d-99dc-3b11-90c3-45423b139dbf",
+       "product": {
+        "name": "Windows Server 2025",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26100.0 <10.0.26100.34034"
+      },
+      {
+       "id": "89afc16a-2aea-3956-bdb5-3725be3a9b75",
+       "product": {
+        "name": "Windows 11 Version 24H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26100.0 <10.0.26100.10251"
+      },
+      {
+       "id": "9b634d5f-8557-3b50-b2a5-a4e9cd855744",
+       "product": {
+        "name": "Windows 11 version 26H1",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.28000.0 <10.0.28000.3782"
+      },
+      {
+       "id": "ae037255-b54a-30f0-b795-ba7a0bca9c54",
+       "product": {
+        "name": "Windows Server 2016",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.14393.0 <10.0.14393.9784"
+      },
+      {
+       "id": "af6487e7-ed19-39a4-840e-e2bce1fd7958",
+       "product": {
+        "name": "Windows 10 Version 1607",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.14393.0 <10.0.14393.9784"
+      },
+      {
+       "id": "cdc192a6-71a4-37d9-9d80-da86c185ca78",
+       "product": {
+        "name": "Windows Server 2016 (Server Core installation)",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.14393.0 <10.0.14393.9784"
+      },
+      {
+       "id": "cf8dd156-6716-3a7b-9678-fa1c969c8794",
+       "product": {
+        "name": "Windows 11 Version 26H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26300.0 <10.0.26300.10251"
+      },
+      {
+       "id": "d08e5e30-aeff-3576-a68a-d38ef361997d",
+       "product": {
+        "name": "Windows Server 2019 (Server Core installation)",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.17763.0 <10.0.17763.9625"
+      },
+      {
+       "id": "d3be6da9-c4df-3742-91ea-f00ed483c044",
+       "product": {
+        "name": "Windows 10 Version 1809",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.17763.0 <10.0.17763.9625"
+      },
+      {
+       "id": "d7e31c00-da6c-3bd9-8d54-eae7c1a9df65",
+       "product": {
+        "name": "Windows Server 2022",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.20348.0 <10.0.20348.6019"
+      },
+      {
+       "id": "df2e9874-7062-349a-beea-20ad539faf31",
+       "product": {
+        "name": "Windows Server 2019",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.17763.0 <10.0.17763.9625"
+      },
+      {
+       "id": "e02a8b35-a1ee-3a73-a212-ea10bbc3d29f",
+       "product": {
+        "name": "Windows 10 Version 22H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.19045.0 <10.0.19045.7943"
+      },
+      {
+       "id": "eca62658-d3dc-3044-ab89-9a8c3c7eb23a",
+       "product": {
+        "name": "Windows Server 2025 (Server Core installation)",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26100.0 <10.0.26100.34034"
+      },
+      {
+       "id": "ed8c1296-6d0c-32d7-84b2-f8cb7590f416",
+       "product": {
+        "name": "Windows 11 Version 25H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26200.0 <10.0.26200.10251"
+      },
+      {
+       "id": "fdcb9625-4f7a-374c-81b6-49bf941fc6dc",
+       "product": {
+        "name": "Windows 10 Version 21H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.19044.0 <10.0.19044.7943"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "a58c7a85-85f7-3228-b9e0-ebf622805ff3",
+       "vendor": {
+        "name": "Microsoft"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "2d4b57a7-2955-36f2-a538-4f7f2081e33a",
+  "epss": 0.0,
+  "exploitedSince": "Dec 10, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-153468",
+  "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-153468",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 10, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "platforms": [
+       "32-bit Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.14393.9784",
+        "status": "affected",
+        "version": "10.0.14393.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "32-bit Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.17763.9625",
+        "status": "affected",
+        "version": "10.0.17763.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "32-bit Systems",
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.19044.7943",
+        "status": "affected",
+        "version": "10.0.19044.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "32-bit Systems",
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.19045.7943",
+        "status": "affected",
+        "version": "10.0.19045.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26100.10251",
+        "status": "affected",
+        "version": "10.0.26100.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26200.10251",
+        "status": "affected",
+        "version": "10.0.26200.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.28000.3782",
+        "status": "affected",
+        "version": "10.0.28000.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26300.10251",
+        "status": "affected",
+        "version": "10.0.26300.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.14393.9784",
+        "status": "affected",
+        "version": "10.0.14393.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.14393.9784",
+        "status": "affected",
+        "version": "10.0.14393.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.17763.9625",
+        "status": "affected",
+        "version": "10.0.17763.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.17763.9625",
+        "status": "affected",
+        "version": "10.0.17763.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.20348.6019",
+        "status": "affected",
+        "version": "10.0.20348.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26100.34034",
+        "status": "affected",
+        "version": "10.0.26100.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26100.34034",
+        "status": "affected",
+        "version": "10.0.26100.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "secure@microsoft.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-13",
+  "cisaExploitAdd": "2026-12-10",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network."
+   }
+  ],
+  "id": "CVE-2026-105519",
+  "lastModified": "2026-12-10T21:17:16.593",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "HIGH",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 8.1,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.2,
+     "impactScore": 5.9,
+     "source": "secure@microsoft.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-105519",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-10T20:42:03.501468Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-10T20:17:48.760",
+  "references": [
+   {
+    "source": "secure@microsoft.com",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519"
+   }
+  ],
+  "sourceIdentifier": "secure@microsoft.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-41"
+     }
+    ],
+    "source": "secure@microsoft.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
