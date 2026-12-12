@@ -1,0 +1,471 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-140097",
+  "cwes": [
+   "CWE-116"
+  ],
+  "dateAdded": "2026-12-11",
+  "dueDate": "2026-12-14",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+  "product": "Vite",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+  "vendorProject": "Vite",
+  "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-140097\n",
+  "assigner": "GitHub_M",
+  "baseScore": 9.1,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Nov 30, 2026, 10:25:25 PM",
+  "dateUpdated": "Dec 11, 2026, 9:03:17 PM",
+  "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "57846a71-7ab2-3b6a-b456-96bdb57a0945",
+       "product": {
+        "name": "registry.redhat.io/rhtas/rhtas-console-rhel9@sha256:02d550916e341d5b9726f51ed4ff8d1654a35ddaf17f8030fdf825f1089efa86_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "74b8fcf3-06d4-3700-8d6f-3419f9d01f0d",
+       "product": {
+        "name": "registry.redhat.io/rhtas/rhtas-console-ui-rhel9@sha256:4e921d5d6e24d4409d079d8200003ac4d18f516d0aa913acec56ffa495409a27_amd64",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "ae210ff2-d1b5-3e65-8d19-a67fef9496c3",
+       "product": {
+        "name": "Red Hat Trusted Artifact Signer 1.5",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-78660\nCVE-2026-111181\nCVE-2026-116591\nCVE-2026-116592\nCVE-2026-133245\nCVE-2026-139996\nCVE-2026-140097\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 7, 2026, 4:29:35 PM",
+     "dateUpdated": "Dec 11, 2026, 2:07:49 AM",
+     "description": "Red Hat Security Advisory: RHTAS 1.5.2 - Red Hat Trusted Artifact Signer Release",
+     "id": "RHSA-2026:109535",
+     "references": "https://access.redhat.com/errata/RHSA-2026:109535\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_109535.json\n",
+     "source": {
+      "id": 9,
+      "name": "csaf_redhat"
+     },
+     "summary": "The 1.5.2 release of Red Hat Trusted Artifact Signer OpenShift Operator.\nFor more details please visit the product documentation at https://access.redhat.com/documentation/en-us/red_hat_trusted_artifact_signer/1.5"
+    },
+    "id": "9474e8d1-2e03-3b2a-99e3-c55411e4e3ad"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "06cd6322-ddca-385c-9b9d-34b78d093196",
+    "product": {
+     "name": "vite",
+     "vendor": {
+      "name": "vitejs"
+     }
+    },
+    "product_version": "8.0.0, < 8.1.7"
+   },
+   {
+    "id": "23ba8d0a-4424-384a-af77-e16b8f6e0631",
+    "product": {
+     "name": "vite",
+     "vendor": {
+      "name": "vitejs"
+     }
+    },
+    "product_version": "7.0.0, < 7.3.8"
+   },
+   {
+    "id": "461aab80-0ad1-3ab8-a8f3-a777c5d71ea8",
+    "product": {
+     "name": "vite",
+     "vendor": {
+      "name": "vitejs"
+     }
+    },
+    "product_version": "8.3.0, < 8.3.7"
+   },
+   {
+    "id": "5431876c-9aca-3e4c-ac21-469d7977f684",
+    "product": {
+     "name": "vite",
+     "vendor": {
+      "name": "vitejs"
+     }
+    },
+    "product_version": "8.2.0, < 8.2.5"
+   },
+   {
+    "id": "8e8ace01-50e4-3f62-92ca-9506a2c56386",
+    "product": {
+     "name": "vite-plus",
+     "vendor": {
+      "name": "voidzero-dev"
+     }
+    },
+    "product_version": "< 1.5.1"
+   },
+   {
+    "id": "f62aea00-04ff-3401-ab51-8dd50765ac29",
+    "product": {
+     "name": "vite",
+     "vendor": {
+      "name": "vitejs"
+     }
+    },
+    "product_version": "4.0.0, < 6.4.6"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "d12157a3-e2b0-318f-9509-bafb821b0b6c",
+    "vendor": {
+     "name": "vitejs"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "8eb4de2a-4b6a-33d4-a1c8-0e0d54eb24e5",
+    "vulnerability": {
+     "assigner": "GitHub_M",
+     "baseScore": 9.1,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 12, 2026, 7:02:17 AM",
+     "datePublished": "Nov 30, 2026, 10:25:25 PM",
+     "dateUpdated": "Dec 11, 2026, 9:03:17 PM",
+     "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
+     "enisa_id": "EUVD-2026-139792\n",
+     "epss": 2.33,
+     "exploitedSince": "Dec 11, 2026, 12:00:00 AM",
+     "id": "CVE-2026-140097",
+     "references": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7\nhttps://github.com/vitejs/vite/pull/24043\nhttps://github.com/vitejs/vite/pull/24044\nhttps://github.com/vitejs/vite/commit/4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1\nhttps://github.com/vitejs/vite/commit/517affb174632db347a6a2426f12eab020277946\nhttps://github.com/vitejs/vite/commit/8ef8a1b27bcd0e8e7693569f98b52b1b111025ca\nhttps://github.com/vitejs/vite/commit/e5f23b60f0c46a906a60986faad88a5bd7611a15\nhttps://github.com/vitejs/vite/blob/v6.4.6/packages/vite/CHANGELOG.md\nhttps://github.com/vitejs/vite/blob/v7.3.8/packages/vite/CHANGELOG.md\nhttps://github.com/vitejs/vite/blob/v8.1.7/packages/vite/CHANGELOG.md\nhttps://github.com/vitejs/vite/blob/v8.2.5/packages/vite/CHANGELOG.md\nhttps://github.com/vitejs/vite/releases/tag/v6.4.6\nhttps://github.com/vitejs/vite/releases/tag/v7.3.8\nhttps://github.com/vitejs/vite/releases/tag/v8.1.7\nhttps://github.com/vitejs/vite/releases/tag/v8.2.5\nhttps://github.com/vitejs/vite/releases/tag/v8.3.7\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "06ad2fe4-1719-3785-80da-8a4ccbb6c908",
+       "product": {
+        "name": "vite",
+        "vendor": {
+         "name": "vitejs"
+        }
+       },
+       "product_version": "7.0.0, < 7.3.8"
+      },
+      {
+       "id": "36b2a9a0-6ff1-3011-8829-81cf8482447b",
+       "product": {
+        "name": "vite",
+        "vendor": {
+         "name": "vitejs"
+        }
+       },
+       "product_version": "4.0.0, < 6.4.6"
+      },
+      {
+       "id": "53933a7f-cfff-3e0c-9356-47222019798d",
+       "product": {
+        "name": "vite",
+        "vendor": {
+         "name": "vitejs"
+        }
+       },
+       "product_version": "8.3.0, < 8.3.7"
+      },
+      {
+       "id": "61dca80f-b6c5-3a41-9d52-99bf1bf216ae",
+       "product": {
+        "name": "vite",
+        "vendor": {
+         "name": "vitejs"
+        }
+       },
+       "product_version": "8.2.0, < 8.2.5"
+      },
+      {
+       "id": "6f1104fa-7745-368f-b636-4dfe5142efb1",
+       "product": {
+        "name": "vite-plus",
+        "vendor": {
+         "name": "voidzero-dev"
+        }
+       },
+       "product_version": "< 1.5.1"
+      },
+      {
+       "id": "93c632c9-8888-3b8d-91fe-dd17dffa55a2",
+       "product": {
+        "name": "vite",
+        "vendor": {
+         "name": "vitejs"
+        }
+       },
+       "product_version": "8.0.0, < 8.1.7"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "5e727d64-9c3d-34d5-9987-c0db5b6080f4",
+       "vendor": {
+        "name": "vitejs"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "75e0e701-1ac1-3b6b-8782-dbac6112d44d",
+  "epss": 2.33,
+  "exploitedSince": "Dec 11, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-139792",
+  "references": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7\nhttps://github.com/vitejs/vite/pull/24043\nhttps://github.com/vitejs/vite/pull/24044\nhttps://github.com/vitejs/vite/commit/4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1\nhttps://github.com/vitejs/vite/commit/517affb174632db347a6a2426f12eab020277946\nhttps://github.com/vitejs/vite/commit/8ef8a1b27bcd0e8e7693569f98b52b1b111025ca\nhttps://github.com/vitejs/vite/commit/e5f23b60f0c46a906a60986faad88a5bd7611a15\nhttps://github.com/vitejs/vite/blob/v6.4.6/packages/vite/CHANGELOG.md\nhttps://github.com/vitejs/vite/blob/v7.3.8/packages/vite/CHANGELOG.md\nhttps://github.com/vitejs/vite/blob/v8.1.7/packages/vite/CHANGELOG.md\nhttps://github.com/vitejs/vite/blob/v8.2.5/packages/vite/CHANGELOG.md\nhttps://github.com/vitejs/vite/releases/tag/v6.4.6\nhttps://github.com/vitejs/vite/releases/tag/v7.3.8\nhttps://github.com/vitejs/vite/releases/tag/v8.1.7\nhttps://github.com/vitejs/vite/releases/tag/v8.2.5\nhttps://github.com/vitejs/vite/releases/tag/v8.3.7\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-139792",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 11, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "vite",
+      "vendor": "vitejs",
+      "versions": [
+       {
+        "status": "affected",
+        "version": ">= 4.0.0, < 6.4.6"
+       },
+       {
+        "status": "affected",
+        "version": ">= 7.0.0, < 7.3.8"
+       },
+       {
+        "status": "affected",
+        "version": ">= 8.0.0, < 8.1.7"
+       },
+       {
+        "status": "affected",
+        "version": ">= 8.2.0, < 8.2.5"
+       },
+       {
+        "status": "affected",
+        "version": ">= 8.3.0, < 8.3.7"
+       }
+      ]
+     },
+     {
+      "product": "vite-plus",
+      "vendor": "vitejs",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "< 1.5.1"
+       }
+      ]
+     }
+    ],
+    "source": "security-advisories@github.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-14",
+  "cisaExploitAdd": "2026-12-11",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1."
+   }
+  ],
+  "id": "CVE-2026-140097",
+  "lastModified": "2026-12-11T22:18:16.300",
+  "metrics": {
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "PRESENT",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "NONE",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "security-advisories@github.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-140097",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-11T20:59:38.125966Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-11-30T23:17:24.230",
+  "references": [
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/blob/v6.4.6/packages/vite/CHANGELOG.md"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/blob/v7.3.8/packages/vite/CHANGELOG.md"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/blob/v8.1.7/packages/vite/CHANGELOG.md"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/blob/v8.2.5/packages/vite/CHANGELOG.md"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/commit/4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/commit/517affb174632db347a6a2426f12eab020277946"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/commit/8ef8a1b27bcd0e8e7693569f98b52b1b111025ca"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/commit/e5f23b60f0c46a906a60986faad88a5bd7611a15"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/pull/24043"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/pull/24044"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/releases/tag/v6.4.6"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/releases/tag/v7.3.8"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.1.7"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.2.5"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.3.7"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097"
+   }
+  ],
+  "sourceIdentifier": "security-advisories@github.com",
+  "vulnStatus": "Received",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-116"
+     }
+    ],
+    "source": "security-advisories@github.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
