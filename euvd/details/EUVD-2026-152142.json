@@ -28,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 9, 2026, 10:39:01 PM",
-  "dateUpdated": "Dec 10, 2026, 4:10:12 PM",
+  "dateUpdated": "Dec 11, 2026, 4:55:59 AM",
   "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
@@ -127,7 +127,7 @@
     "vulnerability": {
      "aliases": "GHSA-p6w6-23f4-735x\nCVE-2026-0342\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 11, 2026, 6:01:52 AM",
+     "dataProcessed": "Dec 12, 2026, 6:01:41 AM",
      "datePublished": "Dec 10, 2026, 12:32:15 AM",
      "dateUpdated": "Dec 10, 2026, 6:31:31 PM",
      "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
@@ -146,12 +146,12 @@
      "baseScore": 8.3,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 11, 2026, 7:03:20 AM",
+     "dataProcessed": "Dec 12, 2026, 7:03:04 AM",
      "datePublished": "Dec 9, 2026, 10:39:01 PM",
-     "dateUpdated": "Dec 10, 2026, 4:10:12 PM",
+     "dateUpdated": "Dec 11, 2026, 4:55:59 AM",
      "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
      "enisa_id": "EUVD-2026-152142\n",
-     "epss": 0.0,
+     "epss": 0.43,
      "exploitedSince": "Dec 10, 2026, 12:00:00 AM",
      "id": "CVE-2026-0342",
      "references": "https://security.paloaltonetworks.com/CVE-2026-0342\n",
@@ -250,7 +250,7 @@
    }
   ],
   "enisaUuid": "dc4b7aad-3dad-35e9-8c98-7eecf1733542",
-  "epss": 0.0,
+  "epss": 0.43,
   "exploitedSince": "Dec 10, 2026, 12:00:00 AM",
   "id": "EUVD-2026-152142",
   "references": "https://security.paloaltonetworks.com/CVE-2026-0342\n"
@@ -3064,7 +3064,7 @@
    }
   ],
   "id": "CVE-2026-0342",
-  "lastModified": "2026-12-10T19:19:50.853",
+  "lastModified": "2026-12-11T05:17:46.280",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -3149,7 +3149,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-10T16:05:45.397521Z",
+      "timestamp": "2026-12-10T00:00:00+00:00",
       "version": "2.0.3"
      }
     }

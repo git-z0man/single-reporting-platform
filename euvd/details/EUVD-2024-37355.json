@@ -8,7 +8,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
   "baseScoreVersion": "3.1",
   "datePublished": "Jul 1, 2024, 6:14:47 PM",
-  "dateUpdated": "Mar 25, 2025, 6:24:03 PM",
+  "dateUpdated": "Dec 11, 2026, 4:32:09 PM",
   "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
   "enisaIdAdvisory": [
    {
@@ -5030,7 +5030,7 @@
      "aliases": "CVE-2023-38709\nCVE-2024-36387\nCVE-2024-38472\nCVE-2024-38473\nCVE-2024-38474\nCVE-2024-38475\nCVE-2024-38476\nCVE-2024-38477\nCVE-2024-39573\n",
      "baseScore": 0.0,
      "datePublished": "Jul 1, 2024, 10:00:00 PM",
-     "dateUpdated": "Nov 11, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 1, 2026, 11:00:00 PM",
      "description": "Apache HTTP Server: Mehrere Schwachstellen",
      "id": "WID-SEC-W-2024-1504",
      "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-1504.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1504\n",
@@ -15341,12 +15341,12 @@
      "baseScore": 8.1,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 1, 2026, 5:30:02 PM",
+     "dataProcessed": "Dec 12, 2026, 6:00:51 AM",
      "datePublished": "Jul 1, 2024, 6:14:47 PM",
-     "dateUpdated": "Mar 25, 2025, 6:24:03 PM",
+     "dateUpdated": "Dec 11, 2026, 4:32:09 PM",
      "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
      "enisa_id": "EUVD-2024-37355\n",
-     "epss": 2.41,
+     "epss": 2.46,
      "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
      "id": "CVE-2024-38474",
      "references": "https://httpd.apache.org/security/vulnerabilities_24.html\nhttps://security.netapp.com/advisory/ntap-20240712-0001/\n",
@@ -15378,7 +15378,7 @@
     "vulnerability": {
      "aliases": "GHSA-x6g9-g4wf-qrf7\nCVE-2024-38474\n",
      "baseScore": 0.0,
-     "dataProcessed": "Nov 29, 2026, 2:40:12 AM",
+     "dataProcessed": "Dec 6, 2026, 2:41:41 AM",
      "datePublished": "Jul 1, 2024, 9:31:14 PM",
      "dateUpdated": "Mar 25, 2025, 9:31:31 PM",
      "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
@@ -15392,7 +15392,7 @@
    }
   ],
   "enisaUuid": "8fd9d7fc-f768-3289-9e64-7ec7d5f72f07",
-  "epss": 2.41,
+  "epss": 2.46,
   "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
   "id": "EUVD-2024-37355",
   "references": "https://httpd.apache.org/security/vulnerabilities_24.html\nhttps://security.netapp.com/advisory/ntap-20240712-0001/\n"
@@ -15472,7 +15472,7 @@
    }
   ],
   "id": "CVE-2024-38474",
-  "lastModified": "2026-06-17T07:40:21.237",
+  "lastModified": "2026-12-11T17:20:26.413",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -15529,11 +15529,11 @@
         "automatable": "no"
        },
        {
-        "technicalImpact": "partial"
+        "technicalImpact": "total"
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2024-07-09T18:02:41.305061Z",
+      "timestamp": "2026-12-11T16:32:04.181973Z",
       "version": "2.0.3"
      }
     }
