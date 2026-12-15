@@ -259,6 +259,25 @@ class Case(unittest.TestCase):
             self.assertEqual(self.run_check(base_items(), None, "--json"), 1)
         self.assertEqual(json.loads(out.getvalue())["srp_candidates_new"], ["EUVD-2026-5001"])
 
+    def test_new_entry_that_is_a_candidate_on_its_first_day_is_reported(self):
+        # Like EUVD-2026-152089 on 2026-12-11: the entry and its candidate criterion arrive in the same run.
+        self.run_check(base_items())
+        self.ks["EUVD-2026-5003"] = [kev("EUKEV", "Oct 1, 2026"), kev("CISA", "Oct 2, 2026")]
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(self.run_check(base_items() + [item(5003)], None, "--json"), 1)
+        self.assertEqual(json.loads(out.getvalue())["srp_candidates_new"], ["EUVD-2026-5003"])
+        self.assertIn("| 2026-10-01 | 2026-10-02 | EU KEV 1 day before CISA |", self.md())
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):     # a known candidate is not new on the next run
+            self.run_check(base_items() + [item(5003)], None, "--json")
+        self.assertEqual(json.loads(out.getvalue())["srp_candidates_new"], [])
+
+    def test_new_candidates_need_a_previous_record_with_the_criterion(self):
+        new = {"entries": [{"id": "EUVD-2026-5001", "candidate": "EU KEV only"}]}
+        self.assertEqual(ce.new_candidates(None, new), [])
+        self.assertEqual(ce.new_candidates({"entries": [{"id": "EUVD-2026-5001"}]}, new), [])
+
     def test_vendor_is_assigner(self):
         row = lambda v, a: {"vendor": v, "assigner": a}
         self.assertTrue(ce.vendor_is_assigner(row("Citrix NetScaler", "NetScaler")))
