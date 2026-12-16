@@ -1,0 +1,1012 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123903"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-123903",
+  "cwes": [
+   "CWE-287"
+  ],
+  "dateAdded": "2026-12-15",
+  "dueDate": "2026-12-18",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+  "product": "VMware vCenter Server",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+  "vendorProject": "Broadcom",
+  "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-123903\nGHSA-vcq7-f2fm-h6hj\n",
+  "assigner": "vmware",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Nov 26, 2026, 10:08:04 AM",
+  "dateUpdated": "Dec 16, 2026, 4:55:20 AM",
+  "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "5d833688-4fc4-3b0e-9982-9aa797de78e8",
+       "product": {
+        "name": "Cloud Foundation",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "7e818c9c-f5b6-320e-a65e-1f200e8eea8f",
+       "product": {
+        "name": "Tools",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "996fb226-2fcd-32e0-913e-a63a9b9a41fc",
+       "product": {
+        "name": "Fusion",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "b47378e4-5de8-32cc-9680-1082cca086e7",
+       "product": {
+        "name": "ESXi",
+        "vendor": {
+         "name": "n/a"
+        }
+       }
+      },
+      {
+       "id": "beadcefd-de04-3e9b-8cde-efa2651ac8e4",
+       "product": {
+        "name": "Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "dcfb45c6-c53f-30c1-a602-85ae3aff02f9",
+       "product": {
+        "name": "Telco Cloud Infrastructure",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-123903\nCVE-2026-123904\nCVE-2026-123905\nCVE-2026-123906\nCVE-2026-123907\nCVE-2026-123908\nCVE-2026-123909\nCVE-2026-123910\nCVE-2026-123911\nCVE-2026-123912\nCVE-2026-123913\nCVE-2026-123914\nCVE-2026-123915\nCVE-2026-123916\nCVE-2026-123918\nCVE-2026-123919\nCVE-2026-123920\nCVE-2026-123921\nCVE-2026-123922\nCVE-2026-123923\nCVE-2026-123924\nCVE-2026-123925\nCVE-2026-123926\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 26, 2026, 12:56:57 PM",
+     "dateUpdated": "Nov 26, 2026, 12:56:57 PM",
+     "description": "Kwetsbaarheden verholpen in VMware vCenter en aanverwante producten",
+     "id": "NCSC-2026-0523",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "b7c7c0c5-348b-3e37-802e-d4475f524b35"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "3372d06b-354a-37eb-b5b8-972181063341",
+       "product": {
+        "name": "Fusion",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "46ad6f18-f716-306b-a0fb-e95e53afc9db",
+       "product": {
+        "name": "5.2.5",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "4d80adb8-d630-3626-9c16-656ade1ba969",
+       "product": {
+        "name": "Foundation 9.1.2",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "57df94a3-ffff-3105-94c2-f07e8b460f45",
+       "product": {
+        "name": "8.0 U3m",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "5d4c6fe7-4293-3e37-8d56-c8a83875c266",
+       "product": {
+        "name": "Foundation 9.0.2.0300",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "748bfb70-17f4-3ca6-8d13-f1e16f6fd3fd",
+       "product": {
+        "name": "Workstation",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "749d1510-b133-3c7d-906d-a91f7fdcd210",
+       "product": {
+        "name": "Google Cloud Platform",
+        "vendor": {
+         "name": "Google"
+        }
+       }
+      },
+      {
+       "id": "7a4fb30d-37ce-33e2-973f-7fac2ab2dac2",
+       "product": {
+        "name": "13.1.10.0",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "82c74fc5-befc-37c3-83bd-a434ccd6fb73",
+       "product": {
+        "name": "12.5.6.0",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "92d4afef-eda7-3ffe-a1a7-41ede37d7c11",
+       "product": {
+        "name": "9.1.2.0-25946735",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "9d9d1f8f-c40c-3fe2-8db7-1ca593f6d64c",
+       "product": {
+        "name": "9.0.2.0300",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "a052b31d-b530-39b5-96f5-40a1b63edbb2",
+       "product": {
+        "name": "Cloud Foundation",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "a3e1f88d-c432-344d-ba70-6187b03b8e40",
+       "product": {
+        "name": "26H1u1",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "bfebd0d6-79be-3220-a088-4c057349ddf3",
+       "product": {
+        "name": "vSphere",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "ccdf68da-9521-3687-863e-5b9e0a654d37",
+       "product": {
+        "name": "Tools",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "d27a688a-361d-3c26-8b3c-1b50b59b4770",
+       "product": {
+        "name": "ESX 5.2.5",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "d31cf9bb-ed51-36de-807d-1654f81d58c8",
+       "product": {
+        "name": "9.0.2.0200-25953133",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "d84afe2d-ea90-3404-8912-2f533e2eeb27",
+       "product": {
+        "name": "ESXi",
+        "vendor": {
+         "name": "n/a"
+        }
+       }
+      },
+      {
+       "id": "dc05ba39-d6bb-341a-a283-5d977be63776",
+       "product": {
+        "name": "vCenter Server",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "dc54b406-cdac-33f3-a2d5-51c065dbb2be",
+       "product": {
+        "name": "ESXi80U3m-25926933",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "e9393f2c-142f-308e-b373-32c3a9878183",
+       "product": {
+        "name": "SUSE Linux",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f498cd4e-6369-3d61-8901-5a16e7bb8c24",
+       "product": {
+        "name": "9.1.2",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-123903\nCVE-2026-123904\nCVE-2026-123905\nCVE-2026-123906\nCVE-2026-123907\nCVE-2026-123908\nCVE-2026-123909\nCVE-2026-123910\nCVE-2026-123911\nCVE-2026-123912\nCVE-2026-123913\nCVE-2026-123914\nCVE-2026-123915\nCVE-2026-123916\nCVE-2026-123918\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 23, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 8, 2026, 11:00:00 PM",
+     "description": "VMware Cloud Foundation, vSphere, vCenter Server, ESXi, Workstation, Fusion und Tools: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-4769",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4769.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4769\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in VMware Cloud Foundation, vSphere, vCenter Server, ESXi, Workstation, Fusion und Tools ausnutzen, um beliebigen Code auszuführen, erweiterte oder Root-Rechte zu erlangen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen, als Root beliebige Dateien zu schreiben oder einen Denial-of-Service-Zustand herbeizuführen."
+    },
+    "id": "e03c7c3c-48ea-3552-b2c0-599026cc4d45"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "06429ab0-a276-37bc-82a1-aefbcb4e8efd",
+    "product": {
+     "name": "VMware Cloud Foundation",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "5.x <5.2.5"
+   },
+   {
+    "id": "0697b4d3-8427-30c1-963d-ee4b04fa1de8",
+    "product": {
+     "name": "VMware Telco Cloud Platform",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "5.1.x"
+   },
+   {
+    "id": "0ced58e5-d7e1-3ca0-bae2-8a2ada42d67d",
+    "product": {
+     "name": "VMware Telco Cloud Platform",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "4.x"
+   },
+   {
+    "id": "127f483f-3be1-3b8a-bd83-63eebd6bc526",
+    "product": {
+     "name": "VMware vCenter Server",
+     "vendor": {
+      "name": "n/a"
+     }
+    },
+    "product_version": "9.0.x.x <9.0.2.0300"
+   },
+   {
+    "id": "417d2320-1d2f-37e6-954b-3a44a78400ed",
+    "product": {
+     "name": "VMware Telco Cloud Infrastructure",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "3.0"
+   },
+   {
+    "id": "6652ac93-a76b-3df1-a629-44a98155cbc0",
+    "product": {
+     "name": "VMware Telco Cloud Platform",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "5.0.x"
+   },
+   {
+    "id": "9cd5b539-12d4-3604-bab7-aafedf95657e",
+    "product": {
+     "name": "VMware Telco Cloud Platform",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "5.2"
+   },
+   {
+    "id": "a1c097b4-ec30-3697-a5e5-886a3d0419f2",
+    "product": {
+     "name": "VMware Telco Cloud Platform",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "3.0"
+   },
+   {
+    "id": "ce92ba1a-e0a4-3a7f-9c71-4afe79a07bfd",
+    "product": {
+     "name": "VMware vCenter Server",
+     "vendor": {
+      "name": "n/a"
+     }
+    },
+    "product_version": "9.1.x.x <9.1.2"
+   },
+   {
+    "id": "e65e3ffb-fc08-3fd6-84bf-1f33450a6907",
+    "product": {
+     "name": "VMware vCenter Server",
+     "vendor": {
+      "name": "n/a"
+     }
+    },
+    "product_version": "8.0 <8.0 U3m"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "41178b5d-1d2a-3ad7-84ae-b70020a61ff3",
+    "vendor": {
+     "name": "VMware"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "0653cc90-7a16-37cd-a42b-e38edecd3611",
+    "vulnerability": {
+     "assigner": "vmware",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 16, 2026, 7:03:26 AM",
+     "datePublished": "Nov 26, 2026, 10:08:04 AM",
+     "dateUpdated": "Dec 16, 2026, 4:55:20 AM",
+     "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
+     "enisa_id": "EUVD-2026-136166\n",
+     "epss": 20.71,
+     "exploitedSince": "Dec 15, 2026, 12:00:00 AM",
+     "id": "CVE-2026-123903",
+     "references": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "3fdba49b-173a-341f-bbc8-917d4dfa1f00",
+       "product": {
+        "name": "VMware Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "4.x"
+      },
+      {
+       "id": "6ef7e9af-64f5-3cd0-9547-e71cee3d91b5",
+       "product": {
+        "name": "VMware Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "3.0"
+      },
+      {
+       "id": "73c59ba3-2497-36b5-adcc-91d89567a669",
+       "product": {
+        "name": "VMware Cloud Foundation",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "5.x <5.2.5"
+      },
+      {
+       "id": "a239f0a5-3f4a-3d69-ba28-3c73f1041868",
+       "product": {
+        "name": "VMware Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "5.0.x"
+      },
+      {
+       "id": "aa57264e-baad-344c-9ec2-87b529ef4950",
+       "product": {
+        "name": "VMware vCenter Server",
+        "vendor": {
+         "name": "n/a"
+        }
+       },
+       "product_version": "8.0 <8.0 U3m"
+      },
+      {
+       "id": "dce3ec35-12e0-3f23-a0db-739790d4b6da",
+       "product": {
+        "name": "VMware Telco Cloud Infrastructure",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "3.0"
+      },
+      {
+       "id": "ef31b2c4-b81a-38c6-bfc9-20102587fd2b",
+       "product": {
+        "name": "VMware vCenter Server",
+        "vendor": {
+         "name": "n/a"
+        }
+       },
+       "product_version": "9.1.x.x <9.1.2"
+      },
+      {
+       "id": "f3a2dbb0-ba5e-3d55-9cbf-ab5fe67e8145",
+       "product": {
+        "name": "VMware vCenter Server",
+        "vendor": {
+         "name": "n/a"
+        }
+       },
+       "product_version": "9.0.x.x <9.0.2.0300"
+      },
+      {
+       "id": "f653d4d8-9304-3f02-9959-4472748c0c93",
+       "product": {
+        "name": "VMware Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "5.1.x"
+      },
+      {
+       "id": "fe863189-3214-32bb-8ffc-5d6dbd21fe99",
+       "product": {
+        "name": "VMware Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "5.2"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "a2e6b14e-661f-39ef-a56e-47a58a271c0d",
+       "vendor": {
+        "name": "VMware"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "35603dcf-d442-3587-85aa-6bb52467683a",
+    "vulnerability": {
+     "aliases": "GHSA-vcq7-f2fm-h6hj\nCVE-2026-123903\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 16, 2026, 6:02:20 AM",
+     "datePublished": "Nov 26, 2026, 12:30:33 PM",
+     "dateUpdated": "Dec 15, 2026, 9:31:19 PM",
+     "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
+     "enisa_id": "EUVD-2026-136166\n",
+     "epss": 0.0,
+     "id": "GHSA-vcq7-f2fm-h6hj",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123903\nhttps://www.hivepro.com/threat-advisory/ai-driven-actor-hijacks-vcenter-sso-via-cve-2026-123903\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "7a90bd2a-63e5-3426-95ab-73834fb6a535",
+  "epss": 20.71,
+  "exploitedSince": "Dec 15, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-136166",
+  "references": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-136166",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 15, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "VMware vCenter Server",
+      "vendor": "VMware",
+      "versions": [
+       {
+        "lessThan": "9.1.2",
+        "status": "affected",
+        "version": "9.1.x.x",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "9.0.2.0300",
+        "status": "affected",
+        "version": "9.0.x.x",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "8.0 U3m",
+        "status": "affected",
+        "version": "8.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "VMware Cloud Foundation",
+      "vendor": "VMware",
+      "versions": [
+       {
+        "lessThan": "5.2.5",
+        "status": "affected",
+        "version": "5.x",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "VMware Telco Cloud Platform",
+      "vendor": "VMware",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "3.0",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "4.x",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "5.0.x",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "5.1.x",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "5.2",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "VMware Telco Cloud Infrastructure",
+      "vendor": "VMware",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "3.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "security@vmware.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-18",
+  "cisaExploitAdd": "2026-12-15",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:vmware:cloud_foundation:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A8C6634E-1B93-4809-975A-94450F0902A4",
+        "versionEndExcluding": "5.2.5",
+        "versionStartIncluding": "5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:telco_cloud_infrastructure:3.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D11103A7-6AB5-4E78-BE11-BC2A04A09F19",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:telco_cloud_platform:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "320FDFEE-22D1-4650-B177-BF7B1E750D45",
+        "versionEndIncluding": "5.2",
+        "versionStartIncluding": "3.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:7.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "511792B9-B225-4A00-BCC6-605FD4C66C0B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:-:*:*:*:*:*:*",
+        "matchCriteriaId": "CC974CA1-88D3-42E4-BF1F-28870F8171B5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:a:*:*:*:*:*:*",
+        "matchCriteriaId": "EFE63984-F69B-4593-9AEC-D179D6D98B08",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:b:*:*:*:*:*:*",
+        "matchCriteriaId": "34D1F3B3-8E3F-4E4D-8EE6-2F593663B5CC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:c:*:*:*:*:*:*",
+        "matchCriteriaId": "16F3D992-9F48-4604-9AAF-DC2D1CE98BE2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update1:*:*:*:*:*:*",
+        "matchCriteriaId": "C745A7E6-4760-48CD-B7C4-1C2C20217F21",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update1a:*:*:*:*:*:*",
+        "matchCriteriaId": "A5522514-8ED9-45DB-9036-33FE40D77E7D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update1b:*:*:*:*:*:*",
+        "matchCriteriaId": "8C27C660-E917-4944-8B4C-41D9622B76D7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update1c:*:*:*:*:*:*",
+        "matchCriteriaId": "56CFB469-B3E6-4503-A47C-D18206D4D19A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update1d:*:*:*:*:*:*",
+        "matchCriteriaId": "67024A43-9E13-4F4E-B711-731792DA3840",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update1e:*:*:*:*:*:*",
+        "matchCriteriaId": "1188E9D6-53AD-40D0-8146-3728D071008D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update2:*:*:*:*:*:*",
+        "matchCriteriaId": "604F559F-1775-4F29-996E-9079B99345B6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update2a:*:*:*:*:*:*",
+        "matchCriteriaId": "61DC9400-5AEE-49AC-9925-0A96E32BD8C0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update2b:*:*:*:*:*:*",
+        "matchCriteriaId": "98C1B77E-AB0E-4E8A-8294-2D3D230CDF9B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update2c:*:*:*:*:*:*",
+        "matchCriteriaId": "8EC8BEF1-7908-46C0-841A-834778D1A863",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update2d:*:*:*:*:*:*",
+        "matchCriteriaId": "89D5A7F9-3183-4EE7-828C-13BB9169E199",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update2e:*:*:*:*:*:*",
+        "matchCriteriaId": "9EB94E5F-9AFB-471C-887C-4C53B5169347",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update2f:*:*:*:*:*:*",
+        "matchCriteriaId": "9D4A2CC5-A665-4629-891C-F23BBC192902",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3:*:*:*:*:*:*",
+        "matchCriteriaId": "D8C5E404-9A83-472C-AE97-25DAE332C327",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3a:*:*:*:*:*:*",
+        "matchCriteriaId": "78312C9E-4653-4C79-9886-A7A63DB98262",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3b:*:*:*:*:*:*",
+        "matchCriteriaId": "722B1899-0229-4BEA-94C4-1E475406E7AF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3c:*:*:*:*:*:*",
+        "matchCriteriaId": "E1EA338E-4263-42A9-8E91-C3D91A7F8AD1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3d:*:*:*:*:*:*",
+        "matchCriteriaId": "3EFDF451-E83B-4340-BF06-AA017B042841",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3e:*:*:*:*:*:*",
+        "matchCriteriaId": "20D28DF8-BAD2-4613-9325-A55B06FB1F21",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3g:*:*:*:*:*:*",
+        "matchCriteriaId": "FF925343-3889-46EC-87C5-82B8C3DC33ED",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3h:*:*:*:*:*:*",
+        "matchCriteriaId": "D9BD9CEF-D37E-45AF-883F-120C32849E14",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3i:*:*:*:*:*:*",
+        "matchCriteriaId": "1D402845-1C50-40CE-BAA2-CDD5615B660D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3j:*:*:*:*:*:*",
+        "matchCriteriaId": "9552133F-9C74-4368-857A-BAFA182BE8EA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:8.0:update3k:*:*:*:*:*:*",
+        "matchCriteriaId": "73C27590-6F55-4752-8D82-DFEC5E3F3829",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "546F67D8-29AE-4269-BCBD-BECEFE87E0AC",
+        "versionEndExcluding": "9.0.2.0300",
+        "versionStartIncluding": "9.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vcenter_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D5A19DDE-3AED-4A7F-BC43-6D8112E4E9C4",
+        "versionEndExcluding": "9.1.2.0",
+        "versionStartIncluding": "9.1",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:vmware:cloud_foundation:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "31A7BB38-3238-413E-9736-F1A165D40867",
+        "vulnerable": false
+       },
+       {
+        "criteria": "cpe:2.3:a:vmware:vsphere_foundation:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "03AD0AB7-45A3-4DC7-923D-1166346EEA12",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501"
+   }
+  ],
+  "id": "CVE-2026-123903",
+  "lastModified": "2026-12-15T20:34:05.750",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "security@vmware.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-123903",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-15T18:42:08.215823Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-11-26T11:17:00.283",
+  "references": [
+   {
+    "source": "security@vmware.com",
+    "tags": [
+     "Patch",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123903"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://www.hivepro.com/threat-advisory/ai-driven-actor-hijacks-vcenter-sso-via-cve-2026-123903"
+   }
+  ],
+  "sourceIdentifier": "security@vmware.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-287"
+     }
+    ],
+    "source": "security@vmware.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
