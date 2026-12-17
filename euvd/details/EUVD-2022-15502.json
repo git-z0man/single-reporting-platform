@@ -1,6 +1,30 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "ACN (IT)",
+   "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
+  ],
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2022-0342",
+  "cwes": [
+   "CWE-287"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+  "product": "Multiple Firewalls",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+  "vendorProject": "Zyxel",
+  "vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2022-0342\nGHSA-5g3j-g6gx-xfcg\n",
   "assigner": "Zyxel",
@@ -8,7 +32,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "baseScoreVersion": "3.1",
   "datePublished": "Mar 28, 2022, 12:05:11 PM",
-  "dateUpdated": "Aug 2, 2024, 11:25:40 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:29 PM",
   "description": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
@@ -77,7 +101,7 @@
     "vulnerability": {
      "aliases": "GHSA-5g3j-g6gx-xfcg\nCVE-2022-0342\n",
      "baseScore": 0.0,
-     "dataProcessed": "Nov 29, 2026, 2:08:57 AM",
+     "dataProcessed": "Dec 13, 2026, 2:10:24 AM",
      "datePublished": "Mar 29, 2022, 12:01:14 AM",
      "dateUpdated": "Apr 5, 2022, 12:00:57 AM",
      "description": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
@@ -96,9 +120,9 @@
      "baseScore": 9.8,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 2, 2026, 3:30:02 PM",
+     "dataProcessed": "Dec 17, 2026, 6:00:39 AM",
      "datePublished": "Mar 28, 2022, 12:05:11 PM",
-     "dateUpdated": "Aug 2, 2024, 11:25:40 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:29 PM",
      "description": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
      "enisa_id": "EUVD-2022-15502\n",
      "epss": 94.87,
@@ -179,6 +203,10 @@
  "id": "EUVD-2022-15502",
  "kev_sources": [
   {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
    "dateAdded": "Nov 23, 2026, 12:00:00 AM",
    "source": "EUKEV"
   }
@@ -241,6 +269,10 @@
     "source": "security@zyxel.com.tw"
    }
   ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
   "configurations": [
    {
     "nodes": [
@@ -932,7 +964,7 @@
    }
   ],
   "id": "CVE-2022-0342",
-  "lastModified": "2026-06-17T04:20:25.573",
+  "lastModified": "2026-12-16T21:19:27.690",
   "metrics": {
    "cvssMetricV2": [
     {
@@ -1000,6 +1032,28 @@
      "source": "nvd@nist.gov",
      "type": "Primary"
     }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2022-0342",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-16T18:37:37.884322Z",
+      "version": "2.0.3"
+     }
+    }
    ]
   },
   "published": "2022-03-28T13:15:07.747",
@@ -1017,10 +1071,18 @@
      "Vendor Advisory"
     ],
     "url": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342"
    }
   ],
   "sourceIdentifier": "security@zyxel.com.tw",
-  "vulnStatus": "Modified",
+  "vulnStatus": "Undergoing Analysis",
   "weaknesses": [
    {
     "description": [

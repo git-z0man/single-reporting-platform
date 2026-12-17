@@ -1,0 +1,224 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-4373\nGHSA-947p-f7h4-wr4m\n",
+  "assigner": "Wordfence",
+  "baseScore": 7.5,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Mar 21, 2026, 6:45:13 AM",
+  "dateUpdated": "Apr 8, 2026, 4:37:34 PM",
+  "description": "The JetFormBuilder plugin for WordPress is vulnerable to arbitrary file read via path traversal in all versions up to, and including, 3.5.6.2. This is due to the 'Uploaded_File::set_from_array' method accepting user-supplied file paths from the Media Field preset JSON payload without validating that the path belongs to the WordPress uploads directory. Combined with an insufficient same-file check in 'File_Tools::is_same_file' that only compares basenames, this makes it possible for unauthenticated attackers to exfiltrate arbitrary local files as email attachments by submitting a crafted form request when the form is configured with a Media Field and a Send Email action with file attachment.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "e51ca2b6-688f-3ee4-82f8-594e3b277750",
+    "product": {
+     "name": "JetFormBuilder — Dynamic Blocks Form Builder",
+     "vendor": {
+      "name": "jetmonsters"
+     }
+    },
+    "product_version": "0 ≤3.5.6.2"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "088e453b-3976-386a-8e53-34e96abbc567",
+    "vendor": {
+     "name": "jetmonsters"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "08cf7674-076e-36e3-887d-4ce9a7e31cac",
+    "vulnerability": {
+     "assigner": "Wordfence",
+     "baseScore": 7.5,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 16, 2026, 4:30:02 PM",
+     "datePublished": "Mar 21, 2026, 6:45:13 AM",
+     "dateUpdated": "Apr 8, 2026, 4:37:34 PM",
+     "description": "The JetFormBuilder plugin for WordPress is vulnerable to arbitrary file read via path traversal in all versions up to, and including, 3.5.6.2. This is due to the 'Uploaded_File::set_from_array' method accepting user-supplied file paths from the Media Field preset JSON payload without validating that the path belongs to the WordPress uploads directory. Combined with an insufficient same-file check in 'File_Tools::is_same_file' that only compares basenames, this makes it possible for unauthenticated attackers to exfiltrate arbitrary local files as email attachments by submitting a crafted form request when the form is configured with a Media Field and a Send Email action with file attachment.",
+     "enisa_id": "EUVD-2026-14240\n",
+     "epss": 0.46,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+     "id": "CVE-2026-4373",
+     "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/1801fd3e-d56f-4540-9700-9e9de8b465e1?source=cve\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/includes/classes/resources/uploaded-file.php#L99\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/modules/block-parsers/file-uploader.php#L313\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/modules/actions-v2/send-email/send-email-action.php#L214\nhttps://plugins.trac.wordpress.org/changeset/3486996/jetformbuilder\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "1120c440-862b-3130-9345-e03829caecad",
+       "product": {
+        "name": "JetFormBuilder — Dynamic Blocks Form Builder",
+        "vendor": {
+         "name": "jetmonsters"
+        }
+       },
+       "product_version": "0 ≤3.5.6.2"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "4778e826-1d05-3eb0-898b-a4c1318691b8",
+       "vendor": {
+        "name": "jetmonsters"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "405df91f-2542-398a-aaeb-1370022cd37b",
+    "vulnerability": {
+     "aliases": "CVE-2026-4373\nGHSA-947p-f7h4-wr4m\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 13, 2026, 2:51:45 AM",
+     "datePublished": "Mar 21, 2026, 9:31:27 AM",
+     "dateUpdated": "Mar 21, 2026, 9:31:27 AM",
+     "description": "The JetFormBuilder plugin for WordPress is vulnerable to arbitrary file read via path traversal in all versions up to, and including, 3.5.6.2. This is due to the 'Uploaded_File::set_from_array' method accepting user-supplied file paths from the Media Field preset JSON payload without validating that the path belongs to the WordPress uploads directory. Combined with an insufficient same-file check in 'File_Tools::is_same_file' that only compares basenames, this makes it possible for unauthenticated attackers to exfiltrate arbitrary local files as email attachments by submitting a crafted form request when the form is configured with a Media Field and a Send Email action with file attachment.",
+     "enisa_id": "EUVD-2026-14240\n",
+     "epss": 0.0,
+     "id": "GHSA-947p-f7h4-wr4m",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-4373\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/includes/classes/resources/uploaded-file.php#L99\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/modules/actions-v2/send-email/send-email-action.php#L214\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/modules/block-parsers/file-uploader.php#L313\nhttps://plugins.trac.wordpress.org/changeset/3486996/jetformbuilder\nhttps://www.wordfence.com/threat-intel/vulnerabilities/id/1801fd3e-d56f-4540-9700-9e9de8b465e1?source=cve\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "f839b839-5023-36f1-bd0a-6c3d9948adab",
+  "epss": 0.46,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-14240",
+  "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/1801fd3e-d56f-4540-9700-9e9de8b465e1?source=cve\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/includes/classes/resources/uploaded-file.php#L99\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/modules/block-parsers/file-uploader.php#L313\nhttps://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/modules/actions-v2/send-email/send-email-action.php#L214\nhttps://plugins.trac.wordpress.org/changeset/3486996/jetformbuilder\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-14240",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "JetFormBuilder — Dynamic Blocks Form Builder",
+      "vendor": "jetmonsters",
+      "versions": [
+       {
+        "lessThanOrEqual": "3.5.6.2",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "security@wordfence.com"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The JetFormBuilder plugin for WordPress is vulnerable to arbitrary file read via path traversal in all versions up to, and including, 3.5.6.2. This is due to the 'Uploaded_File::set_from_array' method accepting user-supplied file paths from the Media Field preset JSON payload without validating that the path belongs to the WordPress uploads directory. Combined with an insufficient same-file check in 'File_Tools::is_same_file' that only compares basenames, this makes it possible for unauthenticated attackers to exfiltrate arbitrary local files as email attachments by submitting a crafted form request when the form is configured with a Media Field and a Send Email action with file attachment."
+   },
+   {
+    "lang": "es",
+    "value": "El plugin JetFormBuilder para WordPress es vulnerable a la lectura arbitraria de archivos a través de salto de ruta en todas las versiones hasta la 3.5.6.2, inclusive. Esto se debe a que el método 'Uploaded_File::set_from_array' acepta rutas de archivo proporcionadas por el usuario desde la carga útil JSON preestablecida del campo de medios sin validar que la ruta pertenezca al directorio de subidas de WordPress. Combinado con una verificación insuficiente de mismo archivo en 'File_Tools::is_same_file' que solo compara nombres base, esto hace posible que atacantes no autenticados exfiltren archivos locales arbitrarios como adjuntos de correo electrónico al enviar una solicitud de formulario manipulada cuando el formulario está configurado con un campo de medios y una acción de envío de correo electrónico con adjunto de archivo."
+   }
+  ],
+  "id": "CVE-2026-4373",
+  "lastModified": "2026-06-17T10:56:29.817",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6,
+     "source": "security@wordfence.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-4373",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-03-24T14:05:08.517261Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-03-21T07:16:10.380",
+  "references": [
+   {
+    "source": "security@wordfence.com",
+    "url": "https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/includes/classes/resources/uploaded-file.php#L99"
+   },
+   {
+    "source": "security@wordfence.com",
+    "url": "https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/modules/actions-v2/send-email/send-email-action.php#L214"
+   },
+   {
+    "source": "security@wordfence.com",
+    "url": "https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.5.6.2/modules/block-parsers/file-uploader.php#L313"
+   },
+   {
+    "source": "security@wordfence.com",
+    "url": "https://plugins.trac.wordpress.org/changeset/3486996/jetformbuilder"
+   },
+   {
+    "source": "security@wordfence.com",
+    "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/1801fd3e-d56f-4540-9700-9e9de8b465e1?source=cve"
+   }
+  ],
+  "sourceIdentifier": "security@wordfence.com",
+  "vulnStatus": "Deferred",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-36"
+     }
+    ],
+    "source": "security@wordfence.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

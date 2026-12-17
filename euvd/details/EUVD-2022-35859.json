@@ -1,0 +1,742 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2022-32793",
+  "cwes": [
+   "CWE-787"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+  "product": "Multiple Products",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+  "vendorProject": "Apple",
+  "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2022-32793\nGHSA-vh37-fmrj-jmpx\n",
+  "assigner": "apple",
+  "baseScore": 7.5,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Aug 24, 2022, 12:00:00 AM",
+  "dateUpdated": "Dec 16, 2026, 8:58:23 PM",
+  "description": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1f57d3ad-f20c-3404-a52a-67b092050e2f",
+       "product": {
+        "name": "IOS",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      },
+      {
+       "id": "2b83d29b-cb2e-3f36-89e2-5d6390d5e4c4",
+       "product": {
+        "name": "Apple iPadOS <15.6",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "4b9244a0-b985-30cf-afdc-da84fb644858",
+       "product": {
+        "name": "Apple iPadOS < 15.6",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "5d56e2f4-27bc-335c-8186-951567dfb8db",
+       "product": {
+        "name": "Apple iPadOS 15.6",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "9b55e14e-88a6-3c97-86be-762b4282a1a6",
+       "product": {
+        "name": "15.6",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      },
+      {
+       "id": "c82c1653-3515-3f03-9686-6487ada034ef",
+       "product": {
+        "name": "iPadOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2022-2294\nCVE-2022-26768\nCVE-2022-26981\nCVE-2022-32784\nCVE-2022-32785\nCVE-2022-32787\nCVE-2022-32788\nCVE-2022-32792\nCVE-2022-32793\nCVE-2022-32802\nCVE-2022-32810\nCVE-2022-32813\nCVE-2022-32814\nCVE-2022-32815\nCVE-2022-32816\nCVE-2022-32817\nCVE-2022-32819\nCVE-2022-32820\nCVE-2022-32821\nCVE-2022-32823\nCVE-2022-32824\nCVE-2022-32825\nCVE-2022-32826\nCVE-2022-32828\nCVE-2022-32829\nCVE-2022-32830\nCVE-2022-32832\nCVE-2022-32837\nCVE-2022-32838\nCVE-2022-32839\nCVE-2022-32840\nCVE-2022-32841\nCVE-2022-32844\nCVE-2022-32845\nCVE-2022-32847\nCVE-2022-32849\nCVE-2022-32855\nCVE-2022-32857\nCVE-2022-32860\nCVE-2022-32885\nCVE-2022-32948\nCVE-2022-42805\nCVE-2022-48503\n",
+     "baseScore": 0.0,
+     "datePublished": "Jul 20, 2022, 10:00:00 PM",
+     "dateUpdated": "Oct 20, 2025, 10:00:00 PM",
+     "description": "Apple iOS: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2022-0782",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2022/wid-sec-w-2022-0782.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0782\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer aus dem angrenzenden Netzwerk oder ein entfernter anonymer, lokaler oder physischer Angreifer kann mehrere Schwachstellen in Apple iOS und Apple iPadOS ausnutzen, um beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, einen Denial-of-Service-Zustand auszulösen, seine Privilegien zu erweitern und Informationen falsch darzustellen."
+    },
+    "id": "0b84501e-ac15-3f0c-9bbe-58461a3b5027"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0279b822-7b21-3f66-9ea3-4d7cd85b1c72",
+       "product": {
+        "name": "Apple macOS Big Sur <11.6.8",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "1ff90875-cbec-393d-bf74-72c09b3e4e96",
+       "product": {
+        "name": "Apple macOS Big Sur < 11.6.8",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "454bc873-9ea7-316c-a49b-5b83323f85f3",
+       "product": {
+        "name": "Apple macOS Monterey < 12.5",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "46557612-67da-3a1b-aebc-7595d35da3af",
+       "product": {
+        "name": "Monterey 12.5",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "60b0dff9-584c-3c9e-aaaf-a922a1f2b4f0",
+       "product": {
+        "name": "macOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "67b12dce-857d-3289-9b89-49ac43379cd7",
+       "product": {
+        "name": "Apple macOS Monterey <12.5",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "725bfba1-18e0-38cb-b0b5-a431d81f67ae",
+       "product": {
+        "name": "Apple macOS Catalina <2022-005",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "a220813b-bafd-32a5-a7e9-95cac2b7e884",
+       "product": {
+        "name": "Apple macOS Monterey 12.5",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "aa9eea0c-0922-3853-889a-c2083db1aa38",
+       "product": {
+        "name": "Apple macOS Catalina < 2022-005",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "bf1a5615-7ee0-3f5b-966f-3f94d4f0a54e",
+       "product": {
+        "name": "Catalina 2022-005",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "c39fcded-b2b6-364a-a8d1-5170d36f5c12",
+       "product": {
+        "name": "Apple macOS Big Sur 11.6.8",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "ca20580d-f7ab-3ad5-9594-83ffbc10bce5",
+       "product": {
+        "name": "Big Sur 11.6.8",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "fd576a13-e439-3b83-b72f-4614dbc9226f",
+       "product": {
+        "name": "Apple macOS Catalina 2022-005",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2021-28544\nCVE-2021-4136\nCVE-2021-4166\nCVE-2021-4173\nCVE-2021-4187\nCVE-2021-4192\nCVE-2021-4193\nCVE-2021-46059\nCVE-2022-0128\nCVE-2022-0156\nCVE-2022-0158\nCVE-2022-2294\nCVE-2022-24070\nCVE-2022-26704\nCVE-2022-26981\nCVE-2022-29046\nCVE-2022-29048\nCVE-2022-32781\nCVE-2022-32785\nCVE-2022-32786\nCVE-2022-32787\nCVE-2022-32789\nCVE-2022-32792\nCVE-2022-32793\nCVE-2022-32796\nCVE-2022-32797\nCVE-2022-32798\nCVE-2022-32799\nCVE-2022-32800\nCVE-2022-32801\nCVE-2022-32805\nCVE-2022-32807\nCVE-2022-32810\nCVE-2022-32811\nCVE-2022-32812\nCVE-2022-32813\nCVE-2022-32814\nCVE-2022-32815\nCVE-2022-32816\nCVE-2022-32817\nCVE-2022-32818\nCVE-2022-32819\nCVE-2022-32820\nCVE-2022-32821\nCVE-2022-32823\nCVE-2022-32825\nCVE-2022-32826\nCVE-2022-32828\nCVE-2022-32829\nCVE-2022-32831\nCVE-2022-32832\nCVE-2022-32834\nCVE-2022-32837\nCVE-2022-32838\nCVE-2022-32839\nCVE-2022-32840\nCVE-2022-32841\nCVE-2022-32842\nCVE-2022-32843\nCVE-2022-32845\nCVE-2022-32847\nCVE-2022-32848\nCVE-2022-32849\nCVE-2022-32851\nCVE-2022-32852\nCVE-2022-32853\nCVE-2022-32857\nCVE-2022-32860\nCVE-2022-32861\nCVE-2022-32863\nCVE-2022-32880\nCVE-2022-32885\nCVE-2022-32910\nCVE-2022-32948\nCVE-2022-42805\nCVE-2022-48503\n",
+     "baseScore": 0.0,
+     "datePublished": "Jul 20, 2022, 10:00:00 PM",
+     "dateUpdated": "Oct 20, 2025, 10:00:00 PM",
+     "description": "Apple macOS: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2022-0778",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2022/wid-sec-w-2022-0778.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0778\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer aus dem angrenzenden Netzwerk oder ein entfernter, anonymer, authentisierter oder lokaler Angreifer kann mehrere Schwachstellen in Apple macOS ausnutzen, um vertrauliche Informationen offenzulegen, seine Privilegien zu erweitern, Sicherheitsmaßnahmen zu umgehen, beliebigen Code auszuführen, Dateien zu manipulieren, einen Denial-of-Service-Zustand zu verursachen, Informationen falsch darzustellen und einen Cross-Site-Scripting-Angriff durchzuführen."
+    },
+    "id": "40a5599c-0365-38aa-b68a-90f7e9c25200"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "0ee89099-7f81-308d-bb47-679601d706a9",
+    "product": {
+     "name": "watchOS",
+     "vendor": {
+      "name": "Apple"
+     }
+    },
+    "product_version": "unspecified <15.6"
+   },
+   {
+    "id": "2c53f721-4890-39bb-988f-e23a450ebda9",
+    "product": {
+     "name": "macOS",
+     "vendor": {
+      "name": "Apple"
+     }
+    },
+    "product_version": "unspecified <12.5"
+   },
+   {
+    "id": "37489855-47eb-3bcf-a796-ea5b75d3b536",
+    "product": {
+     "name": "tvOS",
+     "vendor": {
+      "name": "Apple"
+     }
+    },
+    "product_version": "unspecified <15.6"
+   },
+   {
+    "id": "9592a291-2159-380e-bf7c-2ce0b3a0a8c9",
+    "product": {
+     "name": "watchOS",
+     "vendor": {
+      "name": "Apple"
+     }
+    },
+    "product_version": "unspecified <8.7"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "6c6f5f1e-9471-3527-b491-65b2d7c7df64",
+    "vendor": {
+     "name": "Apple"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "36e65517-e89e-351f-b28c-305af008dc2c",
+    "vulnerability": {
+     "aliases": "GHSA-vh37-fmrj-jmpx\nCVE-2022-32793\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 13, 2026, 2:33:06 AM",
+     "datePublished": "Aug 25, 2022, 12:00:25 AM",
+     "dateUpdated": "May 30, 2025, 6:30:44 PM",
+     "description": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.",
+     "enisa_id": "EUVD-2022-35859\n",
+     "epss": 0.0,
+     "id": "GHSA-vh37-fmrj-jmpx",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YKJGV2EXVMYQW3OAJNI4WUTKKVMD2YYK\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/YKJGV2EXVMYQW3OAJNI4WUTKKVMD2YYK\nhttps://support.apple.com/en-us/HT213340\nhttps://support.apple.com/en-us/HT213342\nhttps://support.apple.com/en-us/HT213345\nhttps://support.apple.com/en-us/HT213346\nhttps://support.apple.com/kb/HT213446\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "8cfcff7e-05de-3cac-a9e1-4ed7ba741077",
+    "vulnerability": {
+     "assigner": "apple",
+     "baseScore": 7.5,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "datePublished": "Aug 24, 2022, 12:00:00 AM",
+     "dateUpdated": "Dec 16, 2026, 8:58:23 PM",
+     "description": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.",
+     "enisa_id": "EUVD-2022-35859\n",
+     "epss": 1.19,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+     "id": "CVE-2022-32793",
+     "references": "https://support.apple.com/en-us/HT213345\nhttps://support.apple.com/en-us/HT213340\nhttps://support.apple.com/en-us/HT213342\nhttps://support.apple.com/en-us/HT213346\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL/\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YKJGV2EXVMYQW3OAJNI4WUTKKVMD2YYK/\nhttps://support.apple.com/kb/HT213446\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "6b6378af-5411-3741-b3f5-de40f6182f0d",
+       "product": {
+        "name": "watchOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       },
+       "product_version": "unspecified <15.6"
+      },
+      {
+       "id": "aba57a6e-e44e-3528-943b-ddb359928f2b",
+       "product": {
+        "name": "tvOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       },
+       "product_version": "unspecified <15.6"
+      },
+      {
+       "id": "fbc299d8-cf39-3a09-b0c0-269e0559bd80",
+       "product": {
+        "name": "macOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       },
+       "product_version": "unspecified <12.5"
+      },
+      {
+       "id": "fc2cb5c4-32c9-3e16-976d-322b849abe2b",
+       "product": {
+        "name": "watchOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       },
+       "product_version": "unspecified <8.7"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "b84c7219-6c4b-3927-b038-00f04778838f",
+       "vendor": {
+        "name": "Apple"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "0561ed92-abaa-3dec-b33b-c5d24a9920f8",
+  "epss": 1.19,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+  "id": "EUVD-2022-35859",
+  "references": "https://support.apple.com/en-us/HT213345\nhttps://support.apple.com/en-us/HT213340\nhttps://support.apple.com/en-us/HT213342\nhttps://support.apple.com/en-us/HT213346\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL/\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YKJGV2EXVMYQW3OAJNI4WUTKKVMD2YYK/\nhttps://support.apple.com/kb/HT213446\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2022-35859",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "macOS",
+      "vendor": "Apple",
+      "versions": [
+       {
+        "lessThan": "12.5",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "product": "tvOS",
+      "vendor": "Apple",
+      "versions": [
+       {
+        "lessThan": "15.6",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "product": "watchOS",
+      "vendor": "Apple",
+      "versions": [
+       {
+        "lessThan": "8.7",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "product": "watchOS",
+      "vendor": "Apple",
+      "versions": [
+       {
+        "lessThan": "15.6",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "product-security@apple.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F5E4F87A-8003-43EB-99F7-35C82AEA4DC0",
+        "versionEndExcluding": "15.6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B6FA9FE3-1891-405C-B191-04CAB84ADD46",
+        "versionEndExcluding": "15.6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BFABC0C7-944C-4B46-A985-8B4F8BF93F54",
+        "versionEndExcluding": "12.5",
+        "versionStartIncluding": "12.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:apple:tvos:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "83FC1965-2381-49FF-9521-355D29B28B71",
+        "versionEndExcluding": "15.6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:apple:watchos:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8EB2AF3C-B2A0-41AD-9C3E-14B220620FF0",
+        "versionEndExcluding": "8.7",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*",
+        "matchCriteriaId": "80E516C0-98A4-4ADE-B69F-66A772E2BAAA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:fedoraproject:fedora:36:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5C675112-476C-4D7C-BCB9-A2FB2D0BC9FD",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory."
+   },
+   {
+    "lang": "es",
+    "value": "Se han abordado varios problemas de escritura fuera de límites con una comprobación de límites mejorada. Este problema es corregido en macOS Monterey versión 12.5, watchOS versión 8.7, tvOS versión 15.6, iOS versión 15.6 y iPadOS versión 15.6. Una aplicación puede divulgar la memoria del kernel."
+   }
+  ],
+  "id": "CVE-2022-32793",
+  "lastModified": "2026-12-16T21:19:29.517",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2022-32793",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-16T18:36:30.607971Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2022-08-24T20:15:08.627",
+  "references": [
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL/"
+   },
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YKJGV2EXVMYQW3OAJNI4WUTKKVMD2YYK/"
+   },
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213340"
+   },
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213342"
+   },
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213345"
+   },
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213346"
+   },
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/kb/HT213446"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YKJGV2EXVMYQW3OAJNI4WUTKKVMD2YYK/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213340"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213342"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213345"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213346"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/kb/HT213446"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793"
+   }
+  ],
+  "sourceIdentifier": "product-security@apple.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-787"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-787"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

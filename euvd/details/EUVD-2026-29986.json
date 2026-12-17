@@ -1,6 +1,26 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-41225",
+  "cwes": [
+   "CWE-648"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://my.f5.com/manage/s/article/K000160916 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+  "product": "BIG-IP",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+  "vendorProject": "F5",
+  "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2026-41225\n",
   "assigner": "f5",
@@ -8,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "May 13, 2026, 2:12:37 PM",
-  "dateUpdated": "Nov 20, 2026, 7:33:31 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:26 PM",
   "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
   "enisaIdAdvisory": [
    {
@@ -440,12 +460,12 @@
      "baseScore": 8.6,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 1, 2026, 5:30:02 PM",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
      "datePublished": "May 13, 2026, 2:12:37 PM",
-     "dateUpdated": "Nov 20, 2026, 7:33:31 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:26 PM",
      "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
      "enisa_id": "EUVD-2026-29986\n",
-     "epss": 0.46,
+     "epss": 0.37,
      "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
      "id": "CVE-2026-41225",
      "references": "https://my.f5.com/manage/s/article/K000160916\n",
@@ -507,21 +527,21 @@
     "vulnerability": {
      "aliases": "GHSA-mpcv-vxv9-9h8x\nCVE-2026-41225\n",
      "baseScore": 0.0,
-     "dataProcessed": "Nov 29, 2026, 2:52:39 AM",
+     "dataProcessed": "Dec 17, 2026, 6:03:14 AM",
      "datePublished": "May 13, 2026, 6:30:55 PM",
-     "dateUpdated": "May 13, 2026, 6:30:55 PM",
+     "dateUpdated": "Dec 16, 2026, 10:16:45 PM",
      "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
      "enisa_id": "EUVD-2026-29986\n",
      "epss": 0.0,
      "id": "GHSA-mpcv-vxv9-9h8x",
-     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225\nhttps://my.f5.com/manage/s/article/K000160916\n",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225\nhttps://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita\nhttps://my.f5.com/manage/s/article/K000160916\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225\n",
      "vulnerabilityProduct": [],
      "vulnerabilityVendor": []
     }
    }
   ],
   "enisaUuid": "f463f4bd-3310-3333-947e-367a00917f27",
-  "epss": 0.46,
+  "epss": 0.37,
   "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
   "id": "EUVD-2026-29986",
   "references": "https://my.f5.com/manage/s/article/K000160916\n"
@@ -529,6 +549,10 @@
  "honeypot": [],
  "id": "EUVD-2026-29986",
  "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
   {
    "dateAdded": "Nov 23, 2026, 12:00:00 AM",
    "source": "EUKEV"
@@ -582,6 +606,10 @@
     "source": "f5sirt@f5.com"
    }
   ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
   "configurations": [
    {
     "nodes": [
@@ -1172,7 +1200,7 @@
    }
   ],
   "id": "CVE-2026-41225",
-  "lastModified": "2026-10-26T17:10:03.270",
+  "lastModified": "2026-12-16T21:22:33.450",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -1247,7 +1275,7 @@
       "id": "CVE-2026-41225",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "no"
@@ -1257,7 +1285,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-05-13T00:00:00+00:00",
+      "timestamp": "2026-12-16T18:37:00.402651Z",
       "version": "2.0.3"
      }
     }
@@ -1272,10 +1300,18 @@
      "Vendor Advisory"
     ],
     "url": "https://my.f5.com/manage/s/article/K000160916"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225"
    }
   ],
   "sourceIdentifier": "f5sirt@f5.com",
-  "vulnStatus": "Analyzed",
+  "vulnStatus": "Undergoing Analysis",
   "weaknesses": [
    {
     "description": [

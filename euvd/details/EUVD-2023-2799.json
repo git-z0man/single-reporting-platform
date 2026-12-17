@@ -1,6 +1,30 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "ACN (IT)",
+   "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
+  ],
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2023-45648",
+  "cwes": [
+   "CWE-20"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://tomcat.apache.org/security-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+  "product": "Tomcat",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+  "vendorProject": "Apache",
+  "vulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2023-45648\nGHSA-r6j3-px5g-cq3x\n",
   "assigner": "apache",
@@ -8,7 +32,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Oct 10, 2023, 6:38:34 PM",
-  "dateUpdated": "Oct 29, 2025, 12:00:47 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:29 PM",
   "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
   "enisaIdAdvisory": [
    {
@@ -932,7 +956,7 @@
      "aliases": "CVE-2023-41080\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-45648\n",
      "baseScore": 0.0,
      "datePublished": "Jan 10, 2024, 11:32:48 AM",
-     "dateUpdated": "Nov 26, 2026, 8:08:44 PM",
+     "dateUpdated": "Dec 12, 2026, 12:52:50 AM",
      "description": "Red Hat Security Advisory: tomcat security update",
      "id": "RHSA-2024:0125",
      "references": "https://access.redhat.com/errata/RHSA-2024:0125\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2024/rhsa-2024_0125.json\n",
@@ -1349,7 +1373,7 @@
      "aliases": "CVE-2022-3064\nCVE-2022-21698\nCVE-2022-28948\nCVE-2022-46175\nCVE-2023-6378\nCVE-2023-39325\nCVE-2023-41080\nCVE-2023-44487\nCVE-2023-45288\nCVE-2023-45648\n",
      "baseScore": 0.0,
      "datePublished": "Jul 18, 2024, 5:11:22 PM",
-     "dateUpdated": "Nov 29, 2026, 12:33:12 AM",
+     "dateUpdated": "Dec 12, 2026, 11:18:43 PM",
      "description": "Red Hat Security Advisory: Red Hat OpenShift Dev Spaces 3.15.0 release",
      "id": "RHSA-2024:4631",
      "references": "https://access.redhat.com/errata/RHSA-2024:4631\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2024/rhsa-2024_4631.json\n",
@@ -1935,7 +1959,7 @@
      "aliases": "CVE-2023-42795\nCVE-2023-45648\n",
      "baseScore": 0.0,
      "datePublished": "Oct 31, 2023, 1:09:55 PM",
-     "dateUpdated": "Nov 25, 2026, 5:57:09 PM",
+     "dateUpdated": "Dec 12, 2026, 12:50:43 AM",
      "description": "Red Hat Security Advisory: Red Hat JBoss Web Server 5.7.6 release and security update",
      "id": "RHSA-2023:6206",
      "references": "https://access.redhat.com/errata/RHSA-2023:6206\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2023/rhsa-2023_6206.json\n",
@@ -3594,7 +3618,7 @@
      "aliases": "CVE-2023-41080\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-45648\n",
      "baseScore": 0.0,
      "datePublished": "Jan 25, 2024, 10:59:50 AM",
-     "dateUpdated": "Nov 26, 2026, 8:08:51 PM",
+     "dateUpdated": "Dec 12, 2026, 12:52:51 AM",
      "description": "Red Hat Security Advisory: tomcat security update",
      "id": "RHSA-2024:0474",
      "references": "https://access.redhat.com/errata/RHSA-2024:0474\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2024/rhsa-2024_0474.json\n",
@@ -3948,7 +3972,7 @@
      "aliases": "CVE-2023-42795\nCVE-2023-45648\n",
      "baseScore": 0.0,
      "datePublished": "Oct 31, 2023, 1:05:06 PM",
-     "dateUpdated": "Nov 25, 2026, 5:57:09 PM",
+     "dateUpdated": "Dec 12, 2026, 12:50:45 AM",
      "description": "Red Hat Security Advisory: Red Hat JBoss Web Server 5.7.6 release and security update",
      "id": "RHSA-2023:6207",
      "references": "https://access.redhat.com/errata/RHSA-2023:6207\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2023/rhsa-2023_6207.json\n",
@@ -4085,7 +4109,7 @@
      "aliases": "CVE-2023-41080\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-46589\nCVE-2024-23672\nCVE-2024-24549\nCVE-2024-52316\nCVE-2024-54677\nCVE-2024-56337\nCVE-2025-24813\n",
      "baseScore": 0.0,
      "datePublished": "May 13, 2025, 4:02:30 PM",
-     "dateUpdated": "Nov 28, 2026, 2:31:54 AM",
+     "dateUpdated": "Dec 12, 2026, 12:50:42 AM",
      "description": "Red Hat Security Advisory: tomcat security update",
      "id": "RHSA-2025:7497",
      "references": "https://access.redhat.com/errata/RHSA-2025:7497\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_7497.json\n",
@@ -4113,7 +4137,7 @@
      "aliases": "CVE-2023-3223\nCVE-2023-3635\nCVE-2023-34034\nCVE-2023-36478\nCVE-2023-36479\nCVE-2023-39410\nCVE-2023-40167\nCVE-2023-41900\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-46604\n",
      "baseScore": 0.0,
      "datePublished": "Nov 15, 2023, 5:07:49 PM",
-     "dateUpdated": "Nov 28, 2026, 2:29:25 AM",
+     "dateUpdated": "Dec 12, 2026, 12:50:34 AM",
      "description": "Red Hat Security Advisory: Red Hat Fuse 7.12.1 release and security update",
      "id": "RHSA-2023:7247",
      "references": "https://access.redhat.com/errata/RHSA-2023:7247\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2023/rhsa-2023_7247.json\n",
@@ -4182,7 +4206,7 @@
     "vulnerability": {
      "aliases": "CVE-2023-45648\nGHSA-r6j3-px5g-cq3x\n",
      "baseScore": 0.0,
-     "dataProcessed": "Nov 29, 2026, 2:36:09 AM",
+     "dataProcessed": "Dec 13, 2026, 2:36:59 AM",
      "datePublished": "Oct 10, 2023, 9:31:12 PM",
      "dateUpdated": "Jun 12, 2026, 7:57:51 PM",
      "description": "Apache Tomcat Improper Input Validation vulnerability",
@@ -4201,9 +4225,9 @@
      "baseScore": 5.3,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
      "datePublished": "Oct 10, 2023, 6:38:34 PM",
-     "dateUpdated": "Oct 29, 2025, 12:00:47 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:29 PM",
      "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
      "enisa_id": "EUVD-2023-2799\n",
      "epss": 5.88,
@@ -4274,6 +4298,10 @@
  "id": "EUVD-2023-2799",
  "kev_sources": [
   {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
    "dateAdded": "Nov 23, 2026, 12:00:00 AM",
    "source": "EUKEV"
   }
@@ -4327,48 +4355,38 @@
      }
     ],
     "source": "security@apache.org"
-   },
-   {
-    "affectedData": [
-     {
-      "cpes": [
-       "cpe:2.3:a:apache:tomcat:-:*:*:*:*:*:*:*"
-      ],
-      "defaultStatus": "unknown",
-      "product": "tomcat",
-      "vendor": "apache",
-      "versions": [
-       {
-        "lessThanOrEqual": "11.0.0-m11",
-        "status": "affected",
-        "version": "11.0.0-m1",
-        "versionType": "semver"
-       },
-       {
-        "lessThanOrEqual": "10.1.13",
-        "status": "affected",
-        "version": "10.1.0-m1",
-        "versionType": "semver"
-       },
-       {
-        "lessThanOrEqual": "9.0.81",
-        "status": "affected",
-        "version": "9.0.0-m1",
-        "versionType": "semver"
-       },
-       {
-        "lessThanOrEqual": "8.5.93",
-        "status": "affected",
-        "version": "8.5.0",
-        "versionType": "semver"
-       }
-      ]
-     }
-    ],
-    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
    }
   ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability",
   "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:netapp:brocade_san_navigator:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "25FA7A4D-B0E2-423E-8146-E221AE2D6120",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:netapp:ontap_tools:-:*:*:*:*:vmware_vsphere:*:*",
+        "matchCriteriaId": "CBCC384C-5DF0-41AB-B17B-6E9B6CAE8065",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:netapp:bootstrap_os:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "95BA156C-C977-4F0C-8DFB-3FAE9CC8C02D",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
    {
     "nodes": [
      {
@@ -4728,7 +4746,7 @@
    }
   ],
   "id": "CVE-2023-45648",
-  "lastModified": "2026-06-17T06:28:59.767",
+  "lastModified": "2026-12-16T21:19:29.770",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -4779,7 +4797,7 @@
       "id": "CVE-2023-45648",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "yes"
@@ -4789,7 +4807,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2025-06-16T16:59:12.136875Z",
+      "timestamp": "2026-12-16T18:37:33.965113Z",
       "version": "2.0.3"
      }
     }
@@ -4829,6 +4847,9 @@
    },
    {
     "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
     "url": "https://security.netapp.com/advisory/ntap-20231103-0007/"
    },
    {
@@ -4844,10 +4865,18 @@
      "Third Party Advisory"
     ],
     "url": "https://www.debian.org/security/2023/dsa-5522"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648"
    }
   ],
   "sourceIdentifier": "security@apache.org",
-  "vulnStatus": "Modified",
+  "vulnStatus": "Undergoing Analysis",
   "weaknesses": [
    {
     "description": [

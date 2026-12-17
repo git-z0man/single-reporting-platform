@@ -1,0 +1,650 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-142383",
+  "cwes": [
+   "CWE-22"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.fortiguard.com/psirt/FG-IR-26-280 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+  "product": "FortiWeb",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+  "vendorProject": "Fortinet",
+  "vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-142383\nGHSA-8rv4-82v8-7pcf\n",
+  "assigner": "fortinet",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 9, 2026, 9:58:39 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:29 PM",
+  "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "1aea207b-c99f-3cf5-8db3-e2a7447884be",
+       "product": {
+        "name": "FortiAnalyzer",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "1daec97c-d63a-39d8-9737-52fe18f6380e",
+       "product": {
+        "name": "Fortinet FortiVoice",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "53ff6de4-774a-3a11-8da9-642d997b930e",
+       "product": {
+        "name": "Fortinet FortiRecorder",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "6db95eb6-85c3-32ba-9028-ed681101039b",
+       "product": {
+        "name": "FortiManager",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "6df5e4c6-4405-3379-9a02-e6bad6f8300c",
+       "product": {
+        "name": "7.6.9",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "6f0a362f-30ae-3009-af07-22afbbc632d4",
+       "product": {
+        "name": "Fortinet FortiAnalyzer",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "73a6b2ed-e8ad-32d6-89ed-91431dd682e9",
+       "product": {
+        "name": "Fortinet FortiMail",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "75a3ed63-13c5-3e64-a971-442ee276c162",
+       "product": {
+        "name": "Fortinet FortiWeb",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "8a190a7d-822a-30ab-b69a-488f00f71683",
+       "product": {
+        "name": "Fortinet FortiOS",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "cc7cb11a-94c7-32dd-9695-52ee532eec45",
+       "product": {
+        "name": "Fortinet FortiSIEM",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "d0157eeb-7d36-3471-b48c-3bbf126f5b35",
+       "product": {
+        "name": "Fortinet FortiManager",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "f1db96f9-009d-310d-b0cb-cc6606245050",
+       "product": {
+        "name": "8.0.3",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-142383\nCVE-2026-142385\nCVE-2026-142386\nCVE-2026-142387\nCVE-2026-142388\nCVE-2026-142389\nCVE-2026-142390\nCVE-2026-142391\nCVE-2026-142392\nCVE-2026-144390\nCVE-2026-149133\nCVE-2026-149134\nCVE-2026-149135\nCVE-2026-149136\nCVE-2026-149137\nCVE-2026-149138\nCVE-2026-147577\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 9, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 9, 2026, 11:00:00 PM",
+     "description": "Fortinet Produkte: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-5183",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5183.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5183\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in Fortinet FortiWeb, FortiMail, FortiRecorder, FortiVoice, FortiSIEM, FortiOS, FortiAnalyzer und FortiManager ausnutzen, um erweiterte Berechtigungen bis hin zu Administratorrechten zu erlangen, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren und offenzulegen, einen Denial-of-Service-Zustand auszulösen oder Cross-Site-Scripting-Angriffe zu starten."
+    },
+    "id": "499cbc75-bf1f-3781-ab2c-c82093cdd5ef"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0382abc9-5506-3592-a5b5-87b184bca924",
+       "product": {
+        "name": "Manager",
+        "vendor": {
+         "name": "Manager-io"
+        }
+       }
+      },
+      {
+       "id": "1012548c-c7a0-39f6-bb29-98359e4bc5e3",
+       "product": {
+        "name": "FortiManager",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "2649bc28-28e4-3d63-b28d-a6457e38f75b",
+       "product": {
+        "name": "FortiRecorder",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "5c91ddfc-ce37-322e-957f-74f2a18b9bab",
+       "product": {
+        "name": "FortiOS",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "677b3b59-2353-31ab-bada-86faea8c6e78",
+       "product": {
+        "name": "FortiAnalyzer",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "71b86c7f-3914-3c8c-bd67-d54702d769fc",
+       "product": {
+        "name": "FortiNDR",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "726fd225-7ca5-3cdf-ab5d-c0bff8af8b0d",
+       "product": {
+        "name": "FortiWeb",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "8b3dad95-d03f-3bdf-834b-8f1e14b6288f",
+       "product": {
+        "name": "FortiManager Cloud",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "9a4fb0e3-35a0-3d37-9418-fbe22a1f4c38",
+       "product": {
+        "name": "FortiManager",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "ad13dcde-a8c6-3ca5-81a7-5eeca90d42c5",
+       "product": {
+        "name": "FortiAnalyzer Cloud",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "b818ff2b-4fb2-3a08-83aa-9b95b4aef416",
+       "product": {
+        "name": "FortiAuthenticator",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "c17c5fa8-01e2-3a7d-94ce-8045ccafbdd2",
+       "product": {
+        "name": "Fortianalyzer_Cloud",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "d2166b74-e731-3cc7-974f-ee2d5bf7bdeb",
+       "product": {
+        "name": "FortiVoice",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "d72f64d0-f364-346e-b7bd-7bd350c0c4a9",
+       "product": {
+        "name": "FortiOS",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      },
+      {
+       "id": "ddf76352-ed48-3792-9a95-c5b2af51cd8e",
+       "product": {
+        "name": "FortiNDR",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-142383\nCVE-2026-142385\nCVE-2026-142386\nCVE-2026-142387\nCVE-2026-142388\nCVE-2026-142389\nCVE-2026-142390\nCVE-2026-142391\nCVE-2026-142392\nCVE-2026-144390\nCVE-2026-147577\nCVE-2026-149133\nCVE-2026-149134\nCVE-2026-149135\nCVE-2026-149136\nCVE-2026-149137\nCVE-2026-149138\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 10, 2026, 9:10:17 AM",
+     "dateUpdated": "Dec 10, 2026, 9:10:17 AM",
+     "description": "Kwetsbaarheden verholpen in meerdere Fortinet producten",
+     "id": "NCSC-2026-0555",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "b843acec-48e8-3b7d-a775-1216987a521a"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "2493eb25-2cf4-3f89-99fc-a06bc20cd62f",
+    "product": {
+     "name": "FortiWeb",
+     "vendor": {
+      "name": "Fortinet"
+     }
+    },
+    "product_version": "7.4.10 ≤7.4.13"
+   },
+   {
+    "id": "5a7eac90-641e-3973-bd8c-a0bbc7f98b07",
+    "product": {
+     "name": "FortiWeb",
+     "vendor": {
+      "name": "Fortinet"
+     }
+    },
+    "product_version": "8.0.2 ≤8.0.5"
+   },
+   {
+    "id": "6f1a15c8-12ee-36c7-8fcf-64ba1b62fe64",
+    "product": {
+     "name": "FortiWeb",
+     "vendor": {
+      "name": "Fortinet"
+     }
+    },
+    "product_version": "7.2.12"
+   },
+   {
+    "id": "eaa58f7a-960d-35b5-92d2-6893ac11e8d4",
+    "product": {
+     "name": "FortiWeb",
+     "vendor": {
+      "name": "Fortinet"
+     }
+    },
+    "product_version": "7.6.5 ≤7.6.9"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "e9f8373b-4f85-3c7f-8cf3-fba03f89a6f5",
+    "vendor": {
+     "name": "Fortinet"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "25e643e8-281c-3063-a08c-8e9ea00ac077",
+    "vulnerability": {
+     "aliases": "CVE-2026-142383\nGHSA-8rv4-82v8-7pcf\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 17, 2026, 6:03:14 AM",
+     "datePublished": "Dec 10, 2026, 12:32:07 AM",
+     "dateUpdated": "Dec 17, 2026, 12:32:12 AM",
+     "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+     "enisa_id": "EUVD-2026-152097\n",
+     "epss": 0.0,
+     "id": "GHSA-8rv4-82v8-7pcf",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383\nhttps://fortiguard.fortinet.com/psirt/#7607\nhttps://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "7b4288db-b1d5-36e9-9b4f-5c3b8f1a07fb",
+    "vulnerability": {
+     "assigner": "fortinet",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "datePublished": "Dec 9, 2026, 9:58:39 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:29 PM",
+     "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+     "enisa_id": "EUVD-2026-152097\n",
+     "epss": 2.47,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+     "id": "CVE-2026-142383",
+     "references": "https://fortiguard.fortinet.com/psirt/#7607\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "32fc9dd8-b23a-3418-8a09-43ec91017eb4",
+       "product": {
+        "name": "FortiWeb",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       },
+       "product_version": "8.0.2 ≤8.0.5"
+      },
+      {
+       "id": "3542b8cc-601b-36df-91fa-911233b233d0",
+       "product": {
+        "name": "FortiWeb",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       },
+       "product_version": "7.2.12"
+      },
+      {
+       "id": "da501c93-d6fc-33fb-8d26-9bc49643ed1e",
+       "product": {
+        "name": "FortiWeb",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       },
+       "product_version": "7.6.5 ≤7.6.9"
+      },
+      {
+       "id": "e7abcbf2-e986-3a71-8bb1-fc9f3774cd44",
+       "product": {
+        "name": "FortiWeb",
+        "vendor": {
+         "name": "Fortinet"
+        }
+       },
+       "product_version": "7.4.10 ≤7.4.13"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "dc4482c0-6843-38cf-b01c-3f855635ceb6",
+       "vendor": {
+        "name": "Fortinet"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "b96e3071-46f1-3c49-bc2f-6de67b1c9f46",
+  "epss": 2.47,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-152097",
+  "references": "https://fortiguard.fortinet.com/psirt/#7607\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-152097",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "cpes": [
+       "cpe:2.3:a:fortinet:fortiweb:8.0.2:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:8.0.3:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:8.0.4:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:8.0.5:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.6.5:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.6.6:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.6.7:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.6.8:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.6.9:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.4.10:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.4.11:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.4.12:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.4.13:*:*:*:*:*:*:*",
+       "cpe:2.3:a:fortinet:fortiweb:7.2.12:*:*:*:*:*:*:*"
+      ],
+      "defaultStatus": "unaffected",
+      "product": "FortiWeb",
+      "vendor": "Fortinet",
+      "versions": [
+       {
+        "lessThanOrEqual": "8.0.5",
+        "status": "affected",
+        "version": "8.0.2",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.6.9",
+        "status": "affected",
+        "version": "7.6.5",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "7.4.13",
+        "status": "affected",
+        "version": "7.4.10",
+        "versionType": "semver"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.12"
+       }
+      ]
+     }
+    ],
+    "source": "psirt@fortinet.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:fortinet:fortiweb:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "76259C1E-E793-4D3A-A03E-FDC88639B526",
+        "versionEndExcluding": "7.4.14",
+        "versionStartIncluding": "7.4.10",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:fortinet:fortiweb:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C9B214FA-41FA-4E90-B801-9A8562379DD5",
+        "versionEndExcluding": "7.6.10",
+        "versionStartIncluding": "7.6.5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:fortinet:fortiweb:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4B91C415-B410-48E8-A052-CDD5B0C2B495",
+        "versionEndExcluding": "8.0.6",
+        "versionStartIncluding": "8.0.2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:fortinet:fortiweb:7.2.12:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AE370150-ABF1-4386-B28F-ACADE30CD135",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
+   }
+  ],
+  "id": "CVE-2026-142383",
+  "lastModified": "2026-12-16T21:21:30.743",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "psirt@fortinet.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-142383",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-16T18:37:41.559867Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-09T22:17:45.913",
+  "references": [
+   {
+    "source": "psirt@fortinet.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://fortiguard.fortinet.com/psirt/#7607"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383"
+   }
+  ],
+  "sourceIdentifier": "psirt@fortinet.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-22"
+     }
+    ],
+    "source": "psirt@fortinet.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

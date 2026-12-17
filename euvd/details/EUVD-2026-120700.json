@@ -1,0 +1,1162 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-120017",
+  "cwes": [
+   "CWE-347"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+  "product": "NetWeaver AS ABAP and ABAP Platform",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+  "vendorProject": "SAP",
+  "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-120017\nGHSA-7x9g-g222-fmqj\n",
+  "assigner": "sap",
+  "baseScore": 10.0,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Nov 10, 2026, 12:43:09 AM",
+  "dateUpdated": "Dec 16, 2026, 8:58:24 PM",
+  "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "23eb0d6e-0254-3edd-b057-bc70db8cd15e",
+       "product": {
+        "name": "SAP Cloud SDK for Python",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "253bbba1-3624-315f-94d4-2ec47d40b271",
+       "product": {
+        "name": "Cloud SDK for AI",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "2645d185-befc-3671-b3e5-f2e150199dc5",
+       "product": {
+        "name": "SAP WebClient UI",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "28f0f315-900a-3669-8002-d0f7485998da",
+       "product": {
+        "name": "netweaver",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "2ad60c29-fabd-315f-b9aa-4117cb561d0c",
+       "product": {
+        "name": "SAP Software",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "3b584d73-06e9-369a-8f80-f3ca813cf906",
+       "product": {
+        "name": "S4CRM",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "496c3777-f2b8-30a0-8ecd-92e8bae642d3",
+       "product": {
+        "name": "SAP Solution Tools Plug-In (ST-PI)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "4d169361-70f9-36c1-8763-35f3953688a6",
+       "product": {
+        "name": "SAP ABAP Developer Tools (AMDP Data Preview)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "50ceaae0-be96-35f2-8b5b-c9f1bdc1344d",
+       "product": {
+        "name": "Web Dispatcher",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "5b5442ee-d01f-3e5e-b47b-d9ed2cd7dbbb",
+       "product": {
+        "name": "message_server",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "613e719b-bbd6-364f-9ff8-260986204fcd",
+       "product": {
+        "name": "CRM WebClient UI",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "67bc7d89-76b7-3798-a009-9463c687cada",
+       "product": {
+        "name": "astonish",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "75845bed-5e70-34a6-8c71-69186ca083a8",
+       "product": {
+        "name": "SAP Start Service and SAP Microsoft Management Console",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "7860be0b-ac21-3e71-ab08-18ec873c3f48",
+       "product": {
+        "name": "Internet Communication Manager",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "85c07d16-7ae3-3837-83e7-14a60cc9e82f",
+       "product": {
+        "name": "SAP Web Dispatcher and Internet Communication Manager",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "86d5c6c6-57dc-3870-8cf2-5a4aa20d455f",
+       "product": {
+        "name": "software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      },
+      {
+       "id": "9503cbeb-c4e9-37bb-a2c5-4d3500fad993",
+       "product": {
+        "name": "web_dispatcher",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "ca3386f5-7a64-39b6-8b07-5363fec0e27a",
+       "product": {
+        "name": "SAP Kernel",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "cd4415b8-09a4-3636-874a-5bfc0632c680",
+       "product": {
+        "name": "SAP CRM (WebClient UI)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "dddcda5d-961e-3672-a863-68eeedbd79f8",
+       "product": {
+        "name": "SAP BusinessObjects Business Intelligence Platform (Web Intelligence)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "e28d0ea1-4cc2-3fca-92b4-8d65adeeaf3a",
+       "product": {
+        "name": "SAP Cloud SDK for AI(JavaScript)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "e85099d2-f48e-3872-9eba-4bdc7aba3489",
+       "product": {
+        "name": "SAP/astonish",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "e9148c81-b5ac-3cbb-8a67-bcf7abf1a3ce",
+       "product": {
+        "name": "SAP Web Dispatcher",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       }
+      },
+      {
+       "id": "ec676415-f943-31a7-a239-f23b159b8023",
+       "product": {
+        "name": "SAP Host Agent",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "edfb9e36-f2b4-3d23-870b-bf1825a58a1d",
+       "product": {
+        "name": "Gateway",
+        "vendor": {
+         "name": "NetScaler"
+        }
+       }
+      },
+      {
+       "id": "f276e0ed-081b-3e30-84b7-f73e5095697b",
+       "product": {
+        "name": "Cloud SDK for Python",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "fa983801-1569-31db-a5ca-270140c991e6",
+       "product": {
+        "name": "SAP Gateway",
+        "vendor": {
+         "name": "SAP SE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-44768\nCVE-2026-73635\nCVE-2026-76964\nCVE-2026-76965\nCVE-2026-76966\nCVE-2026-76970\nCVE-2026-76973\nCVE-2026-76976\nCVE-2026-89103\nCVE-2026-89114\nCVE-2026-89115\nCVE-2026-89119\nCVE-2026-89125\nCVE-2026-89126\nCVE-2026-89128\nCVE-2026-89129\nCVE-2026-89131\nCVE-2026-109793\nCVE-2026-109794\nCVE-2026-109795\nCVE-2026-109796\nCVE-2026-109797\nCVE-2026-109798\nCVE-2026-109799\nCVE-2026-109800\nCVE-2026-109801\nCVE-2026-109802\nCVE-2026-109803\nCVE-2026-109804\nCVE-2026-109805\nCVE-2026-109806\nCVE-2026-109807\nCVE-2026-109808\nCVE-2026-109809\nCVE-2026-109810\nCVE-2026-109811\nCVE-2026-120008\nCVE-2026-120009\nCVE-2026-120010\nCVE-2026-120012\nCVE-2026-120013\nCVE-2026-120014\nCVE-2026-120015\nCVE-2026-120016\nCVE-2026-120017\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 12, 2026, 8:43:05 AM",
+     "dateUpdated": "Nov 12, 2026, 8:43:05 AM",
+     "description": "Kwetsbaarheden verholpen in SAP-producten",
+     "id": "NCSC-2026-0485",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "b10ee9a0-3699-3487-8ae6-6d542ee392fc"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "0ffc6d85-6f0a-3d75-8965-86a4bd1e64da",
+       "product": {
+        "name": "Internet Communication Manager",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "215821f9-bef6-3a21-9901-604542690a6f",
+       "product": {
+        "name": "Cloud SDK for AI(JavaScript)",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "2a4434d3-5d70-3138-865a-12e9653d510d",
+       "product": {
+        "name": "Business Objects",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "3a67e5ff-1fe3-335c-8169-775ac6bb1fb5",
+       "product": {
+        "name": "NetWeaver Visual Composer",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "3f4dd91b-4d02-3371-90c1-297a8f2a59d2",
+       "product": {
+        "name": "Host Agent",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "43b2ab6f-ad6e-3d56-bebc-c1eb3a23c18f",
+       "product": {
+        "name": "ABAP Developer Tools",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "4f76dbbb-c14c-36c3-a77a-d0d55ccb4a1e",
+       "product": {
+        "name": "Start Service",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "51ba26c2-40e6-3f7d-8d47-dc3d42031307",
+       "product": {
+        "name": "NetWeaver Process Integration",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "566b1012-df53-37b1-bc91-dfeb7ddeaf90",
+       "product": {
+        "name": "NetWeaver AS ABAP",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "57602159-1721-3ae9-92cc-9ec17bd1314b",
+       "product": {
+        "name": "NetWeaver Application Server Java",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "59903b7d-0874-3001-8ef8-4cd1c64d1a13",
+       "product": {
+        "name": "NetWeaver Knowledge Management",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "5998c940-0f7d-3561-92e5-3113191f2a7c",
+       "product": {
+        "name": "Microsoft Management Console",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "6e2e169b-59e2-3240-8895-b562a671f862",
+       "product": {
+        "name": "Gateway",
+        "vendor": {
+         "name": "NetScaler"
+        }
+       }
+      },
+      {
+       "id": "7999c788-6573-3b26-b2ea-be5959307645",
+       "product": {
+        "name": "Cloud SDK for Python",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "9fcd8c43-fe1c-31cb-8b13-c7a399648b6e",
+       "product": {
+        "name": "Solution Tools Plug-In",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "a70cfb93-8632-3b65-87f7-97aea84b60bc",
+       "product": {
+        "name": "WebClient UI",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "b461473e-c41c-3657-be83-9c2e4dc1f51f",
+       "product": {
+        "name": "Web Dispatcher",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "be692730-7c7d-3929-a4dd-536a267ef1c2",
+       "product": {
+        "name": "BusinessObjects Business Intelligence Platform",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      },
+      {
+       "id": "f3132e48-da24-3d47-bf22-608ca061f736",
+       "product": {
+        "name": "software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      },
+      {
+       "id": "f9494582-f2db-30c1-a788-04fb354a42e1",
+       "product": {
+        "name": "S4CRM",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       }
+      },
+      {
+       "id": "fdc97f24-fd89-35c1-8328-83dc5a61d99b",
+       "product": {
+        "name": "NetWeaver Enterprise Portal",
+        "vendor": {
+         "name": "SAP"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-109793\nCVE-2026-109794\nCVE-2026-109795\nCVE-2026-109796\nCVE-2026-109797\nCVE-2026-109798\nCVE-2026-109799\nCVE-2026-109800\nCVE-2026-109801\nCVE-2026-109802\nCVE-2026-109803\nCVE-2026-109804\nCVE-2026-109805\nCVE-2026-109806\nCVE-2026-109807\nCVE-2026-109808\nCVE-2026-109809\nCVE-2026-109810\nCVE-2026-109811\nCVE-2026-120008\nCVE-2026-120009\nCVE-2026-120010\nCVE-2026-120012\nCVE-2026-120013\nCVE-2026-120014\nCVE-2026-120015\nCVE-2026-120016\nCVE-2026-120017\nCVE-2026-44768\nCVE-2026-73635\nCVE-2026-76964\nCVE-2026-76965\nCVE-2026-76966\nCVE-2026-76970\nCVE-2026-76973\nCVE-2026-76976\nCVE-2026-89103\nCVE-2026-89114\nCVE-2026-89115\nCVE-2026-89119\nCVE-2026-89125\nCVE-2026-89126\nCVE-2026-89128\nCVE-2026-89129\nCVE-2026-89131\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 9, 2026, 11:00:00 PM",
+     "dateUpdated": "Nov 9, 2026, 11:00:00 PM",
+     "description": "SAP Patch Day November 2026: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-4420",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4420.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4420\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in SAP Software ausnutzen, um Daten zu manipulieren, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um einen Cross-Site Scripting Angriff durchzuführen, um Sicherheitsvorkehrungen zu umgehen und um beliebigen Programmcode auszuführen."
+    },
+    "id": "cbe33151-eca1-34e6-a6f5-d01634871702"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "26ebbaf0-c5d6-354d-bef6-b5021573efe4",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 755"
+   },
+   {
+    "id": "3592c2bd-4ba4-3961-9713-4e750c5ef219",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 920"
+   },
+   {
+    "id": "58108d64-1335-3822-a497-3606d974468b",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 758"
+   },
+   {
+    "id": "593c1d3e-66cf-3bab-972d-9951049b16ea",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 816"
+   },
+   {
+    "id": "6246f8a5-4a21-3c29-8681-c2e6b83ae44d",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 757"
+   },
+   {
+    "id": "72de7911-2463-3bde-ab36-e2f92ee9dcac",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 750"
+   },
+   {
+    "id": "8524386b-4835-3f23-a3f2-dbc780d18ae6",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 754"
+   },
+   {
+    "id": "96c8a070-34ee-3be0-87da-189f90eb550f",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 753"
+   },
+   {
+    "id": "99c9370d-d567-3352-af8c-a5ddafc247cc",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 702"
+   },
+   {
+    "id": "a23b3658-9e14-3222-807e-f8c6ee3bf9b6",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 752"
+   },
+   {
+    "id": "bce93928-1b98-304e-b7a0-b7f25e444721",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 731"
+   },
+   {
+    "id": "be061bc7-2b6d-3382-839c-b91a52a5aa5d",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 922"
+   },
+   {
+    "id": "c2d5a05c-9001-3f3c-b703-fdf42a707e9c",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 921"
+   },
+   {
+    "id": "d97f6994-b1f6-3597-8ec4-c532d767d347",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 751"
+   },
+   {
+    "id": "eca4c63c-6557-359c-aa5b-90015fc35a0d",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 756"
+   },
+   {
+    "id": "f52cb4ff-708f-3696-ac06-4d89dbd8442c",
+    "product": {
+     "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+     "vendor": {
+      "name": "SAP_SE"
+     }
+    },
+    "product_version": "SAP_BASIS 740"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "c9453909-a7e8-3cdc-8fbc-7668797db16d",
+    "vendor": {
+     "name": "SAP_SE"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "5f15140c-859e-38b9-920f-37e1ba5cbcc4",
+    "vulnerability": {
+     "assigner": "sap",
+     "baseScore": 10.0,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "datePublished": "Nov 10, 2026, 12:43:09 AM",
+     "dateUpdated": "Dec 16, 2026, 8:58:24 PM",
+     "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+     "enisa_id": "EUVD-2026-120700\n",
+     "epss": 0.44,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+     "id": "CVE-2026-120017",
+     "references": "https://me.sap.com/notes/3849308\nhttps://url.sap/sapsecuritypatchday\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "0925e191-575d-3a61-bf3b-359299f5091a",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 753"
+      },
+      {
+       "id": "12e2cb68-fd8b-3634-b622-ada5b42d7f28",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 740"
+      },
+      {
+       "id": "170bfba3-4b45-3cbe-bf90-5f8a6af0599d",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 816"
+      },
+      {
+       "id": "272f73bc-413e-3e25-b015-ee6277b8162e",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 751"
+      },
+      {
+       "id": "482ffc3b-b884-3025-aae8-072eb5d3576d",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 752"
+      },
+      {
+       "id": "55c99e3f-9eee-3a63-8e42-4d8538e1805f",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 921"
+      },
+      {
+       "id": "588547aa-8031-327a-8290-07addeb5448e",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 757"
+      },
+      {
+       "id": "5ff69057-bde9-39fa-ac08-177184666c6c",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 750"
+      },
+      {
+       "id": "6dc969ee-0e2e-3abe-a291-7ebdda41f962",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 702"
+      },
+      {
+       "id": "7b6e4c75-d5cb-3ad2-a095-0ef2d096f9cb",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 922"
+      },
+      {
+       "id": "7bc94c21-472e-3537-b4d6-c8b471124f4a",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 755"
+      },
+      {
+       "id": "8542d546-d7e4-3cb8-96d1-dafa6d6149c1",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 754"
+      },
+      {
+       "id": "a7430b6a-b25c-3228-a978-e597066248a9",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 920"
+      },
+      {
+       "id": "b883765c-2ecf-36b9-833e-5fa19efefbcd",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 756"
+      },
+      {
+       "id": "ced1e3cb-3963-3276-9405-3675277c2dc7",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 731"
+      },
+      {
+       "id": "f5b23702-2813-3c13-bf99-5a4b7cd9df88",
+       "product": {
+        "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+        "vendor": {
+         "name": "SAP_SE"
+        }
+       },
+       "product_version": "SAP_BASIS 758"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "e050464d-75ce-35c6-9b65-c9ec45d3b260",
+       "vendor": {
+        "name": "SAP_SE"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "be46f08f-20e7-3806-b1fa-1adb8b7528fd",
+    "vulnerability": {
+     "aliases": "CVE-2026-120017\nGHSA-7x9g-g222-fmqj\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 17, 2026, 6:03:14 AM",
+     "datePublished": "Nov 10, 2026, 3:30:30 AM",
+     "dateUpdated": "Dec 16, 2026, 10:16:45 PM",
+     "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+     "enisa_id": "EUVD-2026-120700\n",
+     "epss": 0.0,
+     "id": "GHSA-7x9g-g222-fmqj",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017\nhttps://me.sap.com/notes/3849308\nhttps://url.sap/sapsecuritypatchday\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "ebb800f7-ee16-3a0c-b3bd-ee82f4fcbc96",
+  "epss": 0.44,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-120700",
+  "references": "https://me.sap.com/notes/3849308\nhttps://url.sap/sapsecuritypatchday\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-120700",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+      "vendor": "SAP_SE",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 702"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 731"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 740"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 750"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 751"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 752"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 753"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 754"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 755"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 756"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 757"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 758"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 816"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 920"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 921"
+       },
+       {
+        "status": "affected",
+        "version": "SAP_BASIS 922"
+       }
+      ]
+     }
+    ],
+    "source": "cna@sap.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:702:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "2BD9FE51-F76C-439A-A3C0-5279EC1059F7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:731:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "4EB54432-0E1A-45F2-BEE1-8DC28FAADA9F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:740:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "8E96C58C-ED44-487B-A67E-FDAE3C29023A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:750:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "A14DF5EB-B8CE-4A47-9959-2F65A5DCEF5F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:751:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "3E0CA53D-4335-4872-B527-30802E31B893",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:752:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "419BA423-0803-4F51-8889-014A521F02CE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:753:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "DA20ECDC-8807-462C-A0F0-70DF6F5A119B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:754:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "800AAC21-325C-4F16-AE5A-9F89327E5356",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:755:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "BDC15DB7-A95B-475F-AAA6-60A801F65690",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:756:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "55A2FECF-A32E-4188-9563-E8BA0E952261",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:757:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "9CBF2E53-17F0-4BF0-9C38-749C7E611BF4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:758:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "5160572B-E3AB-4B96-8950-07DDAFA0E4A6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:816:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "32888162-53F9-4598-8C04-E4A4903AAB57",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:920:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "2032913C-BFDE-4746-8C59-9215FDD70A2A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:921:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "D93BFB9E-B842-4B7A-A31A-10CFEEA2EE7F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sap:netweaver_application_server_abap:922:*:*:*:sap_basis:*:*:*",
+        "matchCriteriaId": "0A8AB9EA-65F1-4235-8D6E-7EF714848AB9",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application."
+   }
+  ],
+  "id": "CVE-2026-120017",
+  "lastModified": "2026-12-16T21:21:06.983",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 10.0,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 6.0,
+     "source": "cna@sap.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-120017",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-16T18:36:42.064094Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-11-10T01:17:16.803",
+  "references": [
+   {
+    "source": "cna@sap.com",
+    "tags": [
+     "Permissions Required"
+    ],
+    "url": "https://me.sap.com/notes/3849308"
+   },
+   {
+    "source": "cna@sap.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://url.sap/sapsecuritypatchday"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017"
+   }
+  ],
+  "sourceIdentifier": "cna@sap.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-347"
+     }
+    ],
+    "source": "cna@sap.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
