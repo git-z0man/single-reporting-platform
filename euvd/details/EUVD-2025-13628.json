@@ -1,6 +1,26 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2025-4388",
+  "cwes": [
+   "CWE-79"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+  "product": "Portal and DXP",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+  "vendorProject": "Liferay",
+  "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2025-4388\nGHSA-p2f8-vq4r-gqg3\n",
   "assigner": "Liferay",
@@ -8,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "May 6, 2025, 6:01:18 PM",
-  "dateUpdated": "May 6, 2025, 7:38:35 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:27 PM",
   "description": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web.",
   "enisaIdAdvisory": [
    {
@@ -217,9 +237,9 @@
      "baseScore": 6.9,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
      "datePublished": "May 6, 2025, 6:01:18 PM",
-     "dateUpdated": "May 6, 2025, 7:38:35 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:27 PM",
      "description": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web.",
      "enisa_id": "EUVD-2025-13628\n",
      "epss": 3.9,
@@ -304,7 +324,7 @@
     "vulnerability": {
      "aliases": "CVE-2025-4388\nGHSA-p2f8-vq4r-gqg3\n",
      "baseScore": 0.0,
-     "dataProcessed": "Nov 29, 2026, 2:45:02 AM",
+     "dataProcessed": "Dec 13, 2026, 2:45:43 AM",
      "datePublished": "May 6, 2025, 6:30:39 PM",
      "dateUpdated": "May 6, 2025, 8:00:44 PM",
      "description": "Liferay Portal Reflected XSS in marketplace-app-manager-web",
@@ -326,6 +346,10 @@
  "honeypot": [],
  "id": "EUVD-2025-13628",
  "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
   {
    "dateAdded": "Nov 23, 2026, 12:00:00 AM",
    "source": "EUKEV"
@@ -389,6 +413,10 @@
     "source": "security@liferay.com"
    }
   ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
   "configurations": [
    {
     "nodes": [
@@ -439,7 +467,7 @@
    }
   ],
   "id": "CVE-2025-4388",
-  "lastModified": "2026-06-17T09:33:10.173",
+  "lastModified": "2026-12-16T21:19:31.510",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -514,7 +542,7 @@
       "id": "CVE-2025-4388",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "yes"
@@ -524,7 +552,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2025-05-06T19:38:13.421957Z",
+      "timestamp": "2026-12-16T18:37:15.757162Z",
       "version": "2.0.3"
      }
     }
@@ -538,10 +566,18 @@
      "Vendor Advisory"
     ],
     "url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388"
    }
   ],
   "sourceIdentifier": "security@liferay.com",
-  "vulnStatus": "Analyzed",
+  "vulnStatus": "Undergoing Analysis",
   "weaknesses": [
    {
     "description": [

@@ -1,0 +1,636 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-123910\nGHSA-286q-92g9-q2rv\n",
+  "assigner": "vmware",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Nov 26, 2026, 10:08:19 AM",
+  "dateUpdated": "Dec 1, 2026, 11:32:15 AM",
+  "description": "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "5d833688-4fc4-3b0e-9982-9aa797de78e8",
+       "product": {
+        "name": "Cloud Foundation",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "7e818c9c-f5b6-320e-a65e-1f200e8eea8f",
+       "product": {
+        "name": "Tools",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "996fb226-2fcd-32e0-913e-a63a9b9a41fc",
+       "product": {
+        "name": "Fusion",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "b47378e4-5de8-32cc-9680-1082cca086e7",
+       "product": {
+        "name": "ESXi",
+        "vendor": {
+         "name": "n/a"
+        }
+       }
+      },
+      {
+       "id": "beadcefd-de04-3e9b-8cde-efa2651ac8e4",
+       "product": {
+        "name": "Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "dcfb45c6-c53f-30c1-a602-85ae3aff02f9",
+       "product": {
+        "name": "Telco Cloud Infrastructure",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-123903\nCVE-2026-123904\nCVE-2026-123905\nCVE-2026-123906\nCVE-2026-123907\nCVE-2026-123908\nCVE-2026-123909\nCVE-2026-123910\nCVE-2026-123911\nCVE-2026-123912\nCVE-2026-123913\nCVE-2026-123914\nCVE-2026-123915\nCVE-2026-123916\nCVE-2026-123918\nCVE-2026-123919\nCVE-2026-123920\nCVE-2026-123921\nCVE-2026-123922\nCVE-2026-123923\nCVE-2026-123924\nCVE-2026-123925\nCVE-2026-123926\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 26, 2026, 12:56:57 PM",
+     "dateUpdated": "Nov 26, 2026, 12:56:57 PM",
+     "description": "Kwetsbaarheden verholpen in VMware vCenter en aanverwante producten",
+     "id": "NCSC-2026-0523",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "4ebe26af-b216-3502-af40-0b7d17687542"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "3372d06b-354a-37eb-b5b8-972181063341",
+       "product": {
+        "name": "Fusion",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "46ad6f18-f716-306b-a0fb-e95e53afc9db",
+       "product": {
+        "name": "5.2.5",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "4d80adb8-d630-3626-9c16-656ade1ba969",
+       "product": {
+        "name": "Foundation 9.1.2",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "57df94a3-ffff-3105-94c2-f07e8b460f45",
+       "product": {
+        "name": "8.0 U3m",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "5d4c6fe7-4293-3e37-8d56-c8a83875c266",
+       "product": {
+        "name": "Foundation 9.0.2.0300",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "748bfb70-17f4-3ca6-8d13-f1e16f6fd3fd",
+       "product": {
+        "name": "Workstation",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "749d1510-b133-3c7d-906d-a91f7fdcd210",
+       "product": {
+        "name": "Google Cloud Platform",
+        "vendor": {
+         "name": "Google"
+        }
+       }
+      },
+      {
+       "id": "7a4fb30d-37ce-33e2-973f-7fac2ab2dac2",
+       "product": {
+        "name": "13.1.10.0",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "82c74fc5-befc-37c3-83bd-a434ccd6fb73",
+       "product": {
+        "name": "12.5.6.0",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "92d4afef-eda7-3ffe-a1a7-41ede37d7c11",
+       "product": {
+        "name": "9.1.2.0-25946735",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "9d9d1f8f-c40c-3fe2-8db7-1ca593f6d64c",
+       "product": {
+        "name": "9.0.2.0300",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "a052b31d-b530-39b5-96f5-40a1b63edbb2",
+       "product": {
+        "name": "Cloud Foundation",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "a3e1f88d-c432-344d-ba70-6187b03b8e40",
+       "product": {
+        "name": "26H1u1",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "bfebd0d6-79be-3220-a088-4c057349ddf3",
+       "product": {
+        "name": "vSphere",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "ccdf68da-9521-3687-863e-5b9e0a654d37",
+       "product": {
+        "name": "Tools",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "d27a688a-361d-3c26-8b3c-1b50b59b4770",
+       "product": {
+        "name": "ESX 5.2.5",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "d31cf9bb-ed51-36de-807d-1654f81d58c8",
+       "product": {
+        "name": "9.0.2.0200-25953133",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "d84afe2d-ea90-3404-8912-2f533e2eeb27",
+       "product": {
+        "name": "ESXi",
+        "vendor": {
+         "name": "n/a"
+        }
+       }
+      },
+      {
+       "id": "dc05ba39-d6bb-341a-a283-5d977be63776",
+       "product": {
+        "name": "vCenter Server",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "dc54b406-cdac-33f3-a2d5-51c065dbb2be",
+       "product": {
+        "name": "ESXi80U3m-25926933",
+        "vendor": {
+         "name": "VMware"
+        }
+       }
+      },
+      {
+       "id": "e9393f2c-142f-308e-b373-32c3a9878183",
+       "product": {
+        "name": "SUSE Linux",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f498cd4e-6369-3d61-8901-5a16e7bb8c24",
+       "product": {
+        "name": "9.1.2",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-123903\nCVE-2026-123904\nCVE-2026-123905\nCVE-2026-123906\nCVE-2026-123907\nCVE-2026-123908\nCVE-2026-123909\nCVE-2026-123910\nCVE-2026-123911\nCVE-2026-123912\nCVE-2026-123913\nCVE-2026-123914\nCVE-2026-123915\nCVE-2026-123916\nCVE-2026-123918\n",
+     "baseScore": 0.0,
+     "datePublished": "Nov 23, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 8, 2026, 11:00:00 PM",
+     "description": "VMware Cloud Foundation, vSphere, vCenter Server, ESXi, Workstation, Fusion und Tools: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-4769",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4769.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4769\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in VMware Cloud Foundation, vSphere, vCenter Server, ESXi, Workstation, Fusion und Tools ausnutzen, um beliebigen Code auszuführen, erweiterte oder Root-Rechte zu erlangen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen, als Root beliebige Dateien zu schreiben oder einen Denial-of-Service-Zustand herbeizuführen."
+    },
+    "id": "df41e7b6-e282-3fdd-958b-6b42cc859bd5"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "17928b55-e1a1-3bbd-9f61-fba36e1f1e18",
+    "product": {
+     "name": "VMware ESX",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "8.0 <ESXi80U3m-25926933"
+   },
+   {
+    "id": "34618697-a73f-3f49-b036-c863a811a584",
+    "product": {
+     "name": "VMware Telco Cloud Platform",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "5.0.x"
+   },
+   {
+    "id": "3cf6af8d-9061-31c5-81a3-d67d302c4a9a",
+    "product": {
+     "name": "VMware ESX",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "9.1.x.x <ESXi-9.1.2.0-25946735"
+   },
+   {
+    "id": "b69a59ec-bea7-3094-ac4f-c56542c15f1c",
+    "product": {
+     "name": "VMware Cloud Foundation",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "5.x <5.2.5"
+   },
+   {
+    "id": "d657a164-7fb4-3304-a309-d9b334d602f4",
+    "product": {
+     "name": "VMware ESX",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "9.0.x.x <ESXi-9.0.2.0200-25953133"
+   },
+   {
+    "id": "fa28b5ea-2455-34c7-8bda-6872b5d3e1ea",
+    "product": {
+     "name": "VMware Telco Cloud Platform",
+     "vendor": {
+      "name": "VMware"
+     }
+    },
+    "product_version": "5.1.x"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "31302c53-bdae-3c1b-bce8-5c0ad1fd9ba8",
+    "vendor": {
+     "name": "VMware"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "3980e06e-8363-3936-a5ba-9ceace97b899",
+    "vulnerability": {
+     "assigner": "vmware",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 17, 2026, 7:01:51 AM",
+     "datePublished": "Nov 26, 2026, 10:08:19 AM",
+     "dateUpdated": "Dec 1, 2026, 11:32:15 AM",
+     "description": "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501",
+     "enisa_id": "EUVD-2026-136173\n",
+     "epss": 1.41,
+     "exploitedSince": "Nov 24, 2026, 12:00:00 AM",
+     "id": "CVE-2026-123910",
+     "references": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "3d4ceeb6-f7ef-38e1-95db-2e7812517928",
+       "product": {
+        "name": "VMware ESX",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "8.0 <ESXi80U3m-25926933"
+      },
+      {
+       "id": "4eed6f36-e724-30df-8160-960a6c6b7eb6",
+       "product": {
+        "name": "VMware ESX",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "9.1.x.x <ESXi-9.1.2.0-25946735"
+      },
+      {
+       "id": "c2ae7aea-0d15-3c78-b523-40dd30fe2266",
+       "product": {
+        "name": "VMware Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "5.0.x"
+      },
+      {
+       "id": "c3ffe5b7-c99b-374f-aba7-3a3072b21b20",
+       "product": {
+        "name": "VMware ESX",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "9.0.x.x <ESXi-9.0.2.0200-25953133"
+      },
+      {
+       "id": "e1a8d4d5-0518-3719-837b-f9df708271eb",
+       "product": {
+        "name": "VMware Telco Cloud Platform",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "5.1.x"
+      },
+      {
+       "id": "f4764344-fb38-3ac3-a63b-3d18034b4415",
+       "product": {
+        "name": "VMware Cloud Foundation",
+        "vendor": {
+         "name": "VMware"
+        }
+       },
+       "product_version": "5.x <5.2.5"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "8e1bd06a-9e44-3787-af96-947d2dd91ee4",
+       "vendor": {
+        "name": "VMware"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "a589f0a7-5f14-3606-85b2-96e91045d9c2",
+    "vulnerability": {
+     "aliases": "CVE-2026-123910\nGHSA-286q-92g9-q2rv\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 16, 2026, 7:06:42 AM",
+     "datePublished": "Nov 26, 2026, 12:30:34 PM",
+     "dateUpdated": "Nov 26, 2026, 12:30:34 PM",
+     "description": "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501",
+     "enisa_id": "EUVD-2026-136173\n",
+     "epss": 0.0,
+     "id": "GHSA-286q-92g9-q2rv",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "1a91afdb-18c9-3aa1-9ade-1348767e5ffb",
+  "epss": 1.41,
+  "exploitedSince": "Nov 24, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-136173",
+  "references": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-136173",
+ "kev_sources": [
+  {
+   "dateAdded": "Nov 24, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "VMware ESX",
+      "vendor": "VMware",
+      "versions": [
+       {
+        "lessThan": "ESXi-9.1.2.0-25946735",
+        "status": "affected",
+        "version": "9.1.x.x",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "ESXi-9.0.2.0200-25953133",
+        "status": "affected",
+        "version": "9.0.x.x",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "ESXi80U3m-25926933",
+        "status": "affected",
+        "version": "8.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "VMware Cloud Foundation",
+      "vendor": "VMware",
+      "versions": [
+       {
+        "lessThan": "5.2.5",
+        "status": "affected",
+        "version": "5.x",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "VMware Telco Cloud Platform",
+      "vendor": "VMware",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "5.0.x",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "5.1.x",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "security@vmware.com"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501"
+   }
+  ],
+  "id": "CVE-2026-123910",
+  "lastModified": "2026-12-01T12:17:28.873",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "security@vmware.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-123910",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-01T04:56:02.596530Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-11-26T11:17:01.373",
+  "references": [
+   {
+    "source": "security@vmware.com",
+    "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+   }
+  ],
+  "sourceIdentifier": "security@vmware.com",
+  "vulnStatus": "Awaiting Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-787"
+     }
+    ],
+    "source": "security@vmware.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

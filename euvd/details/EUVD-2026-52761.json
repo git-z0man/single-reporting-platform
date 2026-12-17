@@ -1,6 +1,26 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-58072",
+  "cwes": [
+   "CWE-22"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+  "product": "Service Provider Console",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+  "vendorProject": "Veeam",
+  "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2026-58072\nGHSA-9rh3-3258-4p43\n",
   "assigner": "hackerone",
@@ -8,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
   "baseScoreVersion": "4.0",
   "datePublished": "Aug 4, 2026, 3:56:03 PM",
-  "dateUpdated": "Aug 5, 2026, 3:57:05 AM",
+  "dateUpdated": "Dec 16, 2026, 8:58:25 PM",
   "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
   "enisaIdAdvisory": [
    {
@@ -65,14 +85,14 @@
     "vulnerability": {
      "aliases": "CVE-2026-58072\nGHSA-9rh3-3258-4p43\n",
      "baseScore": 0.0,
-     "dataProcessed": "Nov 29, 2026, 2:55:28 AM",
+     "dataProcessed": "Dec 17, 2026, 6:03:14 AM",
      "datePublished": "Aug 4, 2026, 6:31:28 PM",
-     "dateUpdated": "Aug 4, 2026, 6:31:28 PM",
+     "dateUpdated": "Dec 16, 2026, 10:16:45 PM",
      "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
      "enisa_id": "EUVD-2026-52761\n",
      "epss": 0.0,
      "id": "GHSA-9rh3-3258-4p43",
-     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072\nhttps://www.veeam.com/kb4893\n",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072\nhttps://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072\nhttps://www.veeam.com/kb4893\n",
      "vulnerabilityProduct": [],
      "vulnerabilityVendor": []
     }
@@ -84,12 +104,12 @@
      "baseScore": 9.0,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 1, 2026, 5:30:02 PM",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
      "datePublished": "Aug 4, 2026, 3:56:03 PM",
-     "dateUpdated": "Aug 5, 2026, 3:57:05 AM",
+     "dateUpdated": "Dec 16, 2026, 8:58:25 PM",
      "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
      "enisa_id": "EUVD-2026-52761\n",
-     "epss": 0.53,
+     "epss": 0.47,
      "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
      "id": "CVE-2026-58072",
      "references": "https://www.veeam.com/kb4893\n",
@@ -118,7 +138,7 @@
    }
   ],
   "enisaUuid": "047fb4a8-ec13-3360-b18b-8d5ba2e86aef",
-  "epss": 0.53,
+  "epss": 0.47,
   "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
   "id": "EUVD-2026-52761",
   "references": "https://www.veeam.com/kb4893\n"
@@ -126,6 +146,10 @@
  "honeypot": [],
  "id": "EUVD-2026-52761",
  "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
   {
    "dateAdded": "Nov 23, 2026, 12:00:00 AM",
    "source": "EUKEV"
@@ -152,6 +176,29 @@
     "source": "support@hackerone.com"
    }
   ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:veeam:veeam_service_provider_console:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C164717D-E213-4F87-9973-E28A0FB76C03",
+        "versionEndExcluding": "9.3.0.35057",
+        "versionStartIncluding": "9.0.0.29555",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
@@ -164,8 +211,30 @@
    }
   ],
   "id": "CVE-2026-58072",
-  "lastModified": "2026-10-24T16:10:00.153",
+  "lastModified": "2026-12-16T21:22:38.560",
   "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.9,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "LOW",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.1,
+     "impactScore": 6.0,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
    "cvssMetricV40": [
     {
      "cvssData": {
@@ -217,7 +286,7 @@
       "id": "CVE-2026-58072",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "no"
@@ -227,7 +296,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-08-04T00:00:00+00:00",
+      "timestamp": "2026-12-16T18:36:53.021691Z",
       "version": "2.0.3"
      }
     }
@@ -237,11 +306,22 @@
   "references": [
    {
     "source": "support@hackerone.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
     "url": "https://www.veeam.com/kb4893"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072"
    }
   ],
   "sourceIdentifier": "support@hackerone.com",
-  "vulnStatus": "Awaiting Analysis",
+  "vulnStatus": "Undergoing Analysis",
   "weaknesses": [
    {
     "description": [

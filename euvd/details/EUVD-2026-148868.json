@@ -1,0 +1,1237 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145705"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-145705",
+  "cwes": [
+   "CWE-125"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+  "product": "Windows",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+  "vendorProject": "Microsoft",
+  "vulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-145705\nGHSA-grhg-ph4p-9cr6\n",
+  "assigner": "microsoft",
+  "baseScore": 7.5,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 8, 2026, 5:52:34 PM",
+  "dateUpdated": "Dec 17, 2026, 1:02:19 AM",
+  "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "026d1633-818c-3f1b-8859-143efd525855",
+       "product": {
+        "name": "App Client for Windows Desktop",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "0be37b78-5b40-36f4-ba6a-fd12f2abad45",
+       "product": {
+        "name": "Version 1607",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "2342d8fd-4ddd-353f-be51-e923ce0db763",
+       "product": {
+        "name": "Version 21H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "2641459a-31a1-30b1-adda-bd6c3da12c34",
+       "product": {
+        "name": "Microsoft Windows Server 2019",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "305654d3-91e8-3273-a912-3544085ddf04",
+       "product": {
+        "name": "Windows",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "3427436a-82c9-3832-97b2-150b6daed277",
+       "product": {
+        "name": "Version 23H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "3bfda049-0923-38ef-af3d-40f4c33f4b90",
+       "product": {
+        "name": "App for Mac on Mac OS",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "405e2104-3f0d-35a6-9401-e73b78c8e582",
+       "product": {
+        "name": "Version 24H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "59d86124-0d17-3560-9aad-8d2c40157859",
+       "product": {
+        "name": "Version 1809",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "6876592f-9a3d-3a86-9007-4a8594ab2844",
+       "product": {
+        "name": "Windows 11",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "6ffbc75a-9b2a-3ef5-abdf-7bc4bd1c1cb9",
+       "product": {
+        "name": "Version 22H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "8c48042b-2d2c-323d-981d-dcf5888732c6",
+       "product": {
+        "name": "Microsoft Windows Server 2012",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "97faaa9d-4091-37b2-a653-6caf4193f00b",
+       "product": {
+        "name": "Microsoft Windows Server 2016",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "98a361a9-dd47-3efc-a02e-e7050fc54b9c",
+       "product": {
+        "name": "Version 26H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "a240b1ef-afca-3f3e-a852-58c769bd4310",
+       "product": {
+        "name": "Microsoft Windows Server 2022",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "a4244805-1c0b-3a0f-8b51-ae224355c710",
+       "product": {
+        "name": "Version 26H1",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "b178e777-1a52-3028-838d-8d6c7d8eaf1f",
+       "product": {
+        "name": "Microsoft Windows Server 2025",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "bb26a475-0fd1-380f-9ef9-5e8d52f66b3b",
+       "product": {
+        "name": "Windows 10",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "bf3c7990-6e91-39c0-91ad-0a6a63f8691f",
+       "product": {
+        "name": "Microsoft Windows Server 2012 R2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "dee14677-4620-3c0c-a778-1674da304501",
+       "product": {
+        "name": "Version 25H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-103566\nCVE-2026-105550\nCVE-2026-105555\nCVE-2026-105576\nCVE-2026-109458\nCVE-2026-109470\nCVE-2026-116709\nCVE-2026-116711\nCVE-2026-116713\nCVE-2026-118121\nCVE-2026-118281\nCVE-2026-118284\nCVE-2026-119915\nCVE-2026-119926\nCVE-2026-119973\nCVE-2026-122199\nCVE-2026-122200\nCVE-2026-122201\nCVE-2026-122202\nCVE-2026-122203\nCVE-2026-122205\nCVE-2026-122206\nCVE-2026-122207\nCVE-2026-122208\nCVE-2026-122209\nCVE-2026-122212\nCVE-2026-122213\nCVE-2026-122214\nCVE-2026-122215\nCVE-2026-122216\nCVE-2026-122217\nCVE-2026-122218\nCVE-2026-122219\nCVE-2026-122272\nCVE-2026-122273\nCVE-2026-122275\nCVE-2026-122277\nCVE-2026-122278\nCVE-2026-122280\nCVE-2026-122281\nCVE-2026-122283\nCVE-2026-122284\nCVE-2026-122285\nCVE-2026-122287\nCVE-2026-122289\nCVE-2026-122293\nCVE-2026-122294\nCVE-2026-122295\nCVE-2026-122478\nCVE-2026-122479\nCVE-2026-122480\nCVE-2026-122481\nCVE-2026-122487\nCVE-2026-122488\nCVE-2026-122490\nCVE-2026-122492\nCVE-2026-122497\nCVE-2026-122499\nCVE-2026-122505\nCVE-2026-122506\nCVE-2026-122507\nCVE-2026-122508\nCVE-2026-122510\nCVE-2026-122511\nCVE-2026-122512\nCVE-2026-122513\nCVE-2026-122514\nCVE-2026-122516\nCVE-2026-122517\nCVE-2026-122519\nCVE-2026-122520\nCVE-2026-122523\nCVE-2026-122528\nCVE-2026-122530\nCVE-2026-122533\nCVE-2026-122535\nCVE-2026-122536\nCVE-2026-122537\nCVE-2026-122538\nCVE-2026-122539\nCVE-2026-122541\nCVE-2026-122542\nCVE-2026-122546\nCVE-2026-122547\nCVE-2026-122548\nCVE-2026-122549\nCVE-2026-122550\nCVE-2026-122554\nCVE-2026-122555\nCVE-2026-122560\nCVE-2026-122563\nCVE-2026-122566\nCVE-2026-122572\nCVE-2026-122573\nCVE-2026-122577\nCVE-2026-122578\nCVE-2026-122580\nCVE-2026-122582\nCVE-2026-122583\nCVE-2026-122585\nCVE-2026-122586\nCVE-2026-122588\nCVE-2026-122589\nCVE-2026-122590\nCVE-2026-122591\nCVE-2026-122592\nCVE-2026-122594\nCVE-2026-122595\nCVE-2026-122597\nCVE-2026-122600\nCVE-2026-122612\nCVE-2026-122614\nCVE-2026-122615\nCVE-2026-122616\nCVE-2026-122619\nCVE-2026-122620\nCVE-2026-122622\nCVE-2026-122625\nCVE-2026-122626\nCVE-2026-122628\nCVE-2026-122630\nCVE-2026-122632\nCVE-2026-122633\nCVE-2026-122634\nCVE-2026-122635\nCVE-2026-122636\nCVE-2026-122638\nCVE-2026-122642\nCVE-2026-122643\nCVE-2026-122645\nCVE-2026-122649\nCVE-2026-122658\nCVE-2026-122677\nCVE-2026-122682\nCVE-2026-122683\nCVE-2026-122684\nCVE-2026-122687\nCVE-2026-122688\nCVE-2026-122689\nCVE-2026-122690\nCVE-2026-122691\nCVE-2026-122694\nCVE-2026-122696\nCVE-2026-122704\nCVE-2026-122705\nCVE-2026-122706\nCVE-2026-122709\nCVE-2026-122711\nCVE-2026-122713\nCVE-2026-122714\nCVE-2026-122716\nCVE-2026-122717\nCVE-2026-122722\nCVE-2026-122723\nCVE-2026-122724\nCVE-2026-122725\nCVE-2026-122731\nCVE-2026-122733\nCVE-2026-122737\nCVE-2026-122738\nCVE-2026-122739\nCVE-2026-122742\nCVE-2026-122743\nCVE-2026-122744\nCVE-2026-122745\nCVE-2026-122746\nCVE-2026-122747\nCVE-2026-122749\nCVE-2026-122752\nCVE-2026-122754\nCVE-2026-122756\nCVE-2026-122759\nCVE-2026-122761\nCVE-2026-122762\nCVE-2026-122763\nCVE-2026-122764\nCVE-2026-122766\nCVE-2026-122767\nCVE-2026-122768\nCVE-2026-122769\nCVE-2026-122770\nCVE-2026-122771\nCVE-2026-122772\nCVE-2026-122773\nCVE-2026-122774\nCVE-2026-122777\nCVE-2026-122779\nCVE-2026-122780\nCVE-2026-122781\nCVE-2026-122786\nCVE-2026-122787\nCVE-2026-122791\nCVE-2026-122793\nCVE-2026-122795\nCVE-2026-122798\nCVE-2026-122800\nCVE-2026-122801\nCVE-2026-122802\nCVE-2026-122805\nCVE-2026-122810\nCVE-2026-122813\nCVE-2026-122814\nCVE-2026-122815\nCVE-2026-122819\nCVE-2026-122820\nCVE-2026-122821\nCVE-2026-122823\nCVE-2026-122824\nCVE-2026-122825\nCVE-2026-122829\nCVE-2026-122833\nCVE-2026-122834\nCVE-2026-122837\nCVE-2026-122838\nCVE-2026-122839\nCVE-2026-122840\nCVE-2026-122841\nCVE-2026-122842\nCVE-2026-122843\nCVE-2026-122845\nCVE-2026-122846\nCVE-2026-122848\nCVE-2026-122849\nCVE-2026-122851\nCVE-2026-122852\nCVE-2026-122853\nCVE-2026-122854\nCVE-2026-122855\nCVE-2026-122856\nCVE-2026-122857\nCVE-2026-122858\nCVE-2026-122859\nCVE-2026-122862\nCVE-2026-122869\nCVE-2026-122873\nCVE-2026-122874\nCVE-2026-122878\nCVE-2026-122879\nCVE-2026-122882\nCVE-2026-122883\nCVE-2026-122887\nCVE-2026-122891\nCVE-2026-122892\nCVE-2026-122894\nCVE-2026-122896\nCVE-2026-122897\nCVE-2026-122898\nCVE-2026-122899\nCVE-2026-122901\nCVE-2026-122902\nCVE-2026-122903\nCVE-2026-122904\nCVE-2026-122906\nCVE-2026-122907\nCVE-2026-122908\nCVE-2026-122910\nCVE-2026-122912\nCVE-2026-122915\nCVE-2026-122916\nCVE-2026-122917\nCVE-2026-122920\nCVE-2026-122926\nCVE-2026-122929\nCVE-2026-122931\nCVE-2026-122936\nCVE-2026-122937\nCVE-2026-122941\nCVE-2026-122942\nCVE-2026-122943\nCVE-2026-122947\nCVE-2026-122949\nCVE-2026-122951\nCVE-2026-122952\nCVE-2026-122953\nCVE-2026-122965\nCVE-2026-122967\nCVE-2026-122968\nCVE-2026-122969\nCVE-2026-122970\nCVE-2026-122972\nCVE-2026-122973\nCVE-2026-122975\nCVE-2026-122978\nCVE-2026-123397\nCVE-2026-123399\nCVE-2026-124080\nCVE-2026-124081\nCVE-2026-124082\nCVE-2026-124083\nCVE-2026-124084\nCVE-2026-124085\nCVE-2026-124086\nCVE-2026-124087\nCVE-2026-124088\nCVE-2026-124089\nCVE-2026-124090\nCVE-2026-124092\nCVE-2026-124095\nCVE-2026-124097\nCVE-2026-124098\nCVE-2026-124100\nCVE-2026-124103\nCVE-2026-124104\nCVE-2026-124107\nCVE-2026-124108\nCVE-2026-124109\nCVE-2026-124110\nCVE-2026-124111\nCVE-2026-124117\nCVE-2026-124118\nCVE-2026-124119\nCVE-2026-124120\nCVE-2026-124121\nCVE-2026-124122\nCVE-2026-124123\nCVE-2026-124124\nCVE-2026-124127\nCVE-2026-124128\nCVE-2026-124129\nCVE-2026-124137\nCVE-2026-124138\nCVE-2026-124140\nCVE-2026-124143\nCVE-2026-124150\nCVE-2026-124154\nCVE-2026-124157\nCVE-2026-124160\nCVE-2026-124161\nCVE-2026-124162\nCVE-2026-124167\nCVE-2026-124169\nCVE-2026-124180\nCVE-2026-124186\nCVE-2026-124189\nCVE-2026-124193\nCVE-2026-124197\nCVE-2026-124199\nCVE-2026-124201\nCVE-2026-124202\nCVE-2026-124203\nCVE-2026-124204\nCVE-2026-125141\nCVE-2026-125144\nCVE-2026-125145\nCVE-2026-125151\nCVE-2026-125152\nCVE-2026-125458\nCVE-2026-125459\nCVE-2026-125464\nCVE-2026-125465\nCVE-2026-125467\nCVE-2026-125471\nCVE-2026-125473\nCVE-2026-125475\nCVE-2026-125478\nCVE-2026-125480\nCVE-2026-125481\nCVE-2026-125483\nCVE-2026-125484\nCVE-2026-125486\nCVE-2026-125488\nCVE-2026-125490\nCVE-2026-125492\nCVE-2026-125494\nCVE-2026-125495\nCVE-2026-125497\nCVE-2026-125498\nCVE-2026-125499\nCVE-2026-125501\nCVE-2026-125502\nCVE-2026-125505\nCVE-2026-125509\nCVE-2026-125511\nCVE-2026-125513\nCVE-2026-125516\nCVE-2026-125517\nCVE-2026-125519\nCVE-2026-125526\nCVE-2026-125527\nCVE-2026-125528\nCVE-2026-125529\nCVE-2026-125530\nCVE-2026-125532\nCVE-2026-125534\nCVE-2026-125537\nCVE-2026-125539\nCVE-2026-125540\nCVE-2026-125541\nCVE-2026-125543\nCVE-2026-125546\nCVE-2026-125547\nCVE-2026-125548\nCVE-2026-125550\nCVE-2026-125553\nCVE-2026-125554\nCVE-2026-125557\nCVE-2026-125558\nCVE-2026-125561\nCVE-2026-125562\nCVE-2026-125567\nCVE-2026-125570\nCVE-2026-125576\nCVE-2026-125577\nCVE-2026-125579\nCVE-2026-125580\nCVE-2026-125581\nCVE-2026-125583\nCVE-2026-125586\nCVE-2026-125587\nCVE-2026-125593\nCVE-2026-125594\nCVE-2026-125595\nCVE-2026-125596\nCVE-2026-125597\nCVE-2026-125599\nCVE-2026-125600\nCVE-2026-125601\nCVE-2026-125602\nCVE-2026-125604\nCVE-2026-125605\nCVE-2026-125608\nCVE-2026-125609\nCVE-2026-125610\nCVE-2026-125611\nCVE-2026-126507\nCVE-2026-126509\nCVE-2026-126511\nCVE-2026-126512\nCVE-2026-126514\nCVE-2026-126515\nCVE-2026-126516\nCVE-2026-126517\nCVE-2026-126520\nCVE-2026-126529\nCVE-2026-126530\nCVE-2026-126531\nCVE-2026-126532\nCVE-2026-127931\nCVE-2026-127936\nCVE-2026-127939\nCVE-2026-127942\nCVE-2026-127945\nCVE-2026-127949\nCVE-2026-127950\nCVE-2026-127951\nCVE-2026-127952\nCVE-2026-127953\nCVE-2026-127954\nCVE-2026-127956\nCVE-2026-127961\nCVE-2026-127962\nCVE-2026-127963\nCVE-2026-127964\nCVE-2026-127966\nCVE-2026-127967\nCVE-2026-127968\nCVE-2026-127969\nCVE-2026-127971\nCVE-2026-127972\nCVE-2026-127973\nCVE-2026-127976\nCVE-2026-127980\nCVE-2026-127983\nCVE-2026-127984\nCVE-2026-127986\nCVE-2026-127989\nCVE-2026-127990\nCVE-2026-127991\nCVE-2026-127992\nCVE-2026-127993\nCVE-2026-127997\nCVE-2026-128000\nCVE-2026-128002\nCVE-2026-128005\nCVE-2026-128007\nCVE-2026-128008\nCVE-2026-128142\nCVE-2026-128149\nCVE-2026-128150\nCVE-2026-128151\nCVE-2026-128153\nCVE-2026-128155\nCVE-2026-128157\nCVE-2026-128160\nCVE-2026-128163\nCVE-2026-128164\nCVE-2026-128167\nCVE-2026-128168\nCVE-2026-128170\nCVE-2026-128171\nCVE-2026-128174\nCVE-2026-128175\nCVE-2026-128177\nCVE-2026-128179\nCVE-2026-128180\nCVE-2026-128183\nCVE-2026-128184\nCVE-2026-128185\nCVE-2026-128188\nCVE-2026-128191\nCVE-2026-128192\nCVE-2026-128243\nCVE-2026-128247\nCVE-2026-128248\nCVE-2026-128252\nCVE-2026-128253\nCVE-2026-128254\nCVE-2026-128255\nCVE-2026-128256\nCVE-2026-128258\nCVE-2026-128260\nCVE-2026-128267\nCVE-2026-128268\nCVE-2026-128271\nCVE-2026-128272\nCVE-2026-128276\nCVE-2026-128279\nCVE-2026-128280\nCVE-2026-128282\nCVE-2026-128283\nCVE-2026-128284\nCVE-2026-128287\nCVE-2026-128288\nCVE-2026-128289\nCVE-2026-128290\nCVE-2026-128291\nCVE-2026-128292\nCVE-2026-128293\nCVE-2026-128295\nCVE-2026-128298\nCVE-2026-128303\nCVE-2026-128304\nCVE-2026-128305\nCVE-2026-128306\nCVE-2026-128307\nCVE-2026-128309\nCVE-2026-128311\nCVE-2026-128314\nCVE-2026-128315\nCVE-2026-128316\nCVE-2026-128317\nCVE-2026-128318\nCVE-2026-128319\nCVE-2026-129192\nCVE-2026-129193\nCVE-2026-129194\nCVE-2026-129195\nCVE-2026-129196\nCVE-2026-129197\nCVE-2026-129198\nCVE-2026-129199\nCVE-2026-129200\nCVE-2026-130297\nCVE-2026-130298\nCVE-2026-131670\nCVE-2026-131672\nCVE-2026-131673\nCVE-2026-131674\nCVE-2026-131675\nCVE-2026-131676\nCVE-2026-131677\nCVE-2026-131679\nCVE-2026-131681\nCVE-2026-131682\nCVE-2026-131683\nCVE-2026-132563\nCVE-2026-132564\nCVE-2026-132565\nCVE-2026-132566\nCVE-2026-134145\nCVE-2026-134146\nCVE-2026-134147\nCVE-2026-134149\nCVE-2026-134150\nCVE-2026-134151\nCVE-2026-134152\nCVE-2026-134153\nCVE-2026-134154\nCVE-2026-134155\nCVE-2026-134156\nCVE-2026-134157\nCVE-2026-134158\nCVE-2026-134160\nCVE-2026-134161\nCVE-2026-134162\nCVE-2026-135302\nCVE-2026-135303\nCVE-2026-135304\nCVE-2026-135305\nCVE-2026-135306\nCVE-2026-135307\nCVE-2026-135308\nCVE-2026-135309\nCVE-2026-135312\nCVE-2026-135313\nCVE-2026-135314\nCVE-2026-135315\nCVE-2026-135317\nCVE-2026-135318\nCVE-2026-135319\nCVE-2026-135321\nCVE-2026-135322\nCVE-2026-135323\nCVE-2026-135324\nCVE-2026-135325\nCVE-2026-135326\nCVE-2026-135327\nCVE-2026-135346\nCVE-2026-135347\nCVE-2026-135349\nCVE-2026-135350\nCVE-2026-135351\nCVE-2026-135353\nCVE-2026-135354\nCVE-2026-136557\nCVE-2026-136582\nCVE-2026-137204\nCVE-2026-137205\nCVE-2026-137206\nCVE-2026-137207\nCVE-2026-137208\nCVE-2026-137209\nCVE-2026-137210\nCVE-2026-137211\nCVE-2026-137212\nCVE-2026-137213\nCVE-2026-137214\nCVE-2026-137215\nCVE-2026-137216\nCVE-2026-137217\nCVE-2026-137220\nCVE-2026-137222\nCVE-2026-137223\nCVE-2026-137225\nCVE-2026-137226\nCVE-2026-137227\nCVE-2026-137228\nCVE-2026-137229\nCVE-2026-139913\nCVE-2026-139914\nCVE-2026-139915\nCVE-2026-139916\nCVE-2026-139918\nCVE-2026-139923\nCVE-2026-141673\nCVE-2026-142662\nCVE-2026-142663\nCVE-2026-142664\nCVE-2026-142665\nCVE-2026-142666\nCVE-2026-142667\nCVE-2026-142668\nCVE-2026-142669\nCVE-2026-142670\nCVE-2026-142671\nCVE-2026-142672\nCVE-2026-142673\nCVE-2026-142674\nCVE-2026-142675\nCVE-2026-142676\nCVE-2026-142677\nCVE-2026-142678\nCVE-2026-142679\nCVE-2026-142680\nCVE-2026-142681\nCVE-2026-142682\nCVE-2026-142712\nCVE-2026-142713\nCVE-2026-142714\nCVE-2026-142715\nCVE-2026-142716\nCVE-2026-142717\nCVE-2026-142718\nCVE-2026-142719\nCVE-2026-142720\nCVE-2026-142721\nCVE-2026-142722\nCVE-2026-142723\nCVE-2026-142724\nCVE-2026-142725\nCVE-2026-142726\nCVE-2026-142727\nCVE-2026-142728\nCVE-2026-142729\nCVE-2026-142730\nCVE-2026-142731\nCVE-2026-142739\nCVE-2026-142740\nCVE-2026-142741\nCVE-2026-142744\nCVE-2026-142745\nCVE-2026-142746\nCVE-2026-142747\nCVE-2026-144363\nCVE-2026-144364\nCVE-2026-144365\nCVE-2026-144366\nCVE-2026-144367\nCVE-2026-144368\nCVE-2026-144369\nCVE-2026-144370\nCVE-2026-144371\nCVE-2026-144372\nCVE-2026-144373\nCVE-2026-144374\nCVE-2026-144375\nCVE-2026-144376\nCVE-2026-144377\nCVE-2026-144378\nCVE-2026-144379\nCVE-2026-145261\nCVE-2026-145262\nCVE-2026-145263\nCVE-2026-145264\nCVE-2026-145265\nCVE-2026-145266\nCVE-2026-145267\nCVE-2026-145268\nCVE-2026-145269\nCVE-2026-145270\nCVE-2026-145271\nCVE-2026-145272\nCVE-2026-145273\nCVE-2026-145274\nCVE-2026-145275\nCVE-2026-145276\nCVE-2026-145277\nCVE-2026-145278\nCVE-2026-145279\nCVE-2026-145280\nCVE-2026-145281\nCVE-2026-145282\nCVE-2026-145283\nCVE-2026-145284\nCVE-2026-145285\nCVE-2026-145286\nCVE-2026-145287\nCVE-2026-145288\nCVE-2026-145289\nCVE-2026-145290\nCVE-2026-145291\nCVE-2026-145292\nCVE-2026-145293\nCVE-2026-145294\nCVE-2026-145296\nCVE-2026-145297\nCVE-2026-145298\nCVE-2026-145299\nCVE-2026-145300\nCVE-2026-145303\nCVE-2026-145304\nCVE-2026-145305\nCVE-2026-145306\nCVE-2026-145307\nCVE-2026-145308\nCVE-2026-145309\nCVE-2026-145310\nCVE-2026-145311\nCVE-2026-145312\nCVE-2026-145317\nCVE-2026-145318\nCVE-2026-145319\nCVE-2026-145320\nCVE-2026-145321\nCVE-2026-145322\nCVE-2026-145323\nCVE-2026-145324\nCVE-2026-145325\nCVE-2026-145326\nCVE-2026-145327\nCVE-2026-145328\nCVE-2026-145329\nCVE-2026-145330\nCVE-2026-145331\nCVE-2026-145332\nCVE-2026-145335\nCVE-2026-145336\nCVE-2026-145696\nCVE-2026-145697\nCVE-2026-145698\nCVE-2026-145701\nCVE-2026-145702\nCVE-2026-145703\nCVE-2026-145704\nCVE-2026-145705\nCVE-2026-145707\nCVE-2026-145708\nCVE-2026-145709\nCVE-2026-70002\nCVE-2026-70061\nCVE-2026-70180\nCVE-2026-81965\nCVE-2026-81966\nCVE-2026-81967\nCVE-2026-81968\nCVE-2026-81970\nCVE-2026-85937\nCVE-2026-85944\nCVE-2026-87703\nCVE-2026-88108\nCVE-2026-95967\nCVE-2026-96170\nCVE-2026-96221\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 8, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 10, 2026, 11:00:00 PM",
+     "description": "Microsoft Windows: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-5093",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5093.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5093\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein Angreifer kann mehrere Schwachstellen in Microsoft Windows Server und Microsoft Windows ausnutzen, um beliebigen Code mit Benutzerrechten oder mit den Rechten des Dienstes auszuführen, seine Rechte bis hin zu SYSTEM-, Kernel- oder Domänenadministratorrechten zu erweitern, Sicherheitsmaßnahmen zu umgehen, Spoofing- und Man-in-the-Middle-Angriffe (MitM) durchzuführen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder zu löschen sowie einen Denial-of-Service-Zustand zu verursachen."
+    },
+    "id": "14dc04c0-3c89-3e0c-8042-d26222879305"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "07dd8f7c-c780-38fd-a571-d9394c4cd2f9",
+       "product": {
+        "name": "SENTRON Powermanager V8",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "499a4b85-a120-3c63-a7e3-9282092a383f",
+       "product": {
+        "name": "SIPORT",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "586ce3b2-a9d2-3f72-9d95-e9e1a8c7f82e",
+       "product": {
+        "name": "SENTRON Powermanager V9",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "7d853794-385f-3e7a-b8ce-aedd0a865c4e",
+       "product": {
+        "name": "SiPass",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "83af7cb5-8031-37e5-a246-650c94d0e19d",
+       "product": {
+        "name": "Desigo CC family V10",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "94091bd5-c449-3c00-9bbe-994f136bfda7",
+       "product": {
+        "name": "Desigo CC family V9",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "a5f36c3b-ad6b-34e2-a145-ba554ec8054d",
+       "product": {
+        "name": "Siveillance Video",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "cfed6cea-83f4-3940-b195-20cdc1e4e353",
+       "product": {
+        "name": "Desigo CC family V8",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "e148a032-c25f-32f6-a5e0-f22b480a17f2",
+       "product": {
+        "name": "SENTRON Powermanager V10",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-142748\nCVE-2026-145705\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 10, 2026, 12:00:00 AM",
+     "dateUpdated": "Dec 14, 2026, 12:00:00 AM",
+     "description": "SSA-774070: NemesIIS and iis2bleed Vulnerabilities in Siemens Products",
+     "id": "SSA-774070",
+     "references": "https://cert-portal.siemens.com/productcert/html/ssa-774070.html\nhttps://cert-portal.siemens.com/productcert/csaf/ssa-774070.json\n",
+     "source": {
+      "id": 7,
+      "name": "csaf_siemens"
+     },
+     "summary": "Two vulnerabilities affecting Microsoft components commonly used with Internet Information Services (IIS) have been published, commonly referred to as \"NemesIIS\" (CVE-2026-142748) and \"iis2bleed\" (CVE-2026-145705). NemesIIS is an improper control of code generation ('code injection') vulnerability in the .NET Framework that could allow an unauthenticated remote attacker to execute arbitrary code. iis2bleed is an out-of-bounds read in Windows HTTP.sys that could allow an unauthenticated remote attacker to disclose information. This advisory covers the status of impact of various Siemens software products.\n\nSiemens recommends to apply the available updates and countermeasures."
+    },
+    "id": "435cec04-79f7-3075-8376-b999a3c91559"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "2701d3b8-5113-3afa-81c6-1adb7829c1aa",
+       "product": {
+        "name": ".NET",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      },
+      {
+       "id": "ae039174-7ca9-325b-878d-64ef29802e8f",
+       "product": {
+        "name": ".NET Framework",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-142748\nCVE-2026-145705\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 9, 2026, 10:20:48 AM",
+     "dateUpdated": "Dec 9, 2026, 10:20:48 AM",
+     "description": "Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+     "id": "NCSC-2026-0550",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "8976dde3-1824-366d-aa84-a2528cead6eb"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "083f6e80-55a9-338d-9940-52252c7c5c5c",
+    "product": {
+     "name": "Windows Server 2025",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26100.0 <10.0.26100.34029"
+   },
+   {
+    "id": "12146c9a-7ce3-3268-b1a6-b121d2ccf086",
+    "product": {
+     "name": "Windows 10 Version 22H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.19045.0 <10.0.19045.7940"
+   },
+   {
+    "id": "1d922ef7-5ad0-305c-ad0c-50f816cb4665",
+    "product": {
+     "name": "Windows Server 2025 (Server Core installation)",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26100.0 <10.0.26100.34029"
+   },
+   {
+    "id": "28694d81-8653-396a-9655-a2494f9fd980",
+    "product": {
+     "name": "Windows Server 2022",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.20348.0 <10.0.20348.6016"
+   },
+   {
+    "id": "5ea42d69-3934-37aa-b2cb-d5e5f72e463e",
+    "product": {
+     "name": "Windows 11 Version 25H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26200.0 <10.0.26200.10248"
+   },
+   {
+    "id": "603a6515-e9df-3d51-9d30-9d9d997d8f86",
+    "product": {
+     "name": "Windows Server 2019 (Server Core installation)",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.17763.0 <10.0.17763.9623"
+   },
+   {
+    "id": "87bc1c10-5045-35c8-9bac-207f735a84ee",
+    "product": {
+     "name": "Windows Server 2019",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.17763.0 <10.0.17763.9623"
+   },
+   {
+    "id": "cc66e9f1-82fc-3d7c-8932-87ea63688488",
+    "product": {
+     "name": "Windows 11 Version 24H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26100.0 <10.0.26100.10248"
+   },
+   {
+    "id": "d0c5f301-ccba-3faa-a02d-5c79274a04c3",
+    "product": {
+     "name": "Windows 11 Version 26H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.26300.0 <10.0.26300.10248"
+   },
+   {
+    "id": "d2f258d3-4884-3c54-8700-bc1a73c52c07",
+    "product": {
+     "name": "Windows 10 Version 21H2",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.19044.0 <10.0.19044.7940"
+   },
+   {
+    "id": "fa6cb530-658e-3263-a6ec-394df3347d37",
+    "product": {
+     "name": "Windows 10 Version 1809",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.17763.0 <10.0.17763.9623"
+   },
+   {
+    "id": "fc8c8e0e-e52d-3773-a910-771c2728403e",
+    "product": {
+     "name": "Windows 11 version 26H1",
+     "vendor": {
+      "name": "Microsoft"
+     }
+    },
+    "product_version": "10.0.28000.0 <10.0.28000.3779"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "3f0c1505-d0ea-3b8a-b1f0-b74aa10d9099",
+    "vendor": {
+     "name": "Microsoft"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "0615c858-8212-3229-8024-f92745f9e0d7",
+    "vulnerability": {
+     "aliases": "GHSA-grhg-ph4p-9cr6\nCVE-2026-145705\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 17, 2026, 6:03:14 AM",
+     "datePublished": "Dec 8, 2026, 6:38:47 PM",
+     "dateUpdated": "Dec 17, 2026, 12:32:03 AM",
+     "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+     "enisa_id": "EUVD-2026-148868\n",
+     "epss": 0.0,
+     "id": "GHSA-grhg-ph4p-9cr6",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705\nhttps://cert-portal.siemens.com/productcert/html/ssa-476645.html\nhttps://cert-portal.siemens.com/productcert/html/ssa-774070.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145705\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "7a22d8ce-e5de-3fd9-8113-85853f2b7a36",
+    "vulnerability": {
+     "assigner": "microsoft",
+     "baseScore": 7.5,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 17, 2026, 7:03:19 AM",
+     "datePublished": "Dec 8, 2026, 5:52:34 PM",
+     "dateUpdated": "Dec 17, 2026, 1:02:19 AM",
+     "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+     "enisa_id": "EUVD-2026-148868\n",
+     "epss": 72.9,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+     "id": "CVE-2026-145705",
+     "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "1ad79a53-e20e-32e5-895a-0477eb8d7d55",
+       "product": {
+        "name": "Windows 10 Version 22H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.19045.0 <10.0.19045.7940"
+      },
+      {
+       "id": "1f0505c1-f739-397b-96ad-98e0ea337a35",
+       "product": {
+        "name": "Windows 10 Version 1809",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.17763.0 <10.0.17763.9623"
+      },
+      {
+       "id": "2fac9313-e563-31b3-b277-8458b54d286e",
+       "product": {
+        "name": "Windows 11 Version 26H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26300.0 <10.0.26300.10248"
+      },
+      {
+       "id": "352d5184-477b-3d76-96d6-ebe07758591a",
+       "product": {
+        "name": "Windows 10 Version 21H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.19044.0 <10.0.19044.7940"
+      },
+      {
+       "id": "62f9729f-abb2-3791-b778-7a47b4af99c1",
+       "product": {
+        "name": "Windows Server 2025",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26100.0 <10.0.26100.34029"
+      },
+      {
+       "id": "9417d5cb-54a9-3eee-a06e-5a0819bfaa87",
+       "product": {
+        "name": "Windows 11 Version 24H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26100.0 <10.0.26100.10248"
+      },
+      {
+       "id": "a53dd360-b57c-396f-9557-f83e1f8ff3e7",
+       "product": {
+        "name": "Windows Server 2019 (Server Core installation)",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.17763.0 <10.0.17763.9623"
+      },
+      {
+       "id": "a98e2bf0-add7-3ed1-884b-0751ddfc3d6e",
+       "product": {
+        "name": "Windows Server 2025 (Server Core installation)",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26100.0 <10.0.26100.34029"
+      },
+      {
+       "id": "ba23b208-9cdd-313a-b99b-686a94c3a7ca",
+       "product": {
+        "name": "Windows Server 2022",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.20348.0 <10.0.20348.6016"
+      },
+      {
+       "id": "bc41df9c-14db-36a7-b9df-981f6503132a",
+       "product": {
+        "name": "Windows 11 Version 25H2",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.26200.0 <10.0.26200.10248"
+      },
+      {
+       "id": "c903e7e2-cb0f-3436-ae3d-a46adcdc62f1",
+       "product": {
+        "name": "Windows Server 2019",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.17763.0 <10.0.17763.9623"
+      },
+      {
+       "id": "c974ef30-fed3-3d74-b87a-8b5cc1fa1d7c",
+       "product": {
+        "name": "Windows 11 version 26H1",
+        "vendor": {
+         "name": "Microsoft"
+        }
+       },
+       "product_version": "10.0.28000.0 <10.0.28000.3779"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "6a5ff328-3e31-3859-8186-e067cf512a8e",
+       "vendor": {
+        "name": "Microsoft"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "683b2e8c-89b4-3278-80a7-00e8270b0b69",
+  "epss": 72.9,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-148868",
+  "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-148868",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "platforms": [
+       "32-bit Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.17763.9623",
+        "status": "affected",
+        "version": "10.0.17763.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "32-bit Systems",
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.19044.7940",
+        "status": "affected",
+        "version": "10.0.19044.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "32-bit Systems",
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.19045.7940",
+        "status": "affected",
+        "version": "10.0.19045.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26100.10248",
+        "status": "affected",
+        "version": "10.0.26100.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26200.10248",
+        "status": "affected",
+        "version": "10.0.26200.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.28000.3779",
+        "status": "affected",
+        "version": "10.0.28000.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "ARM64-based Systems",
+       "x64-based Systems"
+      ],
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26300.10248",
+        "status": "affected",
+        "version": "10.0.26300.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.17763.9623",
+        "status": "affected",
+        "version": "10.0.17763.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.17763.9623",
+        "status": "affected",
+        "version": "10.0.17763.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.20348.6016",
+        "status": "affected",
+        "version": "10.0.20348.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26100.34029",
+        "status": "affected",
+        "version": "10.0.26100.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "platforms": [
+       "x64-based Systems"
+      ],
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft",
+      "versions": [
+       {
+        "lessThan": "10.0.26100.34029",
+        "status": "affected",
+        "version": "10.0.26100.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "secure@microsoft.com"
+   },
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unknown",
+      "product": "Desigo CC family V10",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Desigo CC family V8",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Desigo CC family V9",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "SENTRON Powermanager V10",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "SENTRON Powermanager V8",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "SENTRON Powermanager V9",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "SiPass",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "SIPORT",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Siveillance Video",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "BMS - Brake Measurement System",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Fleetware",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "PCK - Profile Check",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "PMS - Pantograph Measurement System",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "PSCK3D - Profile & Surface Check 3D",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "RailStudio",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "SCK2D - Surface Check 2D",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "SMS - Straightness Measuring Machine",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "UPMS - Under Press Measurement System",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "WCH - Wheel Check Hot",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "WPMS - Wheel Profile Measurement System",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e"
+   }
+  ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+   }
+  ],
+  "id": "CVE-2026-145705",
+  "lastModified": "2026-12-16T22:22:09.533",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6,
+     "source": "secure@microsoft.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-145705",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-16T21:42:03.678850Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-08T18:24:07.037",
+  "references": [
+   {
+    "source": "secure@microsoft.com",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+   },
+   {
+    "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e",
+    "url": "https://cert-portal.siemens.com/productcert/html/ssa-476645.html"
+   },
+   {
+    "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e",
+    "url": "https://cert-portal.siemens.com/productcert/html/ssa-774070.html"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145705"
+   }
+  ],
+  "sourceIdentifier": "secure@microsoft.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-125"
+     }
+    ],
+    "source": "secure@microsoft.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

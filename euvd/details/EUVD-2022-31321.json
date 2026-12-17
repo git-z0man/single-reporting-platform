@@ -1,0 +1,418 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2022-26771",
+  "cwes": [
+   "CWE-787"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+  "product": "Multiple Products",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+  "vendorProject": "Apple",
+  "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2022-26771\nGHSA-7wfh-9fp9-8cww\n",
+  "assigner": "apple",
+  "baseScore": 8.4,
+  "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "May 26, 2022, 7:26:34 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:24 PM",
+  "description": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "e82f2682-8a68-3fbe-8e6d-7a371b88a820",
+    "product": {
+     "name": "watchOS",
+     "vendor": {
+      "name": "Apple"
+     }
+    },
+    "product_version": "unspecified <15.5"
+   },
+   {
+    "id": "fa66b50f-ce48-3d4f-95fb-13e7b55511fc",
+    "product": {
+     "name": "watchOS",
+     "vendor": {
+      "name": "Apple"
+     }
+    },
+    "product_version": "unspecified <8.6"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "6ae66919-5d16-34bc-9378-00be00dd8b65",
+    "vendor": {
+     "name": "Apple"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "2a9c7da1-aa7f-3bcd-a4fa-dff62f8b6a43",
+    "vulnerability": {
+     "assigner": "apple",
+     "baseScore": 8.4,
+     "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "datePublished": "May 26, 2022, 7:26:34 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:24 PM",
+     "description": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges.",
+     "enisa_id": "EUVD-2022-31321\n",
+     "epss": 1.1,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+     "id": "CVE-2022-26771",
+     "references": "https://support.apple.com/en-us/HT213258\nhttps://support.apple.com/en-us/HT213253\nhttps://support.apple.com/en-us/HT213254\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "973fc1ad-402c-39eb-9334-5c7480f4d38a",
+       "product": {
+        "name": "watchOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       },
+       "product_version": "unspecified <15.5"
+      },
+      {
+       "id": "eb92309b-d9d3-3f5a-a7d7-3901744622b6",
+       "product": {
+        "name": "watchOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       },
+       "product_version": "unspecified <8.6"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "a071ee08-c843-3151-a55f-33c549cc9313",
+       "vendor": {
+        "name": "Apple"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "584686c9-6613-388c-a050-1079cdebd4e1",
+    "vulnerability": {
+     "aliases": "CVE-2022-26771\nGHSA-7wfh-9fp9-8cww\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 13, 2026, 2:32:28 AM",
+     "datePublished": "May 27, 2022, 12:00:31 AM",
+     "dateUpdated": "Jun 8, 2022, 12:00:32 AM",
+     "description": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges.",
+     "enisa_id": "EUVD-2022-31321\n",
+     "epss": 0.0,
+     "id": "GHSA-7wfh-9fp9-8cww",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771\nhttps://support.apple.com/en-us/HT213253\nhttps://support.apple.com/en-us/HT213254\nhttps://support.apple.com/en-us/HT213258\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "f79352e6-24dc-3b97-8bc9-f398e7d91bd0",
+  "epss": 1.1,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+  "id": "EUVD-2022-31321",
+  "references": "https://support.apple.com/en-us/HT213258\nhttps://support.apple.com/en-us/HT213253\nhttps://support.apple.com/en-us/HT213254\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2022-31321",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "watchOS",
+      "vendor": "Apple",
+      "versions": [
+       {
+        "lessThan": "8.6",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "product": "watchOS",
+      "vendor": "Apple",
+      "versions": [
+       {
+        "lessThan": "15.5",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "product": "watchOS",
+      "vendor": "Apple",
+      "versions": [
+       {
+        "lessThan": "15.5",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "product-security@apple.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5B3F8579-F907-4E15-A4D6-1459A6687594",
+        "versionEndExcluding": "15.5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "29151647-DA19-4B1B-B1CD-2E05A712F941",
+        "versionEndExcluding": "15.5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:apple:tvos:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4C98BE9E-8463-4CB9-8E42-A68DC0B20BD8",
+        "versionEndExcluding": "15.5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:apple:watchos:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E8BAAD78-60FC-4EC3-B727-55F0C0969D6A",
+        "versionEndExcluding": "8.6",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges."
+   },
+   {
+    "lang": "es",
+    "value": "Se abordó un problema de corrupción de memoria con una administración de estados mejorada. Este problema es corregido en watchOS versión 8.6, tvOS versión 15.5, iOS versión 15.5 y iPadOS versión 15.5. Una aplicación maliciosa puede ser capaz de ejecutar código arbitrario con privilegios del kernel"
+   }
+  ],
+  "id": "CVE-2022-26771",
+  "lastModified": "2026-12-16T21:19:28.797",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "HIGH",
+     "cvssData": {
+      "accessComplexity": "MEDIUM",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "COMPLETE",
+      "baseScore": 9.3,
+      "confidentialityImpact": "COMPLETE",
+      "integrityImpact": "COMPLETE",
+      "vectorString": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 8.6,
+     "impactScore": 10.0,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": true
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "LOCAL",
+      "availabilityImpact": "HIGH",
+      "baseScore": 7.8,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 1.8,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "LOCAL",
+      "availabilityImpact": "HIGH",
+      "baseScore": 8.4,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.5,
+     "impactScore": 5.9,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2022-26771",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-16T18:36:34.290909Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2022-05-26T20:15:09.930",
+  "references": [
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213253"
+   },
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213254"
+   },
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213258"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213253"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213254"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/HT213258"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771"
+   }
+  ],
+  "sourceIdentifier": "product-security@apple.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-787"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-787"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

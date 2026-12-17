@@ -1,6 +1,26 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2025-29927",
+  "cwes": [
+   "CWE-285"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+  "product": "Next.js",
+  "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+  "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+  "vendorProject": "Vercel",
+  "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2025-29927\nGHSA-f82v-jwr5-mffw\n",
   "assigner": "GitHub_M",
@@ -8,7 +28,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Mar 21, 2025, 2:34:49 PM",
-  "dateUpdated": "Apr 8, 2025, 3:17:05 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:25 PM",
   "description": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
   "enisaIdAdvisory": [
    {
@@ -267,7 +287,7 @@
     "vulnerability": {
      "aliases": "GHSA-f82v-jwr5-mffw\nCVE-2025-29927\n",
      "baseScore": 0.0,
-     "dataProcessed": "Nov 29, 2026, 2:44:18 AM",
+     "dataProcessed": "Dec 13, 2026, 2:45:04 AM",
      "datePublished": "Mar 21, 2025, 3:20:12 PM",
      "dateUpdated": "Mar 2, 2026, 4:59:03 PM",
      "description": "Authorization Bypass in Next.js Middleware",
@@ -286,9 +306,9 @@
      "baseScore": 9.1,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
      "datePublished": "Mar 21, 2025, 2:34:49 PM",
-     "dateUpdated": "Apr 8, 2025, 3:17:05 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:25 PM",
      "description": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
      "enisa_id": "EUVD-2025-7243\n",
      "epss": 99.23,
@@ -361,15 +381,15 @@
    "avg7d": 1.0,
    "avg90d": 12.0,
    "cisaKevFlag": false,
-   "connections1d": 2,
+   "connections1d": 3,
    "cveId": "CVE-2025-29927",
    "firstSeenAt": "Aug 10, 2026, 3:00:00 AM",
    "isNew": false,
-   "lastSeenAt": "Dec 15, 2026, 7:20:34 AM",
+   "lastSeenAt": "Dec 16, 2026, 7:22:42 AM",
    "product": "Next.js",
    "source": "shadowserver",
    "trend": "UPTICK",
-   "uniqueIps1d": 1,
+   "uniqueIps1d": 2,
    "vendor": "Next.js",
    "vulnClass": "web-app-framework",
    "vulnSeverity": "Critical"
@@ -377,6 +397,10 @@
  ],
  "id": "EUVD-2025-7243",
  "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
   {
    "dateAdded": "Nov 23, 2026, 12:00:00 AM",
    "source": "EUKEV"
@@ -412,6 +436,10 @@
     "source": "security-advisories@github.com"
    }
   ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+  "cisaVulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
   "configurations": [
    {
     "nodes": [
@@ -464,7 +492,7 @@
    }
   ],
   "id": "CVE-2025-29927",
-  "lastModified": "2026-06-17T09:05:53.640",
+  "lastModified": "2026-12-16T21:19:30.840",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -495,7 +523,7 @@
       "id": "CVE-2025-29927",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "yes"
@@ -505,7 +533,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2025-04-08T15:16:38.515188Z",
+      "timestamp": "2026-12-16T18:36:45.698808Z",
       "version": "2.0.3"
      }
     }
@@ -569,10 +597,18 @@
      "Third Party Advisory"
     ],
     "url": "https://security.netapp.com/advisory/ntap-20250328-0002/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927"
    }
   ],
   "sourceIdentifier": "security-advisories@github.com",
-  "vulnStatus": "Analyzed",
+  "vulnStatus": "Undergoing Analysis",
   "weaknesses": [
    {
     "description": [

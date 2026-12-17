@@ -1,0 +1,5835 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-131524",
+  "cwes": [
+   "CWE-122"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-19",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+  "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+  "vendorProject": "Cisco",
+  "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-131524\nGHSA-8hh4-j897-p7qc\n",
+  "assigner": "cisco",
+  "baseScore": 10.0,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 16, 2026, 4:22:30 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:30 PM",
+  "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "00033e85-ef77-3bec-9712-5b70053c1d3a",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.3.23"
+   },
+   {
+    "id": "00e19e6b-a632-3075-a855-5908005eb149",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.1.1"
+   },
+   {
+    "id": "00e5afa8-d98a-34c3-8033-431fa997c9a6",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.7"
+   },
+   {
+    "id": "0202be9e-5b15-3ab1-a19c-6e003bc474a8",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.3"
+   },
+   {
+    "id": "024cd421-c0ac-399e-b411-0214396bc255",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.7"
+   },
+   {
+    "id": "0327d5b1-9b42-3dd6-adcd-d597947473fd",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.1"
+   },
+   {
+    "id": "03d22e11-74bf-3ec7-80d5-788c0932e2e9",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4"
+   },
+   {
+    "id": "044d783e-b3f5-3c5e-9efc-003a571cb79c",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.7.10"
+   },
+   {
+    "id": "05d2d50e-47dc-3503-a477-f6fe8d14cb45",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.62"
+   },
+   {
+    "id": "06be00a1-b103-32eb-a114-4ae369e31c93",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.28"
+   },
+   {
+    "id": "0850dd2f-3b04-3a0f-ae3c-923b3343045b",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.68"
+   },
+   {
+    "id": "0878c82a-d64f-382d-ba14-7876309a4649",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.22"
+   },
+   {
+    "id": "0a521798-329e-3f96-b42d-b9c00ad5b293",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.82"
+   },
+   {
+    "id": "0ad88cde-de12-3a00-98c0-a030451fca52",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.11"
+   },
+   {
+    "id": "0af62100-6127-3aaa-bbee-8f7155136ff2",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.3.9"
+   },
+   {
+    "id": "0c1780e0-6ab3-30e3-9471-dceb5f4fe85e",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1"
+   },
+   {
+    "id": "0d20a4d6-623a-386b-a6f0-770a3f748dd5",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1.3"
+   },
+   {
+    "id": "0dd72475-167d-365d-9415-7db60d4cbc77",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.2.9"
+   },
+   {
+    "id": "0de8cdae-d835-3588-a51a-c40eaca3219f",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.2.21"
+   },
+   {
+    "id": "0e3373c0-72e2-3193-9c21-d3882e795cef",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.2.4"
+   },
+   {
+    "id": "0f7eafa6-729f-3cb7-8329-4ef3acda0089",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.76"
+   },
+   {
+    "id": "114e5958-fd73-3880-a99a-df1b90f5d3c2",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.3.53"
+   },
+   {
+    "id": "12accc4d-f54e-3c43-bf72-f26d9e95b718",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.1"
+   },
+   {
+    "id": "12d7be17-5a1a-35d0-b2c6-746d0bb4c6f1",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.9"
+   },
+   {
+    "id": "14486f50-a9be-3f9c-b4f7-ff7b4d20e3b3",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.34"
+   },
+   {
+    "id": "1687b471-7867-36ad-a755-fdea84ffa74f",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.31"
+   },
+   {
+    "id": "197ee982-6532-3072-878e-0d3d9b37bea5",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.57"
+   },
+   {
+    "id": "1e47197f-a959-3cd5-a001-fe6fceb3a5e8",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1.19"
+   },
+   {
+    "id": "1ea3a5f8-9929-380e-b2b1-978e75a6d486",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.5.1"
+   },
+   {
+    "id": "1f2efe83-7833-3f71-bc57-a137334ed116",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.3.3"
+   },
+   {
+    "id": "1f2f8006-cb5a-3c71-840c-a3c5858d826f",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.29"
+   },
+   {
+    "id": "221180c2-cfb0-3e6b-a345-3816be0437b4",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.6.2.1"
+   },
+   {
+    "id": "22bbe328-6579-336b-bcee-400b0bcf820c",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.2"
+   },
+   {
+    "id": "2332009b-1e51-3257-9aa0-ba1b93acb243",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.24.1.9"
+   },
+   {
+    "id": "23e11fe2-6b15-38d9-8f39-8920b6201deb",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.1.6"
+   },
+   {
+    "id": "267dee37-e570-3e12-a6fa-c11d2c290e54",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4"
+   },
+   {
+    "id": "27aa905d-d903-327e-a11a-f125dd9b56aa",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1"
+   },
+   {
+    "id": "27d80a49-c676-3319-bd89-025609ccb5fa",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.3.1.1"
+   },
+   {
+    "id": "2af5705d-e5f2-352b-97d8-dd4dd0d06a73",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.0"
+   },
+   {
+    "id": "2b6706e5-55fb-3445-933e-5796feca81bf",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.9"
+   },
+   {
+    "id": "2c0abe1a-3b0e-365e-a006-54b24d9e2d2a",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.4"
+   },
+   {
+    "id": "2c4e4a56-2013-3d25-8723-3d81555ac874",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.2.7"
+   },
+   {
+    "id": "2dde8ed6-62f1-3f4b-a8aa-0a538a90cfea",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.12"
+   },
+   {
+    "id": "2edd8edb-3c1a-31f5-be07-e0cd2c2a12e6",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.135"
+   },
+   {
+    "id": "2fc8616c-8eed-30d1-9fd8-673b4c0e5875",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.2.2"
+   },
+   {
+    "id": "31a18fc9-f20f-3ac8-9260-05476a7cb08b",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.1"
+   },
+   {
+    "id": "31b10808-4e7b-305a-8736-451ffcb63cf6",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.2.20"
+   },
+   {
+    "id": "32937cbd-d148-3cf8-911d-62edad391697",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.1.3"
+   },
+   {
+    "id": "334fa08e-a43e-366a-9f05-278a9eebe7ce",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.9"
+   },
+   {
+    "id": "338a8a8b-a3c2-395d-b2bf-f98ea1dd9b10",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1.7"
+   },
+   {
+    "id": "36a797e2-e7b7-3dcb-9423-82ccdf1b4320",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.6.1"
+   },
+   {
+    "id": "3718b062-6e63-3be5-ad3b-df4a39887910",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.1.28"
+   },
+   {
+    "id": "393eed62-22fa-3630-b02f-c6b57948d265",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.0.1"
+   },
+   {
+    "id": "3acd30b7-72e4-3d95-9b49-c21a3d340dba",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.67"
+   },
+   {
+    "id": "3c79213e-1ff2-399b-8c71-cdcfa283a9ce",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.3.0"
+   },
+   {
+    "id": "3cf03eef-5fe4-3d36-947a-5847702f3a47",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.40"
+   },
+   {
+    "id": "4230af06-8d33-3b1d-a75e-908bfd5db742",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.2.22"
+   },
+   {
+    "id": "444988c7-b77b-3a07-9e39-0966a073851e",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.2.10"
+   },
+   {
+    "id": "46143c40-1571-35af-b818-5b7002f976da",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.1"
+   },
+   {
+    "id": "47b6eee2-ed2c-34d1-b508-a2074520bad5",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.67"
+   },
+   {
+    "id": "48f72939-5589-3420-bccb-7e5b8e084446",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.0.1"
+   },
+   {
+    "id": "497ef3aa-f887-3dbb-98c6-c5375fead7ba",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.7"
+   },
+   {
+    "id": "49e9ef06-235a-3667-95af-7644ec0c6bc7",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.38"
+   },
+   {
+    "id": "4c5f1271-f279-30fc-aecc-fdfc0bf23b29",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.3.13"
+   },
+   {
+    "id": "4d00c15c-3b8e-3e0b-a2bc-09541d17b6a6",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.6.3"
+   },
+   {
+    "id": "4d399746-a7bf-3867-a424-cbbbfc0f0524",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.2.32"
+   },
+   {
+    "id": "4e99b710-be3f-39f1-9282-068cf8187a1b",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.84"
+   },
+   {
+    "id": "4f34b2db-bb43-3b46-8b6a-0023340374e9",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.2.5"
+   },
+   {
+    "id": "513cd720-dd6a-33ab-89cb-b075c929dac7",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.10"
+   },
+   {
+    "id": "51ba24b6-3652-3b70-a8b3-3555b66e7827",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.5.2"
+   },
+   {
+    "id": "51ea0bcb-0908-33ca-80c0-3af147a63c1e",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.48"
+   },
+   {
+    "id": "5344f120-99c4-3dae-b4a1-b589bafcf9e5",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.8"
+   },
+   {
+    "id": "53c0fd00-9f74-339c-a911-90cbfe305bef",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.8"
+   },
+   {
+    "id": "54b3a1c1-da78-3039-9925-e5de4c0d0339",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.5"
+   },
+   {
+    "id": "55dc8372-0734-3fdf-9062-7fcb1b3b89cb",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.70"
+   },
+   {
+    "id": "5675ebd1-f619-3025-b305-b7a598a18e1f",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.5"
+   },
+   {
+    "id": "5698f92c-3e66-3892-ae17-8e0faaea31c8",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.27"
+   },
+   {
+    "id": "5c6bbcfe-0287-3074-a916-b43e840dfe42",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.1"
+   },
+   {
+    "id": "5c845b6e-20d2-38db-b1dc-92bcded9b372",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.6.2"
+   },
+   {
+    "id": "5cb83a99-1c24-3ea3-b16e-6931d643c47f",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.3.1.2"
+   },
+   {
+    "id": "5d00bd6d-9bb3-3a0a-bb8e-bb2207750d89",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.3.1"
+   },
+   {
+    "id": "5d04e0f8-a23c-302a-abd8-d5ac444eb25c",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.10"
+   },
+   {
+    "id": "5d4eb5bc-2d37-34ed-9e13-2bcbb50f69c3",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.3.15"
+   },
+   {
+    "id": "5eff82b5-2292-3da2-a3ff-111f82aa9762",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.6"
+   },
+   {
+    "id": "5fc623d4-a7d2-35ee-9a96-43cc3f5ce009",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.7.0"
+   },
+   {
+    "id": "6004aaa9-aac1-345a-9bcd-6f679ead66e7",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.7.10.1"
+   },
+   {
+    "id": "6127374f-5f26-3b23-b67c-7cbfb58821c4",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1.32"
+   },
+   {
+    "id": "61de1705-7a7c-3730-b100-157214de1dc7",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.71"
+   },
+   {
+    "id": "62bade14-7cb1-3c9f-8c71-058cc5f765f7",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.3.10"
+   },
+   {
+    "id": "6419644a-adc7-3157-a155-b548456440c2",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.3.39"
+   },
+   {
+    "id": "64ea4783-fd87-30a9-9a30-205ac8991186",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1.195"
+   },
+   {
+    "id": "6573d102-ff33-30f8-a9ce-8794c4404b94",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.30"
+   },
+   {
+    "id": "67fcee7b-1d67-34dc-9e26-a63b908d599c",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.24.1"
+   },
+   {
+    "id": "69e52ef8-2835-3a13-8e8f-1c4f7a1d6ccf",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.2.7"
+   },
+   {
+    "id": "71bb19a6-c726-37d5-9919-1049ce4abf14",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.1"
+   },
+   {
+    "id": "722a8ad2-80a4-30ad-a91a-232045c39e67",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.47"
+   },
+   {
+    "id": "72600714-a216-3854-8a82-7f1d4ff0edd2",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.37"
+   },
+   {
+    "id": "778feb19-990a-376f-9f0a-c438be9ba166",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.3.19"
+   },
+   {
+    "id": "77945d1e-72cc-3ffb-8bfa-bb2518e79b0a",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.3"
+   },
+   {
+    "id": "7878a3c1-a525-3570-88fa-5b3fb84d44cc",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1.26"
+   },
+   {
+    "id": "79b07cc0-1bd4-3451-9224-8e7f632f3709",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.8"
+   },
+   {
+    "id": "79f9eede-0804-3378-a017-3bf172ebe78a",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.2.13"
+   },
+   {
+    "id": "7be10799-6c43-3d31-98d0-5fc81d954cf0",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.53"
+   },
+   {
+    "id": "7c22eff2-9c71-3462-86c0-ce6b2fc585c5",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.10.2"
+   },
+   {
+    "id": "7c94ece7-9d5d-3f6e-b467-b14054ba9a7d",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.1.2"
+   },
+   {
+    "id": "81eb254c-c7ea-384b-9415-a8ecef33fd06",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.3"
+   },
+   {
+    "id": "83816f3f-e333-316f-a48e-d1c44bb589e2",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "10.0.0"
+   },
+   {
+    "id": "843f19b5-5366-3bca-9ef3-8407f656f1c7",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.2.3"
+   },
+   {
+    "id": "87fb6303-205c-3850-baff-1b1410f168e4",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.3"
+   },
+   {
+    "id": "8abf1d56-f4bd-3093-83c5-9e197c16e4b5",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.4"
+   },
+   {
+    "id": "8c8c2c96-b6f0-3aa7-aa90-ca67ca737ebe",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.1.3"
+   },
+   {
+    "id": "8dab41a0-5c3d-3084-8c6d-dae749424e78",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.57"
+   },
+   {
+    "id": "91f9b1ef-bd67-39ff-b2f0-c7bc6bcb23fd",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.19"
+   },
+   {
+    "id": "921b3e96-0a70-3347-889d-28b2035df2fb",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.2"
+   },
+   {
+    "id": "923ad74f-dd96-3517-bbaa-68d0885558a6",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.0"
+   },
+   {
+    "id": "9269394c-6df9-3b54-ac7f-6249451b016c",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.3.4"
+   },
+   {
+    "id": "928deda0-1c6c-3398-b9c1-7c9f80cc2cbc",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.24.1.155"
+   },
+   {
+    "id": "92ed16fc-6899-3170-a665-350485d8c4a6",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.2.11"
+   },
+   {
+    "id": "94c8c0bb-458c-368d-9cb4-a7b047e07169",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.42"
+   },
+   {
+    "id": "95754bb1-1a94-3996-b72f-381c8bd9d6dc",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.24.1.5"
+   },
+   {
+    "id": "96e17f0b-0f5e-3380-9098-b3518a30b7a5",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.66"
+   },
+   {
+    "id": "98d5d16c-c446-3baf-a4d4-f2afe4990124",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.7.11"
+   },
+   {
+    "id": "9ab34beb-be66-3540-a067-5ea601c8a497",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.6"
+   },
+   {
+    "id": "9c544706-a90f-393c-bce5-ceb7a40fcefa",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.18"
+   },
+   {
+    "id": "a36fb8b4-1afe-304d-8a4e-e1b476f15e3f",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.1.5"
+   },
+   {
+    "id": "a3c0b445-8ff3-3e61-8f59-03836a104609",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.3.7"
+   },
+   {
+    "id": "a7f8493f-3d83-35e3-9e33-a5fdcad2b0a2",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.3.16"
+   },
+   {
+    "id": "a853216d-99a8-343b-bc2b-0c86fdd618f9",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.9"
+   },
+   {
+    "id": "a93a02c0-b93f-3a1b-a86e-72c186057203",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.85"
+   },
+   {
+    "id": "ab799f90-8886-3f43-9ffe-cf892a2a638f",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.89"
+   },
+   {
+    "id": "af45a983-26cd-30ec-b876-c8523dbd8108",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.38"
+   },
+   {
+    "id": "af80bc33-8f45-33c0-8b6b-6b26d4446126",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.22"
+   },
+   {
+    "id": "b3f5cb48-f15c-3781-9a00-9fd8f0f50f39",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.3.20"
+   },
+   {
+    "id": "ba3b9a41-471c-35c1-8f57-0460fd2c3563",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.14"
+   },
+   {
+    "id": "bb2ff9b0-b96b-3596-8ebe-621782e41068",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.1.1"
+   },
+   {
+    "id": "be148c28-bf61-399b-886f-13c050c2984b",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.2.14"
+   },
+   {
+    "id": "bf83c421-3985-351d-8426-07978d63f83a",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.2.3"
+   },
+   {
+    "id": "bff33ec1-bbcf-3c28-bf08-ac03b9ca4ca1",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.6.2"
+   },
+   {
+    "id": "bfffab88-5077-3cb5-9108-0c901f979bfe",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.0"
+   },
+   {
+    "id": "c001ad7d-6ddb-3925-8226-8a82c407685f",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.39"
+   },
+   {
+    "id": "c0b346e9-03d2-3151-8218-76065cda3a12",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.3.55"
+   },
+   {
+    "id": "c3521664-0f28-3980-ad93-684c8d5a6cbb",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.2"
+   },
+   {
+    "id": "c54a4297-11f7-3fa7-917f-2e5eac1ab3bf",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.55"
+   },
+   {
+    "id": "c6310880-7ae1-389a-a51c-01390de230bb",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.14"
+   },
+   {
+    "id": "c789df34-5829-3d7a-8f5f-1e7fe850e9ab",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.3.46"
+   },
+   {
+    "id": "c994a596-b3c0-31c9-adcd-9967ff5d7632",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.2.8"
+   },
+   {
+    "id": "ca123004-4ee9-30d1-b2ef-9b9f7726f541",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.42"
+   },
+   {
+    "id": "cc26055e-a2cb-3517-bbb2-a807777f70c3",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.52"
+   },
+   {
+    "id": "ccf840d9-20c1-332d-a35e-68352af5d5d5",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.6.4"
+   },
+   {
+    "id": "ce50770d-a25d-3fb2-9f97-6de726158027",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.2.4"
+   },
+   {
+    "id": "cee1fc8a-6901-3281-9a09-facfebe162bd",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.2.1"
+   },
+   {
+    "id": "d35c5259-f5c4-321e-ab23-a295552f3254",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.3"
+   },
+   {
+    "id": "d37e6484-bfd9-30a0-b5a9-03514e4937ce",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.24"
+   },
+   {
+    "id": "d3f9b590-9cbf-3593-adfe-7e4946b6c557",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.2"
+   },
+   {
+    "id": "d43434b9-a2a2-37bc-ae3d-a5febfef0e7a",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.2.1"
+   },
+   {
+    "id": "d53235aa-b1a9-3f7e-a5bb-d6390d38895a",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.2.13"
+   },
+   {
+    "id": "d712814b-7a6e-3bc2-ba6e-c67b8773868f",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.18"
+   },
+   {
+    "id": "d735e295-f8dc-3e82-991b-36fc5d3899a4",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.19"
+   },
+   {
+    "id": "d7b05c9f-ccf8-38cd-980e-54d181ea2e47",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.71"
+   },
+   {
+    "id": "d7b5a485-401c-3195-a444-b61cdbc31921",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.22"
+   },
+   {
+    "id": "d8e07b78-061d-36f8-8e4d-4ffc8207f2fc",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.5"
+   },
+   {
+    "id": "d9c71e00-e544-3765-91c0-71d63d093984",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.1.1"
+   },
+   {
+    "id": "da36dba9-d3d2-37c8-88d3-7051b7e0e576",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1.22"
+   },
+   {
+    "id": "dbefb439-27e4-3f4f-b4b4-3bf0a779805b",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.24"
+   },
+   {
+    "id": "dc16daef-4210-3aa1-a3b3-7dd55fef867e",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.3"
+   },
+   {
+    "id": "dd7b91e4-8ad9-3f30-a6a5-7331f0037c0e",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.4.2"
+   },
+   {
+    "id": "df220dc1-eefc-3d81-8944-252fe3ffe219",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.50"
+   },
+   {
+    "id": "e05c039d-6469-3204-9abe-7719e53574c4",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.6.1"
+   },
+   {
+    "id": "e0ab4734-7151-3a7f-a195-97eaee52bc55",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.27"
+   },
+   {
+    "id": "e0b087d0-b942-3b93-8474-3b19b44b8f1b",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.20.4.235"
+   },
+   {
+    "id": "e0c2c8a9-1ca7-3204-b8a5-c71c05abadab",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.7"
+   },
+   {
+    "id": "e164f2c7-e859-3037-8370-725a91304aa6",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.82"
+   },
+   {
+    "id": "e3152d37-a99c-321b-b0eb-dcfc11b31caf",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.8.1"
+   },
+   {
+    "id": "e416d288-b914-30f1-b417-aa362e8fbb0e",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.23.1.13"
+   },
+   {
+    "id": "e441f960-ab49-3e3c-89e8-bb832163e7a1",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.0.3"
+   },
+   {
+    "id": "e59ffac5-8a25-3de8-8a60-6923b8ee97b6",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.3.56"
+   },
+   {
+    "id": "e5a80e41-3e19-31c6-84df-962370bd63b4",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4"
+   },
+   {
+    "id": "e872da14-fff6-37e2-aa38-d3e491445434",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.3.14"
+   },
+   {
+    "id": "e8c3a3dc-b759-3762-ab0f-e88c33bd05f3",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.8.1"
+   },
+   {
+    "id": "eabf8a8b-110d-3955-ab45-a0324e06dca2",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.5"
+   },
+   {
+    "id": "eb8a84b5-49f0-3752-99b2-5ecaccb29c3a",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.3.5"
+   },
+   {
+    "id": "ec790a1d-e077-3beb-a1eb-4ba670f5371d",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.4"
+   },
+   {
+    "id": "ee35e57a-e9b0-3795-ab6f-ecad3f76dbf2",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.2.14"
+   },
+   {
+    "id": "f2c9c11c-759b-3c3a-9e27-5d648e34b76a",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.61"
+   },
+   {
+    "id": "f3137af3-f87a-3e31-8843-080ba35ad80b",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.2"
+   },
+   {
+    "id": "f50058c1-e599-31bd-98ad-8f185b61f7ce",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.2.4.1"
+   },
+   {
+    "id": "f5b4af6c-3c23-3bd7-a4f0-e72b2a4a12f2",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.34"
+   },
+   {
+    "id": "f6c5685e-0a6c-3d57-9bfd-ffec11624102",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.16.4.92"
+   },
+   {
+    "id": "fca4cefd-8c89-3f19-8f72-3dcc43d0df3e",
+    "product": {
+     "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "7.6.0"
+   },
+   {
+    "id": "fd4d11ea-b70e-38a4-8a14-c78d22d0a5c4",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.24.1.11"
+   },
+   {
+    "id": "febf8ee3-58b7-3f9a-8c21-6b279bceaaeb",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.18.4.76"
+   },
+   {
+    "id": "ff3aef73-1b06-391f-bcb7-55376193e9ad",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.22.2"
+   },
+   {
+    "id": "ffe3fec5-4d8b-39f3-894a-2216ec0aa811",
+    "product": {
+     "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+     "vendor": {
+      "name": "Cisco"
+     }
+    },
+    "product_version": "9.19.1.28"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "bfbefc20-0504-3963-ac52-1db32d56a69c",
+    "vendor": {
+     "name": "Cisco"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "174e570f-305d-361d-8c29-e9227b0f94d3",
+    "vulnerability": {
+     "aliases": "GHSA-8hh4-j897-p7qc\nCVE-2026-131524\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 17, 2026, 6:03:14 AM",
+     "datePublished": "Dec 16, 2026, 6:34:19 PM",
+     "dateUpdated": "Dec 17, 2026, 12:34:03 AM",
+     "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\n\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+     "enisa_id": "EUVD-2026-158613\n",
+     "epss": 0.0,
+     "id": "GHSA-8hh4-j897-p7qc",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "f22d031c-83c9-3ce2-a060-a39c9ab96ba2",
+    "vulnerability": {
+     "assigner": "cisco",
+     "baseScore": 10.0,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "datePublished": "Dec 16, 2026, 4:22:30 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:30 PM",
+     "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+     "enisa_id": "EUVD-2026-158613\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+     "id": "CVE-2026-131524",
+     "references": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "0155473a-c4e5-3126-abf5-0df1383b49f0",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.61"
+      },
+      {
+       "id": "01f9a720-9480-3eb9-9584-e1b31d1842b2",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.5"
+      },
+      {
+       "id": "02240b60-f6d2-36a2-b368-4dfbb2e76e6e",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.4.1"
+      },
+      {
+       "id": "02a8e091-110d-3956-abd2-7308780bbee7",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.24"
+      },
+      {
+       "id": "0483c056-005f-3b4c-a1b3-d093965edfb1",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.6.2"
+      },
+      {
+       "id": "04ad6c3a-c55e-3ad5-a2cb-6084854d8976",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.2.7"
+      },
+      {
+       "id": "06daf942-e5b8-312e-9b7d-2a8c3f3f6f06",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.3"
+      },
+      {
+       "id": "08ff847f-aa90-3489-91e1-5267e53e09a4",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.5.2"
+      },
+      {
+       "id": "0a2bc07f-2811-3624-b4e8-6003d743b821",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.1"
+      },
+      {
+       "id": "0be661ec-0dda-32ac-9b47-1edb5ca58643",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.1.5"
+      },
+      {
+       "id": "0c6eb08b-4fe8-335f-b1d7-f799265faffc",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.135"
+      },
+      {
+       "id": "0dfd04d9-ee82-325e-a7a3-6a8143d75aac",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.2.8"
+      },
+      {
+       "id": "0f2f1433-8821-3b2a-b36a-af6c871b317d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.2.13"
+      },
+      {
+       "id": "0fc3a6f8-ba8e-3123-94fb-54b9f7b9f036",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.67"
+      },
+      {
+       "id": "1078fcc4-aca9-3428-9647-270c2d314f36",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.9"
+      },
+      {
+       "id": "1160574a-09a9-302d-97a5-e577b10ef5bc",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.66"
+      },
+      {
+       "id": "13e4cbfe-2102-3082-9784-43ea6c4e69f9",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.3.3"
+      },
+      {
+       "id": "15a875bf-3680-3f83-a490-decdd2a48f65",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.82"
+      },
+      {
+       "id": "17c2278e-fbc7-36eb-b875-c0abae42768f",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.52"
+      },
+      {
+       "id": "198ec213-7581-3556-a7ac-d1fa0cadae65",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.7"
+      },
+      {
+       "id": "1b1b4a68-8637-32f7-9170-3295e4530ca0",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.6"
+      },
+      {
+       "id": "1b9e19a9-4afa-3945-bfaf-356dc5df6503",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.24.1.11"
+      },
+      {
+       "id": "1e36874a-8497-3755-bda9-3c4f27014b5c",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.1.6"
+      },
+      {
+       "id": "208a4dc3-52a4-3ede-9c61-7f220eb91411",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.9"
+      },
+      {
+       "id": "24b90ad8-1ac7-32f7-b199-3424f406b07f",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.6.1"
+      },
+      {
+       "id": "24c31634-2836-3647-b7cc-aa0d104a2c4e",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.76"
+      },
+      {
+       "id": "24f784e4-0570-3482-8ea8-a58c8f2b5f46",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.3"
+      },
+      {
+       "id": "25192948-fa67-3569-a249-c6dfa036ca77",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.6"
+      },
+      {
+       "id": "25af9dd3-df57-3bfa-835a-b5b6c36e0806",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.5"
+      },
+      {
+       "id": "27408f22-89d0-365c-b2c0-590279e0b4a1",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4"
+      },
+      {
+       "id": "27737b3e-12b8-3789-8ae8-b699a152b1a5",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.76"
+      },
+      {
+       "id": "27c85da9-4d2c-317e-983e-d328cba95ee2",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.2.1"
+      },
+      {
+       "id": "29fcf62e-6fd6-344e-9478-6a046abeab67",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.4"
+      },
+      {
+       "id": "2aa990b9-d579-33a0-9f5f-348f8c1f391d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.30"
+      },
+      {
+       "id": "2acc9aa9-8c4d-38e2-aff2-1dd19875b199",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.24.1.5"
+      },
+      {
+       "id": "2ccc0907-f5c1-32e7-884c-dc6fa0710a48",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.3.55"
+      },
+      {
+       "id": "2f9a7dfe-3956-3781-a304-c6c55d2db19a",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.3.23"
+      },
+      {
+       "id": "303421eb-140b-331a-84f4-50ea5518fe4f",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.3.16"
+      },
+      {
+       "id": "325f6c98-efd2-33c1-8c7b-5b0ff18b61c4",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.71"
+      },
+      {
+       "id": "32d64f79-1ea7-3091-bf51-f84f8b18efbd",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.2.3"
+      },
+      {
+       "id": "3314bb8b-3696-3f1c-b93e-4941fc6d7f3c",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.6.0"
+      },
+      {
+       "id": "332538ee-ec5e-3962-8b93-93937edfbc81",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.10"
+      },
+      {
+       "id": "332aa12d-1352-3cb5-9dee-97e5505186ae",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.7"
+      },
+      {
+       "id": "348b1a31-fe61-313b-bc19-c18c59626cba",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4"
+      },
+      {
+       "id": "376a4bd9-eed0-3cac-866a-537e58f8df6f",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.2"
+      },
+      {
+       "id": "3af14fa9-3f4e-3d18-afce-199c969a0c99",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.2"
+      },
+      {
+       "id": "3ec31675-d81a-3869-990b-959587a7aac1",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1"
+      },
+      {
+       "id": "40519816-ab51-380a-ae81-2ac78dc5d5a5",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.3"
+      },
+      {
+       "id": "40f67d64-14bf-300d-8361-fd31c64b95c6",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.3.5"
+      },
+      {
+       "id": "41a25e57-a991-371e-8a60-d172ed57fe18",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.2"
+      },
+      {
+       "id": "43448c90-742f-33f6-b09b-782272654ef2",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.0"
+      },
+      {
+       "id": "44e23cd8-128e-38dc-898b-a7cddf55e1f1",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.8"
+      },
+      {
+       "id": "44fe9348-9866-370d-9d3c-0507f3ebdf1a",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.8"
+      },
+      {
+       "id": "46794c40-43a0-3e71-bdec-f1d55e007152",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.0"
+      },
+      {
+       "id": "477445ab-da56-368b-936d-e25a6054b501",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.3.15"
+      },
+      {
+       "id": "48237aa7-9b4c-3c02-bc0d-9d99862a83cc",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.6.2"
+      },
+      {
+       "id": "485c0896-684d-3290-b9e0-74aee6666310",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.3.10"
+      },
+      {
+       "id": "4ce2c0e7-3894-381f-991d-5da56888f197",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.3.56"
+      },
+      {
+       "id": "4d2c8e43-7c98-373e-862f-431ed8af5588",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.10"
+      },
+      {
+       "id": "4d7a74cd-f79a-358f-bb6f-21f72c50b6ec",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.50"
+      },
+      {
+       "id": "4df4027b-421f-3c32-9504-4a22d24dcfb5",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.34"
+      },
+      {
+       "id": "4ed05d96-7f7e-3b6d-a998-f11487941e3f",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.2.7"
+      },
+      {
+       "id": "4f01b552-a0c3-3c9a-978d-01aa1da32ae8",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.12"
+      },
+      {
+       "id": "5026ad92-21a7-34f5-bb4e-0be3fa51be58",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.1"
+      },
+      {
+       "id": "510f6ee5-e57f-38f2-a934-efb538c96fb6",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.235"
+      },
+      {
+       "id": "53f9ad8e-c71d-3a25-84ca-ede002ef6bd0",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.40"
+      },
+      {
+       "id": "57a5460e-c49c-3c6a-9587-ff2544e68fb2",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.5"
+      },
+      {
+       "id": "58946cfd-b9bb-36ab-a9c0-ec2a5b4e80f8",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1.32"
+      },
+      {
+       "id": "5b1d863c-1827-3740-8324-8829d95478d0",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.6.4"
+      },
+      {
+       "id": "5b77e7ea-7399-3798-969c-daf14116427a",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.6.2.1"
+      },
+      {
+       "id": "5c3b5a40-4e25-3a5e-8df3-6ac23240a92a",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.7"
+      },
+      {
+       "id": "5d0dcc4d-aa8a-3f48-97fe-b93de4aa817f",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.3.46"
+      },
+      {
+       "id": "5e445443-e484-3219-af77-463059174334",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.2.20"
+      },
+      {
+       "id": "5e75e5ba-735f-3e0c-816e-ea3e0f0dd9e6",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.48"
+      },
+      {
+       "id": "5f735940-f4d9-332b-b49b-d138805ab7a3",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4"
+      },
+      {
+       "id": "64743660-b14c-3e88-830b-1156ad4ab5f8",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.14"
+      },
+      {
+       "id": "65e27b28-708b-3ae1-b059-c2a1b31e10b1",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.2.13"
+      },
+      {
+       "id": "67c6f30b-4069-3567-b109-ac51f7ab99ad",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.2"
+      },
+      {
+       "id": "68e0d0af-0458-3e05-aba4-55afe0885220",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.3.1.2"
+      },
+      {
+       "id": "69f6a111-9bde-3d56-a23c-f1a84019726a",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.2.1"
+      },
+      {
+       "id": "6b7d82bc-5d7e-3b3d-bbb1-ac49c04b20b8",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.0.1"
+      },
+      {
+       "id": "6d72c36a-72e4-312e-858c-09591cc5fe62",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.1.1"
+      },
+      {
+       "id": "6ff0de3d-c151-3186-bf4f-4d20935e8367",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.39"
+      },
+      {
+       "id": "701c7f71-655b-365c-90bc-90d7f657b0a4",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.70"
+      },
+      {
+       "id": "746cecdb-6392-3013-b834-87952e98ebae",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.7.0"
+      },
+      {
+       "id": "76f601bb-00a4-3906-9845-4ffe6701a761",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.9"
+      },
+      {
+       "id": "77c8df4b-aa37-3f90-8190-d94460ccd7ef",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.11"
+      },
+      {
+       "id": "7ad90cec-ec80-38f5-9e0b-be653aae482c",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.1"
+      },
+      {
+       "id": "7c267d73-ac5f-3f6b-8909-9608326bb937",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.84"
+      },
+      {
+       "id": "7cebfe24-9cac-373c-bfd0-00e837991f41",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.1.28"
+      },
+      {
+       "id": "8000caaf-371f-3d1e-bf67-27d7d2c2ff6d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.18"
+      },
+      {
+       "id": "80313251-9f68-3563-b200-8f788fdff337",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.5.1"
+      },
+      {
+       "id": "80522f33-4753-320a-8ead-290f9aff3591",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1.22"
+      },
+      {
+       "id": "80f7aca3-3703-38dd-8680-9a898b31f795",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.3.1"
+      },
+      {
+       "id": "812d8657-6e6c-3166-91c1-fac3bc811163",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.3"
+      },
+      {
+       "id": "8482a59b-3a4d-3438-93ec-8403c7e8f7ba",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.82"
+      },
+      {
+       "id": "8596e726-1017-3756-af73-2627d57ea1e7",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.14"
+      },
+      {
+       "id": "85c3a63b-784c-3e87-a30d-5b69b4bc9c96",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.57"
+      },
+      {
+       "id": "87488c12-3717-3f96-9451-282d6c29e5b1",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.2"
+      },
+      {
+       "id": "87aa728c-7ebb-3487-b6dd-f26c65eed5dd",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "10.0.0"
+      },
+      {
+       "id": "88d43f18-a3f3-3043-8931-fd4ce9149338",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.10.2"
+      },
+      {
+       "id": "89d70f59-d7b2-3b8b-b5ef-c29c451f2bf6",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.8.1"
+      },
+      {
+       "id": "8af3f533-213d-3bc9-8ac2-b5d87f66ec83",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.37"
+      },
+      {
+       "id": "8b867b99-679f-3512-b262-74314c978046",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.3.19"
+      },
+      {
+       "id": "8f793720-d14c-3cec-8e7e-4c664c8aa990",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.29"
+      },
+      {
+       "id": "909a0e5e-7686-39af-854c-e7b021d5eba6",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1.26"
+      },
+      {
+       "id": "937e8e06-cc1d-3123-ba4d-db2e1651d69b",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.0"
+      },
+      {
+       "id": "95811ce4-6fe7-364b-9ccc-4a9751daf85a",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1.195"
+      },
+      {
+       "id": "996814a7-af38-3aa3-80c1-bb2b9151bd80",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.2.21"
+      },
+      {
+       "id": "9b0d87d2-6a1f-3dec-a90e-55581f23c149",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.2.2"
+      },
+      {
+       "id": "9cb49d08-0b91-32f8-bd92-2324ccf60e7d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.38"
+      },
+      {
+       "id": "9fa7e43e-5e87-36b4-9df6-476c9125dba4",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.3.0"
+      },
+      {
+       "id": "a19d3a41-f13c-33df-bfbc-2910d7f32b48",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.27"
+      },
+      {
+       "id": "a31af5ae-78d4-35bb-9cf0-02308cd70496",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.34"
+      },
+      {
+       "id": "a3817023-7228-33dd-b45a-edaec8a5147e",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.6.3"
+      },
+      {
+       "id": "a3c2cf8a-e399-30e3-856e-bc50e32d3c1e",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.3.53"
+      },
+      {
+       "id": "a4b38570-889f-39ed-8de2-d1df146f61c7",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.22"
+      },
+      {
+       "id": "a5504b99-9f64-36d5-9904-9747955bc7c5",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.2.14"
+      },
+      {
+       "id": "a571110b-3e92-3f1b-b494-eab67332bcc2",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.1.3"
+      },
+      {
+       "id": "a6a26411-595b-32ff-9f88-10a48811e5be",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.24.1.155"
+      },
+      {
+       "id": "a898241c-3143-3469-9550-f6ae1e45fcfe",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.19"
+      },
+      {
+       "id": "aaf9b0c8-83bc-324d-b38f-b103384499fd",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1.13"
+      },
+      {
+       "id": "ac1570f4-8083-3a99-8a6d-db9b3c16341b",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.4"
+      },
+      {
+       "id": "ad7fa418-73ae-3c5d-a4a8-13d55f372be9",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1.19"
+      },
+      {
+       "id": "b126466b-e256-3597-98bd-0ed27e6d5194",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.3"
+      },
+      {
+       "id": "b12ba16b-bf56-3a9b-bca6-cf54694b1249",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.0.1"
+      },
+      {
+       "id": "b18b7798-b34e-3480-9079-19f093774bb2",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.2.32"
+      },
+      {
+       "id": "b237a938-5322-3053-ac24-9ec4ee189c34",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.2.5"
+      },
+      {
+       "id": "b36ad18a-36fd-3de7-8f2b-01bf427012d9",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.24"
+      },
+      {
+       "id": "b3ffab05-6714-3696-8ae5-ce4d592d6cf1",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.9"
+      },
+      {
+       "id": "b815c940-d5ca-3e5b-8230-1d8693420aec",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.2.11"
+      },
+      {
+       "id": "b86efcf1-7e7a-3859-a265-48e48721ed24",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.53"
+      },
+      {
+       "id": "ba3c7ab4-6db8-393e-8f75-239af285f4b3",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.3.7"
+      },
+      {
+       "id": "baf1b15b-beb2-306d-bce7-0762247ad8c3",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.8.1"
+      },
+      {
+       "id": "bb4c0e94-7d63-318f-a095-d5b6408b2da2",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.28"
+      },
+      {
+       "id": "bb4f5f4c-efe6-3c14-b6d9-baed09d53ac2",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.31"
+      },
+      {
+       "id": "bdb2c6c7-edae-364f-b1f3-42b4ef664ab3",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.2.10"
+      },
+      {
+       "id": "bdb45e15-36b6-328b-b863-3416b155349a",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.2.3"
+      },
+      {
+       "id": "be3bf0aa-6289-3b4c-8f41-8e14fab96b7c",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.2"
+      },
+      {
+       "id": "c59e5799-5c26-3b5f-91d2-f607df38a83c",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.7.10.1"
+      },
+      {
+       "id": "c8267758-c35a-38d2-8faa-7c2e9111e3ae",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.27"
+      },
+      {
+       "id": "c968139f-0ad8-3e28-9895-d3729a65cacc",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1.3"
+      },
+      {
+       "id": "c9d590a3-9839-3ed5-9f99-fc2c8c138682",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.3.9"
+      },
+      {
+       "id": "cae04026-1fd5-30dc-852d-7257502297a9",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.6.1"
+      },
+      {
+       "id": "cba06c60-a947-3430-9d6e-c7261e43f6ca",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.1.2"
+      },
+      {
+       "id": "cc135723-a977-3be2-90a3-7143e428f25a",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.1"
+      },
+      {
+       "id": "cc2ab6db-29e4-3c98-bc77-cba028da0890",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.2"
+      },
+      {
+       "id": "ccb50264-d9dc-33a4-8bbd-57dcd0c737a5",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.18"
+      },
+      {
+       "id": "ccc67ba4-4f52-31a2-ae1f-7f22a933a39c",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.1"
+      },
+      {
+       "id": "cf889e34-00b6-3f7d-a6cb-6934c151bd4a",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.62"
+      },
+      {
+       "id": "d07b9e28-b7cd-3254-a0aa-1e119fa9b459",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.85"
+      },
+      {
+       "id": "d0a0a290-7292-34f5-b243-50cb9c938797",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.3"
+      },
+      {
+       "id": "d100743c-80b2-31ed-b90a-288941128d5d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.47"
+      },
+      {
+       "id": "d1544f52-021d-3bab-95fd-42c1e3e37837",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.57"
+      },
+      {
+       "id": "d2c25b0e-9ba4-3395-9b09-5fe123ebf96d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.3"
+      },
+      {
+       "id": "d3d83294-5d22-3d22-be12-c554a1b40eb4",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.5"
+      },
+      {
+       "id": "d403b26f-55e3-3ab0-b23d-b1eb6a25220a",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.8"
+      },
+      {
+       "id": "d5259551-1dfa-3e92-89d6-04815b10a84d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.38"
+      },
+      {
+       "id": "d5b9713c-1950-322e-a693-a7a464ea5c90",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.22"
+      },
+      {
+       "id": "d603d24a-7f1c-3f9e-829c-d41689c9d3fd",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.7"
+      },
+      {
+       "id": "d617e3f9-9f29-3984-bd69-29e60d24192a",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.2.22"
+      },
+      {
+       "id": "dacc75ef-823b-3135-811e-edf72174e9d6",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.4.19"
+      },
+      {
+       "id": "dbff2209-05e0-36e5-a520-2b2136e04a70",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1"
+      },
+      {
+       "id": "dd910cf3-0717-3b70-9e70-e15bd67b7111",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.0.1.1"
+      },
+      {
+       "id": "dec403ca-5b6d-312b-8b7b-f8fdcafbaa66",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.2.1"
+      },
+      {
+       "id": "deeef198-ef55-3bd6-98b4-cd5e9a5eefee",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.1.1"
+      },
+      {
+       "id": "df570ed9-86a6-3846-8380-ef15796ed7c9",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.22"
+      },
+      {
+       "id": "dfd89096-7c3a-3ac7-9baa-27294a277621",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.42"
+      },
+      {
+       "id": "e0c6ff1e-bcbc-33d8-82f4-827841b2b843",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.19.1.28"
+      },
+      {
+       "id": "e1f51f02-1a40-3676-bde2-9f8579ea9b14",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.3.39"
+      },
+      {
+       "id": "e2de37fd-9a32-37a6-a175-9c41aee7eabb",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.24.1.9"
+      },
+      {
+       "id": "e43010c5-5b04-30af-9dfe-5ce37e095b1d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.3.14"
+      },
+      {
+       "id": "e4370844-042d-3616-b348-558ecf38855d",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.3.4"
+      },
+      {
+       "id": "e5f8f15b-c980-330c-95db-e94c8b8740ac",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.7.10"
+      },
+      {
+       "id": "e6adb840-8080-3f52-80eb-e559d661545f",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.3.20"
+      },
+      {
+       "id": "e8212f54-6c89-3da5-85c2-fd6ecfe0e339",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.42"
+      },
+      {
+       "id": "e83f264e-0a05-3f17-8d3b-7a03a0ff2e34",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.7.11"
+      },
+      {
+       "id": "e89a9137-43d6-30c7-816b-18fcc7320633",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.71"
+      },
+      {
+       "id": "ebd43bc6-93b2-3030-bce7-2f5847e90b96",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.2.9"
+      },
+      {
+       "id": "ef9ebd9c-c256-38f1-8519-c65945c25b6f",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.3.1.1"
+      },
+      {
+       "id": "f4af8174-4fbc-3d11-b795-b6ad74d54618",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.23.1.7"
+      },
+      {
+       "id": "f615c89b-4c04-3ae1-8601-f74b0a702e44",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.1.3"
+      },
+      {
+       "id": "f640f33a-7975-3628-99b8-44f57f65b375",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.24.1"
+      },
+      {
+       "id": "f6c1f280-030d-36aa-8261-4cf885d5d865",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.89"
+      },
+      {
+       "id": "f6d23ab1-0fe9-3224-b995-22089ae0a4ae",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.2.4"
+      },
+      {
+       "id": "f7590d12-f761-3c41-b29f-c6c832b92741",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.2.14"
+      },
+      {
+       "id": "fa92c361-7157-3e5f-8416-9ee6e9007128",
+       "product": {
+        "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "7.4.4"
+      },
+      {
+       "id": "fc3d7c8f-be37-3bc7-bee0-f329a1524aa1",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.68"
+      },
+      {
+       "id": "fcbe7839-bcda-391a-ba27-8cad5ef2eb72",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.22.2.4"
+      },
+      {
+       "id": "fd2a4a6d-9e5c-33e2-865c-c53487433609",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.18.4.67"
+      },
+      {
+       "id": "ffdc0e84-e420-3205-930c-726ce4cf21bd",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.20.3.13"
+      },
+      {
+       "id": "ffe7330e-b491-34d4-af9f-325abf40849b",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.92"
+      },
+      {
+       "id": "fffd9cb5-f8c5-37f2-98a4-21ef4e4299fb",
+       "product": {
+        "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+        "vendor": {
+         "name": "Cisco"
+        }
+       },
+       "product_version": "9.16.4.55"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "32bd6c33-dfe1-315b-8a47-049f84cb9c5e",
+       "vendor": {
+        "name": "Cisco"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "40b6f9d7-5d34-355d-85bb-3cbb7e0f7fb5",
+  "epss": 0.0,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-158613",
+  "references": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-158613",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unknown",
+      "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+      "vendor": "Cisco",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "9.16.1"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.1.28"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.2"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.2.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.2.7"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.2.11"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.2.13"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.2.14"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.3.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.3.14"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.1"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.3.15"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.1.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.2"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.3.19"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.3.23"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.2.5"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.2.7"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.9"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.2.8"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.14"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.5"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.18"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.9"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.3.39"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.19"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.12"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.3.46"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.27"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.18"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.3.53"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.3.55"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.38"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.39"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.3.56"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.1"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.42"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.22"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.1.5"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.5"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.24"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.48"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.8"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.2"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.27"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.55"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.22"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.2.10"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.57"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.28"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.24"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.2.21"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.61"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.31"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.29"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.2.22"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.62"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.34"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.67"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.70"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.40"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.1.1"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.71"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.3.4"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.47"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.3.7"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.37"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.76"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.3.9"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.38"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.50"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.1.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.3.10"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.1.2"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.52"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.3.13"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.1.6"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.53"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.82"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.2"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.3.16"
+       },
+       {
+        "status": "affected",
+        "version": "9.19.1.42"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.57"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.84"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.3.20"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.2.4"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1.7"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.2.9"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1.13"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.7"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.2.13"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.66"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.10"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1.19"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.85"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.2.14"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.67"
+       },
+       {
+        "status": "affected",
+        "version": "9.24.1"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.68"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1.22"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.14"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.2.20"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.71"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.19"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1.26"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.89"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.2.32"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.76"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.3"
+       },
+       {
+        "status": "affected",
+        "version": "9.24.1.5"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.22"
+       },
+       {
+        "status": "affected",
+        "version": "9.24.1.9"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.28"
+       },
+       {
+        "status": "affected",
+        "version": "9.22.3.5"
+       },
+       {
+        "status": "affected",
+        "version": "9.16.4.92"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.135"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1.195"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.30"
+       },
+       {
+        "status": "affected",
+        "version": "9.24.1.155"
+       },
+       {
+        "status": "affected",
+        "version": "9.23.1.32"
+       },
+       {
+        "status": "affected",
+        "version": "9.24.1.11"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.34"
+       },
+       {
+        "status": "affected",
+        "version": "9.18.4.82"
+       },
+       {
+        "status": "affected",
+        "version": "9.20.4.235"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Cisco Secure Firewall Threat Defense (FTD) Software",
+      "vendor": "Cisco",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "7.0.0"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.0.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.1.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.0"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.2.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.3"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.0.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.4"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.5"
+       },
+       {
+        "status": "affected",
+        "version": "7.3.0"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.3"
+       },
+       {
+        "status": "affected",
+        "version": "7.3.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.4"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.6"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.5"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.4.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.3.1.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.0"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.6.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.5.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.6"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.6.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.1.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.7"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.5.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.3.1.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.8"
+       },
+       {
+        "status": "affected",
+        "version": "7.6.0"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.8.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.6.3"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.2.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.9"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.7"
+       },
+       {
+        "status": "affected",
+        "version": "7.7.0"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.2.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.10"
+       },
+       {
+        "status": "affected",
+        "version": "7.6.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.2.3"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.8"
+       },
+       {
+        "status": "affected",
+        "version": "7.6.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.7.10"
+       },
+       {
+        "status": "affected",
+        "version": "7.7.11"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.8.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.6.2.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.7.10.1"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.2.4"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.10.2"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.3"
+       },
+       {
+        "status": "affected",
+        "version": "7.6.4"
+       },
+       {
+        "status": "affected",
+        "version": "10.0.0"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.4"
+       },
+       {
+        "status": "affected",
+        "version": "7.0.9"
+       },
+       {
+        "status": "affected",
+        "version": "7.2.11"
+       },
+       {
+        "status": "affected",
+        "version": "7.4.7"
+       }
+      ]
+     }
+    ],
+    "source": "psirt@cisco.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-19",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "13F57A86-6284-4269-823E-B30C57185D14",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.1.28:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F6560447-039C-40FA-A24D-C8994AC2743B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "378ED826-F5FE-40BA-9FC0-9C185A13518B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.2.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "130B6FD9-764D-4EF8-91AA-37E52AE9B3E3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.2.7:*:*:*:*:*:*:*",
+        "matchCriteriaId": "225861CE-FFF8-4AFA-A07B-CB8D5BC9C361",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.2.11:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FD08C4E8-3ADB-4048-9B3C-4F0385201523",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.2.13:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A4875811-F209-49ED-B310-8377B2F87FF9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.2.14:*:*:*:*:*:*:*",
+        "matchCriteriaId": "99C52C7B-B626-4A3C-A2EC-28A20E7FA95F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "08CCBF5E-257A-4A1F-8930-3643A9588838",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.3.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "782BC9ED-1395-472B-9F34-DED812AA5BFD",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.3.14:*:*:*:*:*:*:*",
+        "matchCriteriaId": "153449C0-B93F-49A2-8A6A-BE84305E8D2B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.3.15:*:*:*:*:*:*:*",
+        "matchCriteriaId": "853A002C-839A-4372-8485-750A86E9F6E9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.3.19:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C62BB5D6-CE75-4C83-82DC-4148EF8CB1F5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.3.23:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D32F1365-EAF8-4570-B2FF-45E47E8586F9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DFD07F9B-6BB3-4423-8DBE-4E89A6478E65",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.9:*:*:*:*:*:*:*",
+        "matchCriteriaId": "34FE4F28-B704-4325-AE8A-C790163FEE71",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.14:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E832BC0C-8439-4779-9064-C2D93F231031",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.18:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FA99DF94-D031-4375-9A16-306606FE28F4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.19:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FC149D03-5609-46E6-A1B3-F4D91F282B49",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.27:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B5D7FC6F-1370-4272-97E5-226C2ED1D335",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.38:*:*:*:*:*:*:*",
+        "matchCriteriaId": "164D5774-D51B-47C6-AD32-ED6B84E78BBB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.39:*:*:*:*:*:*:*",
+        "matchCriteriaId": "24A810C8-1BB5-4589-84AB-C357C1937201",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.42:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F22D8D65-2E88-4557-BF85-1E3ABD4CCAE8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.48:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FF62C9AF-70F5-4A12-9B0A-F32551FB2C40",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.55:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A04EB4FB-0C9F-441E-B02A-6B22F195348F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.57:*:*:*:*:*:*:*",
+        "matchCriteriaId": "ACDD7BD6-1C1D-49FE-8478-D0F37EB59BC3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.61:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BB7D8466-0050-495A-9442-8C5FF3912F5F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.62:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4FB96258-8343-4E98-B3DD-C92E94A9F9F3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.67:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2D87807D-4915-4785-A87C-CE3C1F825378",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.70:*:*:*:*:*:*:*",
+        "matchCriteriaId": "259825FC-469E-47AA-AD5C-E6C6F863A399",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.71:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5C569B22-315F-4E90-BF42-F19C0093776E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.76:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2FE71ED6-A506-4D8B-A027-1F9AF91103B2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.82:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CEA1D966-E373-480D-9F8C-9E4E7AC191CB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.84:*:*:*:*:*:*:*",
+        "matchCriteriaId": "28945AE6-CB65-4A0D-AE38-5C1A1227D73A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.85:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F141B289-C7AF-4070-BD5A-9B8D9CE92BB2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.89:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3D006BF9-5017-45B7-A1D6-F730FC361289",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.16.4.92:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F3BBAAB1-398E-4941-9898-14717D11BCFA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "0BA16A6D-2747-4DAC-A30A-166F1FD906FA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.1.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "289F9874-FC01-4809-9BDA-1AF583FB60B2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "74EDFC67-E4EE-4D2C-BF9F-5881C987C662",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.2.5:*:*:*:*:*:*:*",
+        "matchCriteriaId": "826869BE-4874-4BBA-9392-14851560BA10",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.2.7:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EF52D477-3045-45D1-9FD3-12F396266463",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.2.8:*:*:*:*:*:*:*",
+        "matchCriteriaId": "88E310BF-F1F6-4124-A875-81967B9B531E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5B330F8F-F0DA-472C-A932-AD1D232C7DB5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.3.39:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6BF59DAA-268C-4FCF-A0AA-7967128AEBC5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.3.46:*:*:*:*:*:*:*",
+        "matchCriteriaId": "140ED95D-173C-4ADB-A2E6-97F0D595D1AB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.3.53:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BC9B00E1-3E50-4356-B6D9-F84BCD552402",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.3.55:*:*:*:*:*:*:*",
+        "matchCriteriaId": "552319A9-01F7-47BA-83B3-B2DD648AA07E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.3.56:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4914603C-4B1B-48F1-826C-DB803BD21F87",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2AE21762-3085-4AFC-B1DE-A4562CDAC509",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.5:*:*:*:*:*:*:*",
+        "matchCriteriaId": "852C3478-7529-4002-8540-ABA4D556DEFC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.8:*:*:*:*:*:*:*",
+        "matchCriteriaId": "23B8A815-5D58-4952-936E-D47B83637BEB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.22:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2C98D085-E321-4BAE-AF03-ABDEDC4D24BE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.24:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C05599C9-C0DB-47C1-B145-C410076C1049",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.29:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5BC91A59-0BFA-4DE8-B414-7558D27FBC54",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.34:*:*:*:*:*:*:*",
+        "matchCriteriaId": "12FDDE70-692B-458A-8475-E5B6A260410F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.40:*:*:*:*:*:*:*",
+        "matchCriteriaId": "95E7E362-4181-4D05-A391-634829CF3DA3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.47:*:*:*:*:*:*:*",
+        "matchCriteriaId": "27B2CB47-C4FA-41E8-B314-4D2E27935A04",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.50:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7D90551E-EC04-4486-AED1-5B4279785EAB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.52:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3213F1EE-0D64-45F0-84EB-043059E5B4B5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.53:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9B20A730-0816-4636-8521-2B0DD1FA1E68",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.57:*:*:*:*:*:*:*",
+        "matchCriteriaId": "93A1A151-7956-4220-A441-A581308A1AE0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.66:*:*:*:*:*:*:*",
+        "matchCriteriaId": "28D7ED38-EACB-4CE1-A314-E3A5A66A5E73",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.67:*:*:*:*:*:*:*",
+        "matchCriteriaId": "62B13EF7-E390-4182-AC11-2E0084F1D856",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.68:*:*:*:*:*:*:*",
+        "matchCriteriaId": "965B17A8-C299-4471-BD2F-09482141F78E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.71:*:*:*:*:*:*:*",
+        "matchCriteriaId": "891B9264-4518-45D8-B8FE-02B4CC46B97F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.76:*:*:*:*:*:*:*",
+        "matchCriteriaId": "50E3D9F9-B509-468A-860D-99EE89B5870D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.82:*:*:*:*:*:*:*",
+        "matchCriteriaId": "756523D1-A178-4820-B212-165A0B8CE0C7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.18.4.135:*:*:*:*:*:*:*",
+        "matchCriteriaId": "87A0C422-3C24-4CC6-957A-E3FAA6E1F2CB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BEE52F59-AABA-4069-A909-64AD5DFD2B18",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.5:*:*:*:*:*:*:*",
+        "matchCriteriaId": "20D7966E-B02B-48C8-BF96-723DD6C25314",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.9:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FA618249-E76F-4104-9326-C9F2DC8DE3D7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.12:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7C925E1F-6BD9-4CD1-8AC4-4263A9094786",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.18:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C5EE76D9-6D18-4823-B6B0-E1394A4D140C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.22:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3F635946-586D-4DE2-927B-300CE569C596",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.24:*:*:*:*:*:*:*",
+        "matchCriteriaId": "459C11B9-ABA1-472A-8CDA-9C7B4E48E943",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.27:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FA060112-E2D8-4EC5-8400-D8D189A119B5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.28:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C3888BB0-B529-486C-8563-392BD1C5DFD5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.31:*:*:*:*:*:*:*",
+        "matchCriteriaId": "43FE3FA7-8281-4BD9-A08B-8C79D369480E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.37:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EDB54F71-ECFB-4A05-9198-F5C1061E97C8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.38:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CA797509-82C4-444C-A4C2-C4919EEC169A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.19.1.42:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7B4A9223-8F53-4DB3-AAE9-932CE7D3A242",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B25468E3-03F9-4C2A-B82A-F87F4FCD57E8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.1.5:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5EC6F412-4A30-4E9A-B8DF-C4BF80E5C4B8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DA47E8EA-29F2-40F3-826E-E7295FFAD8C1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.10:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B4D303F8-E6AA-4F1C-9988-055EECD0A902",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.21:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2DCBBA66-6D00-4D8B-86FE-81EF431A7806",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.22:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AB768AFD-64C1-4AD4-8194-2A1D428BAC67",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4B6648F1-B019-4A67-A1D6-9B8FD522E393",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.3.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "53667E6B-7B95-4051-94C6-707789CB15A3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.3.7:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C6796587-5205-46ED-95D4-0B9DE1499FDA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.3.9:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FB1BC784-0EEB-4546-9289-D0476A9A619A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.3.10:*:*:*:*:*:*:*",
+        "matchCriteriaId": "57A4AF4A-5915-4456-9EF6-BDEBB22A43AD",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.3.13:*:*:*:*:*:*:*",
+        "matchCriteriaId": "82105953-F1CD-4AC8-916E-39381C2ADBA1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.3.16:*:*:*:*:*:*:*",
+        "matchCriteriaId": "66FB2185-6F0E-43D7-A007-2FE5BAAC0A24",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.3.20:*:*:*:*:*:*:*",
+        "matchCriteriaId": "0E46EACC-A478-462D-814C-D8CA1B38B1A4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DBFD60FF-AE36-403D-9F1C-16013699CEA9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.7:*:*:*:*:*:*:*",
+        "matchCriteriaId": "71B822E8-C6AF-47F6-818A-CB35D257E27C",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.10:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E46E5BEF-F913-486B-B72C-734572690132",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.14:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FE4B329D-B49F-49B7-A0B3-E7E503EA9A11",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.19:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9EAC024A-E885-43FC-8AC4-BF7D0D4C11F4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.22:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AB829DA2-C2CC-4B6A-886E-3D208CB19261",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.28:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B3AC0931-4B2B-42DA-B818-FA5FE1A779D2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.30:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E343AECC-2708-4E81-BFBE-8EA78E4560BD",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.34:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FBF1440F-32D6-49E8-BE4C-FB5A28C505AF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.4.235:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F4D84003-9280-459C-B253-D3F6E13C5B0F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.1.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2B6367AC-F605-472B-9B11-B2FE9AD918A0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.1.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D6D32F40-C94F-4C5C-801C-42DED4361718",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.1.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3BA1267A-B2B1-4E0C-BE49-4AC506E97D7F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.1.6:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4BD52194-7B6C-4F52-8F01-672CED838D52",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C36793D3-8B6B-4997-9DD3-8F9C05C1E9E1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.2.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9D8F5EC7-7170-4923-BA00-54833890DF42",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.2.9:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E2847D07-B302-4C60-816B-F9151E8233B5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.2.13:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EF5E2546-D4DE-485B-924A-A47CF8C7B999",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.2.14:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EBD37172-2574-4D68-BEF2-837217BCF235",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.2.20:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FA956449-F17E-4671-9611-69F3014A0AB4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.2.32:*:*:*:*:*:*:*",
+        "matchCriteriaId": "61330B36-2914-4E8F-A850-52C53CEC3008",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BB3B9914-2592-46C6-A4D8-AE51BFCE9BA0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.22.3.5:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7917F29B-CC78-4BC7-AC72-F2B104130AFE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "255C1A6F-8307-43E3-B8AB-35FD43141329",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6DA4EC4B-B944-41FE-B4D3-8F0117F17592",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1.7:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B08C34FC-3194-4420-8642-FB7B055A868F",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1.13:*:*:*:*:*:*:*",
+        "matchCriteriaId": "678E4AE4-D9FB-434D-8A69-8541140BA034",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1.19:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D9D949A9-AF15-403F-9A1B-1E517553A03D",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1.22:*:*:*:*:*:*:*",
+        "matchCriteriaId": "51898CC3-3B06-4123-8D03-43C4D719B3B9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1.26:*:*:*:*:*:*:*",
+        "matchCriteriaId": "1E6531FB-4049-49A5-8E21-42DEC670C6FF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1.32:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4135A801-67BC-481C-A922-3138FDF00CD0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.23.1.195:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C7B075F6-6BB6-4969-B2B7-2D8EFBDCF254",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.24.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "50E1761B-B342-4C77-A6D7-0C52BDCCE8EC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.24.1.5:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CA0F9639-91E2-4D75-814D-BFA1D7D2E3E6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.24.1.9:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D145A1B6-ECD7-4C02-A8AA-50ACC91548B7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.24.1.11:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EFDF9A8A-368D-4464-85E1-13A0C7D6347E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:cisco:adaptive_security_appliance_software:9.24.1.155:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4387D216-7735-4765-BE6B-F7C1113CB820",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "604568DA-466A-47C0-8229-C7F1A10FCDE9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.0.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FF19A26F-B257-4932-ADF5-3B585D6B5100",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "893B1060-336A-48B7-BF96-16D6A6752F44",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.1.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "479976B9-5B58-4A84-88C5-D81074DC98B2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B3232A07-4B12-4681-BE61-9FCEEBE2A1F6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.2.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "1A904332-0AAD-4C6B-9D52-509A9A8B8D51",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "1137D6CB-618A-488E-A0A9-C98C8A7CE2EE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "241A1DC5-7DCB-46D8-98E5-7CDD43968A64",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.5:*:*:*:*:*:*:*",
+        "matchCriteriaId": "32290AE7-B7CF-4AF9-ACB0-6672D7E6B8C8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.6:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CD417D1D-14B8-46AC-B7DD-35C6565E95C6",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.6.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BAE72052-C1B0-4897-8303-BC0EFB3857D9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.6.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "36B7CF16-59A9-4298-90D8-1F4F5988F887",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.6.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "32C88FF8-D75D-4B9B-B30E-F6D02C66533B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.7:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A13ED6C4-8C19-4183-8CD7-12BFDF4FE8EF",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.8:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8B511E79-2B1F-4948-9ED4-8F93ACBE68B3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.8.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D2865FCF-3B69-4629-8DCA-F4C63567B5FB",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.0.9:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B945857F-F36A-49D6-8DE4-84D7BAD20320",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "237462A2-E0CF-4201-9115-D94910F9745B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.0.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2CA2F5B0-0106-4FF2-91BD-AEF3F064F69E",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EF9FFE56-9A00-456E-B097-114F714133BD",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "0E253A08-B4D4-4E81-9D5A-C15D198C43AC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "59C7F868-1571-44CC-90E1-7A5EA01E63FC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7432B6F9-03CD-4373-B281-2A09864E7828",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.4.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3D42B7E6-71ED-48BA-B11F-6791FE96C1B2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.5:*:*:*:*:*:*:*",
+        "matchCriteriaId": "39CC3AC6-6F75-43BF-BBC9-F74AADB74716",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.5.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FFBAC033-FF89-4581-92F6-EA4FFEE40F54",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.5.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5AF3CB27-8315-452F-80E1-5DAF883319B1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.6:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7A910367-E5D5-4817-9DAA-3225D4FA8055",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.7:*:*:*:*:*:*:*",
+        "matchCriteriaId": "38EC17C6-2DA5-4E26-987A-FD14F539F55B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.8:*:*:*:*:*:*:*",
+        "matchCriteriaId": "25E3D7DE-90EB-4531-BD7D-738637A83CD4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.8.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4E7FE2B9-65C0-4F7F-8810-72BFE861C521",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.9:*:*:*:*:*:*:*",
+        "matchCriteriaId": "839E56CB-B466-4A38-A6E0-EBF27AA46315",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.10:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A90CFCD8-F873-4BEB-8193-97B62DB7FDA5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.10.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "677E2330-7FB5-4D91-9543-4941A8BE6A38",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.2.11:*:*:*:*:*:*:*",
+        "matchCriteriaId": "FCFE3EC0-7138-4A6C-9466-79140392FAFC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.3.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DD33999C-8DE7-4C0C-A8E5-1BA7127E36FE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.3.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A977F379-2F93-4A56-B0A6-C45AEF274123",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.3.1.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DA7FA3B6-D630-42E3-B69F-B20D38B33531",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.3.1.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9B125CC4-0DAE-4C26-9A27-2532BB09EA8A",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5BC88149-095A-41DE-AA27-1CFD21125EF4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "BA983223-35AE-4D2F-B2F5-BA0614908C3B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.1.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "17A31A33-2E84-4C79-86BD-1E9FF4C1DD09",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B58DC884-9430-49D4-AA8B-7FEB7505B7A8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.2.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5EC075D4-0033-46ED-9E55-576997424382",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.2.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EA94FBB2-E095-48A3-BA39-5C2EC01D0ACA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.2.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D61D406F-6796-4E90-A954-285F6A3785AC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.2.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "24DA7AE5-6288-4901-B9C9-36DF3788AA9B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.3:*:*:*:*:*:*:*",
+        "matchCriteriaId": "55A60A76-D206-43B2-B6B1-94757FB3E258",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7D0F5ABD-9624-40BE-8DF3-809841031CF7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.4.7:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7515A094-8A5E-4BA7-8259-57F3FB867618",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.6.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E91D9CAD-174A-4AAE-AB14-BD3110F9CFA1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.6.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8EC515FD-4D9A-428D-9E72-9014C613A0E7",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.6.2:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5B53EBBB-8E55-4D94-ADD3-C93630E09241",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.6.2.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D9033AA9-2481-406A-8FBD-C671D3888D98",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.6.4:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7169D4C4-620C-445D-8A84-E10314782A11",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.7.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "2F843EFD-0130-45F0-A212-9921879F3CBE",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.7.10:*:*:*:*:*:*:*",
+        "matchCriteriaId": "47EFC734-E450-4606-939A-86BE0F7FC5E4",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.7.10.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "814577AF-98E9-49A8-8F1C-BF938D4F1F29",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:7.7.11:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EFAA2397-470A-46E0-B2BC-50D77CD2A9D8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:cisco:secure_firewall_threat_defense:10.0.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C4E58F2A-E27F-438F-87EE-3DE4E49EAEDF",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device."
+   }
+  ],
+  "id": "CVE-2026-131524",
+  "lastModified": "2026-12-16T21:21:24.260",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 10.0,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 6.0,
+     "source": "psirt@cisco.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-131524",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-16T18:37:45.374998Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-16T17:17:53.093",
+  "references": [
+   {
+    "source": "psirt@cisco.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524"
+   }
+  ],
+  "sourceIdentifier": "psirt@cisco.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-122"
+     }
+    ],
+    "source": "psirt@cisco.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

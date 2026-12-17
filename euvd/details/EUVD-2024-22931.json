@@ -1,6 +1,30 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "ACN (IT)",
+   "https://www.acn.gov.it/portale/en/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
+  ],
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2024-25608",
+  "cwes": [
+   "CWE-601"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-30",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+  "product": "Portal and DXP",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+  "vendorProject": "Liferay",
+  "vulnerabilityName": "Liferay Portal and DXP Open Redirect Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2024-25608\nGHSA-548x-j6x6-hcv4\n",
   "assigner": "Liferay",
@@ -8,7 +32,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Feb 20, 2024, 9:26:10 AM",
-  "dateUpdated": "Aug 1, 2024, 11:44:09 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:28 PM",
   "description": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect.",
   "enisaIdAdvisory": [
    {
@@ -168,7 +192,7 @@
     "vulnerability": {
      "aliases": "GHSA-548x-j6x6-hcv4\nCVE-2024-25608\n",
      "baseScore": 0.0,
-     "dataProcessed": "Nov 29, 2026, 2:37:31 AM",
+     "dataProcessed": "Dec 13, 2026, 2:38:19 AM",
      "datePublished": "Feb 20, 2024, 12:31:00 PM",
      "dateUpdated": "Jul 29, 2025, 12:41:23 PM",
      "description": "Liferay Portal and Liferay DXP's HtmlUtil.escapeRedirect Can Be Circumvented via Replacement Character",
@@ -187,9 +211,9 @@
      "baseScore": 6.1,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 2, 2026, 12:30:02 PM",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
      "datePublished": "Feb 20, 2024, 9:26:10 AM",
-     "dateUpdated": "Aug 1, 2024, 11:44:09 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:28 PM",
      "description": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect.",
      "enisa_id": "EUVD-2024-22931\n",
      "epss": 0.97,
@@ -260,6 +284,10 @@
  "id": "EUVD-2024-22931",
  "kev_sources": [
   {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
    "dateAdded": "Nov 23, 2026, 12:00:00 AM",
    "source": "EUKEV"
   }
@@ -310,6 +338,10 @@
     "source": "security@liferay.com"
    }
   ],
+  "cisaActionDue": "2026-12-30",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Liferay Portal and DXP Open Redirect Vulnerability",
   "configurations": [
    {
     "nodes": [
@@ -591,7 +623,7 @@
    }
   ],
   "id": "CVE-2024-25608",
-  "lastModified": "2026-06-17T07:16:15.677",
+  "lastModified": "2026-12-16T21:19:30.000",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -642,7 +674,7 @@
       "id": "CVE-2024-25608",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "no"
@@ -652,7 +684,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2024-02-20T17:50:15.005965Z",
+      "timestamp": "2026-12-16T18:37:26.647498Z",
       "version": "2.0.3"
      }
     }
@@ -673,10 +705,18 @@
      "Vendor Advisory"
     ],
     "url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.acn.gov.it/portale/en/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608"
    }
   ],
   "sourceIdentifier": "security@liferay.com",
-  "vulnStatus": "Analyzed",
+  "vulnStatus": "Undergoing Analysis",
   "weaknesses": [
    {
     "description": [

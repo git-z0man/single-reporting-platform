@@ -1,0 +1,1361 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2024-3157",
+  "cwes": [
+   "CWE-787"
+  ],
+  "dateAdded": "2026-12-16",
+  "dueDate": "2026-12-30",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+  "product": "Chromium",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+  "vendorProject": "Google",
+  "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2024-3157\nGHSA-4m4g-p795-cmq7\n",
+  "assigner": "Chrome",
+  "baseScore": 8.3,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Apr 10, 2024, 6:41:38 PM",
+  "dateUpdated": "Dec 16, 2026, 8:58:24 PM",
+  "description": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "143afc52-92a3-3e2e-99c6-6f137e111aa1",
+       "product": {
+        "name": "chromedriver-124.0.6367.201-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "37bb758e-6ca7-3b98-9071-3d1acf4daddb",
+       "product": {
+        "name": "chromedriver-124.0.6367.201-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "40dd98b5-c132-32ee-a1be-34e4389e9894",
+       "product": {
+        "name": "chromedriver-124.0.6367.201-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5ad86134-05d5-31ac-884d-a3922d6f99b4",
+       "product": {
+        "name": "chromium-0:124.0.6367.201-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "82d5e785-3b48-344e-b5f9-4e8d300d5bc6",
+       "product": {
+        "name": "openSUSE Tumbleweed",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "85cba720-1e16-39ac-ae55-21d0eb67ea8a",
+       "product": {
+        "name": "chromium-124.0.6367.201-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "98de5e46-aa07-336e-bae5-ca88e00e9139",
+       "product": {
+        "name": "chromedriver-124.0.6367.201-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9952c024-a128-365a-9b91-6feda5297fd0",
+       "product": {
+        "name": "chromedriver-0:124.0.6367.201-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b1cef6ae-7fed-3d7e-b9aa-dc797ef701c9",
+       "product": {
+        "name": "chromedriver-0:124.0.6367.201-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bbc2478e-f857-39e5-a82c-a94ee69db528",
+       "product": {
+        "name": "chromium-0:124.0.6367.201-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bc669296-5c55-3939-99af-cdf4fcb307ee",
+       "product": {
+        "name": "chromium-124.0.6367.201-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bd50f754-dac4-3211-93ab-fcbaf07f2607",
+       "product": {
+        "name": "chromedriver-0:124.0.6367.201-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c04e9495-a6ef-3093-8c7b-ecd260a317f7",
+       "product": {
+        "name": "chromium-124.0.6367.201-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c6a17e90-634f-357c-8334-4985edb850a5",
+       "product": {
+        "name": "chromedriver-0:124.0.6367.201-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e9f83d3a-ddf3-3b37-9a08-34057f53b1be",
+       "product": {
+        "name": "chromium-0:124.0.6367.201-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "eaf8ab39-1f3f-3975-b994-b9257fcd84d1",
+       "product": {
+        "name": "chromium-124.0.6367.201-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ec5027a2-7180-3a75-b9fb-5e89d19ced6d",
+       "product": {
+        "name": "chromium-0:124.0.6367.201-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-2625\nCVE-2024-2626\nCVE-2024-2627\nCVE-2024-2628\nCVE-2024-2883\nCVE-2024-2885\nCVE-2024-2886\nCVE-2024-2887\nCVE-2024-3156\nCVE-2024-3157\nCVE-2024-3158\nCVE-2024-3159\nCVE-2024-3515\nCVE-2024-3516\nCVE-2024-3832\nCVE-2024-3833\nCVE-2024-3834\nCVE-2024-3837\nCVE-2024-3838\nCVE-2024-3839\nCVE-2024-3840\nCVE-2024-3841\nCVE-2024-3843\nCVE-2024-3844\nCVE-2024-3845\nCVE-2024-3846\nCVE-2024-3847\nCVE-2024-4058\nCVE-2024-4059\nCVE-2024-4060\nCVE-2024-4331\nCVE-2024-4368\nCVE-2024-4558\nCVE-2024-4559\nCVE-2024-4671\n",
+     "baseScore": 0.0,
+     "datePublished": "Jun 15, 2024, 12:00:00 AM",
+     "dateUpdated": "Nov 15, 2026, 8:26:24 PM",
+     "description": "chromedriver-124.0.6367.201-1.1 on GA media",
+     "id": "openSUSE-SU-2024:13953-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_13953-1.json\nhttps://www.suse.com/security/cve/CVE-2024-2625/\nhttps://www.suse.com/security/cve/CVE-2024-2626/\nhttps://www.suse.com/security/cve/CVE-2024-2627/\nhttps://www.suse.com/security/cve/CVE-2024-2628/\nhttps://www.suse.com/security/cve/CVE-2024-2883/\nhttps://www.suse.com/security/cve/CVE-2024-2885/\nhttps://www.suse.com/security/cve/CVE-2024-2886/\nhttps://www.suse.com/security/cve/CVE-2024-2887/\nhttps://www.suse.com/security/cve/CVE-2024-3156/\nhttps://www.suse.com/security/cve/CVE-2024-3157/\nhttps://www.suse.com/security/cve/CVE-2024-3158/\nhttps://www.suse.com/security/cve/CVE-2024-3159/\nhttps://www.suse.com/security/cve/CVE-2024-3515/\nhttps://www.suse.com/security/cve/CVE-2024-3516/\nhttps://www.suse.com/security/cve/CVE-2024-3832/\nhttps://www.suse.com/security/cve/CVE-2024-3833/\nhttps://www.suse.com/security/cve/CVE-2024-3834/\nhttps://www.suse.com/security/cve/CVE-2024-3837/\nhttps://www.suse.com/security/cve/CVE-2024-3838/\nhttps://www.suse.com/security/cve/CVE-2024-3839/\nhttps://www.suse.com/security/cve/CVE-2024-3840/\nhttps://www.suse.com/security/cve/CVE-2024-3841/\nhttps://www.suse.com/security/cve/CVE-2024-3843/\nhttps://www.suse.com/security/cve/CVE-2024-3844/\nhttps://www.suse.com/security/cve/CVE-2024-3845/\nhttps://www.suse.com/security/cve/CVE-2024-3846/\nhttps://www.suse.com/security/cve/CVE-2024-3847/\nhttps://www.suse.com/security/cve/CVE-2024-4058/\nhttps://www.suse.com/security/cve/CVE-2024-4059/\nhttps://www.suse.com/security/cve/CVE-2024-4060/\nhttps://www.suse.com/security/cve/CVE-2024-4331/\nhttps://www.suse.com/security/cve/CVE-2024-4368/\nhttps://www.suse.com/security/cve/CVE-2024-4558/\nhttps://www.suse.com/security/cve/CVE-2024-4559/\nhttps://www.suse.com/security/cve/CVE-2024-4671/\n",
+     "source": {
+      "id": 21,
+      "name": "csaf_opensuse"
+     },
+     "summary": "chromedriver-124.0.6367.201-1.1 on GA media"
+    },
+    "id": "95101559-0749-322b-a1e2-5273d833f9a7"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "012e717e-32e4-33e0-ae4d-82b5c99449be",
+       "product": {
+        "name": "libQt5Pdf5-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0555ef9e-20ba-3619-970b-860864d7d533",
+       "product": {
+        "name": "libqt5-qtwebengine-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0918a733-ef58-3a0c-8198-d26ac8d5ffd3",
+       "product": {
+        "name": "libqt5-qtpdf-private-headers-devel-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0da59d0e-32f1-3b91-a681-9e514805b151",
+       "product": {
+        "name": "libqt5-qtpdf-imports-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0dec02d5-93cb-387f-917e-f84568fe1053",
+       "product": {
+        "name": "libqt5-qtpdf-examples-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0f121f71-4426-3f34-8298-38fe822a6e5b",
+       "product": {
+        "name": "libqt5-qtwebengine-private-headers-devel-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "11a9af7d-f078-32c9-80c4-87646c2c732f",
+       "product": {
+        "name": "libQt5PdfWidgets5-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "13824125-8815-3d12-8adb-2c0e2e054c92",
+       "product": {
+        "name": "openSUSE Tumbleweed",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1561fcf0-7299-34ba-bdc9-d4f1d5342ff7",
+       "product": {
+        "name": "libqt5-qtpdf-examples-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "166f66af-6c2f-38b7-96ec-c6adab20f0e4",
+       "product": {
+        "name": "libqt5-qtpdf-examples-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "17ae3f03-f5cd-3f28-ac5c-24d905ead9bc",
+       "product": {
+        "name": "libqt5-qtpdf-private-headers-devel-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "2c7b80dc-3344-3018-8fff-eea6c116ccf0",
+       "product": {
+        "name": "libqt5-qtpdf-imports-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "308f6102-272e-3816-a231-537e5725473b",
+       "product": {
+        "name": "libqt5-qtpdf-examples-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "397f563a-0769-3fee-9cb1-a9b14a20a8c7",
+       "product": {
+        "name": "libqt5-qtwebengine-private-headers-devel-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "3bea7b07-79a6-3fbc-98fb-d0e81140d80a",
+       "product": {
+        "name": "libqt5-qtwebengine-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "3c2e892d-efdc-3a8f-a825-31703fea4982",
+       "product": {
+        "name": "libqt5-qtpdf-imports-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "405ed789-12ea-3759-bf93-7974f9dff4c6",
+       "product": {
+        "name": "libqt5-qtwebengine-examples-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "439fe6cf-396b-3e2e-b158-55535549c694",
+       "product": {
+        "name": "libQt5PdfWidgets5-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "442eb2d2-70fe-34f0-a3e2-b1fe23c6697e",
+       "product": {
+        "name": "libqt5-qtwebengine-examples-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4578cc47-c57a-3494-9409-cdcb52fb341c",
+       "product": {
+        "name": "libqt5-qtpdf-devel-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4700cea9-d6ad-3c4c-9a24-69f54487cefa",
+       "product": {
+        "name": "libqt5-qtpdf-devel-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4bb0b796-6456-3c96-84c0-62e337787fac",
+       "product": {
+        "name": "libqt5-qtwebengine-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4bee6259-0b2c-30d4-9439-1c997f5c4e0c",
+       "product": {
+        "name": "libqt5-qtpdf-examples-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4eb23d40-feee-31d6-b05d-34b62d50e840",
+       "product": {
+        "name": "libqt5-qtpdf-private-headers-devel-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "55a48055-02e9-3766-89df-fe7ec7dfba2b",
+       "product": {
+        "name": "libqt5-qtwebengine-devel-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "593174e5-e856-3e41-9693-2e68eee36434",
+       "product": {
+        "name": "libqt5-qtwebengine-examples-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5a9aa240-5f32-333e-8873-52eeccefdbe6",
+       "product": {
+        "name": "libqt5-qtpdf-devel-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "609a56dc-2b75-3407-8111-f9c6e831ea6c",
+       "product": {
+        "name": "libQt5PdfWidgets5-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "620e8941-4273-38a9-b5ee-7ec078318b8c",
+       "product": {
+        "name": "libqt5-qtwebengine-examples-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6394c00b-5781-32e1-85fa-f47928d31654",
+       "product": {
+        "name": "libqt5-qtpdf-private-headers-devel-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "65ea0793-9570-3d8d-9532-cd24915f3ec8",
+       "product": {
+        "name": "libqt5-qtpdf-imports-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6982050f-e25b-3c56-9ca6-5611e0e62859",
+       "product": {
+        "name": "libQt5Pdf5-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6a16fc57-1ee3-3fe1-8449-5a248b8253ec",
+       "product": {
+        "name": "libQt5Pdf5-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6b8bb702-715a-3102-86f1-19adca589558",
+       "product": {
+        "name": "libqt5-qtwebengine-devel-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6d80c05d-e088-3b0e-a9d5-338e097fa866",
+       "product": {
+        "name": "libqt5-qtpdf-imports-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6e973592-afde-3244-ada9-eab23774e93d",
+       "product": {
+        "name": "libqt5-qtpdf-examples-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "733a0095-d807-3fad-ba35-aed94f0f02a6",
+       "product": {
+        "name": "libqt5-qtpdf-devel-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7576856c-9abe-3379-9a1d-49c20ad513d2",
+       "product": {
+        "name": "libQt5Pdf5-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "75a9b9d8-36c7-3498-9cd9-1df1e06bc599",
+       "product": {
+        "name": "libQt5PdfWidgets5-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "75c0532f-f426-3668-bd4b-739b84bed608",
+       "product": {
+        "name": "libqt5-qtwebengine-devel-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "760bdf57-8a65-3002-a1f3-e7fa503ddfa8",
+       "product": {
+        "name": "libqt5-qtpdf-examples-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7751b680-7905-331c-898e-b373a22f94ad",
+       "product": {
+        "name": "libQt5PdfWidgets5-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "788da8dc-dbd0-3f10-a432-97b32f09b32e",
+       "product": {
+        "name": "libqt5-qtwebengine-private-headers-devel-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7923b62b-2296-3d81-900f-f9bd066598d5",
+       "product": {
+        "name": "libqt5-qtwebengine-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8133734d-dcb6-354a-8001-b5cb6a1a3f79",
+       "product": {
+        "name": "libqt5-qtpdf-imports-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "89dd089a-5420-3fc0-a102-b21e81c3259f",
+       "product": {
+        "name": "libqt5-qtpdf-imports-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8cff6d9e-cafa-31cd-950a-776d670c2ab5",
+       "product": {
+        "name": "libqt5-qtpdf-devel-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8e27c1d6-c1fe-3a32-b873-4de95c0853b6",
+       "product": {
+        "name": "libqt5-qtpdf-devel-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8e773bf6-2672-3c89-9330-627fd77f7684",
+       "product": {
+        "name": "libQt5Pdf5-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "8f25a370-29bb-3198-9c36-8a0f62d947e6",
+       "product": {
+        "name": "libqt5-qtpdf-private-headers-devel-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9bfbb010-01b8-332f-abe2-f7bebd20f353",
+       "product": {
+        "name": "libqt5-qtwebengine-private-headers-devel-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9e5b71bc-2799-330c-8cdf-8ad0206e9951",
+       "product": {
+        "name": "libQt5Pdf5-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9fc46ef1-69b6-3b87-9586-9933a72ccaee",
+       "product": {
+        "name": "libqt5-qtwebengine-private-headers-devel-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "a7d8e648-3602-34bf-836b-d474bcb28499",
+       "product": {
+        "name": "libqt5-qtpdf-examples-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "aac5198a-d28a-3d00-99ae-50ef0576e36f",
+       "product": {
+        "name": "libQt5PdfWidgets5-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "aad30e14-edc8-3bdb-bdc1-371d79726aae",
+       "product": {
+        "name": "libqt5-qtwebengine-examples-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "abb4a0d3-fb63-324a-bd24-4199fbffe20c",
+       "product": {
+        "name": "libQt5Pdf5-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "abb4aa51-722b-3926-b956-7afa3bc480f6",
+       "product": {
+        "name": "libqt5-qtpdf-imports-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "adc67cd9-bf5b-374c-b073-17edd035f42d",
+       "product": {
+        "name": "libqt5-qtpdf-devel-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b298d514-33a7-3903-b147-2c0ed8b1239c",
+       "product": {
+        "name": "libQt5PdfWidgets5-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b6791bc0-3867-319c-9f67-f21d2f91f9f5",
+       "product": {
+        "name": "libqt5-qtwebengine-private-headers-devel-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b70c23f6-bb3c-3f78-b6ab-7304b6d58f3d",
+       "product": {
+        "name": "libQt5PdfWidgets5-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b7605be2-44d0-3ab1-ae9e-6b6b78d1dc44",
+       "product": {
+        "name": "libqt5-qtpdf-private-headers-devel-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b7c41038-f8b4-3c21-8dfd-a6f6f99a7450",
+       "product": {
+        "name": "libqt5-qtwebengine-examples-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b80bd9be-4bad-3a31-9d7e-641fb7188590",
+       "product": {
+        "name": "libqt5-qtwebengine-private-headers-devel-0:5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bc50bb00-6e97-3f3f-b1db-386047f2d2f5",
+       "product": {
+        "name": "libqt5-qtwebengine-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bdc5d9d0-5e0f-3dc8-b31d-78913a8a4c91",
+       "product": {
+        "name": "libqt5-qtwebengine-private-headers-devel-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c012277e-226a-378b-b48f-9ec3c1cdf95e",
+       "product": {
+        "name": "libqt5-qtwebengine-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c35e6121-60a2-3f2c-a98e-278aee0a6126",
+       "product": {
+        "name": "libqt5-qtwebengine-examples-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "c9c0be62-1c73-3d32-83ea-3e48efb3b21d",
+       "product": {
+        "name": "libqt5-qtwebengine-devel-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ca9584a0-7d58-3bd7-8504-1c7198e2e3ae",
+       "product": {
+        "name": "libqt5-qtwebengine-examples-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cd8cb13a-d6bb-3d8b-8592-4ed66eb62625",
+       "product": {
+        "name": "libQt5Pdf5-5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ce65e8a6-47c2-36de-8edd-b34ebc337fa4",
+       "product": {
+        "name": "libqt5-qtwebengine-devel-5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d159568f-cb76-3703-8242-da985f0345ae",
+       "product": {
+        "name": "libqt5-qtwebengine-devel-0:5.15.18-1.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "d9902a36-ed03-307e-b861-14d97d82204e",
+       "product": {
+        "name": "libqt5-qtwebengine-devel-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "da4f8393-71a6-3745-999a-1a6c9bd50737",
+       "product": {
+        "name": "libqt5-qtpdf-devel-0:5.15.18-1.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e77c47de-d3e8-307b-b381-18a5480d16ec",
+       "product": {
+        "name": "libqt5-qtwebengine-0:5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ee21905f-84fb-3e76-b07e-c5e517346253",
+       "product": {
+        "name": "libqt5-qtpdf-private-headers-devel-5.15.18-1.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f2a11247-9222-30cf-a961-faa70845fc90",
+       "product": {
+        "name": "libqt5-qtwebengine-devel-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f39dc8bd-2b9b-38db-8a3c-bf46829667fc",
+       "product": {
+        "name": "libqt5-qtpdf-private-headers-devel-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "fb309078-13b3-3b5b-aa12-943e5f8da76f",
+       "product": {
+        "name": "libqt5-qtwebengine-5.15.18-1.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-3157\nCVE-2024-3516\nCVE-2024-3837\nCVE-2024-3839\nCVE-2024-3914\nCVE-2024-4058\nCVE-2024-45492\nCVE-2024-4558\nCVE-2024-4761\nCVE-2024-5158\nCVE-2024-5496\nCVE-2024-5846\nCVE-2024-6291\nCVE-2024-6989\nCVE-2024-6996\nCVE-2024-7532\nCVE-2024-7536\nCVE-2024-7965\nCVE-2024-7967\nCVE-2024-7971\nCVE-2024-8198\nCVE-2024-8636\nCVE-2024-9123\nCVE-2024-9602\nCVE-2024-9603\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 5, 2024, 12:00:00 AM",
+     "dateUpdated": "Nov 15, 2026, 8:39:22 PM",
+     "description": "libQt5Pdf5-5.15.18-1.1 on GA media",
+     "id": "openSUSE-SU-2024:14548-1",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2024/opensuse-su-2024_14548-1.json\nhttps://www.suse.com/security/cve/CVE-2024-3157/\nhttps://www.suse.com/security/cve/CVE-2024-3516/\nhttps://www.suse.com/security/cve/CVE-2024-3837/\nhttps://www.suse.com/security/cve/CVE-2024-3839/\nhttps://www.suse.com/security/cve/CVE-2024-3914/\nhttps://www.suse.com/security/cve/CVE-2024-4058/\nhttps://www.suse.com/security/cve/CVE-2024-45492/\nhttps://www.suse.com/security/cve/CVE-2024-4558/\nhttps://www.suse.com/security/cve/CVE-2024-4761/\nhttps://www.suse.com/security/cve/CVE-2024-5158/\nhttps://www.suse.com/security/cve/CVE-2024-5496/\nhttps://www.suse.com/security/cve/CVE-2024-5846/\nhttps://www.suse.com/security/cve/CVE-2024-6291/\nhttps://www.suse.com/security/cve/CVE-2024-6989/\nhttps://www.suse.com/security/cve/CVE-2024-6996/\nhttps://www.suse.com/security/cve/CVE-2024-7532/\nhttps://www.suse.com/security/cve/CVE-2024-7536/\nhttps://www.suse.com/security/cve/CVE-2024-7965/\nhttps://www.suse.com/security/cve/CVE-2024-7967/\nhttps://www.suse.com/security/cve/CVE-2024-7971/\nhttps://www.suse.com/security/cve/CVE-2024-8198/\nhttps://www.suse.com/security/cve/CVE-2024-8636/\nhttps://www.suse.com/security/cve/CVE-2024-9123/\nhttps://www.suse.com/security/cve/CVE-2024-9602/\nhttps://www.suse.com/security/cve/CVE-2024-9603/\n",
+     "source": {
+      "id": 21,
+      "name": "csaf_opensuse"
+     },
+     "summary": "libQt5Pdf5-5.15.18-1.1 on GA media"
+    },
+    "id": "d26ba8e2-ccf7-30ad-89b6-9bdda1f40f8e"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "15a7b3f4-d744-33ac-83d5-ab4785847f96",
+       "product": {
+        "name": "Fedora Linux",
+        "vendor": {
+         "name": "Fedora"
+        }
+       }
+      },
+      {
+       "id": "9b376dcf-3292-347e-b91f-dd7da6436eb9",
+       "product": {
+        "name": "Chrome",
+        "vendor": {
+         "name": "Google"
+        }
+       }
+      },
+      {
+       "id": "ab0d0fd1-8cba-31f9-b4cb-594756be50de",
+       "product": {
+        "name": "SUSE openSUSE",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b78045c3-5c6f-3f71-b36a-3bd2a708f8bb",
+       "product": {
+        "name": "Edge",
+        "vendor": {
+         "name": "AVEVA"
+        }
+       }
+      },
+      {
+       "id": "f15a7fcc-e242-308e-995d-130c4cd0a792",
+       "product": {
+        "name": "Debian Linux",
+        "vendor": {
+         "name": "Debian"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2024-3157\nCVE-2024-3515\nCVE-2024-3516\n",
+     "baseScore": 0.0,
+     "datePublished": "Apr 10, 2024, 10:00:00 PM",
+     "dateUpdated": "May 23, 2024, 10:00:00 PM",
+     "description": "Google Chrome / Microsoft Edge: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2024-0846",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-0846.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0846\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Google Chrome / Microsoft Edge ausnutzen, um beliebigen Programmcode auszuführen und weitere, nicht spezifizierte Auswirkungen zu verursachen."
+    },
+    "id": "f23ce8d8-941e-391e-b736-9cdf1d5b50a9"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "ac7caf52-11ce-3883-984a-48dc0efba56f",
+    "product": {
+     "name": "Chrome",
+     "vendor": {
+      "name": "Google"
+     }
+    },
+    "product_version": "123.0.6312.122 <123.0.6312.122"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "80c05c7a-cf68-3da1-b0c1-5a36dfa88482",
+    "vendor": {
+     "name": "Google"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "4a1a028d-8752-3b66-bd83-4170f4b7bd4e",
+    "vulnerability": {
+     "aliases": "CVE-2024-3157\nGHSA-4m4g-p795-cmq7\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 17, 2026, 6:03:14 AM",
+     "datePublished": "Apr 10, 2024, 9:30:32 PM",
+     "dateUpdated": "Dec 16, 2026, 10:16:41 PM",
+     "description": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)",
+     "enisa_id": "EUVD-2024-31754\n",
+     "epss": 0.0,
+     "id": "GHSA-4m4g-p795-cmq7",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157\nhttps://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html\nhttps://issues.chromium.org/issues/331237485\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NDHNEFD76ORM7WBWAEZT6HSYDMZVIED4\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "9ae3c425-0ab1-3fab-af25-d5c2dd56a8ed",
+    "vulnerability": {
+     "assigner": "Chrome",
+     "baseScore": 8.3,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "datePublished": "Apr 10, 2024, 6:41:38 PM",
+     "dateUpdated": "Dec 16, 2026, 8:58:24 PM",
+     "description": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)",
+     "enisa_id": "EUVD-2024-31754\n",
+     "epss": 0.85,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+     "id": "CVE-2024-3157",
+     "references": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html\nhttps://issues.chromium.org/issues/331237485\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NDHNEFD76ORM7WBWAEZT6HSYDMZVIED4/\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "a0b68f1f-04e6-3d9a-ab31-dfbaa5e7da30",
+       "product": {
+        "name": "Chrome",
+        "vendor": {
+         "name": "Google"
+        }
+       },
+       "product_version": "123.0.6312.122 <123.0.6312.122"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "26c5b029-4abc-3496-a62e-e5a9fe685b4a",
+       "vendor": {
+        "name": "Google"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "c60c5ca4-4274-34f6-b278-451607656f71",
+  "epss": 0.85,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
+  "id": "EUVD-2024-31754",
+  "references": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html\nhttps://issues.chromium.org/issues/331237485\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NDHNEFD76ORM7WBWAEZT6HSYDMZVIED4/\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/\nhttps://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2024-31754",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 16, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "Chrome",
+      "vendor": "Google",
+      "versions": [
+       {
+        "lessThan": "123.0.6312.122",
+        "status": "affected",
+        "version": "123.0.6312.122",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "chrome-cve-admin@google.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-30",
+  "cisaExploitAdd": "2026-12-16",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E8445CD7-B513-48C1-9EF0-4B57C9ED6654",
+        "versionEndExcluding": "123.0.6312.122",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:fedoraproject:fedora:38:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CC559B26-5DFC-4B7A-A27C-B77DE755DFF9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:fedoraproject:fedora:39:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B8EDB836-4E6A-4B71-B9B2-AA3E03E0F646",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:fedoraproject:fedora:40:*:*:*:*:*:*:*",
+        "matchCriteriaId": "CA277A6C-83EC-4536-9125-97B84C4FAF59",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)"
+   },
+   {
+    "lang": "es",
+    "value": "El acceso a la memoria fuera de los límites en Compositing en Google Chrome anterior a 123.0.6312.122 permitía a un atacante remoto que había comprometido el proceso de la GPU realizar potencialmente un escape de la zona de pruebas mediante gestos específicos de la interfaz de usuario. (Severidad de seguridad de Chrome: alta)"
+   }
+  ],
+  "id": "CVE-2024-3157",
+  "lastModified": "2026-12-16T21:19:30.600",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.6,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 6.0,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "HIGH",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 8.3,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 1.6,
+     "impactScore": 6.0,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2024-3157",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-16T18:36:38.367788Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2024-04-10T19:15:49.623",
+  "references": [
+   {
+    "source": "chrome-cve-admin@google.com",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html"
+   },
+   {
+    "source": "chrome-cve-admin@google.com",
+    "tags": [
+     "Exploit",
+     "Issue Tracking"
+    ],
+    "url": "https://issues.chromium.org/issues/331237485"
+   },
+   {
+    "source": "chrome-cve-admin@google.com",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/"
+   },
+   {
+    "source": "chrome-cve-admin@google.com",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/"
+   },
+   {
+    "source": "chrome-cve-admin@google.com",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NDHNEFD76ORM7WBWAEZT6HSYDMZVIED4/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Exploit",
+     "Issue Tracking"
+    ],
+    "url": "https://issues.chromium.org/issues/331237485"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Mailing List"
+    ],
+    "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NDHNEFD76ORM7WBWAEZT6HSYDMZVIED4/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157"
+   }
+  ],
+  "sourceIdentifier": "chrome-cve-admin@google.com",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-787"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-787"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
