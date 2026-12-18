@@ -33,7 +33,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Jun 6, 2024, 3:33:29 PM",
-  "dateUpdated": "Dec 16, 2026, 8:58:28 PM",
+  "dateUpdated": "Dec 17, 2026, 4:56:30 AM",
   "description": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by  /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11.3, 2.10.12, and 2.9.17.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
@@ -82,9 +82,9 @@
     "vulnerability": {
      "aliases": "GHSA-87p9-x75h-p4j2\nCVE-2024-37152\n",
      "baseScore": null,
-     "dataProcessed": "Dec 13, 2026, 2:40:19 AM",
+     "dataProcessed": "Dec 18, 2026, 6:01:30 AM",
      "datePublished": "Jun 6, 2024, 9:27:43 PM",
-     "dateUpdated": "Jun 17, 2024, 3:26:55 PM",
+     "dateUpdated": "Dec 17, 2026, 9:16:01 PM",
      "description": "Unauthenticated Access to sensitive settings in Argo CD",
      "enisa_id": "EUVD-2024-1978\n",
      "epss": 0.0,
@@ -101,9 +101,9 @@
      "baseScore": 5.3,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "dataProcessed": "Dec 18, 2026, 7:03:32 AM",
      "datePublished": "Jun 6, 2024, 3:33:29 PM",
-     "dateUpdated": "Dec 16, 2026, 8:58:28 PM",
+     "dateUpdated": "Dec 17, 2026, 4:56:30 AM",
      "description": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by  /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11.3, 2.10.12, and 2.9.17.",
      "enisa_id": "EUVD-2024-1978\n",
      "epss": 2.35,
@@ -247,7 +247,7 @@
    }
   ],
   "id": "CVE-2024-37152",
-  "lastModified": "2026-12-16T21:19:30.260",
+  "lastModified": "2026-12-17T15:21:09.193",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -308,7 +308,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-16T18:37:30.382042Z",
+      "timestamp": "2026-12-16T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -346,15 +346,21 @@
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory"
+    ],
     "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-37152"
    }
   ],
   "sourceIdentifier": "security-advisories@github.com",
-  "vulnStatus": "Undergoing Analysis",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [

@@ -32,7 +32,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Oct 10, 2023, 6:38:34 PM",
-  "dateUpdated": "Dec 16, 2026, 8:58:29 PM",
+  "dateUpdated": "Dec 17, 2026, 4:56:29 AM",
   "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
   "enisaIdAdvisory": [
    {
@@ -4225,9 +4225,9 @@
      "baseScore": 5.3,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "dataProcessed": "Dec 18, 2026, 6:00:52 AM",
      "datePublished": "Oct 10, 2023, 6:38:34 PM",
-     "dateUpdated": "Dec 16, 2026, 8:58:29 PM",
+     "dateUpdated": "Dec 17, 2026, 4:56:29 AM",
      "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
      "enisa_id": "EUVD-2023-2799\n",
      "epss": 5.88,
@@ -4746,7 +4746,7 @@
    }
   ],
   "id": "CVE-2023-45648",
-  "lastModified": "2026-12-16T21:19:29.770",
+  "lastModified": "2026-12-17T15:21:07.650",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -4807,7 +4807,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-16T18:37:33.965113Z",
+      "timestamp": "2026-12-16T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -4868,15 +4868,21 @@
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory"
+    ],
     "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648"
    }
   ],
   "sourceIdentifier": "security@apache.org",
-  "vulnStatus": "Undergoing Analysis",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [

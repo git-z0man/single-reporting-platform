@@ -32,7 +32,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
   "baseScoreVersion": "3.1",
   "datePublished": "Jul 1, 2024, 6:14:47 PM",
-  "dateUpdated": "Dec 16, 2026, 8:58:28 PM",
+  "dateUpdated": "Dec 17, 2026, 4:56:34 AM",
   "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
   "enisaIdAdvisory": [
    {
@@ -15365,9 +15365,9 @@
      "baseScore": 8.1,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "dataProcessed": "Dec 18, 2026, 7:03:32 AM",
      "datePublished": "Jul 1, 2024, 6:14:47 PM",
-     "dateUpdated": "Dec 16, 2026, 8:58:28 PM",
+     "dateUpdated": "Dec 17, 2026, 4:56:34 AM",
      "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
      "enisa_id": "EUVD-2024-37355\n",
      "epss": 2.46,
@@ -15402,7 +15402,7 @@
     "vulnerability": {
      "aliases": "GHSA-x6g9-g4wf-qrf7\nCVE-2024-38474\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 17, 2026, 6:03:14 AM",
+     "dataProcessed": "Dec 18, 2026, 6:01:30 AM",
      "datePublished": "Jul 1, 2024, 9:31:14 PM",
      "dateUpdated": "Dec 16, 2026, 10:16:42 PM",
      "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
@@ -15504,7 +15504,7 @@
    }
   ],
   "id": "CVE-2024-38474",
-  "lastModified": "2026-12-16T21:19:30.437",
+  "lastModified": "2026-12-17T15:21:09.397",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -15565,7 +15565,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-16T18:37:22.933517Z",
+      "timestamp": "2026-12-16T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -15610,15 +15610,21 @@
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory"
+    ],
     "url": "https://www.acn.gov.it/portale/en/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-38474"
    }
   ],
   "sourceIdentifier": "security@apache.org",
-  "vulnStatus": "Undergoing Analysis",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
