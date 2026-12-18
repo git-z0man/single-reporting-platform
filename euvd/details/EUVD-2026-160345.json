@@ -1,0 +1,311 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-154269",
+  "cwes": [
+   "CWE-862"
+  ],
+  "dateAdded": "2026-12-17",
+  "dueDate": "2026-12-20",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+  "product": "Core",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+  "vendorProject": "Drupal",
+  "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-154269\nGHSA-j82v-j83q-rmmq\n",
+  "assigner": "drupal",
+  "baseScore": 5.3,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 17, 2026, 8:24:33 PM",
+  "dateUpdated": "Dec 17, 2026, 8:58:23 PM",
+  "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "22128586-02ed-3244-9532-3a8bcc623ed7",
+    "product": {
+     "name": "drupal core",
+     "vendor": {
+      "name": "Drupal"
+     }
+    },
+    "product_version": "11.0.0 <11.4.15"
+   },
+   {
+    "id": "4cb2e9a5-e570-3013-9e0d-f67f61d4d216",
+    "product": {
+     "name": "drupal core",
+     "vendor": {
+      "name": "Drupal"
+     }
+    },
+    "product_version": "11.5.0 <11.5.1"
+   },
+   {
+    "id": "52049199-1d57-3cba-9258-626fd641986f",
+    "product": {
+     "name": "drupal core",
+     "vendor": {
+      "name": "Drupal"
+     }
+    },
+    "product_version": "0.0.0 <10.6.24"
+   },
+   {
+    "id": "b2d8df43-f036-31f1-9bf4-81453ac8212c",
+    "product": {
+     "name": "drupal core",
+     "vendor": {
+      "name": "Drupal"
+     }
+    },
+    "product_version": "12.0.0 <12.0.1"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "51da2a4c-2625-39f2-98e2-ba0a54bf0150",
+    "vendor": {
+     "name": "Drupal"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "089f415b-ceef-3e8d-b7e2-6bcec84d3581",
+    "vulnerability": {
+     "assigner": "drupal",
+     "baseScore": 5.3,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 18, 2026, 7:03:12 AM",
+     "datePublished": "Dec 17, 2026, 8:24:33 PM",
+     "dateUpdated": "Dec 17, 2026, 8:58:23 PM",
+     "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+     "enisa_id": "EUVD-2026-160345\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 17, 2026, 12:00:00 AM",
+     "id": "CVE-2026-154269",
+     "references": "https://www.drupal.org/sa-core-2026-020\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "5e410561-c51b-3f9e-afa5-bcd4e555eba2",
+       "product": {
+        "name": "drupal core",
+        "vendor": {
+         "name": "Drupal"
+        }
+       },
+       "product_version": "12.0.0 <12.0.1"
+      },
+      {
+       "id": "a25c5ae1-5f68-3ca6-ace1-876c1f0cbfb7",
+       "product": {
+        "name": "drupal core",
+        "vendor": {
+         "name": "Drupal"
+        }
+       },
+       "product_version": "0.0.0 <10.6.24"
+      },
+      {
+       "id": "cc21a3cc-a972-3020-9475-c78a65551822",
+       "product": {
+        "name": "drupal core",
+        "vendor": {
+         "name": "Drupal"
+        }
+       },
+       "product_version": "11.0.0 <11.4.15"
+      },
+      {
+       "id": "f3b4e04a-ea17-3df8-a78d-24cd26196b32",
+       "product": {
+        "name": "drupal core",
+        "vendor": {
+         "name": "Drupal"
+        }
+       },
+       "product_version": "11.5.0 <11.5.1"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "78208346-9b01-3b79-8483-4bec1ed9ca13",
+       "vendor": {
+        "name": "Drupal"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "5b7bd9a9-6e56-3b21-a9a4-991b60dc268f",
+    "vulnerability": {
+     "aliases": "GHSA-j82v-j83q-rmmq\nCVE-2026-154269\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 18, 2026, 7:07:38 AM",
+     "datePublished": "Dec 17, 2026, 9:35:06 PM",
+     "dateUpdated": "Dec 17, 2026, 9:35:06 PM",
+     "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+     "enisa_id": "EUVD-2026-160345\n",
+     "epss": 0.0,
+     "id": "GHSA-j82v-j83q-rmmq",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269\nhttps://www.drupal.org/sa-core-2026-020\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "575b2be4-f8d5-3f4a-b571-dc5d46f772ab",
+  "epss": 0.0,
+  "exploitedSince": "Dec 17, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-160345",
+  "references": "https://www.drupal.org/sa-core-2026-020\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-160345",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 17, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "collectionURL": "https://www.drupal.org/project/drupal",
+      "product": "Drupal core",
+      "repo": "https://git.drupalcode.org/project/drupal",
+      "vendor": "Drupal",
+      "versions": [
+       {
+        "lessThan": "10.6.24",
+        "status": "affected",
+        "version": "0.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.4.15",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.5.1",
+        "status": "affected",
+        "version": "11.5.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "12.0.1",
+        "status": "affected",
+        "version": "12.0.0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "mlhess@drupal.org"
+   }
+  ],
+  "cisaActionDue": "2026-12-20",
+  "cisaExploitAdd": "2026-12-17",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1."
+   }
+  ],
+  "id": "CVE-2026-154269",
+  "lastModified": "2026-12-17T21:18:06.430",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 5.3,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 1.4,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-154269",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-17T20:35:36.527384Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-17T21:18:06.430",
+  "references": [
+   {
+    "source": "mlhess@drupal.org",
+    "url": "https://www.drupal.org/sa-core-2026-020"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269"
+   }
+  ],
+  "sourceIdentifier": "mlhess@drupal.org",
+  "vulnStatus": "Received",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-863"
+     }
+    ],
+    "source": "mlhess@drupal.org",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

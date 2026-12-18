@@ -28,7 +28,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Mar 21, 2025, 2:34:49 PM",
-  "dateUpdated": "Dec 16, 2026, 8:58:25 PM",
+  "dateUpdated": "Dec 17, 2026, 4:55:44 AM",
   "description": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
   "enisaIdAdvisory": [
    {
@@ -306,9 +306,9 @@
      "baseScore": 9.1,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 17, 2026, 7:03:27 AM",
+     "dataProcessed": "Dec 18, 2026, 7:03:33 AM",
      "datePublished": "Mar 21, 2025, 2:34:49 PM",
-     "dateUpdated": "Dec 16, 2026, 8:58:25 PM",
+     "dateUpdated": "Dec 17, 2026, 4:55:44 AM",
      "description": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
      "enisa_id": "EUVD-2025-7243\n",
      "epss": 99.23,
@@ -380,16 +380,16 @@
    "avg30d": 2.0,
    "avg7d": 1.0,
    "avg90d": 12.0,
-   "cisaKevFlag": false,
+   "cisaKevFlag": true,
    "connections1d": 3,
    "cveId": "CVE-2025-29927",
    "firstSeenAt": "Aug 10, 2026, 3:00:00 AM",
    "isNew": false,
-   "lastSeenAt": "Dec 16, 2026, 7:22:42 AM",
+   "lastSeenAt": "Dec 17, 2026, 7:20:07 AM",
    "product": "Next.js",
    "source": "shadowserver",
    "trend": "UPTICK",
-   "uniqueIps1d": 2,
+   "uniqueIps1d": 1,
    "vendor": "Next.js",
    "vulnClass": "web-app-framework",
    "vulnSeverity": "Critical"
@@ -492,7 +492,7 @@
    }
   ],
   "id": "CVE-2025-29927",
-  "lastModified": "2026-12-16T21:19:30.840",
+  "lastModified": "2026-12-17T15:21:11.467",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -533,7 +533,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-16T18:36:45.698808Z",
+      "timestamp": "2025-03-25T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -600,15 +600,21 @@
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory"
+    ],
     "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927"
    }
   ],
   "sourceIdentifier": "security-advisories@github.com",
-  "vulnStatus": "Undergoing Analysis",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
