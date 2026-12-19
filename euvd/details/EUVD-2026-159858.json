@@ -1,0 +1,235 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-152079",
+  "cwes": [
+   "CWE-78"
+  ],
+  "dateAdded": "2026-12-18",
+  "dueDate": "2027-01-01",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://security-advisory.acronis.com/advisories/SEC-12778 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+  "product": "Acronis Backup",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+  "vendorProject": "Acronis",
+  "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-152079\nGHSA-rqqr-6cx7-fcvj\n",
+  "assigner": "Acronis",
+  "baseScore": 8.8,
+  "baseScoreVector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "baseScoreVersion": "3.0",
+  "datePublished": "Dec 17, 2026, 2:56:53 PM",
+  "dateUpdated": "Dec 18, 2026, 9:20:18 PM",
+  "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "b3b608ec-3d59-37f0-9593-b777049efeda",
+    "product": {
+     "name": "Acronis Backup plugin for cPanel & WHM",
+     "vendor": {
+      "name": "Acronis"
+     }
+    },
+    "product_version": "unspecified <1.9.3.1039"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "1ac60209-b066-369f-8b6c-f6af38129d34",
+    "vendor": {
+     "name": "Acronis"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "03140336-4cea-373b-84ff-7ffc906a303e",
+    "vulnerability": {
+     "aliases": "CVE-2026-152079\nGHSA-rqqr-6cx7-fcvj\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 19, 2026, 6:01:07 AM",
+     "datePublished": "Dec 17, 2026, 3:33:33 PM",
+     "dateUpdated": "Dec 18, 2026, 9:32:16 PM",
+     "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+     "enisa_id": "EUVD-2026-159858\n",
+     "epss": 0.0,
+     "id": "GHSA-rqqr-6cx7-fcvj",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079\nhttps://security-advisory.acronis.com/advisories/SEC-12778\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "09a10db2-b3e5-31c4-a983-f645ec6be205",
+    "vulnerability": {
+     "assigner": "Acronis",
+     "baseScore": 8.8,
+     "baseScoreVector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+     "baseScoreVersion": "3.0",
+     "dataProcessed": "Dec 19, 2026, 7:03:12 AM",
+     "datePublished": "Dec 17, 2026, 2:56:53 PM",
+     "dateUpdated": "Dec 18, 2026, 9:20:18 PM",
+     "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+     "enisa_id": "EUVD-2026-159858\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 18, 2026, 12:00:00 AM",
+     "id": "CVE-2026-152079",
+     "references": "https://security-advisory.acronis.com/advisories/SEC-12778\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "b22038ae-c3fb-3de5-8528-6e0d4736e4a2",
+       "product": {
+        "name": "Acronis Backup plugin for cPanel & WHM",
+        "vendor": {
+         "name": "Acronis"
+        }
+       },
+       "product_version": "unspecified <1.9.3.1039"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "306eac6b-28f6-3659-a2ca-130cfa7184a0",
+       "vendor": {
+        "name": "Acronis"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "4fbb8d6c-27d1-3a37-a2c7-ba15748ce8df",
+  "epss": 0.0,
+  "exploitedSince": "Dec 18, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-159858",
+  "references": "https://security-advisory.acronis.com/advisories/SEC-12778\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-159858",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 18, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "platforms": [
+       "Linux"
+      ],
+      "product": "Acronis Backup plugin for cPanel & WHM",
+      "vendor": "Acronis",
+      "versions": [
+       {
+        "lessThan": "1.9.3.1039",
+        "status": "affected",
+        "version": "unspecified",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "security@acronis.com"
+   }
+  ],
+  "cisaActionDue": "2027-01-01",
+  "cisaExploitAdd": "2026-12-18",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039."
+   }
+  ],
+  "id": "CVE-2026-152079",
+  "lastModified": "2026-12-18T21:18:11.957",
+  "metrics": {
+   "cvssMetricV30": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "LOCAL",
+      "availabilityImpact": "HIGH",
+      "baseScore": 8.8,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "LOW",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.0"
+     },
+     "exploitabilityScore": 2.0,
+     "impactScore": 6.0,
+     "source": "security@acronis.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-152079",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-18T20:42:07.569485Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-17T15:24:44.807",
+  "references": [
+   {
+    "source": "security@acronis.com",
+    "url": "https://security-advisory.acronis.com/advisories/SEC-12778"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
+   }
+  ],
+  "sourceIdentifier": "security@acronis.com",
+  "vulnStatus": "Awaiting Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "security@acronis.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

@@ -28,7 +28,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Dec 17, 2026, 8:24:33 PM",
-  "dateUpdated": "Dec 17, 2026, 8:58:23 PM",
+  "dateUpdated": "Dec 18, 2026, 4:55:24 AM",
   "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
@@ -89,9 +89,9 @@
      "baseScore": 5.3,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 18, 2026, 7:03:12 AM",
+     "dataProcessed": "Dec 19, 2026, 7:03:19 AM",
      "datePublished": "Dec 17, 2026, 8:24:33 PM",
-     "dateUpdated": "Dec 17, 2026, 8:58:23 PM",
+     "dateUpdated": "Dec 18, 2026, 4:55:24 AM",
      "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
      "enisa_id": "EUVD-2026-160345\n",
      "epss": 0.0,
@@ -156,7 +156,7 @@
     "vulnerability": {
      "aliases": "GHSA-j82v-j83q-rmmq\nCVE-2026-154269\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 18, 2026, 7:07:38 AM",
+     "dataProcessed": "Dec 19, 2026, 6:01:07 AM",
      "datePublished": "Dec 17, 2026, 9:35:06 PM",
      "dateUpdated": "Dec 17, 2026, 9:35:06 PM",
      "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
@@ -227,6 +227,45 @@
   "cisaExploitAdd": "2026-12-17",
   "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
   "cisaVulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DF9FD7BC-5706-4B6D-BFF9-52E2DEA41C85",
+        "versionEndExcluding": "10.6.24",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "4BC2BAA2-0731-4114-B0FC-AE2EDA30F56E",
+        "versionEndExcluding": "11.4.15",
+        "versionStartIncluding": "11.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EE46677F-49B0-48A0-AC0E-12FF708C1A1B",
+        "versionEndExcluding": "11.5.1",
+        "versionStartIncluding": "11.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9298639C-23F5-4963-86C0-ED39C78C0A82",
+        "versionEndExcluding": "12.0.1",
+        "versionStartExcluding": "12.0.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
@@ -235,7 +274,7 @@
    }
   ],
   "id": "CVE-2026-154269",
-  "lastModified": "2026-12-17T21:18:06.430",
+  "lastModified": "2026-12-18T14:47:27.793",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -276,7 +315,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-17T20:35:36.527384Z",
+      "timestamp": "2026-12-17T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -286,15 +325,22 @@
   "references": [
    {
     "source": "mlhess@drupal.org",
+    "tags": [
+     "Vendor Advisory"
+    ],
     "url": "https://www.drupal.org/sa-core-2026-020"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269"
    }
   ],
   "sourceIdentifier": "mlhess@drupal.org",
-  "vulnStatus": "Received",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
