@@ -1,0 +1,214 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-155117",
+  "cwes": [
+   "CWE-426"
+  ],
+  "dateAdded": "2026-12-18",
+  "dueDate": "2026-12-21",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+  "product": "MiCollab",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+  "vendorProject": "Mitel",
+  "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-155117\nGHSA-ww2f-cqjh-mpj7\n",
+  "assigner": "mitre",
+  "baseScore": 7.8,
+  "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 18, 2026, 3:11:59 PM",
+  "dateUpdated": "Dec 18, 2026, 9:23:11 PM",
+  "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "188c66cd-e080-31c4-be5f-9296975ca0ac",
+    "product": {
+     "name": "micollab",
+     "vendor": {
+      "name": "Mitel"
+     }
+    },
+    "product_version": "0 <10.3 HF1 (10.3.0.105)"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "9d18f1bb-42d2-3f06-96de-7a04ac47a074",
+    "vendor": {
+     "name": "Mitel"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "20456369-56a0-3e6a-8697-0480ad245789",
+    "vulnerability": {
+     "assigner": "mitre",
+     "baseScore": 7.8,
+     "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 19, 2026, 6:00:17 AM",
+     "datePublished": "Dec 18, 2026, 3:11:59 PM",
+     "dateUpdated": "Dec 18, 2026, 9:23:11 PM",
+     "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+     "enisa_id": "EUVD-2026-161143\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 2, 2026, 12:00:00 AM",
+     "id": "CVE-2026-155117",
+     "references": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "bfa2dca2-ec8c-3ab7-8b5b-0328f1813bf5",
+       "product": {
+        "name": "micollab",
+        "vendor": {
+         "name": "Mitel"
+        }
+       },
+       "product_version": "0 <10.3 HF1 (10.3.0.105)"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "8092f881-a1e7-3ebd-aeb7-9e2ec69088c8",
+       "vendor": {
+        "name": "Mitel"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "a932a836-30de-3666-98e3-a9a6fdac09de",
+    "vulnerability": {
+     "aliases": "GHSA-ww2f-cqjh-mpj7\nCVE-2026-155117\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 19, 2026, 6:01:07 AM",
+     "datePublished": "Dec 18, 2026, 3:32:08 PM",
+     "dateUpdated": "Dec 18, 2026, 9:32:47 PM",
+     "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+     "enisa_id": "EUVD-2026-161143\n",
+     "epss": 0.0,
+     "id": "GHSA-ww2f-cqjh-mpj7",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "3c9ad340-7917-38bc-a4c8-42a9c5ec841c",
+  "epss": 0.0,
+  "exploitedSince": "Dec 2, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-161143",
+  "references": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-161143",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 18, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Dec 2, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "versions": [
+       {
+        "lessThan": "10.3 HF1 (10.3.0.105)",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "cve@mitre.org"
+   }
+  ],
+  "cisaActionDue": "2026-12-21",
+  "cisaExploitAdd": "2026-12-18",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026."
+   }
+  ],
+  "id": "CVE-2026-155117",
+  "lastModified": "2026-12-18T22:32:08.437",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "LOCAL",
+      "availabilityImpact": "HIGH",
+      "baseScore": 7.8,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "LOW",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 1.8,
+     "impactScore": 5.9,
+     "source": "cve@mitre.org",
+     "type": "Secondary"
+    }
+   ]
+  },
+  "published": "2026-12-18T15:18:32.153",
+  "references": [
+   {
+    "source": "cve@mitre.org",
+    "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117"
+   }
+  ],
+  "sourceIdentifier": "cve@mitre.org",
+  "vulnStatus": "Deferred",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-426"
+     }
+    ],
+    "source": "cve@mitre.org",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

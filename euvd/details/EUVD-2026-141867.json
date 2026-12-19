@@ -1,21 +1,6 @@
 {
  "cert_links": [],
- "cisa_kev": {
-  "cveID": "CVE-2026-80326",
-  "cwes": [
-   "CWE-281"
-  ],
-  "dateAdded": "2026-12-04",
-  "dueDate": "2026-12-07",
-  "forensicTriage": "Yes",
-  "knownRansomwareCampaignUse": "Unknown",
-  "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-  "product": "PingIDM",
-  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-  "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-  "vendorProject": "Ping Identity",
-  "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
- },
+ "cisa_kev": null,
  "euvd": {
   "aliases": "CVE-2026-80326\nGHSA-8pj6-qj35-67qr\n",
   "assigner": "Ping Identity",
@@ -23,7 +8,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 2, 2026, 8:48:10 PM",
-  "dateUpdated": "Dec 17, 2026, 8:13:41 PM",
+  "dateUpdated": "Dec 18, 2026, 4:55:22 AM",
   "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
@@ -122,7 +107,7 @@
     "vulnerability": {
      "aliases": "CVE-2026-80326\nGHSA-8pj6-qj35-67qr\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 17, 2026, 7:07:11 AM",
+     "dataProcessed": "Dec 18, 2026, 7:05:39 AM",
      "datePublished": "Dec 2, 2026, 9:32:25 PM",
      "dateUpdated": "Dec 4, 2026, 9:31:17 PM",
      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
@@ -141,9 +126,9 @@
      "baseScore": 9.3,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 18, 2026, 7:03:15 AM",
+     "dataProcessed": "Dec 19, 2026, 7:01:59 AM",
      "datePublished": "Dec 2, 2026, 8:48:10 PM",
-     "dateUpdated": "Dec 17, 2026, 8:13:41 PM",
+     "dateUpdated": "Dec 18, 2026, 4:55:22 AM",
      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
      "enisa_id": "EUVD-2026-141867\n",
      "epss": 2.53,
@@ -404,7 +389,7 @@
    }
   ],
   "id": "CVE-2026-80326",
-  "lastModified": "2026-12-17T21:18:12.810",
+  "lastModified": "2026-12-18T14:47:41.387",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -489,7 +474,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-17T20:13:38.939132Z",
+      "timestamp": "2026-12-04T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -513,7 +498,7 @@
    }
   ],
   "sourceIdentifier": "responsible-disclosure@pingidentity.com",
-  "vulnStatus": "Modified",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [

@@ -1,0 +1,236 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-146879",
+  "cwes": [
+   "CWE-798"
+  ],
+  "dateAdded": "2026-12-18",
+  "dueDate": "2026-12-21",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+  "product": "MiCollab",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+  "vendorProject": "Mitel",
+  "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-146879\nGHSA-283g-9cmw-j684\n",
+  "assigner": "mitre",
+  "baseScore": 6.5,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 18, 2026, 3:34:25 PM",
+  "dateUpdated": "Dec 18, 2026, 9:20:57 PM",
+  "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "258ce2a8-9b97-3e7e-812b-5305405d6f87",
+    "product": {
+     "name": "micollab",
+     "vendor": {
+      "name": "Mitel"
+     }
+    },
+    "product_version": "0 <10.3 HF1 (10.3.0.105)"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "4c8eeeee-a62f-3ba1-af20-652c2576552c",
+    "vendor": {
+     "name": "Mitel"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "771dbc85-29b4-3841-9bf0-a516dda11994",
+    "vulnerability": {
+     "assigner": "mitre",
+     "baseScore": 6.5,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 19, 2026, 7:03:08 AM",
+     "datePublished": "Dec 18, 2026, 3:34:25 PM",
+     "dateUpdated": "Dec 18, 2026, 9:20:57 PM",
+     "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+     "enisa_id": "EUVD-2026-161184\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 2, 2026, 12:00:00 AM",
+     "id": "CVE-2026-146879",
+     "references": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "ccb3066e-4cb7-31d0-af68-972358e6cfba",
+       "product": {
+        "name": "micollab",
+        "vendor": {
+         "name": "Mitel"
+        }
+       },
+       "product_version": "0 <10.3 HF1 (10.3.0.105)"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "3e561a90-1bac-3d52-ab4c-1d74ab304326",
+       "vendor": {
+        "name": "Mitel"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "b54eb0c3-4d01-39ac-9b21-810b7d4518a9",
+    "vulnerability": {
+     "aliases": "CVE-2026-146879\nGHSA-283g-9cmw-j684\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 19, 2026, 6:01:07 AM",
+     "datePublished": "Dec 18, 2026, 6:33:12 PM",
+     "dateUpdated": "Dec 18, 2026, 9:32:49 PM",
+     "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+     "enisa_id": "EUVD-2026-161184\n",
+     "epss": 0.0,
+     "id": "GHSA-283g-9cmw-j684",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "d91b935c-7b3f-36e3-bbf2-5fc85a48357b",
+  "epss": 0.0,
+  "exploitedSince": "Dec 2, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-161184",
+  "references": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-161184",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 18, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Dec 2, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "versions": [
+       {
+        "lessThan": "10.3 HF1 (10.3.0.105)",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "cve@mitre.org"
+   }
+  ],
+  "cisaActionDue": "2026-12-21",
+  "cisaExploitAdd": "2026-12-18",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026."
+   }
+  ],
+  "id": "CVE-2026-146879",
+  "lastModified": "2026-12-18T22:32:08.437",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.5,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 2.5,
+     "source": "cve@mitre.org",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-146879",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-18T20:42:14.896096Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-18T16:18:00.943",
+  "references": [
+   {
+    "source": "cve@mitre.org",
+    "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879"
+   }
+  ],
+  "sourceIdentifier": "cve@mitre.org",
+  "vulnStatus": "Deferred",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-798"
+     }
+    ],
+    "source": "cve@mitre.org",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

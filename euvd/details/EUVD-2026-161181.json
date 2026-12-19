@@ -1,0 +1,236 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-146859",
+  "cwes": [
+   "CWE-78"
+  ],
+  "dateAdded": "2026-12-18",
+  "dueDate": "2026-12-21",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+  "product": "MiCollab",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+  "vendorProject": "Mitel",
+  "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-146859\nGHSA-8637-6c9v-85rx\n",
+  "assigner": "mitre",
+  "baseScore": 7.2,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 18, 2026, 3:29:06 PM",
+  "dateUpdated": "Dec 18, 2026, 9:21:24 PM",
+  "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "bfa7a836-0d46-3265-b34d-d0b6941d5ec0",
+    "product": {
+     "name": "micollab",
+     "vendor": {
+      "name": "Mitel"
+     }
+    },
+    "product_version": "0 <10.3 HF1 (10.3.0.105)"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "2d681d1a-3776-3345-8147-7bb2f371a986",
+    "vendor": {
+     "name": "Mitel"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "8c3b8a02-128f-3d46-ab71-c63dce80a863",
+    "vulnerability": {
+     "assigner": "mitre",
+     "baseScore": 7.2,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 19, 2026, 7:03:08 AM",
+     "datePublished": "Dec 18, 2026, 3:29:06 PM",
+     "dateUpdated": "Dec 18, 2026, 9:21:24 PM",
+     "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+     "enisa_id": "EUVD-2026-161181\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 2, 2026, 12:00:00 AM",
+     "id": "CVE-2026-146859",
+     "references": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "04db39e5-fd12-3b99-b961-3fdcf36d50a7",
+       "product": {
+        "name": "micollab",
+        "vendor": {
+         "name": "Mitel"
+        }
+       },
+       "product_version": "0 <10.3 HF1 (10.3.0.105)"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "45809e06-132f-3d41-944b-bed09a5a5f36",
+       "vendor": {
+        "name": "Mitel"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "c9de28f1-b0ae-387b-b4a7-7e2e9ffe6f0d",
+    "vulnerability": {
+     "aliases": "CVE-2026-146859\nGHSA-8637-6c9v-85rx\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 19, 2026, 6:01:07 AM",
+     "datePublished": "Dec 18, 2026, 6:33:11 PM",
+     "dateUpdated": "Dec 18, 2026, 9:32:49 PM",
+     "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+     "enisa_id": "EUVD-2026-161181\n",
+     "epss": 0.0,
+     "id": "GHSA-8637-6c9v-85rx",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "78ac0201-0b20-3d71-9142-6c8ad957beb1",
+  "epss": 0.0,
+  "exploitedSince": "Dec 2, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-161181",
+  "references": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-161181",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 18, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
+   "dateAdded": "Dec 2, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "versions": [
+       {
+        "lessThan": "10.3 HF1 (10.3.0.105)",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "cve@mitre.org"
+   }
+  ],
+  "cisaActionDue": "2026-12-21",
+  "cisaExploitAdd": "2026-12-18",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026."
+   }
+  ],
+  "id": "CVE-2026-146859",
+  "lastModified": "2026-12-18T22:32:08.437",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 7.2,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "HIGH",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 1.2,
+     "impactScore": 5.9,
+     "source": "cve@mitre.org",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-146859",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-18T20:42:22.295387Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-18T16:18:00.620",
+  "references": [
+   {
+    "source": "cve@mitre.org",
+    "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859"
+   }
+  ],
+  "sourceIdentifier": "cve@mitre.org",
+  "vulnStatus": "Deferred",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "cve@mitre.org",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

@@ -28,8 +28,8 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 17, 2026, 4:05:59 PM",
-  "dateUpdated": "Dec 17, 2026, 9:01:45 PM",
-  "description": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+  "dateUpdated": "Dec 18, 2026, 5:50:33 PM",
+  "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
    {
@@ -129,10 +129,10 @@
      "baseScore": 9.5,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 18, 2026, 7:03:12 AM",
+     "dataProcessed": "Dec 19, 2026, 7:03:14 AM",
      "datePublished": "Dec 17, 2026, 4:05:59 PM",
-     "dateUpdated": "Dec 17, 2026, 9:01:45 PM",
-     "description": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+     "dateUpdated": "Dec 18, 2026, 5:50:33 PM",
+     "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
      "enisa_id": "EUVD-2026-160005\n",
      "epss": 0.0,
      "exploitedSince": "Dec 17, 2026, 12:00:00 AM",
@@ -236,9 +236,9 @@
     "vulnerability": {
      "aliases": "CVE-2026-133146\nGHSA-7v3v-cq43-xpw8\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 18, 2026, 7:07:38 AM",
+     "dataProcessed": "Dec 19, 2026, 6:01:07 AM",
      "datePublished": "Dec 17, 2026, 6:34:40 PM",
-     "dateUpdated": "Dec 17, 2026, 9:34:02 PM",
+     "dateUpdated": "Dec 18, 2026, 9:32:16 PM",
      "description": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
      "enisa_id": "EUVD-2026-160005\n",
      "epss": 0.0,
@@ -330,16 +330,109 @@
   "cisaExploitAdd": "2026-12-17",
   "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
   "cisaVulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "EFD30B53-7C40-440A-9AA9-341D5EEDE878",
+        "versionEndIncluding": "7.0.2",
+        "versionStartIncluding": "7.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B6B8B7AE-88B9-4140-96A5-F9E6179A46BD",
+        "versionEndIncluding": "7.1.4",
+        "versionStartIncluding": "7.1.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "20BD0306-6FD1-42D4-927D-2C05C099AD9F",
+        "versionEndIncluding": "7.2.2",
+        "versionStartIncluding": "7.2.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D2DF9E06-9C23-4F57-B012-9CE100D5A985",
+        "versionEndIncluding": "7.3.3",
+        "versionStartIncluding": "7.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5E7B452E-6658-41C8-8617-7F94E14F743D",
+        "versionEndIncluding": "7.4.2",
+        "versionStartIncluding": "7.4.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "9B0E23A8-187E-46E0-B268-D419F0F62DD1",
+        "versionEndIncluding": "7.5.3",
+        "versionStartIncluding": "7.5.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B1F3D896-0E55-463E-87B5-52A7103BF47E",
+        "versionEndIncluding": "8.0.2",
+        "versionStartIncluding": "8.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:8.1.0:*:*:*:*:*:*:*",
+        "matchCriteriaId": "1DD25CBF-0C08-4524-B433-1E85E7ECCAEA",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:pingidentity:pingam:8.1.1:*:*:*:*:*:*:*",
+        "matchCriteriaId": "38FB6FB5-72E1-423A-8387-E663D87E2208",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
     "lang": "en",
-    "value": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access."
+    "value": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access."
    }
   ],
   "id": "CVE-2026-133146",
-  "lastModified": "2026-12-17T21:17:53.503",
+  "lastModified": "2026-12-18T19:48:13.160",
   "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
    "cvssMetricV40": [
     {
      "cvssData": {
@@ -401,7 +494,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-17T20:42:03.315052Z",
+      "timestamp": "2026-12-17T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
@@ -411,19 +504,29 @@
   "references": [
    {
     "source": "responsible-disclosure@pingidentity.com",
+    "tags": [
+     "Permissions Required"
+    ],
     "url": "https://product-downloads.pingidentity.com/browse/am/all/productId:am"
    },
    {
     "source": "responsible-disclosure@pingidentity.com",
+    "tags": [
+     "Permissions Required"
+    ],
     "url": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146"
    }
   ],
   "sourceIdentifier": "responsible-disclosure@pingidentity.com",
-  "vulnStatus": "Received",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
