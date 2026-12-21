@@ -10,11 +10,11 @@ archive: commission-faq/versions/ (PDF + Markdown per version, manifest.json)
 canonical_text: commission-faq/text/ (diffable plain text per version)
 visual_diffs: commission-faq/diff/ (self-contained HTML, one page per version pair)
 retrieved: 2026-09-05
-factpage_retrieved: 2026-10-29
+factpage_retrieved: 2026-12-21
 purpose: Baseline snapshot for change detection on the Commission's CRA FAQ and its implementation factpage. Future runs compare the live document against the archived version and record the delta here.
 note: Unlike the ENISA baseline, the FAQ content is not inlined here — it is a 66-page document. The archive under `commission-faq/versions/` holds each released version verbatim; this page carries the version history, the substantive deltas, and the comparison links.
-last_check: 2026-12-14
-last_attempt: 2026-12-14
+last_check: 2026-12-21
+last_attempt: 2026-12-21
 last_attempt_result: ok
 last_change: 2026-09-04
 ---
@@ -183,8 +183,10 @@ Covers both the 1.1 and 1.2 releases, since v1.1 is not archived.
 ## Factpage baseline
 
 `https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation`
-— last update stated **27 July 2026**, retrieved 2026-09-05 and re-read in a
-browser 2026-10-29 (unchanged; see the check log). This page is
+— last update stated **14 December 2026** (was 27 July 2026 until at least
+2026-10-29; the stamp moved with the ten milestones below unchanged, checked
+2026-12-21), retrieved 2026-09-05, re-read in a browser 2026-10-29 and
+re-fetched 2026-12-21. This page is
 watched for changes to the implementation timeline; the milestones as of this
 baseline:
 
