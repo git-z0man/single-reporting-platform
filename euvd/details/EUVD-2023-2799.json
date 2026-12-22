@@ -32,7 +32,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
   "baseScoreVersion": "3.1",
   "datePublished": "Oct 10, 2023, 6:38:34 PM",
-  "dateUpdated": "Dec 17, 2026, 4:56:29 AM",
+  "dateUpdated": "Dec 21, 2026, 4:58:22 PM",
   "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
   "enisaIdAdvisory": [
    {
@@ -375,6 +375,42 @@
     "advisory": {
      "advisoryProduct": [
       {
+       "id": "0940036b-561e-3a4f-a176-f8dfafa83ae3",
+       "product": {
+        "name": "tomcat-el-3_0-api-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0d172736-b63f-3f5e-83cd-ce272dab9769",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP4",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0fd6d660-0cf8-34c2-9a2f-c4bdcdacd62b",
+       "product": {
+        "name": "tomcat-embed-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "12c09929-adfe-3b98-9c23-525f8ef37971",
+       "product": {
+        "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "134e9536-1e2c-3171-a7ee-71a80c065b52",
        "product": {
         "name": "tomcat-servlet-4_0-api-9.0.85-150200.57.1.noarch",
@@ -384,9 +420,36 @@
        }
       },
       {
+       "id": "15acc174-de69-33a9-8408-4d2a93b22508",
+       "product": {
+        "name": "tomcat-servlet-4_0-api-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "161488b5-a380-3b2e-91ad-c78a75756017",
        "product": {
         "name": "SUSE Linux Enterprise Server 15 SP4-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "17ebe07b-9c9c-3bbd-ad25-9c16bed482d8",
+       "product": {
+        "name": "Open Enterprise Server 23.4",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "1e58b1a9-f87c-3b44-86a3-a85249e79bbe",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP3",
         "vendor": {
          "name": "SUSE"
         }
@@ -405,6 +468,15 @@
        "id": "2c2da66c-ec9c-3dbc-a4de-61d6494d33b3",
        "product": {
         "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP3",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "34a708ef-0a20-36ac-bde3-a60a6422333b",
+       "product": {
+        "name": "tomcat-0:9.0.85-150200.57.1.noarch",
         "vendor": {
          "name": "SUSE"
         }
@@ -438,6 +510,60 @@
        }
       },
       {
+       "id": "44fa2115-c260-308a-92a5-0cdbedc3a075",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP2",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "4b0ccc22-f5b5-36aa-ac0e-c3653041ec17",
+       "product": {
+        "name": "tomcat-jsp-2_3-api-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "500ec14a-42e6-342f-92f8-a2814d6fd862",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5a09d8df-5c3b-3553-a0f8-4ed380797b6c",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP2",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6b405ddf-cc02-3973-bc71-3d5d4dbf136f",
+       "product": {
+        "name": "tomcat-admin-webapps-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6b55f35b-0ad4-375b-bb02-dd4974d13a09",
+       "product": {
+        "name": "tomcat-webapps-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "6b5d010b-0c55-30c2-84ad-c9045155062c",
        "product": {
         "name": "tomcat-docs-webapp-9.0.85-150200.57.1.noarch",
@@ -450,6 +576,15 @@
        "id": "6d8b2c75-2ba5-3d99-816b-edbe730ecf30",
        "product": {
         "name": "SUSE Linux Enterprise Server 15 SP2-LTSS",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "71720b81-743b-3d5c-9577-9143e022848a",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP4",
         "vendor": {
          "name": "SUSE"
         }
@@ -474,6 +609,15 @@
        }
       },
       {
+       "id": "8dfacacc-ddf9-3416-ba74-befbadfc1edc",
+       "product": {
+        "name": "tomcat-jsvc-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "8fdd399d-934f-3021-9494-64df586898e8",
        "product": {
         "name": "tomcat-el-3_0-api-9.0.85-150200.57.1.noarch",
@@ -492,9 +636,63 @@
        }
       },
       {
+       "id": "92d3a8c9-c0e3-3cf4-8acc-a65b160ccd58",
+       "product": {
+        "name": "tomcat-docs-webapp-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9b0f63bb-5490-3830-8c2f-19e99d622785",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP3",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9f161458-934b-370f-96c8-64ce0f2d2751",
+       "product": {
+        "name": "tomcat-lib-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b0f8a6e8-c94f-3dd8-a125-fd8841738be8",
+       "product": {
+        "name": "tomcat-javadoc-0:9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b1a9108d-9286-3ff0-ad16-eb301d05a4c5",
+       "product": {
+        "name": "Open Enterprise Server 24.4",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "b2fdc5e5-4e00-3641-a85d-3db938c7aa1c",
        "product": {
         "name": "tomcat-embed-9.0.85-150200.57.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "bf47cac5-6910-37c6-a03c-b53368ecb820",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP5",
         "vendor": {
          "name": "SUSE"
         }
@@ -603,10 +801,10 @@
      "aliases": "CVE-2023-42794\nCVE-2023-42795\nCVE-2023-45648\nCVE-2023-46589\nCVE-2024-22029\n",
      "baseScore": 0.0,
      "datePublished": "Feb 14, 2024, 2:02:00 PM",
-     "dateUpdated": "Feb 14, 2024, 2:02:00 PM",
+     "dateUpdated": "Dec 17, 2026, 9:56:32 AM",
      "description": "Security update for tomcat",
      "id": "SUSE-SU-2024:0472-1",
-     "references": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2024_0472-1.json\nhttps://www.suse.com/support/update/announcement/2024/suse-su-20240472-1/\nhttps://lists.suse.com/pipermail/sle-security-updates/2024-February/017913.html\nhttps://bugzilla.suse.com/1216118\nhttps://bugzilla.suse.com/1216119\nhttps://bugzilla.suse.com/1216120\nhttps://bugzilla.suse.com/1217402\nhttps://bugzilla.suse.com/1217649\nhttps://bugzilla.suse.com/1217768\nhttps://bugzilla.suse.com/1219208\nhttps://www.suse.com/security/cve/CVE-2023-42794/\nhttps://www.suse.com/security/cve/CVE-2023-42795/\nhttps://www.suse.com/security/cve/CVE-2023-45648/\nhttps://www.suse.com/security/cve/CVE-2023-46589/\nhttps://www.suse.com/security/cve/CVE-2024-22029/\n",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2024/suse-su-2024_0472-1.json\nhttps://www.suse.com/support/update/announcement/2024/suse-su-20240472-1/\nhttps://lists.suse.com/pipermail/sle-security-updates/2024-February/017913.html\nhttps://bugzilla.suse.com/1216118\nhttps://bugzilla.suse.com/1216119\nhttps://bugzilla.suse.com/1216120\nhttps://bugzilla.suse.com/1217402\nhttps://bugzilla.suse.com/1217649\nhttps://bugzilla.suse.com/1217768\nhttps://bugzilla.suse.com/1219208\nhttps://www.suse.com/security/cve/CVE-2023-42794/\nhttps://www.suse.com/security/cve/CVE-2023-42795/\nhttps://www.suse.com/security/cve/CVE-2023-45648/\nhttps://www.suse.com/security/cve/CVE-2023-46589/\nhttps://www.suse.com/security/cve/CVE-2024-22029/\n",
      "source": {
       "id": 22,
       "name": "csaf_suse"
@@ -1373,7 +1571,7 @@
      "aliases": "CVE-2022-3064\nCVE-2022-21698\nCVE-2022-28948\nCVE-2022-46175\nCVE-2023-6378\nCVE-2023-39325\nCVE-2023-41080\nCVE-2023-44487\nCVE-2023-45288\nCVE-2023-45648\n",
      "baseScore": 0.0,
      "datePublished": "Jul 18, 2024, 5:11:22 PM",
-     "dateUpdated": "Dec 12, 2026, 11:18:43 PM",
+     "dateUpdated": "Dec 19, 2026, 9:45:54 PM",
      "description": "Red Hat Security Advisory: Red Hat OpenShift Dev Spaces 3.15.0 release",
      "id": "RHSA-2024:4631",
      "references": "https://access.redhat.com/errata/RHSA-2024:4631\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2024/rhsa-2024_4631.json\n",
@@ -2672,7 +2870,7 @@
      "aliases": "CVE-2023-42794\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\n",
      "baseScore": 0.0,
      "datePublished": "Oct 10, 2023, 10:00:00 PM",
-     "dateUpdated": "Jun 17, 2026, 10:00:00 PM",
+     "dateUpdated": "Dec 16, 2026, 11:00:00 PM",
      "description": "Apache Tomcat: Mehrere Schwachstellen",
      "id": "WID-SEC-W-2023-2628",
      "references": "https://wid.cert-bund.de/.well-known/csaf/white/2023/wid-sec-w-2023-2628.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2628\n",
@@ -4109,7 +4307,7 @@
      "aliases": "CVE-2023-41080\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-46589\nCVE-2024-23672\nCVE-2024-24549\nCVE-2024-52316\nCVE-2024-54677\nCVE-2024-56337\nCVE-2025-24813\n",
      "baseScore": 0.0,
      "datePublished": "May 13, 2025, 4:02:30 PM",
-     "dateUpdated": "Dec 12, 2026, 12:50:42 AM",
+     "dateUpdated": "Dec 17, 2026, 6:52:52 AM",
      "description": "Red Hat Security Advisory: tomcat security update",
      "id": "RHSA-2025:7497",
      "references": "https://access.redhat.com/errata/RHSA-2025:7497\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2025/rhsa-2025_7497.json\n",
@@ -4137,7 +4335,7 @@
      "aliases": "CVE-2023-3223\nCVE-2023-3635\nCVE-2023-34034\nCVE-2023-36478\nCVE-2023-36479\nCVE-2023-39410\nCVE-2023-40167\nCVE-2023-41900\nCVE-2023-42794\nCVE-2023-42795\nCVE-2023-44487\nCVE-2023-45648\nCVE-2023-46604\n",
      "baseScore": 0.0,
      "datePublished": "Nov 15, 2023, 5:07:49 PM",
-     "dateUpdated": "Dec 12, 2026, 12:50:34 AM",
+     "dateUpdated": "Dec 17, 2026, 6:52:44 AM",
      "description": "Red Hat Security Advisory: Red Hat Fuse 7.12.1 release and security update",
      "id": "RHSA-2023:7247",
      "references": "https://access.redhat.com/errata/RHSA-2023:7247\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2023/rhsa-2023_7247.json\n",
@@ -4206,7 +4404,7 @@
     "vulnerability": {
      "aliases": "CVE-2023-45648\nGHSA-r6j3-px5g-cq3x\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 13, 2026, 2:36:59 AM",
+     "dataProcessed": "Dec 20, 2026, 2:36:45 AM",
      "datePublished": "Oct 10, 2023, 9:31:12 PM",
      "dateUpdated": "Jun 12, 2026, 7:57:51 PM",
      "description": "Apache Tomcat Improper Input Validation vulnerability",
@@ -4225,13 +4423,13 @@
      "baseScore": 5.3,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 18, 2026, 6:00:52 AM",
+     "dataProcessed": "Dec 22, 2026, 6:00:21 AM",
      "datePublished": "Oct 10, 2023, 6:38:34 PM",
-     "dateUpdated": "Dec 17, 2026, 4:56:29 AM",
+     "dateUpdated": "Dec 21, 2026, 4:58:22 PM",
      "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
      "enisa_id": "EUVD-2023-2799\n",
-     "epss": 5.88,
-     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "epss": 27.81,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
      "id": "CVE-2023-45648",
      "references": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp\n",
      "status": "PUBLISHED",
@@ -4289,8 +4487,8 @@
    }
   ],
   "enisaUuid": "ae0a2214-80d7-31f7-8ec2-c624a299b726",
-  "epss": 5.88,
-  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "epss": 27.81,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
   "id": "EUVD-2023-2799",
   "references": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp\n"
  },
@@ -4742,7 +4940,7 @@
    }
   ],
   "id": "CVE-2023-45648",
-  "lastModified": "2026-12-17T15:21:07.650",
+  "lastModified": "2026-12-21T15:35:32.940",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -4803,7 +5001,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-16T00:00:00+00:00",
+      "timestamp": "2026-12-17T04:56:30.345782Z",
       "version": "2.0.3"
      }
     }

@@ -32,7 +32,7 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
   "baseScoreVersion": "3.1",
   "datePublished": "Jul 1, 2024, 6:14:47 PM",
-  "dateUpdated": "Dec 17, 2026, 4:56:34 AM",
+  "dateUpdated": "Dec 21, 2026, 4:56:25 PM",
   "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
   "enisaIdAdvisory": [
    {
@@ -5054,7 +5054,7 @@
      "aliases": "CVE-2023-38709\nCVE-2024-36387\nCVE-2024-38472\nCVE-2024-38473\nCVE-2024-38474\nCVE-2024-38475\nCVE-2024-38476\nCVE-2024-38477\nCVE-2024-39573\n",
      "baseScore": 0.0,
      "datePublished": "Jul 1, 2024, 10:00:00 PM",
-     "dateUpdated": "Dec 1, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 16, 2026, 11:00:00 PM",
      "description": "Apache HTTP Server: Mehrere Schwachstellen",
      "id": "WID-SEC-W-2024-1504",
      "references": "https://wid.cert-bund.de/.well-known/csaf/white/2024/wid-sec-w-2024-1504.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1504\n",
@@ -9808,9 +9808,54 @@
        }
       },
       {
+       "id": "03218a06-c8b5-3dad-8369-f911296de0cf",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.51-150400.6.34.1.i586",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0ce76710-44ec-385c-a428-4842305bb03e",
+       "product": {
+        "name": "apache2-0:2.4.51-150400.6.34.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "0e6fd068-73c0-3ba3-bfa1-29ada90bb4ca",
+       "product": {
+        "name": "apache2-devel-0:2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "16c9d030-e15e-3d3d-9318-a3e374df33f2",
        "product": {
         "name": "apache2-prefork-2.4.51-150400.6.34.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "17ddb41f-78ae-38f0-ae6a-b104fa663761",
+       "product": {
+        "name": "apache2-utils-0:2.4.51-150400.6.34.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "18090197-6c1f-32d3-8b23-ff0648c55827",
+       "product": {
+        "name": "apache2-devel-0:2.4.51-150400.6.34.1.ppc64le",
         "vendor": {
          "name": "SUSE"
         }
@@ -9826,9 +9871,27 @@
        }
       },
       {
+       "id": "1a5888d2-7b66-3069-bbe9-c2ac6e9c09d4",
+       "product": {
+        "name": "apache2-prefork-0:2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "1c8cbd5e-04e2-3c46-b9c0-3d1edae285bb",
        "product": {
         "name": "apache2-worker-2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "20530ea3-ac00-30c3-be44-f92f374a0d88",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.51-150400.6.34.1.s390x",
         "vendor": {
          "name": "SUSE"
         }
@@ -9844,6 +9907,24 @@
        }
       },
       {
+       "id": "244c7aa0-7edc-39e9-bc80-01960c30ae0c",
+       "product": {
+        "name": "apache2-event-0:2.4.51-150400.6.34.1.i586",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "25d7c3a2-52d6-3247-9924-b594ddef5186",
+       "product": {
+        "name": "apache2-doc-0:2.4.51-150400.6.34.1.noarch",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "273c46a8-a2ae-3df8-baef-6850be24e5cb",
        "product": {
         "name": "apache2-event-2.4.51-150400.6.34.1.aarch64",
@@ -9853,9 +9934,27 @@
        }
       },
       {
+       "id": "305893eb-e6ae-38bd-aba4-f154034a8983",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP6",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "30a4d55f-fd89-3135-bc39-704ab8f9bb49",
        "product": {
         "name": "apache2-example-pages-2.4.51-150400.6.34.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "3167c49a-ad13-3e85-a5fc-26eb1dcf5f30",
+       "product": {
+        "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP6",
         "vendor": {
          "name": "SUSE"
         }
@@ -9883,6 +9982,15 @@
        "id": "3926867d-c63e-3be5-b957-f71cdd7ed2d5",
        "product": {
         "name": "apache2-utils-2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "39f5a875-27b4-30c2-bc46-db90c5eb3dec",
+       "product": {
+        "name": "apache2-event-0:2.4.51-150400.6.34.1.aarch64",
         "vendor": {
          "name": "SUSE"
         }
@@ -9934,6 +10042,15 @@
        }
       },
       {
+       "id": "4db8371e-3be6-34c8-8670-97d39d781001",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "50950c71-b38a-3f96-91f8-43b634aacabd",
        "product": {
         "name": "SUSE Linux Enterprise High Performance Computing 15 SP4-ESPOS",
@@ -9943,9 +10060,81 @@
        }
       },
       {
+       "id": "546b1270-1f33-3183-883c-0ffc542a533d",
+       "product": {
+        "name": "apache2-0:2.4.51-150400.6.34.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "54a9f835-d6c0-342f-a9b7-283f3dae5abc",
        "product": {
         "name": "SUSE Manager Proxy 4.3",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "55a3bbaa-1956-3bd3-a044-6690ef6278cc",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "56be0523-6b16-3f79-9e22-ba2fc2c14101",
+       "product": {
+        "name": "apache2-prefork-0:2.4.51-150400.6.34.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "572955aa-bf17-3de7-a0d0-e13f09b250c6",
+       "product": {
+        "name": "apache2-utils-0:2.4.51-150400.6.34.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "584c17db-2787-34c4-8291-fdcac0fc0466",
+       "product": {
+        "name": "apache2-worker-0:2.4.51-150400.6.34.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "59a74e8f-fa61-3cf3-8812-daea47321105",
+       "product": {
+        "name": "apache2-0:2.4.51-150400.6.34.1.i586",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "5efdf7bd-ef30-3be0-8b61-855c157a9921",
+       "product": {
+        "name": "Open Enterprise Server 23.4",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "60f351b6-9037-3bf9-b3d6-dc3399067a4a",
+       "product": {
+        "name": "apache2-worker-0:2.4.51-150400.6.34.1.aarch64",
         "vendor": {
          "name": "SUSE"
         }
@@ -9970,9 +10159,36 @@
        }
       },
       {
+       "id": "68330dab-6cca-3985-8bed-a3a3b6810ae0",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "6f514d91-ad65-3535-adfc-07fbccff3ff6",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.51-150400.6.34.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "7148e952-04d7-3384-afcf-f55ce44ace7d",
        "product": {
         "name": "apache2-2.4.51-150400.6.34.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "74ebe087-2e06-3bb7-b426-7ca95548f020",
+       "product": {
+        "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP5",
         "vendor": {
          "name": "SUSE"
         }
@@ -9988,9 +10204,45 @@
        }
       },
       {
+       "id": "77e65bd6-814e-36e7-8831-385ad8bc291b",
+       "product": {
+        "name": "apache2-prefork-0:2.4.51-150400.6.34.1.i586",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "79d582d5-d1e1-3c63-8b04-ba61653382dc",
        "product": {
         "name": "apache2-devel-2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7a4f9dcc-b869-35b8-846e-f662213acb48",
+       "product": {
+        "name": "apache2-event-0:2.4.51-150400.6.34.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7bdeec45-8f62-38a8-92d0-581705496f7a",
+       "product": {
+        "name": "apache2-devel-0:2.4.51-150400.6.34.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "7d45ed86-d37e-3ea8-bed8-cfd12df16b35",
+       "product": {
+        "name": "apache2-example-pages-0:2.4.51-150400.6.34.1.ppc64le",
         "vendor": {
          "name": "SUSE"
         }
@@ -10024,6 +10276,42 @@
        }
       },
       {
+       "id": "8f478289-e792-31e2-a136-3061e3ff978f",
+       "product": {
+        "name": "SUSE Linux Enterprise Desktop 15 SP5",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "92c81627-7857-3c24-b1e4-27cd8421356e",
+       "product": {
+        "name": "apache2-devel-0:2.4.51-150400.6.34.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "94684806-3bfa-36d8-b8ee-ad7b1af645c1",
+       "product": {
+        "name": "apache2-worker-0:2.4.51-150400.6.34.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "969f4466-a409-322d-b276-63882b2e76bf",
+       "product": {
+        "name": "SUSE Linux Enterprise High Performance Computing 15 SP4",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "975ea5a8-b276-3c28-a41d-c61e82aac5ee",
        "product": {
         "name": "apache2-2.4.51-150400.6.34.1.x86_64",
@@ -10036,6 +10324,15 @@
        "id": "991470af-72fa-32fd-9540-986a68b16571",
        "product": {
         "name": "apache2-example-pages-2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "9e38e679-ff5d-3b6b-a173-53c9193eb1c4",
+       "product": {
+        "name": "apache2-event-0:2.4.51-150400.6.34.1.x86_64",
         "vendor": {
          "name": "SUSE"
         }
@@ -10078,9 +10375,36 @@
        }
       },
       {
+       "id": "aa6be63f-3a42-31b8-8718-8a1d4c197543",
+       "product": {
+        "name": "apache2-0:2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "aafb679a-7701-3aaa-b3ea-6669dcec9a17",
+       "product": {
+        "name": "SUSE Linux Enterprise Server 15 SP4",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "b04562cd-daf6-3da4-8e24-505ea52daaa3",
        "product": {
         "name": "apache2-utils-2.4.51-150400.6.34.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "b870abc1-1ca4-3f67-8447-1a2b99405384",
+       "product": {
+        "name": "apache2-event-0:2.4.51-150400.6.34.1.s390x",
         "vendor": {
          "name": "SUSE"
         }
@@ -10096,6 +10420,15 @@
        }
       },
       {
+       "id": "bf24ca7b-e656-3f57-93fd-8fb0e9cc3a49",
+       "product": {
+        "name": "Open Enterprise Server 24.4",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "c0706331-bbf6-3225-af55-9e881c12242e",
        "product": {
         "name": "SUSE Linux Enterprise High Performance Computing 15 SP4-LTSS",
@@ -10105,9 +10438,36 @@
        }
       },
       {
+       "id": "c19b847c-98e9-3f33-8e2c-a519b5ed085e",
+       "product": {
+        "name": "apache2-utils-0:2.4.51-150400.6.34.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "c6cdf098-4dc6-317e-8755-14fee7d72506",
        "product": {
         "name": "apache2-event-2.4.51-150400.6.34.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "ca6af494-ffd3-301d-8877-657fea08f994",
+       "product": {
+        "name": "apache2-utils-0:2.4.51-150400.6.34.1.i586",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "cae79e88-6399-3d48-89f2-4b25a287ec16",
+       "product": {
+        "name": "apache2-devel-0:2.4.51-150400.6.34.1.i586",
         "vendor": {
          "name": "SUSE"
         }
@@ -10150,6 +10510,24 @@
        }
       },
       {
+       "id": "e2621937-d656-3a6a-928a-affe7c32a15d",
+       "product": {
+        "name": "apache2-utils-0:2.4.51-150400.6.34.1.x86_64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "e35f4f14-e509-307f-83b5-58f9cd63bfaa",
+       "product": {
+        "name": "apache2-0:2.4.51-150400.6.34.1.s390x",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "e66516e9-cefb-3f42-9423-3160c489c037",
        "product": {
         "name": "apache2-example-pages-2.4.51-150400.6.34.1.ppc64le",
@@ -10177,6 +10555,24 @@
        }
       },
       {
+       "id": "e9c5ccff-3a5f-3b99-87e0-bc9487c37c54",
+       "product": {
+        "name": "apache2-worker-0:2.4.51-150400.6.34.1.i586",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "eea79387-a2c3-3ec9-adeb-37b444c303dd",
+       "product": {
+        "name": "apache2-prefork-0:2.4.51-150400.6.34.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
        "id": "ef8b6057-3db2-3fbc-8604-163be54bcd37",
        "product": {
         "name": "apache2-devel-2.4.51-150400.6.34.1.aarch64",
@@ -10189,6 +10585,24 @@
        "id": "f29fed27-a291-3eb3-bbcb-f0cffc27e23a",
        "product": {
         "name": "apache2-2.4.51-150400.6.34.1.ppc64le",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f69650f7-e6d0-3530-9d17-0a8eda39f927",
+       "product": {
+        "name": "apache2-prefork-0:2.4.51-150400.6.34.1.aarch64",
+        "vendor": {
+         "name": "SUSE"
+        }
+       }
+      },
+      {
+       "id": "f8796e57-d2cc-3ed8-9053-db0bae84ca79",
+       "product": {
+        "name": "apache2-worker-0:2.4.51-150400.6.34.1.x86_64",
         "vendor": {
          "name": "SUSE"
         }
@@ -10225,10 +10639,10 @@
      "aliases": "CVE-2024-38473\nCVE-2024-38474\nCVE-2024-39884\n",
      "baseScore": 0.0,
      "datePublished": "Sep 9, 2024, 10:56:51 AM",
-     "dateUpdated": "Sep 9, 2024, 10:56:51 AM",
+     "dateUpdated": "Dec 17, 2026, 10:01:25 AM",
      "description": "Security update for apache2",
      "id": "SUSE-SU-2024:3173-1",
-     "references": "https://ftp.suse.com/pub/projects/security/csaf/suse-su-2024_3173-1.json\nhttps://www.suse.com/support/update/announcement/2024/suse-su-20243173-1/\nhttps://lists.suse.com/pipermail/sle-updates/2024-September/036816.html\nhttps://bugzilla.suse.com/1227276\nhttps://bugzilla.suse.com/1227278\nhttps://bugzilla.suse.com/1227353\nhttps://www.suse.com/security/cve/CVE-2024-38473/\nhttps://www.suse.com/security/cve/CVE-2024-38474/\nhttps://www.suse.com/security/cve/CVE-2024-39884/\n",
+     "references": "https://ftp.suse.com/pub/projects/security/csaf/2024/suse-su-2024_3173-1.json\nhttps://www.suse.com/support/update/announcement/2024/suse-su-20243173-1/\nhttps://lists.suse.com/pipermail/sle-updates/2024-September/036816.html\nhttps://bugzilla.suse.com/1227276\nhttps://bugzilla.suse.com/1227278\nhttps://bugzilla.suse.com/1227353\nhttps://www.suse.com/security/cve/CVE-2024-38473/\nhttps://www.suse.com/security/cve/CVE-2024-38474/\nhttps://www.suse.com/security/cve/CVE-2024-39884/\n",
      "source": {
       "id": 22,
       "name": "csaf_suse"
@@ -15365,13 +15779,13 @@
      "baseScore": 8.1,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 18, 2026, 7:03:32 AM",
+     "dataProcessed": "Dec 22, 2026, 7:03:27 AM",
      "datePublished": "Jul 1, 2024, 6:14:47 PM",
-     "dateUpdated": "Dec 17, 2026, 4:56:34 AM",
+     "dateUpdated": "Dec 21, 2026, 4:56:25 PM",
      "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
      "enisa_id": "EUVD-2024-37355\n",
-     "epss": 2.46,
-     "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+     "epss": 4.45,
+     "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
      "id": "CVE-2024-38474",
      "references": "https://httpd.apache.org/security/vulnerabilities_24.html\nhttps://security.netapp.com/advisory/ntap-20240712-0001/\n",
      "status": "PUBLISHED",
@@ -15402,7 +15816,7 @@
     "vulnerability": {
      "aliases": "GHSA-x6g9-g4wf-qrf7\nCVE-2024-38474\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 18, 2026, 6:01:30 AM",
+     "dataProcessed": "Dec 20, 2026, 2:40:45 AM",
      "datePublished": "Jul 1, 2024, 9:31:14 PM",
      "dateUpdated": "Dec 16, 2026, 10:16:42 PM",
      "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
@@ -15416,8 +15830,8 @@
    }
   ],
   "enisaUuid": "8fd9d7fc-f768-3289-9e64-7ec7d5f72f07",
-  "epss": 2.46,
-  "exploitedSince": "Nov 23, 2026, 12:00:00 AM",
+  "epss": 4.45,
+  "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
   "id": "EUVD-2024-37355",
   "references": "https://httpd.apache.org/security/vulnerabilities_24.html\nhttps://security.netapp.com/advisory/ntap-20240712-0001/\n"
  },
@@ -15500,7 +15914,7 @@
    }
   ],
   "id": "CVE-2024-38474",
-  "lastModified": "2026-12-17T15:21:09.397",
+  "lastModified": "2026-12-21T17:18:04.857",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -15561,7 +15975,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-16T00:00:00+00:00",
+      "timestamp": "2026-12-17T04:56:34.992739Z",
       "version": "2.0.3"
      }
     }
