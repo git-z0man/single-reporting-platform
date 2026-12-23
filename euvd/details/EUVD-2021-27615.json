@@ -17,7 +17,7 @@
   "notes": "https://nvd.nist.gov/vuln/detail/CVE-2021-40438",
   "product": "Apache",
   "requiredAction": "Apply updates per vendor instructions.",
-  "shortDescription": "A crafted request uri-path can cause mod_proxy to forward the request to an origin server choosen by the remote user. This issue affects Apache HTTP Server 2.4.48 and earlier.",
+  "shortDescription": "A crafted request uri-path can cause mod_proxy to forward the request to an origin server chosen by the remote user. This issue affects Apache HTTP Server 2.4.48 and earlier.",
   "vendorProject": "Apache",
   "vulnerabilityName": "Apache HTTP Server-Side Request Forgery (SSRF)"
  },
@@ -12189,18 +12189,18 @@
  "honeypot": [
   {
    "avg30d": 3.0,
-   "avg7d": 0.0,
+   "avg7d": 1.0,
    "avg90d": 5.0,
    "cisaKevFlag": true,
-   "connections1d": 82,
+   "connections1d": 71,
    "cveId": "CVE-2021-40438",
    "firstSeenAt": "Jul 26, 2026, 3:00:00 AM",
    "isNew": false,
-   "lastSeenAt": "Dec 21, 2026, 7:22:34 AM",
+   "lastSeenAt": "Dec 22, 2026, 7:21:50 AM",
    "product": "Apache HTTP Server",
    "source": "shadowserver",
-   "trend": "STEADY",
-   "uniqueIps1d": 2,
+   "trend": "UPTICK",
+   "uniqueIps1d": 1,
    "vendor": "Apache",
    "vulnClass": "web-server",
    "vulnSeverity": "Critical"

@@ -1,0 +1,262 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-145459",
+  "cwes": [
+   "CWE-89"
+  ],
+  "dateAdded": "2026-12-22",
+  "dueDate": "2026-12-25",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+  "product": "iOS and iPadOS",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+  "vendorProject": "Apple",
+  "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-145459\nGHSA-c7wr-6357-x3m7\n",
+  "assigner": "apple",
+  "baseScore": 7.0,
+  "baseScoreVector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 21, 2026, 8:46:03 PM",
+  "dateUpdated": "Dec 22, 2026, 9:36:43 PM",
+  "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "dd770858-a28a-3f0f-98f1-28a40528a0d4",
+    "product": {
+     "name": "iOS and iPadOS",
+     "vendor": {
+      "name": "Apple"
+     }
+    },
+    "product_version": "0 <27.3.1"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "25de9e65-398b-385d-a434-213a297a0fd3",
+    "vendor": {
+     "name": "Apple"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "176db3fe-19a4-3949-988a-dec681eb62ae",
+    "vulnerability": {
+     "assigner": "apple",
+     "baseScore": 7.0,
+     "baseScoreVector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 23, 2026, 6:00:39 AM",
+     "datePublished": "Dec 21, 2026, 8:46:03 PM",
+     "dateUpdated": "Dec 22, 2026, 9:36:43 PM",
+     "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+     "enisa_id": "EUVD-2026-163445\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 22, 2026, 12:00:00 AM",
+     "id": "CVE-2026-145459",
+     "references": "https://support.apple.com/en-us/150281\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "e12b5f93-c109-37d4-91a1-54e3e301b007",
+       "product": {
+        "name": "iOS and iPadOS",
+        "vendor": {
+         "name": "Apple"
+        }
+       },
+       "product_version": "0 <27.3.1"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "0104ec0d-b3f1-33de-aea7-ca53061fdcf8",
+       "vendor": {
+        "name": "Apple"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "b8ca4075-4639-3831-b760-800f1a1660b0",
+    "vulnerability": {
+     "aliases": "CVE-2026-145459\nGHSA-c7wr-6357-x3m7\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 23, 2026, 6:02:51 AM",
+     "datePublished": "Dec 21, 2026, 9:34:05 PM",
+     "dateUpdated": "Dec 22, 2026, 9:31:57 PM",
+     "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+     "enisa_id": "EUVD-2026-163445\n",
+     "epss": 0.0,
+     "id": "GHSA-c7wr-6357-x3m7",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459\nhttps://support.apple.com/en-us/150281\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "3e5770be-bc0d-3906-9f8a-8329f7c64edb",
+  "epss": 0.0,
+  "exploitedSince": "Dec 22, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-163445",
+  "references": "https://support.apple.com/en-us/150281\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-163445",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 22, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "iOS and iPadOS",
+      "vendor": "Apple",
+      "versions": [
+       {
+        "lessThan": "27.3.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "product-security@apple.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-25",
+  "cisaExploitAdd": "2026-12-22",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "5D129F96-AEE6-4ADD-AB4C-1CFB7F9B5051",
+        "versionEndExcluding": "27.3.1",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "25B16F5C-8F78-4CC2-8FE9-F387D6212FA5",
+        "versionEndExcluding": "27.3.1",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
+   }
+  ],
+  "id": "CVE-2026-145459",
+  "lastModified": "2026-12-22T20:14:06.543",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "HIGH",
+      "attackVector": "LOCAL",
+      "availabilityImpact": "HIGH",
+      "baseScore": 7.0,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "REQUIRED",
+      "vectorString": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 1.0,
+     "impactScore": 5.9,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-145459",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-22T18:42:04.894766Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-21T21:18:02.827",
+  "references": [
+   {
+    "source": "product-security@apple.com",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://support.apple.com/en-us/150281"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
+   }
+  ],
+  "sourceIdentifier": "product-security@apple.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-89"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

@@ -16,7 +16,7 @@
   "knownRansomwareCampaignUse": "Unknown",
   "notes": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
   "product": "Next.js",
-  "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
   "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
   "vendorProject": "Vercel",
   "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability"
@@ -377,11 +377,22 @@
  },
  "honeypot": [
   {
+   "avg30d": 1.0,
+   "avg7d": 1.0,
+   "avg90d": 10.0,
+   "cisaKevFlag": true,
+   "connections1d": 2,
    "cveId": "CVE-2025-29927",
    "firstSeenAt": "Aug 10, 2026, 3:00:00 AM",
    "isNew": false,
+   "lastSeenAt": "Dec 22, 2026, 7:21:50 AM",
+   "product": "Next.js",
    "source": "shadowserver",
-   "trend": "STEADY"
+   "trend": "UPTICK",
+   "uniqueIps1d": 1,
+   "vendor": "Next.js",
+   "vulnClass": "web-app-framework",
+   "vulnSeverity": "Critical"
   }
  ],
  "id": "EUVD-2025-7243",
