@@ -1,0 +1,673 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-144980",
+  "cwes": [
+   "CWE-203"
+  ],
+  "dateAdded": "2026-12-23",
+  "dueDate": "2026-12-26",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+  "product": "Movable Type",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+  "vendorProject": "Six Apart",
+  "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-144980\nGHSA-pjh2-gcm4-6hqh\n",
+  "assigner": "jpcert",
+  "baseScore": 8.7,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 23, 2026, 5:51:56 AM",
+  "dateUpdated": "Dec 23, 2026, 8:58:24 PM",
+  "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "02604312-2377-326e-99cb-1774887fd02a",
+    "product": {
+     "name": "Movable Type Premium",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "2.21"
+   },
+   {
+    "id": "19751baa-40c3-3b71-a02b-73ef18a217ea",
+    "product": {
+     "name": "Movable Type Premium Advanced Edition",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.3.3"
+   },
+   {
+    "id": "2ba0088f-b2b9-3076-aca6-bddf7e56540b",
+    "product": {
+     "name": "Movable Type Advanced",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.3.3"
+   },
+   {
+    "id": "368be5db-45e4-3975-a634-ea9540841218",
+    "product": {
+     "name": "Movable Type",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 8.8.9"
+   },
+   {
+    "id": "47d245b2-79ce-31b3-bd4d-2a569a4952aa",
+    "product": {
+     "name": "Movable Type Premium Advanced Edition",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "2.21"
+   },
+   {
+    "id": "56b93a00-e0e6-3b11-a1a1-7df72d1d9662",
+    "product": {
+     "name": "Movable Type Premium",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.3.3"
+   },
+   {
+    "id": "5ae47d74-6326-3b99-8000-b00eef04783c",
+    "product": {
+     "name": "Movable Type",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.0.13"
+   },
+   {
+    "id": "9683227b-8d06-3a77-8524-c11388441655",
+    "product": {
+     "name": "Movable Type",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.3.3"
+   },
+   {
+    "id": "af5529a7-940c-31cc-9cb3-feb94645c50b",
+    "product": {
+     "name": "Movable Type Advanced",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 8.8.9"
+   },
+   {
+    "id": "c1eec6fa-75a7-37df-8075-477104a79292",
+    "product": {
+     "name": "Movable Type Advanced",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.0.13"
+   },
+   {
+    "id": "c6ecc82c-302a-3b08-a4e5-b6c8d61692d1",
+    "product": {
+     "name": "Movable Type Premium Advanced Edition",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.0.13"
+   },
+   {
+    "id": "d9ce3a30-695c-3bb8-ac5a-4fce57a45822",
+    "product": {
+     "name": "Movable Type Premium",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.0.13"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "93d7a6b4-8e7a-35b8-a9cb-097f0ac08489",
+    "vendor": {
+     "name": "Six Apart Ltd."
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "35ee6ba9-b357-36ba-a2fe-ca38ac7ca41b",
+    "vulnerability": {
+     "assigner": "jpcert",
+     "baseScore": 8.7,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 24, 2026, 7:03:17 AM",
+     "datePublished": "Dec 23, 2026, 5:51:56 AM",
+     "dateUpdated": "Dec 23, 2026, 8:58:24 PM",
+     "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+     "enisa_id": "EUVD-2026-165387\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 23, 2026, 12:00:00 AM",
+     "id": "CVE-2026-144980",
+     "references": "https://movabletype.org/news/2026/12/mt-933-released.html\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://jvn.jp/en/jp/JVN87281170/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "002e8b9e-7ca2-30b7-8a9b-99ef5bb43432",
+       "product": {
+        "name": "Movable Type Premium Advanced Edition",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "2.21"
+      },
+      {
+       "id": "077326cf-1894-3519-b238-c5d412bef788",
+       "product": {
+        "name": "Movable Type Premium Advanced Edition",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.0.13"
+      },
+      {
+       "id": "07f4a56f-b912-35c3-948b-ae53fd397c55",
+       "product": {
+        "name": "Movable Type Advanced",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.0.13"
+      },
+      {
+       "id": "2878dadd-1632-3a00-b0f4-da0570303ca7",
+       "product": {
+        "name": "Movable Type",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.3.3"
+      },
+      {
+       "id": "50be1e18-4380-3e80-ac0d-94a8fe084134",
+       "product": {
+        "name": "Movable Type",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.0.13"
+      },
+      {
+       "id": "7c6dcebc-d801-3e20-9480-d2af440c7bd4",
+       "product": {
+        "name": "Movable Type Premium",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "2.21"
+      },
+      {
+       "id": "8e80cb4f-2346-3a21-b5b1-5265f5717aa6",
+       "product": {
+        "name": "Movable Type Advanced",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 8.8.9"
+      },
+      {
+       "id": "bb1d3b94-c50b-34ee-a078-df63c88d8681",
+       "product": {
+        "name": "Movable Type",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 8.8.9"
+      },
+      {
+       "id": "be0208a3-1d84-3afd-8064-a8670009a1aa",
+       "product": {
+        "name": "Movable Type Premium Advanced Edition",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.3.3"
+      },
+      {
+       "id": "d7dafa3b-0943-3f47-a1dd-c327e4727f46",
+       "product": {
+        "name": "Movable Type Premium",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.3.3"
+      },
+      {
+       "id": "d9e27ffe-3ecf-387a-8d0c-a0f907836cbf",
+       "product": {
+        "name": "Movable Type Premium",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.0.13"
+      },
+      {
+       "id": "f3643875-6b13-34a5-8da1-eee68bc1c12e",
+       "product": {
+        "name": "Movable Type Advanced",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.3.3"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "1dc60ba1-e41b-35a1-919c-a67efc4628f1",
+       "vendor": {
+        "name": "Six Apart Ltd."
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "c151b019-edff-3331-a3e4-961b426b3bb1",
+    "vulnerability": {
+     "aliases": "CVE-2026-144980\nGHSA-pjh2-gcm4-6hqh\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 24, 2026, 6:01:18 AM",
+     "datePublished": "Dec 23, 2026, 6:31:57 AM",
+     "dateUpdated": "Dec 23, 2026, 9:30:46 PM",
+     "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+     "enisa_id": "EUVD-2026-165387\n",
+     "epss": 0.0,
+     "id": "GHSA-pjh2-gcm4-6hqh",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980\nhttps://jvn.jp/en/jp/JVN87281170\nhttps://movabletype.org/news/2026/12/mt-933-released.html\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "bf36c5bb-2104-3be0-95e3-b6601b25a3d5",
+  "epss": 0.0,
+  "exploitedSince": "Dec 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-165387",
+  "references": "https://movabletype.org/news/2026/12/mt-933-released.html\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://jvn.jp/en/jp/JVN87281170/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-165387",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 23, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "affected",
+      "product": "Movable Type",
+      "vendor": "Six Apart Ltd.",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "9.3.3"
+       },
+       {
+        "status": "unaffected",
+        "version": "9.0.13"
+       },
+       {
+        "status": "unaffected",
+        "version": "8.8.9"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "affected",
+      "product": "Movable Type Advanced",
+      "vendor": "Six Apart Ltd.",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "9.3.3"
+       },
+       {
+        "status": "unaffected",
+        "version": "9.0.13"
+       },
+       {
+        "status": "unaffected",
+        "version": "8.8.9"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "affected",
+      "product": "Movable Type Premium",
+      "vendor": "Six Apart Ltd.",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "9.3.3"
+       },
+       {
+        "status": "unaffected",
+        "version": "9.0.13"
+       },
+       {
+        "status": "affected",
+        "version": "2.21"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "affected",
+      "product": "Movable Type Premium Advanced Edition",
+      "vendor": "Six Apart Ltd.",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "9.3.3"
+       },
+       {
+        "status": "unaffected",
+        "version": "9.0.13"
+       },
+       {
+        "status": "affected",
+        "version": "2.21"
+       }
+      ]
+     }
+    ],
+    "source": "vultures@jpcert.or.jp"
+   }
+  ],
+  "cisaActionDue": "2026-12-26",
+  "cisaExploitAdd": "2026-12-23",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium:*:*:*",
+        "matchCriteriaId": "C3FA16B0-1486-4667-BA11-DB03BC5498D1",
+        "versionEndExcluding": "2.21",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium_advanced:*:*:*",
+        "matchCriteriaId": "7F886EE7-4723-420F-9E23-02C25060F4B6",
+        "versionEndExcluding": "2.21",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "3A6B9F03-F666-4745-9C80-E5909DFE4762",
+        "versionEndExcluding": "8.8.9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:advanced:*:*:*",
+        "matchCriteriaId": "F9F9A7B8-698A-44DE-8A91-45EA97DA2BDF",
+        "versionEndExcluding": "8.8.9",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "7199B240-5604-4DDA-AE57-30B4862FEAE9",
+        "versionEndExcluding": "9.0.13",
+        "versionStartIncluding": "9.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:advanced:*:*:*",
+        "matchCriteriaId": "9697C103-BC3B-4E87-9C18-7914BE433A16",
+        "versionEndExcluding": "9.0.13",
+        "versionStartIncluding": "9.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium:*:*:*",
+        "matchCriteriaId": "7A0B4134-F5E0-4579-8BAC-BE943EE6AC3F",
+        "versionEndExcluding": "9.0.13",
+        "versionStartIncluding": "9.0.5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium_advanced:*:*:*",
+        "matchCriteriaId": "5C69FBC1-FB6E-4B50-8238-C6F83519A1BC",
+        "versionEndExcluding": "9.0.13",
+        "versionStartIncluding": "9.0.5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "CA8D3108-A0F3-4AA3-BF48-BE63C8499605",
+        "versionEndExcluding": "9.3.3",
+        "versionStartIncluding": "9.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:advanced:*:*:*",
+        "matchCriteriaId": "E294AA84-6D25-4FFA-9FC0-39DA8E262BFB",
+        "versionEndExcluding": "9.3.3",
+        "versionStartIncluding": "9.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium:*:*:*",
+        "matchCriteriaId": "A15F8897-EAFF-4806-B648-BE796F1E6238",
+        "versionEndExcluding": "9.3.3",
+        "versionStartIncluding": "9.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium_advanced:*:*:*",
+        "matchCriteriaId": "9B085F41-DD83-403A-A658-034B484CC347",
+        "versionEndExcluding": "9.3.3",
+        "versionStartIncluding": "9.3.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information."
+   }
+  ],
+  "id": "CVE-2026-144980",
+  "lastModified": "2026-12-23T20:39:15.660",
+  "metrics": {
+   "cvssMetricV30": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.5,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "NONE",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.0"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 3.6,
+     "source": "vultures@jpcert.or.jp",
+     "type": "Secondary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 8.7,
+      "baseSeverity": "HIGH",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "NONE",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "NONE",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "vultures@jpcert.or.jp",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-144980",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-23T18:42:08.349176Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-23T06:18:08.963",
+  "references": [
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://jvn.jp/en/jp/JVN87281170/"
+   },
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+   },
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980"
+   }
+  ],
+  "sourceIdentifier": "vultures@jpcert.or.jp",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-203"
+     }
+    ],
+    "source": "vultures@jpcert.or.jp",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

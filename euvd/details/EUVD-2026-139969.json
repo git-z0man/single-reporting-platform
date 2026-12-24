@@ -1,0 +1,822 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-125615",
+  "cwes": [
+   "CWE-78"
+  ],
+  "dateAdded": "2026-12-23",
+  "dueDate": "2026-12-26",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+  "product": "Movable Type",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+  "vendorProject": "Six Apart",
+  "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-125615\nGHSA-6w78-4xv6-7ccm\n",
+  "assigner": "jpcert",
+  "baseScore": 9.3,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 1, 2026, 7:37:36 AM",
+  "dateUpdated": "Dec 23, 2026, 8:58:24 PM",
+  "description": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "17d2e4dc-6d2a-3dd6-b85e-be8fd6a21041",
+    "product": {
+     "name": "Movable Type Premium",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "2.20"
+   },
+   {
+    "id": "1b406774-ff51-322a-b6db-34e0344b02fd",
+    "product": {
+     "name": "Movable Type Advanced",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.3.2"
+   },
+   {
+    "id": "2841b2fc-c863-3ab7-9169-13432dedbf35",
+    "product": {
+     "name": "Movable Type Premium Advanced Edition",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.3.2"
+   },
+   {
+    "id": "4527cb1e-8404-3023-943c-a93b5664ac2a",
+    "product": {
+     "name": "Movable Type",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.3.2"
+   },
+   {
+    "id": "4f53f5e5-3957-379c-8912-c5079d2f6258",
+    "product": {
+     "name": "Movable Type",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.0.12"
+   },
+   {
+    "id": "531529e2-a96a-321e-8e38-c781f29f2e51",
+    "product": {
+     "name": "Movable Type Advanced",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.0.12"
+   },
+   {
+    "id": "75090f26-09cf-3fce-9a09-e3fb89b8bde1",
+    "product": {
+     "name": "PowerCMS",
+     "vendor": {
+      "name": "Alfasado Inc."
+     }
+    },
+    "product_version": "5.00 ≤5.44"
+   },
+   {
+    "id": "79531a9d-f2fd-3ddd-a8d9-53a084086a7f",
+    "product": {
+     "name": "Movable Type Premium Advanced Edition",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.0.12"
+   },
+   {
+    "id": "7b0ed74f-c44f-3857-8632-b0ac3bccc2a3",
+    "product": {
+     "name": "Movable Type",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 8.8.8"
+   },
+   {
+    "id": "9aac33bd-6765-3b07-906d-65c93b765fe0",
+    "product": {
+     "name": "PowerCMS",
+     "vendor": {
+      "name": "Alfasado Inc."
+     }
+    },
+    "product_version": "6.00 ≤6.84"
+   },
+   {
+    "id": "c098a216-678e-38a7-b7c7-0b82571fd103",
+    "product": {
+     "name": "PowerCMS",
+     "vendor": {
+      "name": "Alfasado Inc."
+     }
+    },
+    "product_version": "7.00 ≤7.2"
+   },
+   {
+    "id": "ee859a5b-346f-3524-ba8a-2b0f3d79fb91",
+    "product": {
+     "name": "Movable Type Premium",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.3.2"
+   },
+   {
+    "id": "eed74459-ede8-3b6f-94ea-77935016dd55",
+    "product": {
+     "name": "Movable Type Advanced",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 8.8.8"
+   },
+   {
+    "id": "f04c43c5-16a8-3dbd-b8e0-b30600dc3835",
+    "product": {
+     "name": "Movable Type Premium",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "patch: 9.0.12"
+   },
+   {
+    "id": "fbba7c9e-f1a8-3f46-a0c6-255f4ab9b523",
+    "product": {
+     "name": "Movable Type Premium Advanced Edition",
+     "vendor": {
+      "name": "Six Apart Ltd."
+     }
+    },
+    "product_version": "2.20"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "6f1a6407-88f0-31ac-8086-b7d34fabdaa0",
+    "vendor": {
+     "name": "Six Apart Ltd."
+    }
+   },
+   {
+    "id": "a4cdc04b-8a2c-3e74-be00-766f697d5a77",
+    "vendor": {
+     "name": "Alfasado Inc."
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "31512bf2-a254-366d-a84a-0a440e6553c9",
+    "vulnerability": {
+     "aliases": "CVE-2026-125615\nGHSA-6w78-4xv6-7ccm\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 24, 2026, 6:01:18 AM",
+     "datePublished": "Dec 1, 2026, 9:30:27 AM",
+     "dateUpdated": "Dec 23, 2026, 9:30:28 PM",
+     "description": "Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi.",
+     "enisa_id": "EUVD-2026-139969\n",
+     "epss": 0.0,
+     "id": "GHSA-6w78-4xv6-7ccm",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615\nhttps://jvn.jp/en/jp/JVN47533099\nhttps://jvn.jp/en/jp/JVN73624238\nhttps://movabletype.org/news/2026/12/mt-932-released.html\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615\nhttps://www.powercms.jp/news/cve-2026-125615.html\nhttps://www.powercms.jp/news/release-fix-202612.html\nhttps://www.sixapart.jp/movabletype/news/2026/12/01-1100.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "358f7bee-bb65-33ab-b536-547efbeddda5",
+    "vulnerability": {
+     "assigner": "jpcert",
+     "baseScore": 9.3,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 24, 2026, 7:01:43 AM",
+     "datePublished": "Dec 1, 2026, 7:37:36 AM",
+     "dateUpdated": "Dec 23, 2026, 8:58:24 PM",
+     "description": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+     "enisa_id": "EUVD-2026-139969\n",
+     "epss": 26.41,
+     "exploitedSince": "Dec 23, 2026, 12:00:00 AM",
+     "id": "CVE-2026-125615",
+     "references": "https://movabletype.org/news/2026/12/mt-932-released.html\nhttps://www.sixapart.jp/movabletype/news/2026/12/01-1100.html\nhttps://www.powercms.jp/news/cve-2026-125615.html\nhttps://www.powercms.jp/news/release-fix-202612.html\nhttps://jvn.jp/en/jp/JVN73624238/\nhttps://jvn.jp/en/jp/JVN47533099/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "1359de3c-3f8b-3d3d-9aa1-e7a60a684e0b",
+       "product": {
+        "name": "Movable Type Premium Advanced Edition",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.0.12"
+      },
+      {
+       "id": "3026c588-b1fd-3293-b67d-b30e702a4b32",
+       "product": {
+        "name": "Movable Type Premium",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.0.12"
+      },
+      {
+       "id": "31cdddeb-89de-367f-b2e1-06536818a29e",
+       "product": {
+        "name": "Movable Type Premium",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.3.2"
+      },
+      {
+       "id": "32150871-aeaa-365b-8458-565561d0b703",
+       "product": {
+        "name": "PowerCMS",
+        "vendor": {
+         "name": "Alfasado Inc."
+        }
+       },
+       "product_version": "5.00 ≤5.44"
+      },
+      {
+       "id": "394f4708-65db-3561-8742-0f029de41e6d",
+       "product": {
+        "name": "Movable Type Advanced",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.0.12"
+      },
+      {
+       "id": "55e2b7d6-a4fd-34ca-97cf-9ab870db268e",
+       "product": {
+        "name": "Movable Type Premium Advanced Edition",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "2.20"
+      },
+      {
+       "id": "601edcb8-13d7-3c8b-b3b9-991405474f94",
+       "product": {
+        "name": "Movable Type Premium Advanced Edition",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.3.2"
+      },
+      {
+       "id": "60493261-6235-3388-95df-070c27cf65e8",
+       "product": {
+        "name": "Movable Type",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 8.8.8"
+      },
+      {
+       "id": "95a93571-6330-319d-a557-005f177624e4",
+       "product": {
+        "name": "PowerCMS",
+        "vendor": {
+         "name": "Alfasado Inc."
+        }
+       },
+       "product_version": "6.00 ≤6.84"
+      },
+      {
+       "id": "9c1f0627-86fb-33e8-b60f-becee40873bb",
+       "product": {
+        "name": "Movable Type Advanced",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 8.8.8"
+      },
+      {
+       "id": "b06ac3dc-7e43-3ae2-81d5-9194d6e1d057",
+       "product": {
+        "name": "PowerCMS",
+        "vendor": {
+         "name": "Alfasado Inc."
+        }
+       },
+       "product_version": "7.00 ≤7.2"
+      },
+      {
+       "id": "b18e6332-de89-3d60-8f86-77a9f5c38faa",
+       "product": {
+        "name": "Movable Type Advanced",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.3.2"
+      },
+      {
+       "id": "b738daee-7b54-3694-908e-4123186f5d34",
+       "product": {
+        "name": "Movable Type Premium",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "2.20"
+      },
+      {
+       "id": "cd5dfda4-d0e6-3da6-91a3-f52d0abeab34",
+       "product": {
+        "name": "Movable Type",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.3.2"
+      },
+      {
+       "id": "e3a49aa6-acbd-3072-9661-429cd5c3cd93",
+       "product": {
+        "name": "Movable Type",
+        "vendor": {
+         "name": "Six Apart Ltd."
+        }
+       },
+       "product_version": "patch: 9.0.12"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "a9f6b876-f27a-3c74-a188-cd83386fff8a",
+       "vendor": {
+        "name": "Alfasado Inc."
+       }
+      },
+      {
+       "id": "d6398ff0-8e37-389d-874c-2411aca235ab",
+       "vendor": {
+        "name": "Six Apart Ltd."
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "af578ca8-f1d5-38ed-a0a0-40a724aa02a0",
+  "epss": 26.41,
+  "exploitedSince": "Dec 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-139969",
+  "references": "https://movabletype.org/news/2026/12/mt-932-released.html\nhttps://www.sixapart.jp/movabletype/news/2026/12/01-1100.html\nhttps://www.powercms.jp/news/cve-2026-125615.html\nhttps://www.powercms.jp/news/release-fix-202612.html\nhttps://jvn.jp/en/jp/JVN73624238/\nhttps://jvn.jp/en/jp/JVN47533099/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-139969",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 23, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "affected",
+      "product": "Movable Type",
+      "vendor": "Six Apart Ltd.",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "9.3.2"
+       },
+       {
+        "status": "unaffected",
+        "version": "9.0.12"
+       },
+       {
+        "status": "unaffected",
+        "version": "8.8.8"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "affected",
+      "product": "Movable Type Advanced",
+      "vendor": "Six Apart Ltd.",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "9.3.2"
+       },
+       {
+        "status": "unaffected",
+        "version": "9.0.12"
+       },
+       {
+        "status": "unaffected",
+        "version": "8.8.8"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "affected",
+      "product": "Movable Type Premium",
+      "vendor": "Six Apart Ltd.",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "9.3.2"
+       },
+       {
+        "status": "unaffected",
+        "version": "9.0.12"
+       },
+       {
+        "status": "affected",
+        "version": "2.20"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "affected",
+      "product": "Movable Type Premium Advanced Edition",
+      "vendor": "Six Apart Ltd.",
+      "versions": [
+       {
+        "status": "unaffected",
+        "version": "9.3.2"
+       },
+       {
+        "status": "unaffected",
+        "version": "9.0.12"
+       },
+       {
+        "status": "affected",
+        "version": "2.20"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "PowerCMS",
+      "vendor": "Alfasado Inc.",
+      "versions": [
+       {
+        "lessThanOrEqual": "7.2",
+        "status": "affected",
+        "version": "7.00",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "6.84",
+        "status": "affected",
+        "version": "6.00",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "5.44",
+        "status": "affected",
+        "version": "5.00",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "vultures@jpcert.or.jp"
+   }
+  ],
+  "cisaActionDue": "2026-12-26",
+  "cisaExploitAdd": "2026-12-23",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium:*:*:*",
+        "matchCriteriaId": "E7121259-E109-4071-A55C-567F6C0852A5",
+        "versionEndExcluding": "2.20",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium_advanced:*:*:*",
+        "matchCriteriaId": "28F267BE-4023-4E6F-97A4-3FE6520AE161",
+        "versionEndExcluding": "2.20",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "BC6671BE-BB85-474B-BA9B-71C578F542E1",
+        "versionEndExcluding": "8.8.8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:advanced:*:*:*",
+        "matchCriteriaId": "E0C08871-E681-4E23-B8E0-5BACABA989B1",
+        "versionEndExcluding": "8.8.8",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "315E4111-7B13-4A4B-89C8-BB885016D6E0",
+        "versionEndExcluding": "9.0.12",
+        "versionStartIncluding": "9.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:advanced:*:*:*",
+        "matchCriteriaId": "F06EC216-6242-4A9E-B9DF-F40D5F297D09",
+        "versionEndExcluding": "9.0.12",
+        "versionStartIncluding": "9.0.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium:*:*:*",
+        "matchCriteriaId": "E4D5031A-76CF-46B0-9BF3-5327DFA84888",
+        "versionEndExcluding": "9.0.12",
+        "versionStartIncluding": "9.0.5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium_advanced:*:*:*",
+        "matchCriteriaId": "8732E56A-969A-4F14-A3B6-7A8FE24541FA",
+        "versionEndExcluding": "9.0.12",
+        "versionStartIncluding": "9.0.5",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:-:*:*:*",
+        "matchCriteriaId": "8C1EB6F3-2974-4CA1-92D5-6DFBF6D8ADE2",
+        "versionEndExcluding": "9.3.2",
+        "versionStartIncluding": "9.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:advanced:*:*:*",
+        "matchCriteriaId": "4A9B4C61-B3B1-4BED-889A-98E14D87957D",
+        "versionEndExcluding": "9.3.2",
+        "versionStartIncluding": "9.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium:*:*:*",
+        "matchCriteriaId": "BF60D5DC-6D18-4CFC-A5FB-E69D1AC87E7D",
+        "versionEndExcluding": "9.3.2",
+        "versionStartIncluding": "9.3.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:premium_advanced:*:*:*",
+        "matchCriteriaId": "60FDA550-23D5-4D9B-A475-A50675818715",
+        "versionEndExcluding": "9.3.2",
+        "versionStartIncluding": "9.3.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:alfasado:powercms:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "3B980D69-E3A6-45A0-81C6-8C047A5D0F97",
+        "versionEndExcluding": "5.44",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:alfasado:powercms:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "87EF81F1-2D5B-402A-BCEC-21BF1F537E04",
+        "versionEndExcluding": "6.84",
+        "versionStartIncluding": "6.0",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:alfasado:powercms:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "F423707E-6093-4285-B980-7C758705335F",
+        "versionEndExcluding": "7.2",
+        "versionStartIncluding": "7.00",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed."
+   }
+  ],
+  "id": "CVE-2026-125615",
+  "lastModified": "2026-12-23T20:39:08.290",
+  "metrics": {
+   "cvssMetricV30": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.0"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "vultures@jpcert.or.jp",
+     "type": "Secondary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.3,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "vultures@jpcert.or.jp",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-125615",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-23T18:42:06.655140Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-01T08:17:13.447",
+  "references": [
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://jvn.jp/en/jp/JVN47533099/"
+   },
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://jvn.jp/en/jp/JVN73624238/"
+   },
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://movabletype.org/news/2026/12/mt-932-released.html"
+   },
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.powercms.jp/news/cve-2026-125615.html"
+   },
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Release Notes"
+    ],
+    "url": "https://www.powercms.jp/news/release-fix-202612.html"
+   },
+   {
+    "source": "vultures@jpcert.or.jp",
+    "tags": [
+     "Release Notes",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615"
+   }
+  ],
+  "sourceIdentifier": "vultures@jpcert.or.jp",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-78"
+     }
+    ],
+    "source": "vultures@jpcert.or.jp",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

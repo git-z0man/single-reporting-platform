@@ -28,9 +28,65 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 17, 2026, 4:05:59 PM",
-  "dateUpdated": "Dec 18, 2026, 5:50:33 PM",
+  "dateUpdated": "Dec 23, 2026, 3:48:47 PM",
   "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "6c091480-3908-3027-aaaf-f75f76b1d937",
+       "product": {
+        "name": "PingAM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-133146\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 18, 2026, 8:08:29 AM",
+     "dateUpdated": "Dec 18, 2026, 8:08:29 AM",
+     "description": "Kwetsbaarheid verholpen in Ping Identity PingAM",
+     "id": "NCSC-2026-0589",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "3a029b6b-dca0-3260-8281-e50498a32c1d"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "75cb895a-4fc7-31ed-ad7d-2d3da77f12fd",
+       "product": {
+        "name": "PingAM",
+        "vendor": {
+         "name": "Ping Identity"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-133146\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 17, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 17, 2026, 11:00:00 PM",
+     "description": "PingIdentity PingAM: Schwachstelle ermöglicht Privilegieneskalation",
+     "id": "WID-SEC-W-2026-5411",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5411.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5411\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in PingIdentity PingAM ausnutzen, um seine Privilegien zu erhöhen."
+    },
+    "id": "9440978a-4f63-3133-bde2-5941f78eef8d"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "46076f56-8833-356e-b6ea-b92b32e9e4b4",
@@ -129,12 +185,12 @@
      "baseScore": 9.5,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 19, 2026, 7:03:14 AM",
+     "dataProcessed": "Dec 24, 2026, 7:02:57 AM",
      "datePublished": "Dec 17, 2026, 4:05:59 PM",
-     "dateUpdated": "Dec 18, 2026, 5:50:33 PM",
+     "dateUpdated": "Dec 23, 2026, 3:48:47 PM",
      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
      "enisa_id": "EUVD-2026-160005\n",
-     "epss": 0.0,
+     "epss": 2.87,
      "exploitedSince": "Dec 17, 2026, 12:00:00 AM",
      "id": "CVE-2026-133146",
      "references": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments\nhttps://product-downloads.pingidentity.com/browse/am/all/productId:am\n",
@@ -236,7 +292,7 @@
     "vulnerability": {
      "aliases": "CVE-2026-133146\nGHSA-7v3v-cq43-xpw8\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 19, 2026, 6:01:07 AM",
+     "dataProcessed": "Dec 23, 2026, 7:10:46 AM",
      "datePublished": "Dec 17, 2026, 6:34:40 PM",
      "dateUpdated": "Dec 18, 2026, 9:32:16 PM",
      "description": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
@@ -250,7 +306,7 @@
    }
   ],
   "enisaUuid": "5168e4c6-736e-3a39-98c8-5b2f15059be0",
-  "epss": 0.0,
+  "epss": 2.87,
   "exploitedSince": "Dec 17, 2026, 12:00:00 AM",
   "id": "EUVD-2026-160005",
   "references": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments\nhttps://product-downloads.pingidentity.com/browse/am/all/productId:am\n"
@@ -409,7 +465,7 @@
    }
   ],
   "id": "CVE-2026-133146",
-  "lastModified": "2026-12-18T19:48:13.160",
+  "lastModified": "2026-12-23T16:19:44.013",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -487,14 +543,14 @@
         "exploitation": "active"
        },
        {
-        "automatable": "no"
+        "automatable": "yes"
        },
        {
         "technicalImpact": "total"
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-17T00:00:00+00:00",
+      "timestamp": "2026-12-23T15:14:58.836201Z",
       "version": "2.0.3"
      }
     }
