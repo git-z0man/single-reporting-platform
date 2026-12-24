@@ -28,7 +28,7 @@
   "baseScoreVector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
   "baseScoreVersion": "3.0",
   "datePublished": "Dec 17, 2026, 2:56:53 PM",
-  "dateUpdated": "Dec 19, 2026, 4:55:26 AM",
+  "dateUpdated": "Dec 23, 2026, 3:47:16 PM",
   "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
@@ -57,7 +57,7 @@
     "vulnerability": {
      "aliases": "CVE-2026-152079\nGHSA-rqqr-6cx7-fcvj\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 20, 2026, 6:00:41 AM",
+     "dataProcessed": "Dec 23, 2026, 7:10:46 AM",
      "datePublished": "Dec 17, 2026, 3:33:33 PM",
      "dateUpdated": "Dec 18, 2026, 9:32:16 PM",
      "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
@@ -76,12 +76,12 @@
      "baseScore": 8.8,
      "baseScoreVector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
      "baseScoreVersion": "3.0",
-     "dataProcessed": "Dec 20, 2026, 6:00:28 AM",
+     "dataProcessed": "Dec 24, 2026, 7:02:57 AM",
      "datePublished": "Dec 17, 2026, 2:56:53 PM",
-     "dateUpdated": "Dec 19, 2026, 4:55:26 AM",
+     "dateUpdated": "Dec 23, 2026, 3:47:16 PM",
      "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
      "enisa_id": "EUVD-2026-159858\n",
-     "epss": 3.5,
+     "epss": 3.46,
      "exploitedSince": "Dec 18, 2026, 12:00:00 AM",
      "id": "CVE-2026-152079",
      "references": "https://security-advisory.acronis.com/advisories/SEC-12778\n",
@@ -110,7 +110,7 @@
    }
   ],
   "enisaUuid": "4fbb8d6c-27d1-3a37-a2c7-ba15748ce8df",
-  "epss": 3.5,
+  "epss": 3.46,
   "exploitedSince": "Dec 18, 2026, 12:00:00 AM",
   "id": "EUVD-2026-159858",
   "references": "https://security-advisory.acronis.com/advisories/SEC-12778\n"
@@ -151,6 +151,61 @@
   "cisaExploitAdd": "2026-12-18",
   "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
   "cisaVulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:acronis:acronis_backup:*:*:*:*:*:cpanel:*:*",
+        "matchCriteriaId": "1F03983F-EC1E-4831-BF34-69331B521543",
+        "versionEndExcluding": "1.9.3",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:acronis:acronis_backup:1.9.3:-:*:*:*:cpanel:*:*",
+        "matchCriteriaId": "61BB35F9-D0AB-484A-8C9F-BA79DD51916B",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:acronis:acronis_backup:1.9.3:hotfix1:*:*:*:cpanel:*:*",
+        "matchCriteriaId": "C9442FB3-3ECF-49D7-9940-41F296D7D0BC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:acronis:acronis_backup:1.9.3:hotfix2:*:*:*:cpanel:*:*",
+        "matchCriteriaId": "E892B84E-B369-4E1A-B9B6-57FBD1F96AFC",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:acronis:acronis_backup:1.9.3:hotfix3:*:*:*:cpanel:*:*",
+        "matchCriteriaId": "8CC60F92-6615-450D-BF5D-64C4ED176D03",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:acronis:acronis_backup:1.9.3:hotfix4:*:*:*:cpanel:*:*",
+        "matchCriteriaId": "50F4ADE9-78F5-4FA1-AE49-2EC61CDCAF99",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:linux:linux_kernel:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "703AF700-7A70-47E2-BC3A-7FD03B3CA9C1",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
@@ -159,7 +214,7 @@
    }
   ],
   "id": "CVE-2026-152079",
-  "lastModified": "2026-12-18T21:18:11.957",
+  "lastModified": "2026-12-23T16:19:46.730",
   "metrics": {
    "cvssMetricV30": [
     {
@@ -200,7 +255,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-18T20:42:07.569485Z",
+      "timestamp": "2026-12-19T04:55:27.204753Z",
       "version": "2.0.3"
      }
     }
@@ -210,15 +265,21 @@
   "references": [
    {
     "source": "security@acronis.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
     "url": "https://security-advisory.acronis.com/advisories/SEC-12778"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
    }
   ],
   "sourceIdentifier": "security@acronis.com",
-  "vulnStatus": "Awaiting Analysis",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
