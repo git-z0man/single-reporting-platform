@@ -1,0 +1,331 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-155261",
+  "cwes": [
+   "CWE-306",
+   "CWE-441"
+  ],
+  "dateAdded": "2026-12-28",
+  "dueDate": "2026-12-31",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+  "product": "Rocket Terminal Emulator",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+  "vendorProject": "Rocket Software",
+  "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-155261\nGHSA-7f87-jqv5-ph3f\n",
+  "assigner": "cisa-cg",
+  "baseScore": 6.9,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 18, 2026, 5:05:37 PM",
+  "dateUpdated": "Dec 28, 2026, 8:58:24 PM",
+  "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "201beebb-abab-3296-a9ad-d4c391003a1f",
+    "product": {
+     "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
+     "vendor": {
+      "name": "Rocket Software"
+     }
+    },
+    "product_version": "10.0.0 <*"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "06bd8021-5e31-3f6e-b924-c90017a41584",
+    "vendor": {
+     "name": "Rocket Software"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "b33f228a-af3c-3894-8a1e-89274de253da",
+    "vulnerability": {
+     "aliases": "GHSA-7f87-jqv5-ph3f\nCVE-2026-155261\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 29, 2026, 6:02:05 AM",
+     "datePublished": "Dec 18, 2026, 6:33:21 PM",
+     "dateUpdated": "Dec 28, 2026, 9:30:31 PM",
+     "description": "Rocket Terminal Emulator Web Edition (RTE Web) versions 10.1.4 and 10.2.0 allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts.",
+     "enisa_id": "EUVD-2026-161232\n",
+     "epss": 0.0,
+     "id": "GHSA-7f87-jqv5-ph3f",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261\nhttps://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "c823c5f2-5214-38a9-9ebb-80511013770c",
+    "vulnerability": {
+     "assigner": "cisa-cg",
+     "baseScore": 6.9,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 29, 2026, 7:03:16 AM",
+     "datePublished": "Dec 18, 2026, 5:05:37 PM",
+     "dateUpdated": "Dec 28, 2026, 8:58:24 PM",
+     "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+     "enisa_id": "EUVD-2026-161232\n",
+     "epss": 0.58,
+     "exploitedSince": "Dec 28, 2026, 12:00:00 AM",
+     "id": "CVE-2026-155261",
+     "references": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "16aa71e4-e966-394f-bb52-a3ebea253109",
+       "product": {
+        "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
+        "vendor": {
+         "name": "Rocket Software"
+        }
+       },
+       "product_version": "10.0.0 <*"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "ad6ff735-bb9a-3818-a405-9a88baeca9af",
+       "vendor": {
+        "name": "Rocket Software"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "f7e46ba0-4079-3e2d-8de9-6a5c57dae9c4",
+  "epss": 0.58,
+  "exploitedSince": "Dec 28, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-161232",
+  "references": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-161232",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 28, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unknown",
+      "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+      "vendor": "Rocket Software",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
+        "version": "10.0.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "9119a7d8-5eab-497f-8521-727c672e3725"
+   }
+  ],
+  "cisaActionDue": "2026-12-31",
+  "cisaExploitAdd": "2026-12-28",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:rocketsoftware:rocket_terminal_emulator:*:*:*:*:web:*:*:*",
+        "matchCriteriaId": "76ADDD64-3346-4210-AFAD-951D3C86D5E9",
+        "versionEndExcluding": "10.3.1.5",
+        "versionStartIncluding": "10.1.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected."
+   }
+  ],
+  "id": "CVE-2026-155261",
+  "lastModified": "2026-12-28T20:19:15.280",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.2,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 2.7,
+     "source": "9119a7d8-5eab-497f-8521-727c672e3725",
+     "type": "Secondary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 6.9,
+      "baseSeverity": "MEDIUM",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "LOW",
+      "subIntegrityImpact": "LOW",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "NONE",
+      "vulnConfidentialityImpact": "NONE",
+      "vulnIntegrityImpact": "LOW",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "9119a7d8-5eab-497f-8521-727c672e3725",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "9119a7d8-5eab-497f-8521-727c672e3725",
+     "ssvcData": {
+      "id": "CVE-2026-155261",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-17T21:51:18.592451Z",
+      "version": "2.0.3"
+     }
+    },
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-155261",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-28T19:40:09.234482Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-18T17:18:19.860",
+  "references": [
+   {
+    "source": "9119a7d8-5eab-497f-8521-727c672e3725",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
+   },
+   {
+    "source": "9119a7d8-5eab-497f-8521-727c672e3725",
+    "tags": [
+     "Third Party Advisory",
+     "VDB Entry"
+    ],
+    "url": "https://www.cve.org/CVERecord?id=CVE-2026-155261"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
+   }
+  ],
+  "sourceIdentifier": "9119a7d8-5eab-497f-8521-727c672e3725",
+  "vulnStatus": "Undergoing Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-306"
+     },
+     {
+      "lang": "en",
+      "value": "CWE-441"
+     }
+    ],
+    "source": "9119a7d8-5eab-497f-8521-727c672e3725",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
