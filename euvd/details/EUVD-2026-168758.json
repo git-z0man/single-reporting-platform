@@ -1,0 +1,275 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-145723\nGHSA-p933-w5x5-4pr4\n",
+  "assigner": "OCD",
+  "baseScore": 8.5,
+  "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 28, 2026, 2:44:42 PM",
+  "dateUpdated": "Dec 28, 2026, 8:06:24 PM",
+  "description": "Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A script owned by the zope user is executed with root privileges by a systemd service. An attacker controlling the zope account can modify this script to insert arbitrary commands, which are then executed as root. This vulnerability can be chained with CVE-2026-145722 to achieve remote code execution as root. This vulnerability has been exploited in the wild.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "32790a42-6e03-3e50-8611-4e8b8370087a",
+    "product": {
+     "name": "CyberElements Gate",
+     "vendor": {
+      "name": "Systancia"
+     }
+    },
+    "product_version": "0 ≤8.9.1"
+   },
+   {
+    "id": "938089f6-177d-39f2-a0c5-b6e4bb0ce4b8",
+    "product": {
+     "name": "CyberElements Cleanroom",
+     "vendor": {
+      "name": "Systancia"
+     }
+    },
+    "product_version": "0 ≤4.6.1"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "2e5b5ab3-8614-3a6e-8fa7-21bb67cb8b58",
+    "vendor": {
+     "name": "Systancia"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "53860e94-3434-3707-b3f7-24ec26fac470",
+    "vulnerability": {
+     "assigner": "OCD",
+     "baseScore": 8.5,
+     "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 30, 2026, 7:03:42 AM",
+     "datePublished": "Dec 28, 2026, 2:44:42 PM",
+     "dateUpdated": "Dec 28, 2026, 8:06:24 PM",
+     "description": "Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A script owned by the zope user is executed with root privileges by a systemd service. An attacker controlling the zope account can modify this script to insert arbitrary commands, which are then executed as root. This vulnerability can be chained with CVE-2026-145722 to achieve remote code execution as root. This vulnerability has been exploited in the wild.",
+     "enisa_id": "EUVD-2026-168758\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 7, 2026, 12:00:00 AM",
+     "id": "CVE-2026-145723",
+     "references": "https://www.systancia.com/cyberelements-cleanroom/\nhttps://www.systancia.com/cyberelements-gate/\nhttps://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/\nhttps://advisories.orangecyberdefense.com/advisories/172\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "09f24423-1a2a-3946-8f70-bfab6417bc9f",
+       "product": {
+        "name": "CyberElements Gate",
+        "vendor": {
+         "name": "Systancia"
+        }
+       },
+       "product_version": "0 ≤8.9.1"
+      },
+      {
+       "id": "6442daca-78da-307e-a752-d6bc38d8f061",
+       "product": {
+        "name": "CyberElements Cleanroom",
+        "vendor": {
+         "name": "Systancia"
+        }
+       },
+       "product_version": "0 ≤4.6.1"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "8073affc-903f-3db9-9cf5-71f3cc95237c",
+       "vendor": {
+        "name": "Systancia"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "cede3422-98f2-3b3b-b846-7191853ed21f",
+    "vulnerability": {
+     "aliases": "CVE-2026-145723\nGHSA-p933-w5x5-4pr4\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 30, 2026, 6:02:27 AM",
+     "datePublished": "Dec 28, 2026, 3:32:02 PM",
+     "dateUpdated": "Dec 28, 2026, 3:32:03 PM",
+     "description": "Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A local attacker, with \"zope\" privileges, could expoit it in order to elevate their privileges to root. A script owned by the zope user is executed with root privileges by a systemd service. An attacker controlling the zope account can modify this script to insert arbitrary commands, which are then executed as root. This vulnerability can be chained with CVE-2026-145722 to achieve remote code execution as root. This vulnerability has been exploited in the wild.",
+     "enisa_id": "EUVD-2026-168758\n",
+     "epss": 0.0,
+     "id": "GHSA-p933-w5x5-4pr4",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-145723\nhttps://advisories.orangecyberdefense.com/advisories/172\nhttps://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom\nhttps://www.systancia.com/cyberelements-cleanroom\nhttps://www.systancia.com/cyberelements-gate\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "0ba9c3c3-1a94-30bb-bddf-21ae4303c65f",
+  "epss": 0.0,
+  "exploitedSince": "Dec 7, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-168758",
+  "references": "https://www.systancia.com/cyberelements-cleanroom/\nhttps://www.systancia.com/cyberelements-gate/\nhttps://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/\nhttps://advisories.orangecyberdefense.com/advisories/172\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-168758",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 7, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "CyberElements Gate",
+      "vendor": "Systancia",
+      "versions": [
+       {
+        "lessThanOrEqual": "8.9.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "CyberElements Cleanroom",
+      "vendor": "Systancia",
+      "versions": [
+       {
+        "lessThanOrEqual": "4.6.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A script owned by the zope user is executed with root privileges by a systemd service. An attacker controlling the zope account can modify this script to insert arbitrary commands, which are then executed as root. This vulnerability can be chained with CVE-2026-145722 to achieve remote code execution as root. This vulnerability has been exploited in the wild."
+   }
+  ],
+  "id": "CVE-2026-145723",
+  "lastModified": "2026-12-28T20:19:11.317",
+  "metrics": {
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "LOCAL",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 8.5,
+      "baseSeverity": "HIGH",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "ATTACKED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "LOW",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-145723",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-28T15:19:54.714589Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-28T15:18:11.977",
+  "references": [
+   {
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "url": "https://advisories.orangecyberdefense.com/advisories/172"
+   },
+   {
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "url": "https://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/"
+   },
+   {
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "url": "https://www.systancia.com/cyberelements-cleanroom/"
+   },
+   {
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "url": "https://www.systancia.com/cyberelements-gate/"
+   }
+  ],
+  "sourceIdentifier": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+  "vulnStatus": "Received",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-250"
+     },
+     {
+      "lang": "en",
+      "value": "CWE-276"
+     }
+    ],
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

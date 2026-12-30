@@ -29,19 +29,29 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 18, 2026, 5:05:37 PM",
-  "dateUpdated": "Dec 28, 2026, 8:58:24 PM",
-  "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+  "dateUpdated": "Dec 29, 2026, 7:06:41 PM",
+  "description": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5.",
   "enisaIdAdvisory": [],
   "enisaIdProduct": [
    {
-    "id": "201beebb-abab-3296-a9ad-d4c391003a1f",
+    "id": "42d204b9-708f-3fd9-837e-34040b8ec90f",
     "product": {
      "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
      "vendor": {
       "name": "Rocket Software"
      }
     },
-    "product_version": "10.0.0 <*"
+    "product_version": "10 <10.3.1.5"
+   },
+   {
+    "id": "66dff0b7-120b-3cd4-9510-e34666e0a891",
+    "product": {
+     "name": "Rocket Web Deployment Manager (WDM)",
+     "vendor": {
+      "name": "Rocket Software"
+     }
+    },
+    "product_version": "10 <10.3.1.5"
    }
   ],
   "enisaIdVendor": [
@@ -58,14 +68,14 @@
     "vulnerability": {
      "aliases": "GHSA-7f87-jqv5-ph3f\nCVE-2026-155261\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 29, 2026, 6:02:05 AM",
+     "dataProcessed": "Dec 30, 2026, 6:02:27 AM",
      "datePublished": "Dec 18, 2026, 6:33:21 PM",
-     "dateUpdated": "Dec 28, 2026, 9:30:31 PM",
+     "dateUpdated": "Dec 29, 2026, 6:30:48 PM",
      "description": "Rocket Terminal Emulator Web Edition (RTE Web) versions 10.1.4 and 10.2.0 allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts.",
      "enisa_id": "EUVD-2026-161232\n",
      "epss": 0.0,
      "id": "GHSA-7f87-jqv5-ph3f",
-     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261\nhttps://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\n",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261\nhttps://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-351-01.json\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\n",
      "vulnerabilityProduct": [],
      "vulnerabilityVendor": []
     }
@@ -77,26 +87,36 @@
      "baseScore": 6.9,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 29, 2026, 7:03:16 AM",
+     "dataProcessed": "Dec 30, 2026, 7:03:14 AM",
      "datePublished": "Dec 18, 2026, 5:05:37 PM",
-     "dateUpdated": "Dec 28, 2026, 8:58:24 PM",
-     "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+     "dateUpdated": "Dec 29, 2026, 7:06:41 PM",
+     "description": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5.",
      "enisa_id": "EUVD-2026-161232\n",
      "epss": 0.58,
      "exploitedSince": "Dec 28, 2026, 12:00:00 AM",
      "id": "CVE-2026-155261",
-     "references": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\n",
+     "references": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\nhttps://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-351-01.json\n",
      "status": "PUBLISHED",
      "vulnerabilityProduct": [
       {
-       "id": "16aa71e4-e966-394f-bb52-a3ebea253109",
+       "id": "26c66f03-cb03-33f0-80b5-36ebeec50191",
        "product": {
         "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
         "vendor": {
          "name": "Rocket Software"
         }
        },
-       "product_version": "10.0.0 <*"
+       "product_version": "10 <10.3.1.5"
+      },
+      {
+       "id": "5b2f8efb-ba71-31a5-8a12-aa4a0ed03032",
+       "product": {
+        "name": "Rocket Web Deployment Manager (WDM)",
+        "vendor": {
+         "name": "Rocket Software"
+        }
+       },
+       "product_version": "10 <10.3.1.5"
       }
      ],
      "vulnerabilityVendor": [
@@ -114,7 +134,7 @@
   "epss": 0.58,
   "exploitedSince": "Dec 28, 2026, 12:00:00 AM",
   "id": "EUVD-2026-161232",
-  "references": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\n"
+  "references": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\nhttps://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-351-01.json\n"
  },
  "honeypot": [],
  "id": "EUVD-2026-161232",
@@ -134,10 +154,31 @@
       "vendor": "Rocket Software",
       "versions": [
        {
-        "lessThan": "*",
+        "lessThan": "10.3.1.5",
         "status": "affected",
-        "version": "10.0.0",
+        "version": "10",
         "versionType": "custom"
+       },
+       {
+        "status": "unaffected",
+        "version": "10.3.1.5"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "Rocket Web Deployment Manager (WDM)",
+      "vendor": "Rocket Software",
+      "versions": [
+       {
+        "lessThan": "10.3.1.5",
+        "status": "affected",
+        "version": "10",
+        "versionType": "custom"
+       },
+       {
+        "status": "unaffected",
+        "version": "10.3.1.5"
        }
       ]
      }
@@ -172,11 +213,11 @@
   "descriptions": [
    {
     "lang": "en",
-    "value": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected."
+    "value": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5."
    }
   ],
   "id": "CVE-2026-155261",
-  "lastModified": "2026-12-28T20:19:15.280",
+  "lastModified": "2026-12-29T19:42:54.540",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -281,7 +322,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-28T19:40:09.234482Z",
+      "timestamp": "2026-12-29T19:06:35.304460Z",
       "version": "2.0.3"
      }
     }
@@ -299,6 +340,13 @@
    {
     "source": "9119a7d8-5eab-497f-8521-727c672e3725",
     "tags": [
+     "Broken Link"
+    ],
+    "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-351-01.json"
+   },
+   {
+    "source": "9119a7d8-5eab-497f-8521-727c672e3725",
+    "tags": [
      "Third Party Advisory",
      "VDB Entry"
     ],
@@ -306,21 +354,24 @@
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
    }
   ],
   "sourceIdentifier": "9119a7d8-5eab-497f-8521-727c672e3725",
-  "vulnStatus": "Undergoing Analysis",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
      {
       "lang": "en",
-      "value": "CWE-306"
+      "value": "CWE-441"
      },
      {
       "lang": "en",
-      "value": "CWE-441"
+      "value": "CWE-1390"
      }
     ],
     "source": "9119a7d8-5eab-497f-8521-727c672e3725",
