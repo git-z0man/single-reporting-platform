@@ -22,14 +22,14 @@
   "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability"
  },
  "euvd": {
-  "aliases": "CVE-2026-125160\n",
+  "aliases": "CVE-2026-125160\nGHSA-98gj-8653-gqjx\n",
   "assigner": "TYPO3",
   "baseScore": 6.3,
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
   "baseScoreVersion": "4.0",
-  "datePublished": "Nov 17, 2026, 11:11:10 AM",
-  "dateUpdated": "Dec 1, 2026, 7:38:34 PM",
-  "description": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload directory. With this information, attackers could determine the public URL of files they upload through the form.\n\nIf a form allows uploading files that browsers can execute, such as HTML documents, this could lead to Cross-Site Scripting on web servers that do not apply the Content-Security-Policy recommended by TYPO3 to the form upload target folder. This vulnerability is known to be actively exploited.",
+  "datePublished": "Dec 28, 2026, 9:27:59 PM",
+  "dateUpdated": "Dec 28, 2026, 9:28:00 PM",
+  "description": "TYPO3 CMS: Information Disclosure in Form Framework",
   "enisaIdAdvisory": [
    {
     "advisory": {
@@ -140,18 +140,35 @@
   ],
   "enisaIdVulnerability": [
    {
+    "id": "90d65335-33c1-3ea3-82b8-d9e20813da1c",
+    "vulnerability": {
+     "aliases": "CVE-2026-125160\nGHSA-98gj-8653-gqjx\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 29, 2026, 6:02:05 AM",
+     "datePublished": "Dec 28, 2026, 9:27:59 PM",
+     "dateUpdated": "Dec 28, 2026, 9:28:00 PM",
+     "description": "TYPO3 CMS: Information Disclosure in Form Framework",
+     "enisa_id": "EUVD-2026-126977\n",
+     "epss": 0.0,
+     "id": "GHSA-98gj-8653-gqjx",
+     "references": "https://github.com/TYPO3/typo3/security/advisories/GHSA-98gj-8653-gqjx\nhttps://nvd.nist.gov/vuln/detail/CVE-2026-125160\nhttps://github.com/TYPO3/typo3/commit/9a6ee621672ab2b5cdf49dd9f32ff83dc69b941e\nhttps://github.com/TYPO3/typo3/commit/a85657b507e3f4c6fb62a94c1a41ad13441af655\nhttps://github.com/TYPO3/typo3/commit/aecfd9afaffdb9c924df7b62ef39aacd26a34c3c\nhttps://github.com/FriendsOfPHP/security-advisories/blob/master/typo3/cms-form/CVE-2026-125160.yaml\nhttps://github.com/TYPO3/typo3\nhttps://news.typo3.com/security/advisory/typo3-core-sa-2026-029\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125160\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
     "id": "baa085f2-3f6f-39a4-850e-c82a56c3c52d",
     "vulnerability": {
      "assigner": "TYPO3",
      "baseScore": 6.3,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 2, 2026, 6:00:52 AM",
+     "dataProcessed": "Dec 28, 2026, 7:22:29 AM",
      "datePublished": "Nov 17, 2026, 11:11:10 AM",
      "dateUpdated": "Dec 1, 2026, 7:38:34 PM",
      "description": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload directory. With this information, attackers could determine the public URL of files they upload through the form.\n\nIf a form allows uploading files that browsers can execute, such as HTML documents, this could lead to Cross-Site Scripting on web servers that do not apply the Content-Security-Policy recommended by TYPO3 to the form upload target folder. This vulnerability is known to be actively exploited.",
      "enisa_id": "EUVD-2026-126977\n",
-     "epss": 0.52,
+     "epss": 0.91,
      "exploitedSince": "Nov 30, 2026, 12:00:00 AM",
      "id": "CVE-2026-125160",
      "references": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029\nhttps://github.com/TYPO3/typo3/commit/9a6ee621672ab2b5cdf49dd9f32ff83dc69b941e\nhttps://github.com/TYPO3/typo3/commit/a85657b507e3f4c6fb62a94c1a41ad13441af655\nhttps://github.com/TYPO3/typo3/commit/aecfd9afaffdb9c924df7b62ef39aacd26a34c3c\n",
@@ -220,10 +237,10 @@
    }
   ],
   "enisaUuid": "28c192b7-500b-3fd9-90b3-6b8b5557ec26",
-  "epss": 0.52,
+  "epss": 0.91,
   "exploitedSince": "Nov 30, 2026, 12:00:00 AM",
   "id": "EUVD-2026-126977",
-  "references": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029\nhttps://github.com/TYPO3/typo3/commit/9a6ee621672ab2b5cdf49dd9f32ff83dc69b941e\nhttps://github.com/TYPO3/typo3/commit/a85657b507e3f4c6fb62a94c1a41ad13441af655\nhttps://github.com/TYPO3/typo3/commit/aecfd9afaffdb9c924df7b62ef39aacd26a34c3c\n"
+  "references": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029\nhttps://github.com/TYPO3/typo3/commit/9a6ee621672ab2b5cdf49dd9f32ff83dc69b941e\nhttps://github.com/TYPO3/typo3/commit/a85657b507e3f4c6fb62a94c1a41ad13441af655\nhttps://github.com/TYPO3/typo3/commit/aecfd9afaffdb9c924df7b62ef39aacd26a34c3c\nhttps://github.com/TYPO3/typo3/security/advisories/GHSA-98gj-8653-gqjx\nhttps://nvd.nist.gov/vuln/detail/CVE-2026-125160\nhttps://github.com/FriendsOfPHP/security-advisories/blob/master/typo3/cms-form/CVE-2026-125160.yaml\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125160\n"
  },
  "honeypot": [],
  "id": "EUVD-2026-126977",

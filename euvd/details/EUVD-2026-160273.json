@@ -1,0 +1,381 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-152654",
+  "cwes": [
+   "CWE-288"
+  ],
+  "dateAdded": "2026-12-28",
+  "dueDate": "2026-12-31",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+  "product": "SMA1000 Appliances",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+  "vendorProject": "SonicWall",
+  "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-152654\nGHSA-qp42-f444-g33m\n",
+  "assigner": "sonicwall",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 17, 2026, 7:25:39 PM",
+  "dateUpdated": "Dec 29, 2026, 4:55:35 AM",
+  "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "08efbbbe-699f-36cc-b611-92e9ecabefa3",
+       "product": {
+        "name": "platform-hotfix 12.4.3-04052",
+        "vendor": {
+         "name": "SonicWall"
+        }
+       }
+      },
+      {
+       "id": "1c719e77-c18f-3ca4-b148-3b89f1e1dfb3",
+       "product": {
+        "name": "SMA",
+        "vendor": {
+         "name": "SonicWall"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-152654\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 17, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 17, 2026, 11:00:00 PM",
+     "description": "SonicWall SMA: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+     "id": "WID-SEC-W-2026-5410",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5410.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5410\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in SonicWall SMA ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Informationen zu erlangen Einstellungen zu manipulieren oder möglicherweise die Kontrolle über das Betriebssystem zu übernehmen."
+    },
+    "id": "10b62027-bd87-3cb6-9a79-4034f35c185d"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "8a33e552-4249-312d-9345-4e2fe39548fa",
+       "product": {
+        "name": "SMA1000",
+        "vendor": {
+         "name": "SonicWall"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-152654\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 18, 2026, 10:31:53 AM",
+     "dateUpdated": "Dec 18, 2026, 10:31:53 AM",
+     "description": "Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+     "id": "NCSC-2026-0591",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "6e8874c7-2205-3a78-9a79-783f4df1faef"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "1a662875-ab88-3bf7-a026-ba38f6e6fa39",
+    "product": {
+     "name": "SMA1000",
+     "vendor": {
+      "name": "SonicWall"
+     }
+    },
+    "product_version": "12.4.3-03670 (platform-hotfix) and older versions"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "265f23e1-63b4-37bb-bd11-9249637fd5cc",
+    "vendor": {
+     "name": "SonicWall"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "21b585ee-4c81-3958-bb57-323dfdc07da4",
+    "vulnerability": {
+     "assigner": "sonicwall",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 30, 2026, 7:03:12 AM",
+     "datePublished": "Dec 17, 2026, 7:25:39 PM",
+     "dateUpdated": "Dec 29, 2026, 4:55:35 AM",
+     "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+     "enisa_id": "EUVD-2026-160273\n",
+     "epss": 1.99,
+     "exploitedSince": "Dec 28, 2026, 12:00:00 AM",
+     "id": "CVE-2026-152654",
+     "references": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "57af0484-c03a-3488-908b-4f092c5ca5ae",
+       "product": {
+        "name": "SMA1000",
+        "vendor": {
+         "name": "SonicWall"
+        }
+       },
+       "product_version": "12.4.3-03670 (platform-hotfix) and older versions"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "f59f3a08-020d-3218-a912-9bd980282d8d",
+       "vendor": {
+        "name": "SonicWall"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "d704d9ee-bdcb-3f8c-a81a-f22d106dfb65",
+    "vulnerability": {
+     "aliases": "GHSA-qp42-f444-g33m\nCVE-2026-152654\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 30, 2026, 6:02:27 AM",
+     "datePublished": "Dec 17, 2026, 9:34:58 PM",
+     "dateUpdated": "Dec 28, 2026, 9:30:29 PM",
+     "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+     "enisa_id": "EUVD-2026-160273\n",
+     "epss": 0.0,
+     "id": "GHSA-qp42-f444-g33m",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654\nhttps://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "5cfa0dfb-b65f-3385-b78c-c064cc792980",
+  "epss": 1.99,
+  "exploitedSince": "Dec 28, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-160273",
+  "references": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-160273",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 28, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unknown",
+      "platforms": [
+       "Linux"
+      ],
+      "product": "SMA1000",
+      "vendor": "SonicWall",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "12.4.3-03670 (platform-hotfix) and older versions"
+       }
+      ]
+     }
+    ],
+    "source": "PSIRT@sonicwall.com"
+   }
+  ],
+  "cisaActionDue": "2026-12-31",
+  "cisaExploitAdd": "2026-12-28",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:sonicwall:sma8200v:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B9DA4ED9-434F-4B56-98E8-BEB2A828323B",
+        "versionEndExcluding": "12.4.3-03670",
+        "versionStartIncluding": "12.4.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:sonicwall:sma7210_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "49B1CEC5-FC15-4917-9C9C-2D3CF2694143",
+        "versionEndExcluding": "12.4.3-03670",
+        "versionStartIncluding": "12.4.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:sonicwall:sma7210:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E9B414C5-C376-4216-A267-ABC0930905CE",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   },
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:sonicwall:sma6210_firmware:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "DA944911-5A6B-4F90-AD15-5194F59BEB8F",
+        "versionEndExcluding": "12.4.3-03670",
+        "versionStartIncluding": "12.4.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     },
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:h:sonicwall:sma6210:-:*:*:*:*:*:*:*",
+        "matchCriteriaId": "7B24D300-1154-49A1-A1F3-FB0CC717166A",
+        "vulnerable": false
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ],
+    "operator": "AND"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system."
+   }
+  ],
+  "id": "CVE-2026-152654",
+  "lastModified": "2026-12-29T13:04:46.627",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-152654",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-17T00:00:00+00:00",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-17T20:18:28.637",
+  "references": [
+   {
+    "source": "PSIRT@sonicwall.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654"
+   }
+  ],
+  "sourceIdentifier": "PSIRT@sonicwall.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-288"
+     }
+    ],
+    "source": "PSIRT@sonicwall.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

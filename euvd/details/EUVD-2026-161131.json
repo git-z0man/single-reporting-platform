@@ -28,9 +28,92 @@
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
   "baseScoreVersion": "3.1",
   "datePublished": "Dec 18, 2026, 3:00:01 PM",
-  "dateUpdated": "Dec 19, 2026, 4:55:28 AM",
+  "dateUpdated": "Dec 29, 2026, 9:11:00 PM",
   "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "4690f7aa-c44c-3dea-90fe-438d4d939215",
+       "product": {
+        "name": "MiVoice Business Solution Virtual Instance (MiVB SVI)",
+        "vendor": {
+         "name": "Mitel"
+        }
+       }
+      },
+      {
+       "id": "4d0217d6-fcfb-38d8-b38b-9db87ac63107",
+       "product": {
+        "name": "micollab",
+        "vendor": {
+         "name": "Mitel"
+        }
+       }
+      },
+      {
+       "id": "8084c739-6351-3532-9d55-44761dd17acb",
+       "product": {
+        "name": "MiCollab and MiVoice",
+        "vendor": {
+         "name": "Mitel"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-155121\nCVE-2026-155120\nCVE-2026-155119\nCVE-2026-155117\nCVE-2026-155116\nCVE-2026-155115\nCVE-2026-155114\nCVE-2026-155112\nCVE-2026-155111\nCVE-2026-155104\nCVE-2026-146888\nCVE-2026-146879\nCVE-2026-146868\nCVE-2026-146859\nCVE-2026-146857\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 19, 2026, 2:56:24 PM",
+     "dateUpdated": "Dec 19, 2026, 2:56:24 PM",
+     "description": "Kwetsbaarheden verholpen in Mitel MiCollab",
+     "id": "NCSC-2026-0594",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "0af19eba-14a8-3b0c-be02-089b4d4ee4e0"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "3c71b6f7-0b2a-3014-bb03-81e560570400",
+       "product": {
+        "name": "micollab",
+        "vendor": {
+         "name": "Mitel"
+        }
+       }
+      },
+      {
+       "id": "72257b9d-dfdf-3a16-9ccd-6032e6d28cf1",
+       "product": {
+        "name": "10.3 HF1 (10.3.0.105)",
+        "vendor": {
+         "name": "Mitel"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-146857\nCVE-2026-146859\nCVE-2026-146868\nCVE-2026-146879\nCVE-2026-146888\nCVE-2026-155104\nCVE-2026-155111\nCVE-2026-155112\nCVE-2026-155114\nCVE-2026-155115\nCVE-2026-155116\nCVE-2026-155117\nCVE-2026-155119\nCVE-2026-155120\nCVE-2026-155121\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 20, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 20, 2026, 11:00:00 PM",
+     "description": "Mitel MiCollab: Mehrere Schwachstellen ermöglichen Ausführen von beliebigem Programmcode mit Administratorrechten",
+     "id": "WID-SEC-W-2026-5468",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5468.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5468\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Mitel MiCollab ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen."
+    },
+    "id": "6000330d-8f84-32a0-b252-548e452279b7"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "21fdd775-7da5-3b7f-8846-d834a8b2de41",
@@ -69,12 +152,12 @@
      "baseScore": 9.9,
      "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
      "baseScoreVersion": "3.1",
-     "dataProcessed": "Dec 20, 2026, 6:00:28 AM",
+     "dataProcessed": "Dec 30, 2026, 7:03:14 AM",
      "datePublished": "Dec 18, 2026, 3:00:01 PM",
-     "dateUpdated": "Dec 19, 2026, 4:55:28 AM",
+     "dateUpdated": "Dec 29, 2026, 9:11:00 PM",
      "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
      "enisa_id": "EUVD-2026-161131\n",
-     "epss": 2.1,
+     "epss": 2.45,
      "exploitedSince": "Dec 2, 2026, 12:00:00 AM",
      "id": "CVE-2026-146868",
      "references": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n",
@@ -116,7 +199,7 @@
     "vulnerability": {
      "aliases": "CVE-2026-146868\nGHSA-wf9p-fvgv-m7hg\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 20, 2026, 6:00:41 AM",
+     "dataProcessed": "Dec 29, 2026, 7:08:35 AM",
      "datePublished": "Dec 18, 2026, 3:32:06 PM",
      "dateUpdated": "Dec 18, 2026, 9:32:44 PM",
      "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
@@ -130,7 +213,7 @@
    }
   ],
   "enisaUuid": "15e70029-965f-3801-b129-33757a6caef1",
-  "epss": 2.1,
+  "epss": 2.45,
   "exploitedSince": "Dec 2, 2026, 12:00:00 AM",
   "id": "EUVD-2026-161131",
   "references": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n"
@@ -185,6 +268,30 @@
   "cisaExploitAdd": "2026-12-18",
   "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
   "cisaVulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:mitel:micollab:*:*:*:*:*:-:*:*",
+        "matchCriteriaId": "4490789E-8C99-4C81-A15B-5EF637566571",
+        "versionEndExcluding": "10.3.0.105",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:mitel:mivoice_business_solution_virtual_instance:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "47D26CCD-8C8C-434E-B725-0F33008F7472",
+        "versionEndExcluding": "2.1.0.9-6",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
@@ -193,7 +300,7 @@
    }
   ],
   "id": "CVE-2026-146868",
-  "lastModified": "2026-12-18T22:31:43.000",
+  "lastModified": "2026-12-29T21:18:39.817",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -234,7 +341,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-18T20:42:18.606229Z",
+      "timestamp": "2026-12-19T04:55:29.177059Z",
       "version": "2.0.3"
      }
     }
@@ -244,15 +351,21 @@
   "references": [
    {
     "source": "cve@mitre.org",
+    "tags": [
+     "Vendor Advisory"
+    ],
     "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
    },
    {
     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868"
    }
   ],
   "sourceIdentifier": "cve@mitre.org",
-  "vulnStatus": "Awaiting Analysis",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
