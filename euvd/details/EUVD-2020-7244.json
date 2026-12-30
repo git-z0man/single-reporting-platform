@@ -1,0 +1,320 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2020-15175",
+  "cwes": [
+   "CWE-552"
+  ],
+  "dateAdded": "2026-12-29",
+  "dueDate": "2027-01-01",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp ; https://www.glpi-project.org/en/glpi-9-5-2; https://github.com/glpi-project/glpi/security ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+  "product": "GLPI",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+  "vendorProject": "GLPI Project / Teclib",
+  "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2020-15175\n",
+  "assigner": "GitHub_M",
+  "baseScore": 7.4,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Oct 7, 2020, 6:45:14 PM",
+  "dateUpdated": "Dec 29, 2026, 8:58:24 PM",
+  "description": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "fb01e565-cb83-3b1f-bbcf-1b668190917b",
+    "product": {
+     "name": "glpi",
+     "vendor": {
+      "name": "glpi-project"
+     }
+    },
+    "product_version": "< 9.5.2"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "d6be16cb-f10c-3e0b-9ed8-4072a3f26ece",
+    "vendor": {
+     "name": "glpi-project"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "e902282d-bc41-3477-a736-fb9beeeb8346",
+    "vulnerability": {
+     "assigner": "GitHub_M",
+     "baseScore": 7.4,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 30, 2026, 6:01:37 AM",
+     "datePublished": "Oct 7, 2020, 6:45:14 PM",
+     "dateUpdated": "Dec 29, 2026, 8:58:24 PM",
+     "description": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
+     "enisa_id": "EUVD-2020-7244\n",
+     "epss": 69.86,
+     "exploitedSince": "Dec 29, 2026, 12:00:00 AM",
+     "id": "CVE-2020-15175",
+     "references": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp\nhttps://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "7d0ffe85-f77e-3e16-af9c-85cb27ae164c",
+       "product": {
+        "name": "glpi",
+        "vendor": {
+         "name": "glpi-project"
+        }
+       },
+       "product_version": "< 9.5.2"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "5a37be0e-b948-30a9-919f-490d1ce90ce8",
+       "vendor": {
+        "name": "glpi-project"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "158e8589-30d3-3751-8b7a-03c05224e36e",
+  "epss": 69.86,
+  "exploitedSince": "Dec 29, 2026, 12:00:00 AM",
+  "id": "EUVD-2020-7244",
+  "references": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp\nhttps://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2020-7244",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 29, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "product": "glpi",
+      "vendor": "glpi-project",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "< 9.5.2"
+       }
+      ]
+     }
+    ],
+    "source": "security-advisories@github.com"
+   }
+  ],
+  "cisaActionDue": "2027-01-01",
+  "cisaExploitAdd": "2026-12-29",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:glpi-project:glpi:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "C61ED1EB-1336-4D4B-AC36-DB49FD43A408",
+        "versionEndExcluding": "9.5.2",
+        "versionStartIncluding": "0.70",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2."
+   },
+   {
+    "lang": "es",
+    "value": "En GLPI antes de la versión 9.5.2, el punto final `?pluginimage.send.php?` permite al usuario especificar una imagen de un plugin. Los parámetros pueden ser maliciosamente diseñados para eliminar el archivo .htaccess para el directorio de archivos. Cualquier usuario puede leer todos los archivos y carpetas contenidos en \"/files/\". Parte de la información sensible que se ve comprometida son las sesiones de usuario, los registros, y más. Un atacante podría obtener el token de sesión de los administradores y utilizarlo para autenticarse. El problema está parcheado en la versión 9.5.2"
+   }
+  ],
+  "id": "CVE-2020-15175",
+  "lastModified": "2026-12-29T20:06:35.237",
+  "metrics": {
+   "cvssMetricV2": [
+    {
+     "acInsufInfo": false,
+     "baseSeverity": "MEDIUM",
+     "cvssData": {
+      "accessComplexity": "LOW",
+      "accessVector": "NETWORK",
+      "authentication": "NONE",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.4,
+      "confidentialityImpact": "PARTIAL",
+      "integrityImpact": "PARTIAL",
+      "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:N",
+      "version": "2.0"
+     },
+     "exploitabilityScore": 10.0,
+     "impactScore": 4.9,
+     "obtainAllPrivilege": false,
+     "obtainOtherPrivilege": false,
+     "obtainUserPrivilege": false,
+     "source": "nvd@nist.gov",
+     "type": "Primary",
+     "userInteractionRequired": false
+    }
+   ],
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "HIGH",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.4,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.2,
+     "impactScore": 5.2,
+     "source": "security-advisories@github.com",
+     "type": "Secondary"
+    },
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.2,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2020-15175",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-29T18:15:27.108375Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2020-10-07T19:15:12.627",
+  "references": [
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65"
+   },
+   {
+    "source": "security-advisories@github.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Patch",
+     "Third Party Advisory"
+    ],
+    "url": "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65"
+   },
+   {
+    "source": "af854a3a-2127-422b-91ae-364da2661108",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175"
+   }
+  ],
+  "sourceIdentifier": "security-advisories@github.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-552"
+     }
+    ],
+    "source": "security-advisories@github.com",
+    "type": "Secondary"
+   },
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-552"
+     }
+    ],
+    "source": "nvd@nist.gov",
+    "type": "Primary"
+   }
+  ]
+ }
+}

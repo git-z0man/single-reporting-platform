@@ -1,0 +1,271 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-145722\nGHSA-hh8p-4j5f-2xf6\n",
+  "assigner": "OCD",
+  "baseScore": 10.0,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 28, 2026, 2:44:37 PM",
+  "dateUpdated": "Dec 28, 2026, 8:06:53 PM",
+  "description": "Local file inclusion in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "b1440166-5880-3b32-a06a-7cfc8e7e268a",
+    "product": {
+     "name": "CyberElements Gate",
+     "vendor": {
+      "name": "Systancia"
+     }
+    },
+    "product_version": "0 ≤8.9.1"
+   },
+   {
+    "id": "fe9bab07-40a6-36d5-846c-bc99fe89de0b",
+    "product": {
+     "name": "CyberElements Cleanroom",
+     "vendor": {
+      "name": "Systancia"
+     }
+    },
+    "product_version": "0 ≤4.6.1"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "e3ce26e1-7f6e-3dc6-8f62-4cfbf8d7af31",
+    "vendor": {
+     "name": "Systancia"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "08c104a7-2fc9-37ec-b5f8-901dd4d29a79",
+    "vulnerability": {
+     "aliases": "CVE-2026-145722\nGHSA-hh8p-4j5f-2xf6\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 30, 2026, 6:02:27 AM",
+     "datePublished": "Dec 28, 2026, 3:32:02 PM",
+     "dateUpdated": "Dec 28, 2026, 3:32:03 PM",
+     "description": "Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server with \"zope\" user privileges. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild.",
+     "enisa_id": "EUVD-2026-168757\n",
+     "epss": 0.0,
+     "id": "GHSA-hh8p-4j5f-2xf6",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722\nhttps://advisories.orangecyberdefense.com/advisories/171\nhttps://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom\nhttps://www.systancia.com/cyberelements-cleanroom\nhttps://www.systancia.com/cyberelements-gate\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "679d63dc-b277-33b2-be8b-8ae45871822a",
+    "vulnerability": {
+     "assigner": "OCD",
+     "baseScore": 10.0,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 30, 2026, 7:03:42 AM",
+     "datePublished": "Dec 28, 2026, 2:44:37 PM",
+     "dateUpdated": "Dec 28, 2026, 8:06:53 PM",
+     "description": "Local file inclusion in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild.",
+     "enisa_id": "EUVD-2026-168757\n",
+     "epss": 0.0,
+     "exploitedSince": "Dec 7, 2026, 12:00:00 AM",
+     "id": "CVE-2026-145722",
+     "references": "https://www.systancia.com/cyberelements-cleanroom/\nhttps://www.systancia.com/cyberelements-gate/\nhttps://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/\nhttps://advisories.orangecyberdefense.com/advisories/171\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "327af811-e327-3530-9827-31b10b1da34b",
+       "product": {
+        "name": "CyberElements Cleanroom",
+        "vendor": {
+         "name": "Systancia"
+        }
+       },
+       "product_version": "0 ≤4.6.1"
+      },
+      {
+       "id": "647dffb9-9a7a-3035-b77d-749a7b26ee5d",
+       "product": {
+        "name": "CyberElements Gate",
+        "vendor": {
+         "name": "Systancia"
+        }
+       },
+       "product_version": "0 ≤8.9.1"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "89ae9075-31af-361c-a7fa-a4e41c3f174c",
+       "vendor": {
+        "name": "Systancia"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "45563d40-58bb-37ef-bab0-81bd8baa955a",
+  "epss": 0.0,
+  "exploitedSince": "Dec 7, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-168757",
+  "references": "https://www.systancia.com/cyberelements-cleanroom/\nhttps://www.systancia.com/cyberelements-gate/\nhttps://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/\nhttps://advisories.orangecyberdefense.com/advisories/171\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-168757",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 7, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "CyberElements Gate",
+      "vendor": "Systancia",
+      "versions": [
+       {
+        "lessThanOrEqual": "8.9.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unaffected",
+      "product": "CyberElements Cleanroom",
+      "vendor": "Systancia",
+      "versions": [
+       {
+        "lessThanOrEqual": "4.6.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Local file inclusion in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild."
+   }
+  ],
+  "id": "CVE-2026-145722",
+  "lastModified": "2026-12-28T20:19:11.093",
+  "metrics": {
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 10.0,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "ATTACKED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "HIGH",
+      "subConfidentialityImpact": "HIGH",
+      "subIntegrityImpact": "HIGH",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-145722",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-28T15:20:04.336100Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-28T15:18:11.833",
+  "references": [
+   {
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "url": "https://advisories.orangecyberdefense.com/advisories/171"
+   },
+   {
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "url": "https://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/"
+   },
+   {
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "url": "https://www.systancia.com/cyberelements-cleanroom/"
+   },
+   {
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "url": "https://www.systancia.com/cyberelements-gate/"
+   }
+  ],
+  "sourceIdentifier": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+  "vulnStatus": "Received",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-829"
+     }
+    ],
+    "source": "6064c9f1-42e5-4cc5-a67a-1636d7a9d3fd",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
