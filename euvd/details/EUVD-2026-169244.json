@@ -1,0 +1,352 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-160616",
+  "cwes": [
+   "CWE-1220"
+  ],
+  "dateAdded": "2026-12-30",
+  "dueDate": "2027-01-13",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+  "product": "PaperCut NG/MF",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+  "vendorProject": "PaperCut",
+  "vulnerabilityName": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-160616\nGHSA-76cr-359h-548q\n",
+  "assigner": "PaperCut",
+  "baseScore": 7.1,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 28, 2026, 11:24:06 PM",
+  "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+  "description": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "0b76eaef-987b-38c9-9878-9b4666687542",
+    "product": {
+     "name": "NG, MF",
+     "vendor": {
+      "name": "PaperCut"
+     }
+    },
+    "product_version": "0 <25.0.15"
+   },
+   {
+    "id": "9d2f5deb-bef6-39e9-8233-430b4b7316ce",
+    "product": {
+     "name": "NG, MF",
+     "vendor": {
+      "name": "PaperCut"
+     }
+    },
+    "product_version": "0 <26.0.8"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "1aa2f88c-b4f5-338b-91f7-5148bc78bcc7",
+    "vendor": {
+     "name": "PaperCut"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "109941a3-f769-390e-8c5c-6c9ad7a06f29",
+    "vulnerability": {
+     "assigner": "PaperCut",
+     "baseScore": 7.1,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 31, 2026, 7:03:37 AM",
+     "datePublished": "Dec 28, 2026, 11:24:06 PM",
+     "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+     "description": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+     "enisa_id": "EUVD-2026-169244\n",
+     "epss": 0.54,
+     "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
+     "id": "CVE-2026-160616",
+     "references": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "95c96871-758f-304f-9b61-1ec0f01ddf6b",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       },
+       "product_version": "0 <26.0.8"
+      },
+      {
+       "id": "e6f44326-6de2-3800-89cd-6c4e5d0157e4",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       },
+       "product_version": "0 <25.0.15"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "a1558559-e7a5-37f4-819a-ead9e9878a84",
+       "vendor": {
+        "name": "PaperCut"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "75891b47-c070-309a-9bc6-52fb73817841",
+    "vulnerability": {
+     "aliases": "GHSA-76cr-359h-548q\nCVE-2026-160616\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
+     "datePublished": "Dec 29, 2026, 12:30:47 AM",
+     "dateUpdated": "Dec 30, 2026, 9:31:31 PM",
+     "description": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+     "enisa_id": "EUVD-2026-169244\n",
+     "epss": 0.0,
+     "id": "GHSA-76cr-359h-548q",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "562631ca-7c69-3f83-ab8b-e19d6bc8ea37",
+  "epss": 0.54,
+  "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-169244",
+  "references": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-169244",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 30, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "platforms": [
+       "Windows",
+       "MacOS",
+       "Linux"
+      ],
+      "product": "NG, MF",
+      "vendor": "PaperCut",
+      "versions": [
+       {
+        "lessThan": "26.0.8",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "25.0.15",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4"
+   }
+  ],
+  "cisaActionDue": "2027-01-13",
+  "cisaExploitAdd": "2026-12-30",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_mf:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8DEB3C96-B8BC-40D1-8FCD-3A106B3CCD09",
+        "versionEndExcluding": "25.0.15",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_mf:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A2CE4885-577E-4AB5-87EE-831520A028F4",
+        "versionEndExcluding": "26.0.8",
+        "versionStartIncluding": "26.0.2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B55A2B71-7138-460E-A177-D96231EBE408",
+        "versionEndExcluding": "25.0.15",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AD1DF9B6-4DE2-4DB2-A8D8-705EEBF277B7",
+        "versionEndExcluding": "26.0.8",
+        "versionStartIncluding": "26.0.2",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls."
+   }
+  ],
+  "id": "CVE-2026-160616",
+  "lastModified": "2026-12-30T18:43:00.023",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 6.5,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "NONE",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "LOW",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 2.8,
+     "impactScore": 3.6,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 7.1,
+      "baseSeverity": "HIGH",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "LOW",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "NONE",
+      "vulnConfidentialityImpact": "NONE",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-160616",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-30T16:42:12.379811Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-29T00:18:45.430",
+  "references": [
+   {
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
+   }
+  ],
+  "sourceIdentifier": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-1220"
+     }
+    ],
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

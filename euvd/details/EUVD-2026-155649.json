@@ -1,6 +1,26 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-13403",
+  "cwes": [
+   "CWE-918"
+  ],
+  "dateAdded": "2026-12-30",
+  "dueDate": "2027-01-02",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+  "product": "Trellix HX Console",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+  "vendorProject": "Trellix",
+  "vulnerabilityName": "Trellix HX Console Server-Side Request Forgery Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2026-13403\nGHSA-9mrc-fp4p-23ph\n",
   "assigner": "trellix",
@@ -8,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 14, 2026, 7:30:02 PM",
-  "dateUpdated": "Dec 15, 2026, 3:42:45 PM",
+  "dateUpdated": "Dec 30, 2026, 8:58:24 PM",
   "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
   "enisaIdAdvisory": [
    {
@@ -65,14 +85,14 @@
     "vulnerability": {
      "aliases": "GHSA-9mrc-fp4p-23ph\nCVE-2026-13403\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 17, 2026, 7:07:53 AM",
+     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
      "datePublished": "Dec 14, 2026, 9:32:17 PM",
-     "dateUpdated": "Dec 14, 2026, 9:32:17 PM",
+     "dateUpdated": "Dec 30, 2026, 9:31:24 PM",
      "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
      "enisa_id": "EUVD-2026-155649\n",
      "epss": 0.0,
      "id": "GHSA-9mrc-fp4p-23ph",
-     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403\nhttps://support.trellix.com/s/article/000015975\n",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403\nhttps://support.trellix.com/s/article/000015975\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403\n",
      "vulnerabilityProduct": [],
      "vulnerabilityVendor": []
     }
@@ -84,9 +104,9 @@
      "baseScore": 10.0,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 18, 2026, 7:02:46 AM",
+     "dataProcessed": "Dec 31, 2026, 7:02:46 AM",
      "datePublished": "Dec 14, 2026, 7:30:02 PM",
-     "dateUpdated": "Dec 15, 2026, 3:42:45 PM",
+     "dateUpdated": "Dec 30, 2026, 8:58:24 PM",
      "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
      "enisa_id": "EUVD-2026-155649\n",
      "epss": 0.68,
@@ -127,6 +147,10 @@
  "id": "EUVD-2026-155649",
  "kev_sources": [
   {
+   "dateAdded": "Dec 30, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
+  {
    "dateAdded": "Dec 16, 2026, 12:00:00 AM",
    "source": "EUKEV"
   }
@@ -150,6 +174,28 @@
     "source": "trellixpsirt@trellix.com"
    }
   ],
+  "cisaActionDue": "2027-01-02",
+  "cisaExploitAdd": "2026-12-30",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:trellix:endpoint_security_hx_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6A0D7AC6-2AD2-43FB-B378-19919E3D7DB0",
+        "versionEndIncluding": "10.0.5",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
@@ -158,8 +204,30 @@
    }
   ],
   "id": "CVE-2026-13403",
-  "lastModified": "2026-12-15T16:18:13.723",
+  "lastModified": "2026-12-30T18:52:23.783",
   "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
    "cvssMetricV40": [
     {
      "cvssData": {
@@ -211,7 +279,7 @@
       "id": "CVE-2026-13403",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "yes"
@@ -221,7 +289,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-15T15:17:51.035305Z",
+      "timestamp": "2026-12-30T16:42:07.124980Z",
       "version": "2.0.3"
      }
     }
@@ -231,11 +299,21 @@
   "references": [
    {
     "source": "trellixpsirt@trellix.com",
+    "tags": [
+     "Permissions Required"
+    ],
     "url": "https://support.trellix.com/s/article/000015975"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
    }
   ],
   "sourceIdentifier": "trellixpsirt@trellix.com",
-  "vulnStatus": "Received",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [

@@ -1,6 +1,26 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-107101",
+  "cwes": [
+   "CWE-290"
+  ],
+  "dateAdded": "2026-12-30",
+  "dueDate": "2027-01-02",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+  "product": "Trellix HX Console",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+  "vendorProject": "Trellix",
+  "vulnerabilityName": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2026-107101\nGHSA-vcqv-6jg5-2f3m\n",
   "assigner": "trellix",
@@ -8,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 14, 2026, 7:34:50 PM",
-  "dateUpdated": "Dec 15, 2026, 3:31:22 PM",
+  "dateUpdated": "Dec 30, 2026, 8:58:24 PM",
   "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
   "enisaIdAdvisory": [
    {
@@ -65,14 +85,14 @@
     "vulnerability": {
      "aliases": "CVE-2026-107101\nGHSA-vcqv-6jg5-2f3m\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 17, 2026, 7:07:53 AM",
+     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
      "datePublished": "Dec 14, 2026, 9:32:17 PM",
-     "dateUpdated": "Dec 14, 2026, 9:32:17 PM",
+     "dateUpdated": "Dec 30, 2026, 9:31:23 PM",
      "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
      "enisa_id": "EUVD-2026-155652\n",
      "epss": 0.0,
      "id": "GHSA-vcqv-6jg5-2f3m",
-     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101\nhttps://support.trellix.com/s/article/000015975\n",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101\nhttps://support.trellix.com/s/article/000015975\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101\n",
      "vulnerabilityProduct": [],
      "vulnerabilityVendor": []
     }
@@ -84,12 +104,12 @@
      "baseScore": 9.2,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 18, 2026, 7:02:46 AM",
+     "dataProcessed": "Dec 31, 2026, 7:02:46 AM",
      "datePublished": "Dec 14, 2026, 7:34:50 PM",
-     "dateUpdated": "Dec 15, 2026, 3:31:22 PM",
+     "dateUpdated": "Dec 30, 2026, 8:58:24 PM",
      "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
      "enisa_id": "EUVD-2026-155652\n",
-     "epss": 0.7,
+     "epss": 0.81,
      "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
      "id": "CVE-2026-107101",
      "references": "https://support.trellix.com/s/article/000015975\n",
@@ -118,7 +138,7 @@
    }
   ],
   "enisaUuid": "ae4dfc79-8221-3091-bc62-1edfc60c92f9",
-  "epss": 0.7,
+  "epss": 0.81,
   "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
   "id": "EUVD-2026-155652",
   "references": "https://support.trellix.com/s/article/000015975\n"
@@ -126,6 +146,10 @@
  "honeypot": [],
  "id": "EUVD-2026-155652",
  "kev_sources": [
+  {
+   "dateAdded": "Dec 30, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
   {
    "dateAdded": "Dec 16, 2026, 12:00:00 AM",
    "source": "EUKEV"
@@ -150,6 +174,28 @@
     "source": "trellixpsirt@trellix.com"
    }
   ],
+  "cisaActionDue": "2027-01-02",
+  "cisaExploitAdd": "2026-12-30",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:trellix:endpoint_security_hx_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6A0D7AC6-2AD2-43FB-B378-19919E3D7DB0",
+        "versionEndIncluding": "10.0.5",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
@@ -158,8 +204,30 @@
    }
   ],
   "id": "CVE-2026-107101",
-  "lastModified": "2026-12-15T16:17:58.517",
+  "lastModified": "2026-12-30T18:52:14.193",
   "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 10.0,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.8,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
    "cvssMetricV40": [
     {
      "cvssData": {
@@ -211,7 +279,7 @@
       "id": "CVE-2026-107101",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "yes"
@@ -221,7 +289,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-15T15:17:37.931616Z",
+      "timestamp": "2026-12-30T16:42:08.856452Z",
       "version": "2.0.3"
      }
     }
@@ -231,11 +299,21 @@
   "references": [
    {
     "source": "trellixpsirt@trellix.com",
+    "tags": [
+     "Permissions Required"
+    ],
     "url": "https://support.trellix.com/s/article/000015975"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
    }
   ],
   "sourceIdentifier": "trellixpsirt@trellix.com",
-  "vulnStatus": "Received",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [

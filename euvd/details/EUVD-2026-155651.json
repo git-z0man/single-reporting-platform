@@ -1,6 +1,26 @@
 {
- "cert_links": [],
- "cisa_kev": null,
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-107105",
+  "cwes": [
+   "CWE-288"
+  ],
+  "dateAdded": "2026-12-30",
+  "dueDate": "2027-01-02",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.trellix.com/trust/information-security/security-advisory/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+  "product": "Trellix HX Console",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+  "vendorProject": "Trellix",
+  "vulnerabilityName": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+ },
  "euvd": {
   "aliases": "CVE-2026-107105\nGHSA-85hf-xp26-4m8x\n",
   "assigner": "trellix",
@@ -8,9 +28,37 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 14, 2026, 7:31:07 PM",
-  "dateUpdated": "Dec 15, 2026, 3:31:35 PM",
+  "dateUpdated": "Dec 30, 2026, 8:58:23 PM",
   "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "7695ab7e-d24b-3178-a158-23a99e1ef4b7",
+       "product": {
+        "name": "Trellix HX Console",
+        "vendor": {
+         "name": "Trellix"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-13403\nCVE-2026-107105\nCVE-2026-107101\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 15, 2026, 1:43:24 PM",
+     "dateUpdated": "Dec 15, 2026, 1:43:24 PM",
+     "description": "Kwetsbaarheden verholpen in Trellix HX Console",
+     "id": "NCSC-2026-0568",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "320ac214-8862-3ce3-8d09-593e5c447c15"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "b5dca831-1acc-340c-a08d-7e6aa0f0daa3",
@@ -37,14 +85,14 @@
     "vulnerability": {
      "aliases": "GHSA-85hf-xp26-4m8x\nCVE-2026-107105\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 16, 2026, 11:02:38 PM",
+     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
      "datePublished": "Dec 14, 2026, 9:32:17 PM",
-     "dateUpdated": "Dec 14, 2026, 9:32:17 PM",
+     "dateUpdated": "Dec 30, 2026, 9:31:24 PM",
      "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
      "enisa_id": "EUVD-2026-155651\n",
      "epss": 0.0,
      "id": "GHSA-85hf-xp26-4m8x",
-     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105\nhttps://support.trellix.com/s/article/000015975\n",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105\nhttps://support.trellix.com/s/article/000015975\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105\n",
      "vulnerabilityProduct": [],
      "vulnerabilityVendor": []
     }
@@ -56,12 +104,12 @@
      "baseScore": 9.2,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 17, 2026, 7:03:02 AM",
+     "dataProcessed": "Dec 31, 2026, 7:02:46 AM",
      "datePublished": "Dec 14, 2026, 7:31:07 PM",
-     "dateUpdated": "Dec 15, 2026, 3:31:35 PM",
+     "dateUpdated": "Dec 30, 2026, 8:58:23 PM",
      "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
      "enisa_id": "EUVD-2026-155651\n",
-     "epss": 0.54,
+     "epss": 0.8,
      "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
      "id": "CVE-2026-107105",
      "references": "https://support.trellix.com/s/article/000015975\n",
@@ -90,7 +138,7 @@
    }
   ],
   "enisaUuid": "7f94ece5-b38f-3fd6-86ae-b855a384f50a",
-  "epss": 0.54,
+  "epss": 0.8,
   "exploitedSince": "Dec 16, 2026, 12:00:00 AM",
   "id": "EUVD-2026-155651",
   "references": "https://support.trellix.com/s/article/000015975\n"
@@ -98,6 +146,10 @@
  "honeypot": [],
  "id": "EUVD-2026-155651",
  "kev_sources": [
+  {
+   "dateAdded": "Dec 30, 2026, 12:00:00 AM",
+   "source": "CISA"
+  },
   {
    "dateAdded": "Dec 16, 2026, 12:00:00 AM",
    "source": "EUKEV"
@@ -122,6 +174,28 @@
     "source": "trellixpsirt@trellix.com"
    }
   ],
+  "cisaActionDue": "2027-01-02",
+  "cisaExploitAdd": "2026-12-30",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:o:trellix:endpoint_security_hx_server:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "6A0D7AC6-2AD2-43FB-B378-19919E3D7DB0",
+        "versionEndIncluding": "10.0.5",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
   "cveTags": [],
   "descriptions": [
    {
@@ -130,8 +204,30 @@
    }
   ],
   "id": "CVE-2026-107105",
-  "lastModified": "2026-12-15T16:17:58.623",
+  "lastModified": "2026-12-30T18:52:17.550",
   "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 9.1,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.2,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
    "cvssMetricV40": [
     {
      "cvssData": {
@@ -183,7 +279,7 @@
       "id": "CVE-2026-107105",
       "options": [
        {
-        "exploitation": "none"
+        "exploitation": "active"
        },
        {
         "automatable": "yes"
@@ -193,7 +289,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-15T15:17:44.713586Z",
+      "timestamp": "2026-12-30T16:42:03.136781Z",
       "version": "2.0.3"
      }
     }
@@ -203,11 +299,21 @@
   "references": [
    {
     "source": "trellixpsirt@trellix.com",
+    "tags": [
+     "Permissions Required"
+    ],
     "url": "https://support.trellix.com/s/article/000015975"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
    }
   ],
   "sourceIdentifier": "trellixpsirt@trellix.com",
-  "vulnStatus": "Received",
+  "vulnStatus": "Analyzed",
   "weaknesses": [
    {
     "description": [
