@@ -1,0 +1,347 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-94182",
+  "cwes": [
+   "CWE-1390"
+  ],
+  "dateAdded": "2026-12-30",
+  "dueDate": "2027-01-02",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+  "product": "PaperCut NG/MF",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+  "vendorProject": "PaperCut",
+  "vulnerabilityName": "PaperCut NG/MF Weak Authentication Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-94182\nGHSA-qg6w-v39g-3qhp\n",
+  "assigner": "PaperCut",
+  "baseScore": 9.3,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 10, 2026, 5:08:12 AM",
+  "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+  "description": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "048ee61e-fd39-39d9-b857-8a99d961e717",
+    "product": {
+     "name": "PaperCut NG/MF",
+     "vendor": {
+      "name": "PaperCut"
+     }
+    },
+    "product_version": "0 <25.0.14"
+   },
+   {
+    "id": "6355b40a-e99c-3e86-9991-d7f8946954dd",
+    "product": {
+     "name": "PaperCut NG/MF",
+     "vendor": {
+      "name": "PaperCut"
+     }
+    },
+    "product_version": "26.0.0 <26.0.7"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "e1544f08-288d-3d93-ae8e-7ab6ae415b88",
+    "vendor": {
+     "name": "PaperCut"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "6a62fd64-9429-3929-a09b-9b4bc6c9d8c4",
+    "vulnerability": {
+     "assigner": "PaperCut",
+     "baseScore": 9.3,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 31, 2026, 7:02:35 AM",
+     "datePublished": "Dec 10, 2026, 5:08:12 AM",
+     "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+     "description": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+     "enisa_id": "EUVD-2026-152394\n",
+     "epss": 0.76,
+     "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
+     "id": "CVE-2026-94182",
+     "references": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "594871b0-5c2e-38ff-b113-ed35dafd7979",
+       "product": {
+        "name": "PaperCut NG/MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       },
+       "product_version": "26.0.0 <26.0.7"
+      },
+      {
+       "id": "bfcdfe8c-4c4a-3c37-8d74-d0b8f6685e93",
+       "product": {
+        "name": "PaperCut NG/MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       },
+       "product_version": "0 <25.0.14"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "e8c29d7e-6413-3275-bc6a-6609b11e413d",
+       "vendor": {
+        "name": "PaperCut"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "b2780bc5-9ee7-3f05-a1eb-274e850e300c",
+    "vulnerability": {
+     "aliases": "CVE-2026-94182\nGHSA-qg6w-v39g-3qhp\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
+     "datePublished": "Dec 10, 2026, 6:31:10 AM",
+     "dateUpdated": "Dec 30, 2026, 9:31:23 PM",
+     "description": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+     "enisa_id": "EUVD-2026-152394\n",
+     "epss": 0.0,
+     "id": "GHSA-qg6w-v39g-3qhp",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182\nhttps://www.papercut.com/kb/Main/security-bulletin-dec-2026\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "e335cd58-538f-344a-b03f-3dba01e06ab6",
+  "epss": 0.76,
+  "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-152394",
+  "references": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-152394",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 30, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "PaperCut NG/MF",
+      "vendor": "PaperCut",
+      "versions": [
+       {
+        "lessThan": "26.0.7",
+        "status": "affected",
+        "version": "26.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "25.0.14",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4"
+   }
+  ],
+  "cisaActionDue": "2027-01-02",
+  "cisaExploitAdd": "2026-12-30",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "PaperCut NG/MF Weak Authentication Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_mf:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "D0E97B3D-2195-4D3D-BB9E-33184EFED137",
+        "versionEndExcluding": "25.0.14",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_mf:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "90FB744F-121E-4771-8DAD-AD8017ADDE40",
+        "versionEndExcluding": "26.0.7",
+        "versionStartIncluding": "26.0.2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "94DE6143-7FAC-437F-ACCF-8DF290425DDB",
+        "versionEndExcluding": "25.0.14",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "E2B8C815-16FF-444F-A548-76848756645D",
+        "versionEndExcluding": "26.0.7",
+        "versionStartIncluding": "26.0.2",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality."
+   }
+  ],
+  "id": "CVE-2026-94182",
+  "lastModified": "2026-12-30T18:43:51.967",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.3,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "LOW",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "LOW",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-94182",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-30T16:42:10.642852Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-10T05:20:13.563",
+  "references": [
+   {
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+   }
+  ],
+  "sourceIdentifier": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-1390"
+     }
+    ],
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

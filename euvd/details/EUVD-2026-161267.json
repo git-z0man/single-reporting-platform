@@ -1,0 +1,230 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-149359\nGHSA-q9q6-g5qg-j49g\n",
+  "assigner": "ENISA",
+  "baseScore": 7.2,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Dec 18, 2026, 7:00:04 PM",
+  "dateUpdated": "Dec 18, 2026, 8:12:50 PM",
+  "description": "The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "6790015d-8258-3a8b-9941-cfa9da54729c",
+    "product": {
+     "name": "WAAP Gateway",
+     "vendor": {
+      "name": "UBIKA SAS"
+     }
+    },
+    "product_version": "6.16.0 ≤6.16.4"
+   },
+   {
+    "id": "f65f04e3-eec6-3959-89b7-399434d959f1",
+    "product": {
+     "name": "WAAP Gateway",
+     "vendor": {
+      "name": "UBIKA SAS"
+     }
+    },
+    "product_version": "6.11.0 ≤6.11.15"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "96f58704-2716-3634-8cf6-96fc75924437",
+    "vendor": {
+     "name": "UBIKA SAS"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "58043d19-3611-3858-bcbc-58e6fa5d5bb0",
+    "vulnerability": {
+     "assigner": "ENISA",
+     "baseScore": 7.2,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Dec 31, 2026, 7:03:07 AM",
+     "datePublished": "Dec 18, 2026, 7:00:04 PM",
+     "dateUpdated": "Dec 18, 2026, 8:12:50 PM",
+     "description": "The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected.",
+     "enisa_id": "EUVD-2026-161267\n",
+     "epss": 0.47,
+     "exploitedSince": "Dec 23, 2026, 12:00:00 AM",
+     "id": "CVE-2026-149359",
+     "references": "https://documentation.ubikasec.com/home/latest/advisory/2026/waap-hexadecimal-encoding-bypass.html\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "21d3f4d8-9822-362c-833b-5b2cfb91b5e7",
+       "product": {
+        "name": "WAAP Gateway",
+        "vendor": {
+         "name": "UBIKA SAS"
+        }
+       },
+       "product_version": "6.16.0 ≤6.16.4"
+      },
+      {
+       "id": "c22e6098-cddb-314a-9c42-c758b0144af8",
+       "product": {
+        "name": "WAAP Gateway",
+        "vendor": {
+         "name": "UBIKA SAS"
+        }
+       },
+       "product_version": "6.11.0 ≤6.11.15"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "79409537-c673-3680-a74f-8946295f977a",
+       "vendor": {
+        "name": "UBIKA SAS"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "b99eb2a3-8a92-3d54-99cd-07dd5cc17878",
+    "vulnerability": {
+     "aliases": "GHSA-q9q6-g5qg-j49g\nCVE-2026-149359\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 30, 2026, 7:08:49 AM",
+     "datePublished": "Dec 18, 2026, 9:32:54 PM",
+     "dateUpdated": "Dec 18, 2026, 9:32:54 PM",
+     "description": "The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected.",
+     "enisa_id": "EUVD-2026-161267\n",
+     "epss": 0.0,
+     "id": "GHSA-q9q6-g5qg-j49g",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-149359\nhttps://documentation.ubikasec.com/home/latest/advisory/2026/waap-hexadecimal-encoding-bypass.html\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "c966b37a-7f87-3024-8f8e-cb9198b7c5cf",
+  "epss": 0.47,
+  "exploitedSince": "Dec 23, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-161267",
+  "references": "https://documentation.ubikasec.com/home/latest/advisory/2026/waap-hexadecimal-encoding-bypass.html\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-161267",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 23, 2026, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "WAAP Gateway",
+      "vendor": "UBIKA SAS",
+      "versions": [
+       {
+        "lessThanOrEqual": "6.11.15",
+        "status": "affected",
+        "version": "6.11.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThanOrEqual": "6.16.4",
+        "status": "affected",
+        "version": "6.16.0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "a6d3dc9e-0591-4a13-bce7-0f5b31ff6158"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected."
+   }
+  ],
+  "id": "CVE-2026-149359",
+  "lastModified": "2026-12-18T23:23:48.647",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 7.2,
+      "baseSeverity": "HIGH",
+      "confidentialityImpact": "LOW",
+      "integrityImpact": "LOW",
+      "privilegesRequired": "NONE",
+      "scope": "CHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 2.7,
+     "source": "a6d3dc9e-0591-4a13-bce7-0f5b31ff6158",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-149359",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-18T20:12:13.412816Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-18T19:17:54.010",
+  "references": [
+   {
+    "source": "a6d3dc9e-0591-4a13-bce7-0f5b31ff6158",
+    "url": "https://documentation.ubikasec.com/home/latest/advisory/2026/waap-hexadecimal-encoding-bypass.html"
+   }
+  ],
+  "sourceIdentifier": "a6d3dc9e-0591-4a13-bce7-0f5b31ff6158",
+  "vulnStatus": "Deferred",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-184"
+     }
+    ],
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

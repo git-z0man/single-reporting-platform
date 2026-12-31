@@ -32,7 +32,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Oct 21, 2026, 1:48:34 PM",
-  "dateUpdated": "Dec 8, 2026, 12:59:48 PM",
+  "dateUpdated": "Dec 30, 2026, 8:24:04 PM",
   "description": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).",
   "enisaIdAdvisory": [
    {
@@ -1869,7 +1869,7 @@
      "aliases": "CVE-2026-91765\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 21, 2026, 8:06:07 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:11 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:04 PM",
      "description": "Red Hat Security Advisory: php security update",
      "id": "RHSA-2026:87151",
      "references": "https://access.redhat.com/errata/RHSA-2026:87151\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_87151.json\n",
@@ -4336,7 +4336,7 @@
      "aliases": "CVE-2026-91765\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Nov 10, 2026, 10:40:17 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:13 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:14 PM",
      "description": "Red Hat Security Advisory: php:8.4 security update",
      "id": "RHSA-2026:97880",
      "references": "https://access.redhat.com/errata/RHSA-2026:97880\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_97880.json\n",
@@ -8631,7 +8631,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 7:39:20 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:09 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:20 PM",
      "description": "Red Hat Security Advisory: php:8.2 security update",
      "id": "RHSA-2026:88835",
      "references": "https://access.redhat.com/errata/RHSA-2026:88835\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88835.json\n",
@@ -8642,6 +8642,331 @@
      "summary": "An update for the php:8.2 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
     },
     "id": "0fd00739-1af8-3797-a778-6211fd8b287a"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "017ccc9d-8918-3b5b-b2e8-d83e3760b709",
+       "product": {
+        "name": "8.3",
+        "vendor": {
+         "name": "SearchBlox"
+        }
+       }
+      },
+      {
+       "id": "11fc4b69-ddc1-3f99-9b92-a61bab3246eb",
+       "product": {
+        "name": "25.2.100",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "1b336d6f-4611-332a-9cfa-b1db67fb65c7",
+       "product": {
+        "name": "15.0.1.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "1eb12d70-8cf0-3f15-8e68-3300523044bf",
+       "product": {
+        "name": "14.1",
+        "vendor": {
+         "name": "Johnson Controls"
+        }
+       }
+      },
+      {
+       "id": "340463f7-3b46-36f9-8376-1b5ba0388ad9",
+       "product": {
+        "name": "7.4.1",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      },
+      {
+       "id": "346fabe1-a5e2-3085-9305-43d979f9bdd5",
+       "product": {
+        "name": "9.3.0",
+        "vendor": {
+         "name": "Schneider Electric"
+        }
+       }
+      },
+      {
+       "id": "3b477cfe-14fd-3dd5-b60b-cbf9b730b13f",
+       "product": {
+        "name": "25.2.201",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "49e41e8c-6a83-3d29-acdb-0b5ac96b3e02",
+       "product": {
+        "name": "15.1.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "54d9b161-82fa-3deb-84d3-8d83d2e4ef9f",
+       "product": {
+        "name": "17.1",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "5cc4b70a-cce4-375d-b60b-efd31678f7c6",
+       "product": {
+        "name": "6",
+        "vendor": {
+         "name": "Sunway ForceControl Technology"
+        }
+       }
+      },
+      {
+       "id": "644617e3-753e-34bb-8055-090a21af43bc",
+       "product": {
+        "name": "25.2.200",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "6783c269-117d-3221-b8f6-114c25fd433f",
+       "product": {
+        "name": "10.4.0.4.1",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "6ad464b7-27b7-393e-a824-16a21734f702",
+       "product": {
+        "name": "18",
+        "vendor": {
+         "name": "Apple"
+        }
+       }
+      },
+      {
+       "id": "7175bc1c-fe24-3002-828e-b86f3119114a",
+       "product": {
+        "name": "25.2.202",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "78e390db-4df1-3783-b648-2802bade413e",
+       "product": {
+        "name": "6.1.1",
+        "vendor": {
+         "name": "Red Hat"
+        }
+       }
+      },
+      {
+       "id": "7cdd0dc0-5ed6-3bc6-885c-db23e633bfbc",
+       "product": {
+        "name": "7.0.0",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      },
+      {
+       "id": "809d9d59-986a-3013-8129-3080c33d09ba",
+       "product": {
+        "name": "26.1.0.0.3",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "87ce3f07-fc66-3dbd-893a-88808c1731da",
+       "product": {
+        "name": "9.0.0.0.0-9.3.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "913415ab-2320-3ba3-85b2-f579c9eec9fa",
+       "product": {
+        "name": "communications",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "988550cd-8245-3d78-ae99-24f7b40f6584",
+       "product": {
+        "name": "15.0.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "a4dc1aa0-96fa-3665-a4ce-c4c9249850fb",
+       "product": {
+        "name": "16.26.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "a5bd9197-3057-3ce8-be8f-0e471f96735e",
+       "product": {
+        "name": "10.4.0.4.3",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "af23b2e8-5eee-330a-a78c-cf8651ee4576",
+       "product": {
+        "name": "10.0.0",
+        "vendor": {
+         "name": "IBM"
+        }
+       }
+      },
+      {
+       "id": "b30828e2-2b04-3ef4-bd28-481c46c8f5ab",
+       "product": {
+        "name": "15.2.0.0.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "be90b96b-5d10-333a-88f3-c504ee11c0b0",
+       "product": {
+        "name": "6.0-6.2",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "ceb43485-3821-376f-a7b0-63e467ecf57c",
+       "product": {
+        "name": "10.5.0.3.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "d13f7bc1-1a0f-3170-87da-a443546080c8",
+       "product": {
+        "name": "10.1.0",
+        "vendor": {
+         "name": "EFACEC"
+        }
+       }
+      },
+      {
+       "id": "d2c30d63-e92f-3bc4-9d63-986960b1327d",
+       "product": {
+        "name": "10.4.0.4.2",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "e74e1204-59cd-30e9-a863-82a1a7b54691",
+       "product": {
+        "name": "7.4.0",
+        "vendor": {
+         "name": "Cisco"
+        }
+       }
+      },
+      {
+       "id": "e8d7f147-41d4-313d-8e5e-eaf344d1cad8",
+       "product": {
+        "name": "10.4.0.4.4",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "ebea7299-9f6e-3f4b-8af1-06f3eea85f99",
+       "product": {
+        "name": "47.0.0.2.0",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "f021ab4b-2668-3b24-b762-b0bfdae14f09",
+       "product": {
+        "name": "8.2",
+        "vendor": {
+         "name": "GE"
+        }
+       }
+      },
+      {
+       "id": "fc58b7af-beee-3f2a-80a9-0263e7974995",
+       "product": {
+        "name": "25.1.200",
+        "vendor": {
+         "name": "Oracle"
+        }
+       }
+      },
+      {
+       "id": "ffcee43b-961c-3391-a11a-542cd4948ddb",
+       "product": {
+        "name": "8.0.0",
+        "vendor": {
+         "name": "open source"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2025-10543\nCVE-2025-11065\nCVE-2025-14762\nCVE-2025-15558\nCVE-2025-22868\nCVE-2025-25290\nCVE-2025-27219\nCVE-2025-30204\nCVE-2025-37731\nCVE-2025-52881\nCVE-2025-55559\nCVE-2025-58767\nCVE-2025-65637\nCVE-2025-66453\nCVE-2025-68156\nCVE-2026-101356\nCVE-2026-101590\nCVE-2026-101768\nCVE-2026-102554\nCVE-2026-103111\nCVE-2026-108082\nCVE-2026-109618\nCVE-2026-111181\nCVE-2026-111497\nCVE-2026-112900\nCVE-2026-114406\nCVE-2026-114437\nCVE-2026-114820\nCVE-2026-114938\nCVE-2026-116591\nCVE-2026-118764\nCVE-2026-119618\nCVE-2026-123007\nCVE-2026-125111\nCVE-2026-126051\nCVE-2026-126346\nCVE-2026-126354\nCVE-2026-127428\nCVE-2026-127576\nCVE-2026-127577\nCVE-2026-129483\nCVE-2026-144304\nCVE-2026-15353\nCVE-2026-21438\nCVE-2026-24734\nCVE-2026-26958\nCVE-2026-28808\nCVE-2026-32241\nCVE-2026-32274\nCVE-2026-32285\nCVE-2026-33186\nCVE-2026-33532\nCVE-2026-34986\nCVE-2026-35469\nCVE-2026-39821\nCVE-2026-39824\nCVE-2026-40898\nCVE-2026-41185\nCVE-2026-41888\nCVE-2026-41907\nCVE-2026-42306\nCVE-2026-42328\nCVE-2026-44973\nCVE-2026-45205\nCVE-2026-46599\nCVE-2026-47874\nCVE-2026-48818\nCVE-2026-53488\nCVE-2026-53914\nCVE-2026-54908\nCVE-2026-5588\nCVE-2026-56816\nCVE-2026-56852\nCVE-2026-56876\nCVE-2026-59277\nCVE-2026-59296\nCVE-2026-59313\nCVE-2026-59818\nCVE-2026-59901\nCVE-2026-59949\nCVE-2026-63073\nCVE-2026-63308\nCVE-2026-63336\nCVE-2026-64607\nCVE-2026-74761\nCVE-2026-75140\nCVE-2026-75595\nCVE-2026-78254\nCVE-2026-78662\nCVE-2026-79921\nCVE-2026-81869\nCVE-2026-84218\nCVE-2026-85473\nCVE-2026-85732\nCVE-2026-87368\nCVE-2026-89425\nCVE-2026-91403\nCVE-2026-93450\nCVE-2026-93879\nCVE-2026-9563\nCVE-2026-98432\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 15, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 15, 2026, 11:00:00 PM",
+     "description": "Oracle Communications: Mehrere Schwachstellen",
+     "id": "WID-SEC-W-2026-5318",
+     "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5318.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5318\n",
+     "source": {
+      "id": 8,
+      "name": "csaf_certbund"
+     },
+     "summary": "Ein entfernter, anonymer oder authentisierter Angreifer kann mehrere Schwachstellen in Oracle Communications ausnutzen, um die Vertraulichkeit, Integrität und Verfügbarkeit zu gefährden."
+    },
+    "id": "15d93a4d-396c-35a5-90e3-117fb6165a77"
    },
    {
     "advisory": {
@@ -10790,6 +11115,15 @@
        }
       },
       {
+       "id": "3de3acab-e4ab-3c6b-9816-cf509d3289ab",
+       "product": {
+        "name": "Questa One",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
        "id": "3e79dd23-7ad7-3767-9ca4-cbd4ea209c53",
        "product": {
         "name": "Simcenter Tire",
@@ -11828,7 +12162,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 12:00:00 AM",
-     "dateUpdated": "Nov 20, 2026, 12:00:00 AM",
+     "dateUpdated": "Dec 8, 2026, 12:00:00 AM",
      "description": "SSA-566435: PHP2Shell Vulnerabilities in Siemens Software Products",
      "id": "SSA-566435",
      "references": "https://cert-portal.siemens.com/productcert/html/ssa-566435.html\nhttps://cert-portal.siemens.com/productcert/csaf/ssa-566435.json\n",
@@ -13665,7 +13999,7 @@
      "aliases": "CVE-2026-91765\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Nov 11, 2026, 1:45:49 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:16 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:32 PM",
      "description": "Red Hat Security Advisory: php8.4 security update",
      "id": "RHSA-2026:98609",
      "references": "https://access.redhat.com/errata/RHSA-2026:98609\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_98609.json\n",
@@ -15511,7 +15845,7 @@
      "aliases": "CVE-2026-91765\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 21, 2026, 8:11:09 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:05 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:07 PM",
      "description": "Red Hat Security Advisory: php security update",
      "id": "RHSA-2026:87070",
      "references": "https://access.redhat.com/errata/RHSA-2026:87070\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_87070.json\n",
@@ -19788,7 +20122,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 7:29:21 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:09 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:16 PM",
      "description": "Red Hat Security Advisory: php:8.2 security update",
      "id": "RHSA-2026:88834",
      "references": "https://access.redhat.com/errata/RHSA-2026:88834\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88834.json\n",
@@ -20816,7 +21150,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 2:34:42 AM",
-     "dateUpdated": "Nov 26, 2026, 9:05:07 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:17 PM",
      "description": "Red Hat Security Advisory: php:7.4 security update",
      "id": "RHSA-2026:88533",
      "references": "https://access.redhat.com/errata/RHSA-2026:88533\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88533.json\n",
@@ -22653,7 +22987,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 3:23:07 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:09 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:26 PM",
      "description": "Red Hat Security Advisory: php security update",
      "id": "RHSA-2026:88725",
      "references": "https://access.redhat.com/errata/RHSA-2026:88725\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88725.json\n",
@@ -24499,7 +24833,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 3:23:46 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:09 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:24 PM",
      "description": "Red Hat Security Advisory: php security update",
      "id": "RHSA-2026:88720",
      "references": "https://access.redhat.com/errata/RHSA-2026:88720\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88720.json\n",
@@ -27245,7 +27579,7 @@
      "aliases": "CVE-2025-1218\nCVE-2025-14181\nCVE-2026-6103\nCVE-2026-91765\nCVE-2026-91766\nCVE-2026-91767\nCVE-2026-91768\nCVE-2026-91769\nCVE-2026-92842\nCVE-2026-93682\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 21, 2026, 3:53:19 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:06 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:08 PM",
      "description": "Red Hat Security Advisory: php:7.4 security update",
      "id": "RHSA-2026:87080",
      "references": "https://access.redhat.com/errata/RHSA-2026:87080\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_87080.json\n",
@@ -30244,7 +30578,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 26, 2026, 12:00:00 AM",
-     "dateUpdated": "Nov 18, 2026, 12:00:00 AM",
+     "dateUpdated": "Dec 8, 2026, 12:00:00 AM",
      "description": "SSA-166980: PHP2Shell Vulnerabilities in Siemens Products",
      "id": "SSA-166980",
      "references": "https://cert-portal.siemens.com/productcert/html/ssa-166980.html\nhttps://cert-portal.siemens.com/productcert/csaf/ssa-166980.json\n",
@@ -32090,7 +32424,7 @@
      "aliases": "CVE-2026-91765\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 21, 2026, 8:10:03 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:05 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:08 PM",
      "description": "Red Hat Security Advisory: php8.4 security update",
      "id": "RHSA-2026:87071",
      "references": "https://access.redhat.com/errata/RHSA-2026:87071\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_87071.json\n",
@@ -34449,7 +34783,7 @@
      "aliases": "CVE-2026-91765\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 21, 2026, 8:35:47 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:06 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:11 PM",
      "description": "Red Hat Security Advisory: php:8.2 security update",
      "id": "RHSA-2026:87072",
      "references": "https://access.redhat.com/errata/RHSA-2026:87072\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_87072.json\n",
@@ -36286,7 +36620,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 10:00:37 AM",
-     "dateUpdated": "Nov 26, 2026, 9:05:07 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:14 PM",
      "description": "Red Hat Security Advisory: php security update",
      "id": "RHSA-2026:88561",
      "references": "https://access.redhat.com/errata/RHSA-2026:88561\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88561.json\n",
@@ -37061,7 +37395,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 9:48:40 AM",
-     "dateUpdated": "Nov 26, 2026, 9:05:08 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:20 PM",
      "description": "Red Hat Security Advisory: php:7.4 security update",
      "id": "RHSA-2026:88565",
      "references": "https://access.redhat.com/errata/RHSA-2026:88565\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88565.json\n",
@@ -37072,6 +37406,34 @@
      "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
     },
     "id": "849d7659-f50d-3397-a0af-b36f8f160414"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "19aa752f-ebd7-317c-b56f-dc1639bcb907",
+       "product": {
+        "name": "RUGGEDCOM APE1808",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
+     "baseScore": 0.0,
+     "datePublished": "Oct 23, 2026, 12:00:00 AM",
+     "dateUpdated": "Dec 8, 2026, 7:00:00 AM",
+     "description": "Siemens RUGGEDCOM APE1808",
+     "id": "ICSA-26-316-05",
+     "references": "https://cert-portal.siemens.com/productcert/csaf/ssa-566512.json\nhttps://cert-portal.siemens.com/productcert/html/ssa-566512.html\nhttps://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-316-05.json\nhttps://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05\n",
+     "source": {
+      "id": 6,
+      "name": "csaf_cisa"
+     },
+     "summary": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities.\n\nCustomers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications.\n\n[1] https://security.paloaltonetworks.com/CVE-2026-109618"
+    },
+    "id": "872271ec-ea04-3437-9a40-58d86c3e507f"
    },
    {
     "advisory": {
@@ -38493,7 +38855,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 2:41:02 AM",
-     "dateUpdated": "Nov 26, 2026, 9:05:06 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:17 PM",
      "description": "Red Hat Security Advisory: php:7.4 security update",
      "id": "RHSA-2026:88532",
      "references": "https://access.redhat.com/errata/RHSA-2026:88532\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88532.json\n",
@@ -38504,6 +38866,565 @@
      "summary": "An update for the php:7.4 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section."
     },
     "id": "97de8281-8762-3e0e-b39a-ac62c229af4d"
+   },
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "003027f2-fe52-3158-b1f2-6b82a643438c",
+       "product": {
+        "name": "Connect X200",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "06ed2f21-6e92-3c2f-81d9-b7f12db9fbc7",
+       "product": {
+        "name": "blueplanet 360 NX3 M6 WM OD IISX",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "085444e9-ac8a-3674-97ca-fe179600e8aa",
+       "product": {
+        "name": "Connect X300",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "0c5fdfec-7190-3c53-b86d-9b9011ced234",
+       "product": {
+        "name": "SIPORT",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "107bdee3-84b2-3b5e-bdd1-bfbcc143d49c",
+       "product": {
+        "name": "Sifinity Control",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "1faac5cd-20c5-3ec4-86f0-a4e064103389",
+       "product": {
+        "name": "Voice alarm systems and audio matrices",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "267db540-ef9d-3a35-a105-835fe7292d13",
+       "product": {
+        "name": "Sinteso FS20 EN",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "2a24167e-3bc5-3c29-bd61-349972bfbb2d",
+       "product": {
+        "name": "Desigo PXC4",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "304f7949-d6c1-317e-9e03-6b268dfbdb64",
+       "product": {
+        "name": "Navigator E&S",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "31393bc5-f739-34f9-8a9c-bd03fa9b9ec0",
+       "product": {
+        "name": "Desigo PXC7",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "33c3191e-c294-3d9d-bdbc-9dffd706db4d",
+       "product": {
+        "name": "Climatix Cloud IC",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "358d3945-ecfe-3ddd-ba7d-4d5a8b40c326",
+       "product": {
+        "name": "Spectrum Power TG",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "366c6b16-ccb8-3298-b053-5a3090fcf45c",
+       "product": {
+        "name": "Building X",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "40444848-144b-3801-8316-390a3d334aa0",
+       "product": {
+        "name": "SICHARGE UC",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "4d12b031-07ab-356e-b1e2-40c12de0e484",
+       "product": {
+        "name": "Connect Insights",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "4e085747-0d0d-3317-94c6-dc6aba7c80f5",
+       "product": {
+        "name": "Spectrum Power 3",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "52825289-80c8-3e26-b18f-b8727be703d0",
+       "product": {
+        "name": "Novigo VANSYS core",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "537006d2-3d2f-37f8-8cd7-7cf75989ae9d",
+       "product": {
+        "name": "SiPass integrated",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "58618d5e-d480-3513-aa5f-086404dc7581",
+       "product": {
+        "name": "Voice alarm panels",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "5a8985e1-76ed-3f68-bc17-d7239b569303",
+       "product": {
+        "name": "Connect X500",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "5b563a52-7d92-3dca-9b43-9b44f3f5c1d0",
+       "product": {
+        "name": "PACE-Design",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "5beea113-17cf-354c-967b-9ac330b350b3",
+       "product": {
+        "name": "Spectrum Power 7",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "5de0dc79-b304-3eea-914d-b7534b10f5b2",
+       "product": {
+        "name": "Desigo DXR2",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "6737e1a0-fdf1-38a2-8d91-ef146104f1df",
+       "product": {
+        "name": "Siveillance Control",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "6c9eab78-d4f2-3f35-aa64-d87594e31b01",
+       "product": {
+        "name": "Sifinity Setup",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "774c70d1-0266-3eaf-8e6e-8fa60f0eea57",
+       "product": {
+        "name": "Siveillance Control Pro",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "77a1cd1f-0d5e-3d5c-b0a9-79bcce7f1742",
+       "product": {
+        "name": "Climatix Devices",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "7a228217-aa55-36c8-b674-6f6b8a4e586b",
+       "product": {
+        "name": "Energy Engage V2.0SP9",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "7da041cb-f8a3-3cbc-a11f-1d3ef04d533c",
+       "product": {
+        "name": "Desigo Optic",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "872d1ec0-0a98-3816-86c3-5d3166230750",
+       "product": {
+        "name": "Siveillance Intrusion",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "8d8526b2-9ae0-3955-85a6-1b1a9556b309",
+       "product": {
+        "name": "Chargesight",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "90c38a73-c875-3d12-b2c9-99d2fcb56979",
+       "product": {
+        "name": "Spectrum Power 4",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "9bbae232-0e71-304e-85f3-ff12b0d006af",
+       "product": {
+        "name": "Sifinity Go",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "9cbf7698-bad8-37bf-a72b-c4c64cf773ce",
+       "product": {
+        "name": "Heliox H60",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "9d3c46ef-4151-3a1d-baaa-279916046750",
+       "product": {
+        "name": "AMIS TS",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "a020e6e5-c87a-3391-8f7b-d068abaaf3cf",
+       "product": {
+        "name": "Workplace Experience",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "a8adac77-a673-3ad2-96dc-154396d0b5dc",
+       "product": {
+        "name": "WTV676-HB6035 Firmware",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "ab582c92-ebcf-3152-bc02-b0b41a0944c9",
+       "product": {
+        "name": "Desigo PXC3",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "aba25523-090e-36c5-9a98-a75fc374e1de",
+       "product": {
+        "name": "Energy Management System",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "ad0c43bd-d5de-3b94-8c2b-496889a52d93",
+       "product": {
+        "name": "blueplanet 360 NX3 M6 WM OD IISX - S",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "aeff2d0d-1249-3b62-a542-4f2b7fc7b4be",
+       "product": {
+        "name": "Enlighted Space",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "b4ba6b3b-1c80-3359-b05b-ec273d609745",
+       "product": {
+        "name": "Verischarge",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "ba011896-1171-32e6-8882-712550d7f998",
+       "product": {
+        "name": "Desigo CC",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "be9b4498-fffb-3c11-96e5-426d1e46aa7f",
+       "product": {
+        "name": "Sicharge D Configuration Backend",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "beebb7c1-cbc1-3e58-b15a-4a661d54473f",
+       "product": {
+        "name": "Local Monitoring bt-monitoring-vm",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "bf2f8643-36b5-3738-bf58-1139498221b7",
+       "product": {
+        "name": "Novigo VANSYS",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "c09be2a8-ffee-3b77-990f-0c1e6932f5ce",
+       "product": {
+        "name": "Call stations",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "c304ee77-51c1-3b02-bf15-3d1e8e561cf6",
+       "product": {
+        "name": "Desigo PXC5",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "cb65f670-3661-3ce9-b473-021108ed4aec",
+       "product": {
+        "name": "Depotfinity",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "ce509ce4-5534-3f0a-8056-0dc55dcf9f89",
+       "product": {
+        "name": "Sicharge D",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "d54e72e6-1797-3d2c-905b-a02451e9422d",
+       "product": {
+        "name": "WTV776-HB6035 Firmware",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "d7a85b89-ac9e-3a9c-9f75-eb3ebbf31aff",
+       "product": {
+        "name": "SICHARGE FLEX",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "d818b6f3-31c5-3097-bca0-f35cfe5eca6e",
+       "product": {
+        "name": "Energy Engage V3.1SP1",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "d8e3168a-586a-3b96-90c6-d119c7638068",
+       "product": {
+        "name": "Heliox Rapid",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "d8eb7f49-ecef-3377-9387-50478af138e8",
+       "product": {
+        "name": "cRSP",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "e67ece22-b2ca-390d-8195-7eb9b34a679e",
+       "product": {
+        "name": "Siveillance Video",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "ee7f7053-2da6-3b05-9aff-ef6585a5cffc",
+       "product": {
+        "name": "Desigo DXR3",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "eea01149-9025-34b1-a47e-f5bac301425e",
+       "product": {
+        "name": "Enlighted RTLS",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "f325c419-5b3d-33e7-8994-db1fef37b235",
+       "product": {
+        "name": "Heliox Flex Pro",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      },
+      {
+       "id": "f3d46f0d-4245-3c48-b1e9-f05ab4a474cc",
+       "product": {
+        "name": "VersiCloudHeliox Dual Port 60kW",
+        "vendor": {
+         "name": "Siemens"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
+     "baseScore": 0.0,
+     "datePublished": "Oct 26, 2026, 12:00:00 AM",
+     "dateUpdated": "Dec 8, 2026, 7:00:00 AM",
+     "description": "Siemens Building Automation and Energy Products",
+     "id": "ICSA-26-316-01",
+     "references": "https://cert-portal.siemens.com/productcert/csaf/ssa-166980.json\nhttps://cert-portal.siemens.com/productcert/html/ssa-166980.html\nhttps://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-316-01.json\nhttps://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01\n",
+     "source": {
+      "id": 6,
+      "name": "csaf_cisa"
+     },
+     "summary": "On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as \"php2shell\" (tracked as CVE-2026-109618 and CVE-2026-109619). This advisory covers the status of impact of various Siemens software products.\n\nAs a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to Siemens' operational guidelines, and to follow the recommendations in the product manuals.\n\nSiemens is actively monitoring the situation and assessing the implications of these vulnerabilities on our portfolio. Because this evaluation is ongoing, our findings are subject to change as new technical details and vendor updates emerge. We will publish updated findings, guidance, and remediation recommendations as soon as they become available.\n\nSiemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available."
+    },
+    "id": "98542027-89d0-396d-adb3-d4c8c5b6466d"
    },
    {
     "advisory": {
@@ -40330,7 +41251,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 23, 2026, 11:44:40 AM",
-     "dateUpdated": "Nov 26, 2026, 9:05:08 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:21 PM",
      "description": "Red Hat Security Advisory: php security update",
      "id": "RHSA-2026:88659",
      "references": "https://access.redhat.com/errata/RHSA-2026:88659\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_88659.json\n",
@@ -46041,7 +46962,7 @@
      "aliases": "CVE-2026-91765\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 21, 2026, 8:36:00 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:06 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:08 PM",
      "description": "Red Hat Security Advisory: php:8.3 security update",
      "id": "RHSA-2026:87079",
      "references": "https://access.redhat.com/errata/RHSA-2026:87079\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_87079.json\n",
@@ -46651,10 +47572,10 @@
        }
       }
      ],
-     "aliases": "CVE-2023-54404\nCVE-2025-62718\nCVE-2026-8643\nCVE-2026-9496\nCVE-2026-12185\nCVE-2026-13697\nCVE-2026-14682\nCVE-2026-15076\nCVE-2026-16308\nCVE-2026-17106\nCVE-2026-18427\nCVE-2026-19203\nCVE-2026-19534\nCVE-2026-39820\nCVE-2026-41178\nCVE-2026-41707\nCVE-2026-42499\nCVE-2026-42502\nCVE-2026-45416\nCVE-2026-47884\nCVE-2026-47886\nCVE-2026-47888\nCVE-2026-47890\nCVE-2026-47892\nCVE-2026-50010\nCVE-2026-55831\nCVE-2026-55833\nCVE-2026-55851\nCVE-2026-56745\nCVE-2026-56746\nCVE-2026-56819\nCVE-2026-56852\nCVE-2026-56854\nCVE-2026-58062\nCVE-2026-59280\nCVE-2026-59282\nCVE-2026-59283\nCVE-2026-59296\nCVE-2026-59313\nCVE-2026-59323\nCVE-2026-59651\nCVE-2026-59887\nCVE-2026-59899\nCVE-2026-59901\nCVE-2026-62243\nCVE-2026-64607\nCVE-2026-67213\nCVE-2026-67312\nCVE-2026-67313\nCVE-2026-67314\nCVE-2026-67320\nCVE-2026-67321\nCVE-2026-68494\nCVE-2026-68497\nCVE-2026-69152\nCVE-2026-69192\nCVE-2026-71290\nCVE-2026-71324\nCVE-2026-71325\nCVE-2026-71327\nCVE-2026-73500\nCVE-2026-73508\nCVE-2026-74835\nCVE-2026-75838\nCVE-2026-75899\nCVE-2026-75931\nCVE-2026-76169\nCVE-2026-81521\nCVE-2026-82417\nCVE-2026-82562\nCVE-2026-84292\nCVE-2026-84375\nCVE-2026-84394\nCVE-2026-84428\nCVE-2026-84445\nCVE-2026-84469\nCVE-2026-84504\nCVE-2026-84961\nCVE-2026-85062\nCVE-2026-85124\nCVE-2026-85152\nCVE-2026-85595\nCVE-2026-85597\nCVE-2026-86063\nCVE-2026-87743\nCVE-2026-88004\nCVE-2026-88007\nCVE-2026-88008\nCVE-2026-88009\nCVE-2026-88011\nCVE-2026-88012\nCVE-2026-88031\nCVE-2026-88878\nCVE-2026-88879\nCVE-2026-90711\nCVE-2026-93749\nCVE-2026-100655\nCVE-2026-100656\nCVE-2026-100666\nCVE-2026-101916\nCVE-2026-102925\nCVE-2026-102930\nCVE-2026-103435\nCVE-2026-109618\nCVE-2026-109619\n",
+     "aliases": "CVE-2023-54404\nCVE-2025-62718\nCVE-2026-8643\nCVE-2026-9496\nCVE-2026-12185\nCVE-2026-13697\nCVE-2026-14682\nCVE-2026-15076\nCVE-2026-16308\nCVE-2026-17106\nCVE-2026-18389\nCVE-2026-18427\nCVE-2026-19203\nCVE-2026-19534\nCVE-2026-39820\nCVE-2026-41178\nCVE-2026-41707\nCVE-2026-42499\nCVE-2026-42502\nCVE-2026-45416\nCVE-2026-47884\nCVE-2026-47886\nCVE-2026-47888\nCVE-2026-47890\nCVE-2026-47892\nCVE-2026-50010\nCVE-2026-55831\nCVE-2026-55833\nCVE-2026-55851\nCVE-2026-56745\nCVE-2026-56746\nCVE-2026-56819\nCVE-2026-56852\nCVE-2026-56854\nCVE-2026-58062\nCVE-2026-59280\nCVE-2026-59282\nCVE-2026-59283\nCVE-2026-59296\nCVE-2026-59313\nCVE-2026-59323\nCVE-2026-59651\nCVE-2026-59887\nCVE-2026-59899\nCVE-2026-59901\nCVE-2026-62243\nCVE-2026-64607\nCVE-2026-67213\nCVE-2026-67312\nCVE-2026-67313\nCVE-2026-67314\nCVE-2026-67320\nCVE-2026-67321\nCVE-2026-68494\nCVE-2026-68497\nCVE-2026-69152\nCVE-2026-69192\nCVE-2026-71290\nCVE-2026-71324\nCVE-2026-71325\nCVE-2026-71327\nCVE-2026-73500\nCVE-2026-73508\nCVE-2026-74835\nCVE-2026-75838\nCVE-2026-75899\nCVE-2026-75931\nCVE-2026-76169\nCVE-2026-81521\nCVE-2026-82417\nCVE-2026-82562\nCVE-2026-84292\nCVE-2026-84375\nCVE-2026-84394\nCVE-2026-84428\nCVE-2026-84445\nCVE-2026-84469\nCVE-2026-84504\nCVE-2026-84961\nCVE-2026-85062\nCVE-2026-85124\nCVE-2026-85152\nCVE-2026-85595\nCVE-2026-85597\nCVE-2026-86063\nCVE-2026-87743\nCVE-2026-88004\nCVE-2026-88007\nCVE-2026-88008\nCVE-2026-88009\nCVE-2026-88011\nCVE-2026-88012\nCVE-2026-88031\nCVE-2026-88878\nCVE-2026-88879\nCVE-2026-90711\nCVE-2026-93749\nCVE-2026-100655\nCVE-2026-100656\nCVE-2026-100666\nCVE-2026-101916\nCVE-2026-102925\nCVE-2026-102930\nCVE-2026-103435\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 26, 2026, 2:24:21 PM",
-     "dateUpdated": "Dec 5, 2026, 1:17:30 AM",
+     "dateUpdated": "Dec 26, 2026, 10:06:30 PM",
      "description": "Red Hat Security Advisory: Red Hat OpenShift Dev Spaces 3.31.0 Release.",
      "id": "RHSA-2026:90321",
      "references": "https://access.redhat.com/errata/RHSA-2026:90321\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_90321.json\n",
@@ -49256,7 +50177,7 @@
      "aliases": "CVE-2026-91765\nCVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 21, 2026, 8:30:32 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:06 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:09 PM",
      "description": "Red Hat Security Advisory: php:8.2 security update",
      "id": "RHSA-2026:87073",
      "references": "https://access.redhat.com/errata/RHSA-2026:87073\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_87073.json\n",
@@ -51732,7 +52653,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 26, 2026, 8:43:00 PM",
-     "dateUpdated": "Nov 26, 2026, 9:05:09 PM",
+     "dateUpdated": "Dec 15, 2026, 1:30:18 PM",
      "description": "Red Hat Security Advisory: php:8.3 security update",
      "id": "RHSA-2026:89111",
      "references": "https://access.redhat.com/errata/RHSA-2026:89111\nhttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_89111.json\n",
@@ -53003,7 +53924,7 @@
      "aliases": "CVE-2026-109618\nCVE-2026-109619\n",
      "baseScore": 0.0,
      "datePublished": "Oct 20, 2026, 10:00:00 PM",
-     "dateUpdated": "Dec 1, 2026, 11:00:00 PM",
+     "dateUpdated": "Dec 23, 2026, 11:00:00 PM",
      "description": "PHP: Mehrere Schwachstellen ermöglichen Codeausführung",
      "id": "WID-SEC-W-2026-4055",
      "references": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4055.json\nhttps://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4055\n",
@@ -53074,9 +53995,9 @@
      "baseScore": 9.2,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 9, 2026, 6:00:34 AM",
+     "dataProcessed": "Dec 31, 2026, 6:00:34 AM",
      "datePublished": "Oct 21, 2026, 1:48:34 PM",
-     "dateUpdated": "Dec 8, 2026, 12:59:48 PM",
+     "dateUpdated": "Dec 30, 2026, 8:24:04 PM",
      "description": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).",
      "enisa_id": "EUVD-2026-107260\n",
      "epss": 100.0,
@@ -54486,19 +55407,6 @@
        {
         "lessThan": "*",
         "status": "unaffected",
-        "version": "0",
-        "versionType": "custom"
-       }
-      ]
-     },
-     {
-      "defaultStatus": "unknown",
-      "product": "RUGGEDCOM APE1808",
-      "vendor": "Siemens",
-      "versions": [
-       {
-        "lessThan": "*",
-        "status": "affected",
         "version": "0",
         "versionType": "custom"
        }
@@ -56044,7 +56952,7 @@
       "vendor": "Siemens",
       "versions": [
        {
-        "lessThan": "*",
+        "lessThan": "FW7.0.22-3.5",
         "status": "affected",
         "version": "0",
         "versionType": "custom"
@@ -56124,6 +57032,19 @@
        {
         "lessThan": "*",
         "status": "unaffected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "defaultStatus": "unknown",
+      "product": "RUGGEDCOM APE1808",
+      "vendor": "Siemens",
+      "versions": [
+       {
+        "lessThan": "*",
+        "status": "affected",
         "version": "0",
         "versionType": "custom"
        }
@@ -58036,7 +58957,7 @@
    }
   ],
   "id": "CVE-2026-109618",
-  "lastModified": "2026-12-08T13:18:56.130",
+  "lastModified": "2026-12-30T21:18:14.203",
   "metrics": {
    "cvssMetricV31": [
     {

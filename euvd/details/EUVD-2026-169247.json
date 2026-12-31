@@ -1,0 +1,352 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-160618",
+  "cwes": [
+   "CWE-73"
+  ],
+  "dateAdded": "2026-12-30",
+  "dueDate": "2027-01-13",
+  "forensicTriage": "No",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+  "product": "NG/MF",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+  "vendorProject": "PaperCut",
+  "vulnerabilityName": "PaperCut MF External Control of File Name or Path Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-160618\nGHSA-7p9j-m2mv-h4vc\n",
+  "assigner": "PaperCut",
+  "baseScore": 5.9,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 28, 2026, 11:30:52 PM",
+  "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+  "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "637ba3ed-e66b-3ba3-a155-21e8bc5cdd93",
+    "product": {
+     "name": "NG, MF",
+     "vendor": {
+      "name": "PaperCut"
+     }
+    },
+    "product_version": "0 <26.0.8"
+   },
+   {
+    "id": "bf9313b1-af7c-3228-87db-26549bc5c398",
+    "product": {
+     "name": "NG, MF",
+     "vendor": {
+      "name": "PaperCut"
+     }
+    },
+    "product_version": "0 <25.0.15"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "5b3cc9b2-ba25-3b1e-bb33-6cd6f7b4b6ea",
+    "vendor": {
+     "name": "PaperCut"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "8dcb41b3-cafe-32a9-b80a-ddca982dd8ce",
+    "vulnerability": {
+     "aliases": "GHSA-7p9j-m2mv-h4vc\nCVE-2026-160618\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
+     "datePublished": "Dec 29, 2026, 12:30:47 AM",
+     "dateUpdated": "Dec 30, 2026, 9:31:31 PM",
+     "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
+     "enisa_id": "EUVD-2026-169247\n",
+     "epss": 0.0,
+     "id": "GHSA-7p9j-m2mv-h4vc",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "d6ef08b4-b8b4-3899-a69d-2f0407e9dc21",
+    "vulnerability": {
+     "assigner": "PaperCut",
+     "baseScore": 5.9,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 31, 2026, 7:03:37 AM",
+     "datePublished": "Dec 28, 2026, 11:30:52 PM",
+     "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+     "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
+     "enisa_id": "EUVD-2026-169247\n",
+     "epss": 0.61,
+     "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
+     "id": "CVE-2026-160618",
+     "references": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "2dfb18cc-c868-3e2a-ab8e-c953c95d086a",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       },
+       "product_version": "0 <26.0.8"
+      },
+      {
+       "id": "71c34003-e23c-3084-b038-063232eccd92",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       },
+       "product_version": "0 <25.0.15"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "23b47ff5-8dba-3dc9-934b-97fcd4529133",
+       "vendor": {
+        "name": "PaperCut"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "a2db602d-443b-3ca9-a33d-54ef0a03df25",
+  "epss": 0.61,
+  "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-169247",
+  "references": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-169247",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 30, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "platforms": [
+       "Windows",
+       "MacOS",
+       "Linux"
+      ],
+      "product": "NG, MF",
+      "vendor": "PaperCut",
+      "versions": [
+       {
+        "lessThan": "26.0.8",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "25.0.15",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4"
+   }
+  ],
+  "cisaActionDue": "2027-01-13",
+  "cisaExploitAdd": "2026-12-30",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "PaperCut MF External Control of File Name or Path Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_mf:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8DEB3C96-B8BC-40D1-8FCD-3A106B3CCD09",
+        "versionEndExcluding": "25.0.15",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_mf:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A2CE4885-577E-4AB5-87EE-831520A028F4",
+        "versionEndExcluding": "26.0.8",
+        "versionStartIncluding": "26.0.2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B55A2B71-7138-460E-A177-D96231EBE408",
+        "versionEndExcluding": "25.0.15",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AD1DF9B6-4DE2-4DB2-A8D8-705EEBF277B7",
+        "versionEndExcluding": "26.0.8",
+        "versionStartIncluding": "26.0.2",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account."
+   }
+  ],
+  "id": "CVE-2026-160618",
+  "lastModified": "2026-12-30T18:41:54.620",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "NONE",
+      "baseScore": 4.9,
+      "baseSeverity": "MEDIUM",
+      "confidentialityImpact": "NONE",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "HIGH",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 1.2,
+     "impactScore": 3.6,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "PRESENT",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 5.9,
+      "baseSeverity": "MEDIUM",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "HIGH",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "NONE",
+      "vulnConfidentialityImpact": "NONE",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-160618",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "no"
+       },
+       {
+        "technicalImpact": "partial"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-30T16:42:14.242176Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-29T00:18:45.673",
+  "references": [
+   {
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
+   }
+  ],
+  "sourceIdentifier": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-73"
+     }
+    ],
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+    "type": "Secondary"
+   }
+  ]
+ }
+}

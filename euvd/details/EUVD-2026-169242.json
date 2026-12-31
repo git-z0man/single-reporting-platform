@@ -1,0 +1,352 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-160619",
+  "cwes": [
+   "CWE-502"
+  ],
+  "dateAdded": "2026-12-30",
+  "dueDate": "2027-01-02",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+  "product": "MF",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+  "vendorProject": "PaperCut",
+  "vulnerabilityName": "PaperCut MF Deserialization of Untrusted Data Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-160619\nGHSA-pwc6-rh3c-5mx7\n",
+  "assigner": "PaperCut",
+  "baseScore": 9.2,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 28, 2026, 11:17:01 PM",
+  "dateUpdated": "Dec 30, 2026, 8:58:26 PM",
+  "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "217ae20f-e6e3-32a3-aff4-16d50cbfec71",
+    "product": {
+     "name": "NG, MF",
+     "vendor": {
+      "name": "PaperCut"
+     }
+    },
+    "product_version": "0 <26.0.8"
+   },
+   {
+    "id": "b62449b0-c234-36a0-ac27-3d7af86aafda",
+    "product": {
+     "name": "NG, MF",
+     "vendor": {
+      "name": "PaperCut"
+     }
+    },
+    "product_version": "0 <25.0.15"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "3fac9e5d-5a69-38b6-9ddc-5200a3b283e6",
+    "vendor": {
+     "name": "PaperCut"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "1dd41992-abea-3236-bdb0-8bcc8b9ff417",
+    "vulnerability": {
+     "aliases": "GHSA-pwc6-rh3c-5mx7\nCVE-2026-160619\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
+     "datePublished": "Dec 29, 2026, 12:30:47 AM",
+     "dateUpdated": "Dec 30, 2026, 9:31:31 PM",
+     "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+     "enisa_id": "EUVD-2026-169242\n",
+     "epss": 0.0,
+     "id": "GHSA-pwc6-rh3c-5mx7",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "d64acb78-b3d3-30f5-998b-0ff47121c125",
+    "vulnerability": {
+     "assigner": "PaperCut",
+     "baseScore": 9.2,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Dec 31, 2026, 7:03:37 AM",
+     "datePublished": "Dec 28, 2026, 11:17:01 PM",
+     "dateUpdated": "Dec 30, 2026, 8:58:26 PM",
+     "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+     "enisa_id": "EUVD-2026-169242\n",
+     "epss": 1.25,
+     "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
+     "id": "CVE-2026-160619",
+     "references": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "92618905-19c5-3d89-b42b-80303540c3cd",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       },
+       "product_version": "0 <26.0.8"
+      },
+      {
+       "id": "93e96cbf-c55c-3d21-8245-06210191a30c",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       },
+       "product_version": "0 <25.0.15"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "f2a81ef2-4c20-38e6-a34d-9b5a35b23278",
+       "vendor": {
+        "name": "PaperCut"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "a82344a7-36a7-3f4a-b163-fae23ea9a792",
+  "epss": 1.25,
+  "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-169242",
+  "references": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-169242",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 30, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "platforms": [
+       "Windows",
+       "Linux",
+       "MacOS"
+      ],
+      "product": "NG, MF",
+      "vendor": "PaperCut",
+      "versions": [
+       {
+        "lessThan": "26.0.8",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "25.0.15",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4"
+   }
+  ],
+  "cisaActionDue": "2027-01-02",
+  "cisaExploitAdd": "2026-12-30",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_mf:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "8DEB3C96-B8BC-40D1-8FCD-3A106B3CCD09",
+        "versionEndExcluding": "25.0.15",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_mf:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "A2CE4885-577E-4AB5-87EE-831520A028F4",
+        "versionEndExcluding": "26.0.8",
+        "versionStartIncluding": "26.0.2",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B55A2B71-7138-460E-A177-D96231EBE408",
+        "versionEndExcluding": "25.0.15",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "AD1DF9B6-4DE2-4DB2-A8D8-705EEBF277B7",
+        "versionEndExcluding": "26.0.8",
+        "versionStartIncluding": "26.0.2",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server."
+   }
+  ],
+  "id": "CVE-2026-160619",
+  "lastModified": "2026-12-30T18:41:47.183",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "nvd@nist.gov",
+     "type": "Primary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "PRESENT",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.2,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-160619",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-30T16:42:16.036342Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-29T00:18:45.793",
+  "references": [
+   {
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+    "tags": [
+     "Mitigation",
+     "Vendor Advisory"
+    ],
+    "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
+   }
+  ],
+  "sourceIdentifier": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-502"
+     }
+    ],
+    "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
