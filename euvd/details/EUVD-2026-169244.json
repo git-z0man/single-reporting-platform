@@ -14,7 +14,7 @@
   "dueDate": "2027-01-13",
   "forensicTriage": "No",
   "knownRansomwareCampaignUse": "Unknown",
-  "notes": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+  "notes": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
   "product": "PaperCut NG/MF",
   "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
   "shortDescription": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
@@ -28,9 +28,37 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 28, 2026, 11:24:06 PM",
-  "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+  "dateUpdated": "Dec 31, 2026, 4:55:51 AM",
   "description": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "ee59b546-8e6b-34ec-81ca-1e732f427970",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-150054\nCVE-2026-160616\nCVE-2026-160617\nCVE-2026-160618\nCVE-2026-160619\nCVE-2026-160620\nCVE-2026-160621\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 29, 2026, 7:51:15 AM",
+     "dateUpdated": "Dec 29, 2026, 7:51:15 AM",
+     "description": "Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+     "id": "NCSC-2026-0601",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "d3155308-b3e1-33eb-a478-75f64f2c325f"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "0b76eaef-987b-38c9-9878-9b4666687542",
@@ -69,9 +97,9 @@
      "baseScore": 7.1,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 31, 2026, 7:03:37 AM",
+     "dataProcessed": "Jan 1, 2027, 7:03:43 AM",
      "datePublished": "Dec 28, 2026, 11:24:06 PM",
-     "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+     "dateUpdated": "Dec 31, 2026, 4:55:51 AM",
      "description": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
      "enisa_id": "EUVD-2026-169244\n",
      "epss": 0.54,
@@ -116,7 +144,7 @@
     "vulnerability": {
      "aliases": "GHSA-76cr-359h-548q\nCVE-2026-160616\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
+     "dataProcessed": "Jan 1, 2027, 6:01:47 AM",
      "datePublished": "Dec 29, 2026, 12:30:47 AM",
      "dateUpdated": "Dec 30, 2026, 9:31:31 PM",
      "description": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
@@ -225,7 +253,7 @@
    }
   ],
   "id": "CVE-2026-160616",
-  "lastModified": "2026-12-30T18:43:00.023",
+  "lastModified": "2026-12-31T05:19:36.530",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -310,7 +338,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-30T16:42:12.379811Z",
+      "timestamp": "2026-12-30T00:00:00+00:00",
       "version": "2.0.3"
      }
     }

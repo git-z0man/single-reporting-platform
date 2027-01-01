@@ -1,0 +1,394 @@
+{
+ "cert_links": [
+  [
+   "CISA",
+   "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777"
+  ]
+ ],
+ "cisa_kev": {
+  "cveID": "CVE-2026-160777",
+  "cwes": [
+   "CWE-288"
+  ],
+  "dateAdded": "2026-12-31",
+  "dueDate": "2027-01-03",
+  "forensicTriage": "Yes",
+  "knownRansomwareCampaignUse": "Unknown",
+  "notes": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306 ; https://www.usehalo.com/checking-for-a-halo2shell-exploit ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+  "product": "HaloPSA",
+  "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "shortDescription": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+  "vendorProject": "Halo Service Solutions",
+  "vulnerabilityName": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+ },
+ "euvd": {
+  "aliases": "CVE-2026-160777\nGHSA-cgwg-wmhf-pcfv\n",
+  "assigner": "VulnCheck",
+  "baseScore": 9.3,
+  "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "baseScoreVersion": "4.0",
+  "datePublished": "Dec 28, 2026, 9:24:52 PM",
+  "dateUpdated": "Dec 31, 2026, 5:37:18 PM",
+  "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "99d8548c-7df3-3350-93bc-25ba5e3c6eaf",
+       "product": {
+        "name": "HaloPSA",
+        "vendor": {
+         "name": "Halo Service Solutions"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-160777\nCVE-2026-160778\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 29, 2026, 2:23:48 PM",
+     "dateUpdated": "Dec 29, 2026, 2:23:48 PM",
+     "description": "kwetsbaarheden verholpen in HaloPSA",
+     "id": "NCSC-2026-0602",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "4345352f-52b3-335d-bbca-4ae0542200f5"
+   }
+  ],
+  "enisaIdProduct": [
+   {
+    "id": "5f3c72c6-1793-3fa9-917d-21041675830d",
+    "product": {
+     "name": "HaloPSA",
+     "vendor": {
+      "name": "Halo Service Solutions"
+     }
+    },
+    "product_version": "2.251.0 <2.264.9"
+   },
+   {
+    "id": "836fb942-8e7d-3160-aea0-b84903f45832",
+    "product": {
+     "name": "HaloPSA",
+     "vendor": {
+      "name": "Halo Service Solutions"
+     }
+    },
+    "product_version": "0 <2.250.115"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "f0727e71-ccf8-37c0-8db8-b6d4d2b68d8a",
+    "vendor": {
+     "name": "Halo Service Solutions"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "580ab3d3-44dc-35eb-b326-d3e21a364102",
+    "vulnerability": {
+     "assigner": "VulnCheck",
+     "baseScore": 9.3,
+     "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "baseScoreVersion": "4.0",
+     "dataProcessed": "Jan 1, 2027, 7:03:46 AM",
+     "datePublished": "Dec 28, 2026, 9:24:52 PM",
+     "dateUpdated": "Dec 31, 2026, 5:37:18 PM",
+     "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+     "enisa_id": "EUVD-2026-169051\n",
+     "epss": 1.45,
+     "exploitedSince": "Dec 31, 2026, 12:00:00 AM",
+     "id": "CVE-2026-160777",
+     "references": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306\nhttps://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell\nhttps://www.huntress.com/blog/halo2shell-halopsa\nhttps://blog.previdian.com/halo2shell-halopsa/\nhttps://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "0a01da7c-1ee2-331f-ab84-18df6d9fd3c3",
+       "product": {
+        "name": "HaloPSA",
+        "vendor": {
+         "name": "Halo Service Solutions"
+        }
+       },
+       "product_version": "0 <2.250.115"
+      },
+      {
+       "id": "33a40bf2-5add-3323-a0bb-aa9063e7260e",
+       "product": {
+        "name": "HaloPSA",
+        "vendor": {
+         "name": "Halo Service Solutions"
+        }
+       },
+       "product_version": "2.251.0 <2.264.9"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "ad1f8409-6965-34f2-909a-f35485976df5",
+       "vendor": {
+        "name": "Halo Service Solutions"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "6856f56e-4d11-3d40-aa79-c0bb5c4587e9",
+    "vulnerability": {
+     "aliases": "CVE-2026-160777\nGHSA-cgwg-wmhf-pcfv\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Jan 1, 2027, 6:01:47 AM",
+     "datePublished": "Dec 29, 2026, 12:30:39 AM",
+     "dateUpdated": "Dec 31, 2026, 6:30:21 PM",
+     "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+     "enisa_id": "EUVD-2026-169051\n",
+     "epss": 0.0,
+     "id": "GHSA-cgwg-wmhf-pcfv",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777\nhttps://blog.previdian.com/halo2shell-halopsa\nhttps://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell\nhttps://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777\nhttps://www.huntress.com/blog/halo2shell-halopsa\nhttps://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   }
+  ],
+  "enisaUuid": "3401054c-3416-30dc-ba55-5dddd0273e0d",
+  "epss": 1.45,
+  "exploitedSince": "Dec 31, 2026, 12:00:00 AM",
+  "id": "EUVD-2026-169051",
+  "references": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306\nhttps://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell\nhttps://www.huntress.com/blog/halo2shell-halopsa\nhttps://blog.previdian.com/halo2shell-halopsa/\nhttps://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-169051",
+ "kev_sources": [
+  {
+   "dateAdded": "Dec 31, 2026, 12:00:00 AM",
+   "source": "CISA"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "defaultStatus": "unaffected",
+      "product": "HaloPSA",
+      "vendor": "Halo Service Solutions",
+      "versions": [
+       {
+        "lessThan": "2.250.115",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "2.264.9",
+        "status": "affected",
+        "version": "2.251.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "source": "disclosure@vulncheck.com"
+   }
+  ],
+  "cisaActionDue": "2027-01-03",
+  "cisaExploitAdd": "2026-12-31",
+  "cisaRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "cisaVulnerabilityName": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "configurations": [
+   {
+    "nodes": [
+     {
+      "cpeMatch": [
+       {
+        "criteria": "cpe:2.3:a:usehalo:halopsa:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "09C99C4B-4F00-4975-9F8E-780CB4803D54",
+        "versionEndExcluding": "2.250.115",
+        "vulnerable": true
+       },
+       {
+        "criteria": "cpe:2.3:a:usehalo:halopsa:*:*:*:*:*:*:*:*",
+        "matchCriteriaId": "B2350D19-85E3-472B-8319-3CB979824311",
+        "versionEndExcluding": "2.264.9",
+        "versionStartIncluding": "2.251.0",
+        "vulnerable": true
+       }
+      ],
+      "negate": false,
+      "operator": "OR"
+     }
+    ]
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets."
+   }
+  ],
+  "id": "CVE-2026-160777",
+  "lastModified": "2026-12-31T18:31:45.340",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "disclosure@vulncheck.com",
+     "type": "Secondary"
+    }
+   ],
+   "cvssMetricV40": [
+    {
+     "cvssData": {
+      "Automatable": "NOT_DEFINED",
+      "Recovery": "NOT_DEFINED",
+      "Safety": "NOT_DEFINED",
+      "attackComplexity": "LOW",
+      "attackRequirements": "NONE",
+      "attackVector": "NETWORK",
+      "availabilityRequirement": "NOT_DEFINED",
+      "baseScore": 9.3,
+      "baseSeverity": "CRITICAL",
+      "confidentialityRequirement": "NOT_DEFINED",
+      "exploitMaturity": "NOT_DEFINED",
+      "integrityRequirement": "NOT_DEFINED",
+      "modifiedAttackComplexity": "NOT_DEFINED",
+      "modifiedAttackRequirements": "NOT_DEFINED",
+      "modifiedAttackVector": "NOT_DEFINED",
+      "modifiedPrivilegesRequired": "NOT_DEFINED",
+      "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+      "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+      "modifiedSubIntegrityImpact": "NOT_DEFINED",
+      "modifiedUserInteraction": "NOT_DEFINED",
+      "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+      "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+      "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+      "privilegesRequired": "NONE",
+      "providerUrgency": "NOT_DEFINED",
+      "subAvailabilityImpact": "NONE",
+      "subConfidentialityImpact": "NONE",
+      "subIntegrityImpact": "NONE",
+      "userInteraction": "NONE",
+      "valueDensity": "NOT_DEFINED",
+      "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0",
+      "vulnAvailabilityImpact": "HIGH",
+      "vulnConfidentialityImpact": "HIGH",
+      "vulnIntegrityImpact": "HIGH",
+      "vulnerabilityResponseEffort": "NOT_DEFINED"
+     },
+     "source": "disclosure@vulncheck.com",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-160777",
+      "options": [
+       {
+        "exploitation": "active"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-12-31T17:33:00.296665Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-12-28T22:19:27.153",
+  "references": [
+   {
+    "source": "disclosure@vulncheck.com",
+    "tags": [
+     "Third Party Advisory"
+    ],
+    "url": "https://blog.previdian.com/halo2shell-halopsa/"
+   },
+   {
+    "source": "disclosure@vulncheck.com",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell"
+   },
+   {
+    "source": "disclosure@vulncheck.com",
+    "tags": [
+     "Vendor Advisory"
+    ],
+    "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+   },
+   {
+    "source": "disclosure@vulncheck.com",
+    "tags": [
+     "Exploit",
+     "Mitigation",
+     "Third Party Advisory"
+    ],
+    "url": "https://www.huntress.com/blog/halo2shell-halopsa"
+   },
+   {
+    "source": "disclosure@vulncheck.com",
+    "tags": [
+     "Exploit",
+     "Third Party Advisory"
+    ],
+    "url": "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets"
+   },
+   {
+    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+    "tags": [
+     "Third Party Advisory",
+     "US Government Resource"
+    ],
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777"
+   }
+  ],
+  "sourceIdentifier": "disclosure@vulncheck.com",
+  "vulnStatus": "Analyzed",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-288"
+     }
+    ],
+    "source": "disclosure@vulncheck.com",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
