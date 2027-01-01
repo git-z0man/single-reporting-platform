@@ -28,9 +28,37 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 28, 2026, 11:17:01 PM",
-  "dateUpdated": "Dec 30, 2026, 8:58:26 PM",
+  "dateUpdated": "Dec 31, 2026, 4:55:49 AM",
   "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "ee59b546-8e6b-34ec-81ca-1e732f427970",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-150054\nCVE-2026-160616\nCVE-2026-160617\nCVE-2026-160618\nCVE-2026-160619\nCVE-2026-160620\nCVE-2026-160621\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 29, 2026, 7:51:15 AM",
+     "dateUpdated": "Dec 29, 2026, 7:51:15 AM",
+     "description": "Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+     "id": "NCSC-2026-0601",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "dfb1e00f-7468-34ce-a975-1b633adfa9fa"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "217ae20f-e6e3-32a3-aff4-16d50cbfec71",
@@ -67,7 +95,7 @@
     "vulnerability": {
      "aliases": "GHSA-pwc6-rh3c-5mx7\nCVE-2026-160619\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
+     "dataProcessed": "Jan 1, 2027, 6:01:47 AM",
      "datePublished": "Dec 29, 2026, 12:30:47 AM",
      "dateUpdated": "Dec 30, 2026, 9:31:31 PM",
      "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
@@ -86,12 +114,12 @@
      "baseScore": 9.2,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 31, 2026, 7:03:37 AM",
+     "dataProcessed": "Jan 1, 2027, 7:03:43 AM",
      "datePublished": "Dec 28, 2026, 11:17:01 PM",
-     "dateUpdated": "Dec 30, 2026, 8:58:26 PM",
+     "dateUpdated": "Dec 31, 2026, 4:55:49 AM",
      "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
      "enisa_id": "EUVD-2026-169242\n",
-     "epss": 1.25,
+     "epss": 1.48,
      "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
      "id": "CVE-2026-160619",
      "references": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\n",
@@ -130,7 +158,7 @@
    }
   ],
   "enisaUuid": "a82344a7-36a7-3f4a-b163-fae23ea9a792",
-  "epss": 1.25,
+  "epss": 1.48,
   "exploitedSince": "Dec 30, 2026, 12:00:00 AM",
   "id": "EUVD-2026-169242",
   "references": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\n"
@@ -225,7 +253,7 @@
    }
   ],
   "id": "CVE-2026-160619",
-  "lastModified": "2026-12-30T18:41:47.183",
+  "lastModified": "2026-12-31T05:19:36.863",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -310,7 +338,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-30T16:42:16.036342Z",
+      "timestamp": "2026-12-28T00:00:00+00:00",
       "version": "2.0.3"
      }
     }

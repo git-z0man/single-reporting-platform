@@ -28,9 +28,37 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 28, 2026, 11:30:52 PM",
-  "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+  "dateUpdated": "Dec 31, 2026, 4:55:52 AM",
   "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
-  "enisaIdAdvisory": [],
+  "enisaIdAdvisory": [
+   {
+    "advisory": {
+     "advisoryProduct": [
+      {
+       "id": "ee59b546-8e6b-34ec-81ca-1e732f427970",
+       "product": {
+        "name": "NG, MF",
+        "vendor": {
+         "name": "PaperCut"
+        }
+       }
+      }
+     ],
+     "aliases": "CVE-2026-150054\nCVE-2026-160616\nCVE-2026-160617\nCVE-2026-160618\nCVE-2026-160619\nCVE-2026-160620\nCVE-2026-160621\n",
+     "baseScore": 0.0,
+     "datePublished": "Dec 29, 2026, 7:51:15 AM",
+     "dateUpdated": "Dec 29, 2026, 7:51:15 AM",
+     "description": "Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+     "id": "NCSC-2026-0601",
+     "references": "",
+     "source": {
+      "id": 19,
+      "name": "csaf_ncscnl"
+     }
+    },
+    "id": "a6d71477-c1d4-338e-b740-ea56cdc09c47"
+   }
+  ],
   "enisaIdProduct": [
    {
     "id": "637ba3ed-e66b-3ba3-a155-21e8bc5cdd93",
@@ -67,7 +95,7 @@
     "vulnerability": {
      "aliases": "GHSA-7p9j-m2mv-h4vc\nCVE-2026-160618\n",
      "baseScore": 0.0,
-     "dataProcessed": "Dec 31, 2026, 6:02:46 AM",
+     "dataProcessed": "Jan 1, 2027, 6:01:47 AM",
      "datePublished": "Dec 29, 2026, 12:30:47 AM",
      "dateUpdated": "Dec 30, 2026, 9:31:31 PM",
      "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
@@ -86,9 +114,9 @@
      "baseScore": 5.9,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Dec 31, 2026, 7:03:37 AM",
+     "dataProcessed": "Jan 1, 2027, 7:03:43 AM",
      "datePublished": "Dec 28, 2026, 11:30:52 PM",
-     "dateUpdated": "Dec 30, 2026, 8:58:25 PM",
+     "dateUpdated": "Dec 31, 2026, 4:55:52 AM",
      "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
      "enisa_id": "EUVD-2026-169247\n",
      "epss": 0.61,
@@ -225,7 +253,7 @@
    }
   ],
   "id": "CVE-2026-160618",
-  "lastModified": "2026-12-30T18:41:54.620",
+  "lastModified": "2026-12-31T05:19:36.707",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -310,7 +338,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-30T16:42:14.242176Z",
+      "timestamp": "2026-12-30T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
