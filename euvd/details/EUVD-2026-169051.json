@@ -28,7 +28,7 @@
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "baseScoreVersion": "4.0",
   "datePublished": "Dec 28, 2026, 9:24:52 PM",
-  "dateUpdated": "Dec 31, 2026, 5:37:18 PM",
+  "dateUpdated": "Jan 1, 2027, 4:55:37 AM",
   "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
   "enisaIdAdvisory": [
    {
@@ -97,9 +97,9 @@
      "baseScore": 9.3,
      "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "baseScoreVersion": "4.0",
-     "dataProcessed": "Jan 1, 2027, 7:03:46 AM",
+     "dataProcessed": "Jan 2, 2027, 7:03:32 AM",
      "datePublished": "Dec 28, 2026, 9:24:52 PM",
-     "dateUpdated": "Dec 31, 2026, 5:37:18 PM",
+     "dateUpdated": "Jan 1, 2027, 4:55:37 AM",
      "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
      "enisa_id": "EUVD-2026-169051\n",
      "epss": 1.45,
@@ -144,7 +144,7 @@
     "vulnerability": {
      "aliases": "CVE-2026-160777\nGHSA-cgwg-wmhf-pcfv\n",
      "baseScore": 0.0,
-     "dataProcessed": "Jan 1, 2027, 6:01:47 AM",
+     "dataProcessed": "Jan 2, 2027, 6:02:27 AM",
      "datePublished": "Dec 29, 2026, 12:30:39 AM",
      "dateUpdated": "Dec 31, 2026, 6:30:21 PM",
      "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
@@ -235,7 +235,7 @@
    }
   ],
   "id": "CVE-2026-160777",
-  "lastModified": "2026-12-31T18:31:45.340",
+  "lastModified": "2027-01-01T05:19:23.013",
   "metrics": {
    "cvssMetricV31": [
     {
@@ -320,7 +320,7 @@
        }
       ],
       "role": "CISA Coordinator",
-      "timestamp": "2026-12-31T17:33:00.296665Z",
+      "timestamp": "2026-12-31T00:00:00+00:00",
       "version": "2.0.3"
      }
     }
