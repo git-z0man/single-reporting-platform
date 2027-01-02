@@ -1,0 +1,295 @@
+{
+ "cert_links": [],
+ "cisa_kev": null,
+ "euvd": {
+  "aliases": "CVE-2026-87756\nGHSA-52g3-qw9c-qp2m\n",
+  "assigner": "apache",
+  "baseScore": 9.8,
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "baseScoreVersion": "3.1",
+  "datePublished": "Nov 10, 2026, 2:57:19 PM",
+  "dateUpdated": "Nov 16, 2026, 1:16:19 PM",
+  "description": "The internal system EJBs used for remote deployment and configuration did not enforce their administrative role check when the server ran with the default profile. A remote unauthenticated attacker able to reach the remote EJB endpoint could deploy arbitrary applications and execute code. Only installations that enabled the system applications and a remote EJB endpoint are exposed. Users are recommended to upgrade to version 10.3.0 or 11.0.0-M2, which fix the issue.",
+  "enisaIdAdvisory": [],
+  "enisaIdProduct": [
+   {
+    "id": "237f2e8d-217a-3f8b-bfe5-dca3330b02f2",
+    "product": {
+     "name": "Apache TomEE",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "11.0.0-M1 <11.0.0-M2"
+   },
+   {
+    "id": "24b76f5e-dcda-3021-866b-7ab7a8cc3477",
+    "product": {
+     "name": "Apache TomEE",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "7.0.0-M1 <10.0.0-M1"
+   },
+   {
+    "id": "88cf74e5-c144-3789-bbbb-0bfd3cbc05cc",
+    "product": {
+     "name": "Apache TomEE",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "4.5.1 ≤4.7.5"
+   },
+   {
+    "id": "d78e64a1-73d5-37fc-a096-0bc56bca1ca3",
+    "product": {
+     "name": "Apache TomEE",
+     "vendor": {
+      "name": "Apache Software Foundation"
+     }
+    },
+    "product_version": "10.0.0-M1 <10.3.0"
+   }
+  ],
+  "enisaIdVendor": [
+   {
+    "id": "aa9d593e-3b8c-3ec3-bdc2-124a3bffbaf8",
+    "vendor": {
+     "name": "Apache Software Foundation"
+    }
+   }
+  ],
+  "enisaIdVulnerability": [
+   {
+    "id": "0a7b17be-d164-3356-8e85-5dc98a7c8f50",
+    "vulnerability": {
+     "aliases": "GHSA-52g3-qw9c-qp2m\nCVE-2026-87756\n",
+     "baseScore": 0.0,
+     "dataProcessed": "Dec 27, 2026, 3:10:32 AM",
+     "datePublished": "Nov 10, 2026, 3:33:37 PM",
+     "dateUpdated": "Nov 16, 2026, 3:30:29 PM",
+     "description": "The internal system EJBs used for remote deployment and configuration did not enforce their administrative role check when the server ran with the default profile. A remote unauthenticated attacker able to reach the remote EJB endpoint could deploy arbitrary applications and execute code. Only installations that enabled the system applications and a remote EJB endpoint are exposed. Users are recommended to upgrade to version 10.3.0 or 11.0.0-M2, which fix the issue.",
+     "enisa_id": "EUVD-2026-121216\n",
+     "epss": 0.0,
+     "id": "GHSA-52g3-qw9c-qp2m",
+     "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-87756\nhttps://lists.apache.org/thread.html/4748mnztpzyfcy840z143ttgj92yl84r\n",
+     "vulnerabilityProduct": [],
+     "vulnerabilityVendor": []
+    }
+   },
+   {
+    "id": "47608fab-272f-3cef-9b09-4a636b764d97",
+    "vulnerability": {
+     "assigner": "apache",
+     "baseScore": 9.8,
+     "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "baseScoreVersion": "3.1",
+     "dataProcessed": "Jan 1, 2027, 8:30:02 PM",
+     "datePublished": "Nov 10, 2026, 2:57:19 PM",
+     "dateUpdated": "Nov 16, 2026, 1:16:19 PM",
+     "description": "The internal system EJBs used for remote deployment and configuration did not enforce their administrative role check when the server ran with the default profile. A remote unauthenticated attacker able to reach the remote EJB endpoint could deploy arbitrary applications and execute code. Only installations that enabled the system applications and a remote EJB endpoint are exposed. Users are recommended to upgrade to version 10.3.0 or 11.0.0-M2, which fix the issue.",
+     "enisa_id": "EUVD-2026-121216\n",
+     "epss": 0.7,
+     "exploitedSince": "Jan 1, 2027, 12:00:00 AM",
+     "id": "CVE-2026-87756",
+     "references": "https://lists.apache.org/thread.html/4748mnztpzyfcy840z143ttgj92yl84r\n",
+     "status": "PUBLISHED",
+     "vulnerabilityProduct": [
+      {
+       "id": "426c4f7d-0868-3690-8fcf-19b6e8688177",
+       "product": {
+        "name": "Apache TomEE",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "4.5.1 ≤4.7.5"
+      },
+      {
+       "id": "70d6daae-d923-3fbd-9bca-78a7d2663271",
+       "product": {
+        "name": "Apache TomEE",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "7.0.0-M1 <10.0.0-M1"
+      },
+      {
+       "id": "8809d8d3-9976-3cb2-accf-147bf76588e4",
+       "product": {
+        "name": "Apache TomEE",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "10.0.0-M1 <10.3.0"
+      },
+      {
+       "id": "9a9bc38c-8b98-36d3-91c9-b639a53cf8b1",
+       "product": {
+        "name": "Apache TomEE",
+        "vendor": {
+         "name": "Apache Software Foundation"
+        }
+       },
+       "product_version": "11.0.0-M1 <11.0.0-M2"
+      }
+     ],
+     "vulnerabilityVendor": [
+      {
+       "id": "11fa9cd8-439b-3e41-a6b6-c46f0ba188dd",
+       "vendor": {
+        "name": "Apache Software Foundation"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "enisaUuid": "85cef279-04f8-3137-9555-887331b22cc5",
+  "epss": 0.7,
+  "exploitedSince": "Jan 1, 2027, 12:00:00 AM",
+  "id": "EUVD-2026-121216",
+  "references": "https://lists.apache.org/thread.html/4748mnztpzyfcy840z143ttgj92yl84r\n"
+ },
+ "honeypot": [],
+ "id": "EUVD-2026-121216",
+ "kev_sources": [
+  {
+   "dateAdded": "Jan 1, 2027, 12:00:00 AM",
+   "source": "EUKEV"
+  }
+ ],
+ "nvd": {
+  "affected": [
+   {
+    "affectedData": [
+     {
+      "collectionURL": "https://repo.maven.apache.org/maven2",
+      "defaultStatus": "unaffected",
+      "packageName": "org.apache.openejb:openejb-core",
+      "packageURL": "pkg:maven/org.apache.openejb/openejb-core",
+      "product": "Apache TomEE",
+      "vendor": "Apache Software Foundation",
+      "versions": [
+       {
+        "lessThanOrEqual": "4.7.5",
+        "status": "affected",
+        "version": "4.5.1",
+        "versionType": "semver"
+       }
+      ]
+     },
+     {
+      "collectionURL": "https://repo.maven.apache.org/maven2",
+      "defaultStatus": "unaffected",
+      "packageName": "org.apache.tomee:openejb-core",
+      "packageURL": "pkg:maven/org.apache.tomee/openejb-core",
+      "product": "Apache TomEE",
+      "vendor": "Apache Software Foundation",
+      "versions": [
+       {
+        "lessThan": "10.0.0-M1",
+        "status": "affected",
+        "version": "7.0.0-M1",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "10.3.0",
+        "status": "affected",
+        "version": "10.0.0-M1",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.0.0-M2",
+        "status": "affected",
+        "version": "11.0.0-M1",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "source": "security@apache.org"
+   }
+  ],
+  "cveTags": [],
+  "descriptions": [
+   {
+    "lang": "en",
+    "value": "The internal system EJBs used for remote deployment and configuration did not enforce their administrative role check when the server ran with the default profile. A remote unauthenticated attacker able to reach the remote EJB endpoint could deploy arbitrary applications and execute code. Only installations that enabled the system applications and a remote EJB endpoint are exposed. Users are recommended to upgrade to version 10.3.0 or 11.0.0-M2, which fix the issue."
+   }
+  ],
+  "id": "CVE-2026-87756",
+  "lastModified": "2026-11-16T14:17:09.420",
+  "metrics": {
+   "cvssMetricV31": [
+    {
+     "cvssData": {
+      "attackComplexity": "LOW",
+      "attackVector": "NETWORK",
+      "availabilityImpact": "HIGH",
+      "baseScore": 9.8,
+      "baseSeverity": "CRITICAL",
+      "confidentialityImpact": "HIGH",
+      "integrityImpact": "HIGH",
+      "privilegesRequired": "NONE",
+      "scope": "UNCHANGED",
+      "userInteraction": "NONE",
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+     },
+     "exploitabilityScore": 3.9,
+     "impactScore": 5.9,
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "type": "Secondary"
+    }
+   ],
+   "ssvcV203": [
+    {
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "ssvcData": {
+      "id": "CVE-2026-87756",
+      "options": [
+       {
+        "exploitation": "none"
+       },
+       {
+        "automatable": "yes"
+       },
+       {
+        "technicalImpact": "total"
+       }
+      ],
+      "role": "CISA Coordinator",
+      "timestamp": "2026-11-16T13:16:08.788136Z",
+      "version": "2.0.3"
+     }
+    }
+   ]
+  },
+  "published": "2026-11-10T15:17:30.603",
+  "references": [
+   {
+    "source": "security@apache.org",
+    "url": "https://lists.apache.org/thread.html/4748mnztpzyfcy840z143ttgj92yl84r"
+   }
+  ],
+  "sourceIdentifier": "security@apache.org",
+  "vulnStatus": "Awaiting Analysis",
+  "weaknesses": [
+   {
+    "description": [
+     {
+      "lang": "en",
+      "value": "CWE-306"
+     }
+    ],
+    "source": "security@apache.org",
+    "type": "Secondary"
+   }
+  ]
+ }
+}
